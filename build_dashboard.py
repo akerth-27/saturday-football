@@ -6,7 +6,7 @@ from pathlib import Path
 from pipeline.emailer import email
 
 ROOT = Path(__file__).resolve().parent
-EMBLEMS = {"nfl": "nfl_prime_time", "bengals": "bengals_stripes", "bears": "bears_midway", "cfb": "cfb_bowl_patch", "osu": "osu_buckeye"}
+EMBLEMS = {"nfl": "nfl_prime_time", "bengals": "bengals_stripes", "bears": "bears_midway", "cfb": "cfb_campus", "osu": "osu_buckeye"}
 FONTS = (("Barlow", 400, "barlow-latin-400-normal.woff2"), ("Barlow", 600, "barlow-latin-600-normal.woff2"), ("Barlow Condensed", 600, "barlow-condensed-latin-600-normal.woff2"), ("Barlow Condensed", 700, "barlow-condensed-latin-700-normal.woff2"),
          ("Barlow Condensed", "800;font-style:italic", "barlow-condensed-latin-800-italic.woff2"), ("Graduate", 400, "graduate-latin-400-normal.woff2"))
 

@@ -12,7 +12,7 @@
 body[data-theme=nfl]{--bg:#001d3c;--card:#0a192f;--soft:#102442;--accent:#0074ee;--accent-text:#4da3ff;--secondary:#003369;--shadow-retro:#a5acaf;--leaf-or-pop:#d50a0a;--pop-text:#ff6b63;--fill:#0b5fcc;--on-fill:#fff;--low:#4da3ff;--hot:#ff6b63;--stops:#d50a0a 0 33%,#fff 0 66%,#003369 0}
 body[data-theme=bengals]{--bg:#0b0b0c;--card:#141416;--soft:#1a1715;--accent:#fb4f14;--accent-text:#fb4f14;--secondary:#fff;--shadow-retro:#8a2b0a;--leaf-or-pop:#d97724;--pop-text:#d97724;--fill:#fb4f14;--on-fill:#000;--low:#d97724;--hot:#fb4f14;--stops:#fb4f14 0 40%,#000 0 70%,#fff 0}
 body[data-theme=bears]{--bg:#0b162a;--card:#111e36;--soft:#182946;--accent:#b8bdc2;--accent-text:#b8bdc2;--secondary:#fff;--shadow-retro:#5a6573;--leaf-or-pop:#c83803;--pop-text:#ff7a45;--fill:#b8bdc2;--on-fill:#0b162a;--low:#b8bdc2;--hot:#ff7a45;--stops:#0b162a 0 20%,#c83803 0 40%,#fff 0 60%,#c83803 0 80%,#0b162a 0;--kicker:Graduate,Rockwell,Georgia,serif}
-body[data-theme=cfb]{--bg:#101714;--card:#0f2e1f;--soft:#163f2b;--ink:#f4f6f4;--accent:#d4a017;--accent-text:#d4a017;--secondary:#238452;--shadow-retro:#6b5210;--leaf-or-pop:#b92e34;--pop-text:#ff8a8a;--fill:#d4a017;--on-fill:#000;--low:#d4a017;--hot:#ff8a8a;--stops:#d4a017 0 40%,#f4f6f4 0 60%,#238452 0;--kicker:Graduate,Rockwell,Georgia,serif}
+body[data-theme=cfb]{--bg:#1b0f0c;--card:#2b1812;--soft:#3c231a;--ink:#fff6e3;--mute:#dccdb8;--line:#f2b63240;--accent:#f2b632;--accent-text:#f2b632;--secondary:#3f7d3a;--shadow-retro:#7a2e1d;--leaf-or-pop:#c8452b;--pop-text:#ff8a5c;--fill:#f2b632;--on-fill:#000;--low:#f2b632;--hot:#ff8a5c;--stops:#f2b632 0 40%,#fff6e3 0 55%,#a83a22 0 78%,#3f7d3a 0;--kicker:Graduate,Rockwell,Georgia,serif}
 body[data-theme=osu]{--bg:#141618;--card:#212325;--soft:#212325;--accent:#ba0c2f;--accent-text:#ff6b7f;--secondary:#a7b1b7;--shadow-retro:#4a4f54;--leaf-or-pop:#10a352;--pop-text:#2fbf6b;--fill:#ba0c2f;--on-fill:#fff;--low:#ff6b7f;--hot:#fff;--stops:#ba0c2f 0 20%,#fff 0 40%,#000 0 60%,#fff 0 80%,#ba0c2f 0}
 *{box-sizing:border-box}
 body{margin:0;background:var(--bg);color:var(--ink);font:400 16px/1.5 Barlow,Arial,sans-serif;font-variant-numeric:tabular-nums}
@@ -83,6 +83,13 @@ details ul{margin:6px 0;padding-left:18px;font-size:15px}details li+li{margin-to
 .risk{background:var(--soft);border-left:3px solid var(--idle);padding:10px 12px;margin-top:8px!important}.tip{color:var(--mute);margin-top:8px!important}
 .panel{background:var(--card);padding:20px}
 .panel h2{font-size:24px}.panel>p:not(.big,.lead,.kicker){margin:4px 0 14px;color:var(--mute);font-size:15px}
+/* CFB: a 2000s game menu. Gold metal frames and glossy stamps around a campus Saturday. */
+#p-cfb .card,#p-cfb .panel,#p-cfb .over,#p-cfb .score{background:linear-gradient(#3a2119,var(--card) 90px);border:2px solid;border-image:linear-gradient(165deg,#ffe7a3,#a8701c 28%,#5d3812 62%,#d9a43c) 1}
+#p-cfb .stamp b,#p-cfb .groups [aria-pressed=true]{background:#f2b632 linear-gradient(#ffe9ad,#f7c552 48%,#dc9a1e 52%,#f2b632)}
+#p-cfb .bars i.on{background-image:linear-gradient(#ffffff73,#fff0 50%)}
+#p-cfb .banner{border:2px solid;border-image:linear-gradient(165deg,#ffe7a3,#a8701c 28%,#5d3812 62%,#d9a43c) 1;border-bottom:0;clip-path:none;min-height:230px}
+#p-cfb .banner .art{opacity:1}#p-cfb .banner .track{display:none}#p-cfb .banner::after{background:linear-gradient(90deg,var(--card) 0,color-mix(in srgb,var(--card) 92%,#0000) 46%,#0000 72%)}
+#p-cfb .banner h2{color:#0000;background:linear-gradient(#fff 14%,#fff0c4 50%,#ffc53d 54%,#ffe08f 90%) 0 0/100% 1em;-webkit-background-clip:text;background-clip:text;text-shadow:none;filter:drop-shadow(2px 2px 0 #1b0f0c) drop-shadow(2px 2px 0 #a83a22)}
 .legend{display:flex;gap:18px;font-size:14px;color:var(--mute);margin-bottom:6px}.legend i{display:inline-block;width:11px;height:11px;border-radius:50%;margin-right:6px;vertical-align:-1px}
 .legend i.sq{border-radius:2px;transform:rotate(45deg)}
 svg text{fill:var(--mute);font:400 13px Barlow,sans-serif}svg text.g{fill:var(--ink);font-weight:600}
@@ -107,7 +114,7 @@ td.n{white-space:nowrap}td small{display:block;color:var(--mute);font-size:13px}
 .plain{margin:8px 0 0;padding-left:18px}.res{list-style:none;padding:0;margin:10px 0 0;font-size:15px}.res li{display:flex;gap:10px;padding:5px 0;border-bottom:1px solid var(--line)}.res b{width:1.2em}
 footer.wrap{border-top:1px solid var(--line);padding-top:18px;padding-bottom:40px;color:var(--mute);font-size:14px}footer p{margin:0 0 8px;max-width:85ch}
 @media (max-width:860px){.over,.cards,.cards.three,.two{grid-template-columns:minmax(0,1fr)}}
-@media (max-width:520px){.wrap{padding-left:14px;padding-right:14px}.facts{grid-template-columns:repeat(2,minmax(0,1fr))}.bar .wide{grid-column:auto}.slate>tbody>tr>td:first-child:not([colspan]){min-width:128px;max-width:140px}.slate>tbody>tr>td:first-child:not([colspan]) small{display:none}.slate{min-width:940px}.tabs .wrap{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:2px;padding:0 6px}.tabs button{padding:12px 0 13px;font-size:18px}.tabs .full{display:none}.tabs .short{display:inline}.banner{min-height:148px;gap:14px;padding:14px}.emblem{width:72px;height:72px}.emblem.tag{height:40px;font-size:28px}.banner h2{font-size:33px}.banner p{font-size:16px}.banner p+p{font-size:15px}.banner .track{height:34px;margin-top:-17px}.banner::after{background:linear-gradient(90deg,var(--card) 0,color-mix(in srgb,var(--card) 80%,#0000) 55%,color-mix(in srgb,var(--card) 25%,#0000))}section[role=tabpanel]>.divider{height:12px}.scroll{margin:0 -20px}}
+@media (max-width:520px){.wrap{padding-left:14px;padding-right:14px}.facts{grid-template-columns:repeat(2,minmax(0,1fr))}.bar .wide{grid-column:auto}.slate>tbody>tr>td:first-child:not([colspan]){min-width:128px;max-width:140px}.slate>tbody>tr>td:first-child:not([colspan]) small{display:none}.slate{min-width:940px}.tabs .wrap{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:2px;padding:0 6px}.tabs button{padding:12px 0 13px;font-size:18px}.tabs .full{display:none}.tabs .short{display:inline}.banner{min-height:148px;gap:14px;padding:14px}.emblem{width:72px;height:72px}.emblem.tag{height:40px;font-size:28px}.banner h2{font-size:33px}.banner p{font-size:16px}.banner p+p{font-size:15px}.banner .track{height:34px;margin-top:-17px}.banner::after{background:linear-gradient(90deg,var(--card) 0,color-mix(in srgb,var(--card) 80%,#0000) 55%,color-mix(in srgb,var(--card) 25%,#0000))}section[role=tabpanel]>.divider{height:12px}#p-cfb .banner{padding-bottom:122px}#p-cfb .banner .art{height:112px}#p-cfb .banner::after{background:linear-gradient(var(--card) calc(100% - 112px),#0000 calc(100% - 84px))}.scroll{margin:0 -20px}}
 </style>
 </head>
 <body>
@@ -216,7 +223,7 @@ function slate(rows,lg){
     if(!v.length)body.replaceChildren(el("tr",{},el("td",{colspan:C.length+1},rows.length?"No games match these filters. Loosen one to see more.":"No games in this window.")));
   }
   draw();
-  return el("div",{class:"panel"},kicker(cfb?"The Full Card":"Tape & Trench"),el("h2",{},cfb?"Full FBS slate":"Full NFL slate"),cnt,
+  return el("div",{class:"panel"},kicker(cfb?"Tailgate Slate":"Tape & Trench"),el("h2",{},cfb?"Full FBS slate":"Full NFL slate"),cnt,
     el("div",{class:"filters"},sel("edge","Minimum edge",[["any","Any"],["0","0% or better"],["1","1% or better"],["2","2% or better"]]),sel("wx","Weather risk",[["any","Any"],...[...new Set(rows.map(r=>r.weather_risk))].map(x=>[x,x])]),sel("rest","Rest gap",[["any","Any"],["1","1+ days"],["3","3+ days"]]),sel("book","Book",[["any","Best price"],...books.map(b=>[b,b])])),
     tog,el("div",{class:"scroll"},el("table",{class:"slate"},el("thead",{},head),body)));
 }
@@ -249,10 +256,25 @@ const ART={
   ["path",{d:"M0 166V118Q300 88 600 88T1200 118V166Z",fill:"#003369"}],["path",{d:"M0 128Q300 98 600 98T1200 128M0 141Q300 111 600 111T1200 141M0 154Q300 124 600 124T1200 154",fill:"none",stroke:"#4da3ff","stroke-width":2,opacity:.6}],
   ["path",{d:TOWERS.map(x=>`M${x-3} 50h6V166h-6zM${x-48} 8h96v42h-96z`).join(""),fill:"#a5acaf"}],
   ["path",{d:TOWERS.map(x=>[0,1,2].map(r=>[0,1,2,3,4,5].map(c=>`M${x-43+c*15} ${12+r*12.500}h11v9h-11z`).join("")).join("")).join(""),fill:"#fff"}]],
- cfb:[ // Yard lines and hash marks running to the horizon
-  ["path",{d:"M0 40H1200V166H0Z",fill:"#163f2b"}],
-  ["path",{d:[...Array(17)].map((_,i)=>{const t=(i-8)*46,u=(i-8)*150;return`M${600+t} 40L${600+u} 166`}).join(""),stroke:"#f4f6f4","stroke-width":3,fill:"none"}],
-  ["path",{d:[[62,.18],[104,.51],[140,.8]].map(([y,k])=>[...Array(81)].map((_,i)=>{const x=600+(i-40)*(46+104*k)/5;return`M${x.toFixed(1)} ${y}v${(4+8*k).toFixed(1)}`}).join("")).join(""),stroke:"#d4a017","stroke-width":2.500,fill:"none"}]],
+ cfb:[ // Saturday on campus: a brick stadium at golden hour, with tents and autumn trees. No real school's building.
+  ["defs",{},[["linearGradient",{id:"cfb-sky",x2:0,y2:1},[["stop",{offset:0,"stop-color":"#2f6f9f"}],["stop",{offset:.55,"stop-color":"#e9a55a"}],["stop",{offset:1,"stop-color":"#ffd98a"}]]]]],
+  ["path",{d:"M0 0H1200V166H0Z",fill:"url(#cfb-sky)"}],["circle",{cx:700,cy:92,r:34,fill:"#fff1c4"}],["circle",{cx:700,cy:92,r:54,fill:"#fff1c4",opacity:.3}],
+  ["path",{d:"M560 22h70q10 0 10 5t-10 5h-88q-8 0-8-4t26-6zM1010 12h54q9 0 9 4t-9 4h-74q-7 0-7-3t27-5z",fill:"#fff",opacity:.55}],
+  ["path",{d:"M0 118Q150 88 320 108T640 100T900 112T1200 96V166H0Z",fill:"#6d4a2a"}],
+  // far stands, crowd, then the brick front
+  ["path",{d:"M770 78Q960 34 1150 78V120H770Z",fill:"#4a2a20"}],
+  ["path",{d:[0,1,2,3].map(r=>[...Array(44)].map((_,i)=>{const x=782+i*8.300+(r%2)*4,y=80+r*8-34*(1-((x-960)/190)**2)*.62;return(i*7+r*5)%4?`M${x.toFixed(1)} ${y.toFixed(1)}h4v4h-4z`:""}).join("")).join(""),fill:"#ffe3a6"}],
+  ["path",{d:[0,1,2,3].map(r=>[...Array(44)].map((_,i)=>{const x=782+i*8.300+(r%2)*4,y=80+r*8-34*(1-((x-960)/190)**2)*.62;return(i*7+r*5)%4?"":`M${x.toFixed(1)} ${y.toFixed(1)}h4v4h-4z`}).join("")).join(""),fill:"#e0573a"}],
+  ["path",{d:[800,880,1040,1120].map(x=>`M${x-1.500} 20h3V80h-3zM${x-15} 10h30v12h-30z`).join(""),fill:"#33201a"}],["path",{d:[800,880,1040,1120].map(x=>[0,1,2,3].map(c=>[0,1].map(r=>`M${x-13+c*7} ${11.500+r*5}h5v3.500h-5z`).join("")).join("")).join(""),fill:"#fff6d8"}],
+  ["path",{d:"M752 92H1168V150H752Z",fill:"#a2452c"}],["path",{d:"M752 92H1168V97H752ZM752 118H1168V121H752Z",fill:"#f0d9b0"}],
+  ["path",{d:[...Array(17)].map((_,i)=>{const x=760+i*24;return x>912&&x<1000?"":`M${x} 150V131a8 8 0 0 1 16 0V150ZM${x+2} 114V105a6 6 0 0 1 12 0V114Z`}).join(""),fill:"#4a1f15"}],
+  ["path",{d:"M908 150V74H926V62H994V74H1012V150Z",fill:"#b9533a"}],["path",{d:"M904 74H930V79H904ZM990 74H1016V79H990ZM922 60H998V66H922Z",fill:"#f0d9b0"}],["path",{d:"M934 150V112a26 26 0 0 1 52 0V150Z",fill:"#f0d9b0"}],["path",{d:"M940 150V113a20 20 0 0 1 40 0V150Z",fill:"#3c1710"}],
+  // pennants along the rim
+  ["path",{d:[770,810,850,890,1030,1070,1110,1150].map(x=>`M${x} 68h1.800V93h-1.800z`).join("")+"M959 34h2V61h-2z",fill:"#33201a"}],["path",{d:[770,850,1030,1110].map(x=>`M${x+2} 68l17 5l-17 5z`).join("")+"M961 34l28 8l-28 8z",fill:"#f2b632"}],["path",{d:[810,890,1070,1150].map(x=>`M${x+2} 68l17 5l-17 5z`).join(""),fill:"#d8482c"}],
+  // autumn trees, lawn, tents and a goalpost
+  ...[[470,104,30,"#c8562a"],[515,112,24,"#e39a2c"],[585,108,28,"#a83a22"],[640,116,20,"#e3b03a"],[728,110,26,"#cf6a2b"],[1186,106,30,"#c8562a"]].flatMap(([x,y,r,c])=>[["path",{d:`M${x-2.500} ${y}h5V156h-5z`,fill:"#4a2a1a"}],["path",{d:`M${x-r} ${y+6}a${r*.55} ${r*.55} 0 0 1 ${r*.4} ${-r*.8}a${r*.65} ${r*.65} 0 0 1 ${r*1.200} 0a${r*.55} ${r*.55} 0 0 1 ${r*.4} ${r*.8}a${r*.6} ${r*.5} 0 0 1 ${-r} ${r*.3}a${r*.6} ${r*.5} 0 0 1 ${-r} ${-r*.3}z`,fill:c}]]),
+  ["path",{d:"M0 150Q600 142 1200 150V166H0Z",fill:"#3f7d3a"}],["path",{d:"M0 158Q600 151 1200 158V166H0Z",fill:"#326830"}],
+  ...[[560,"#f2b632"],[672,"#c8452b"],[800,"#fff6e3"],[872,"#f2b632"],[1052,"#c8452b"],[1124,"#fff6e3"]].flatMap(([x,c])=>[["path",{d:`M${x-22} 142h2V162h-2zM${x+20} 142h2V162h-2z`,fill:"#33201a"}],["path",{d:`M${x-26} 142L${x-6} 127H${x+6}L${x+26} 142V146H${x-26}Z`,fill:c}],["path",{d:`M${x-26} 142H${x+26}V146H${x-26}ZM${x-6} 127L${x-9} 142H${x+9}L${x+6} 127Z`,fill:"#33201a",opacity:.18}]])],
  osu:[ // Ohio Stadium with an offset striped shadow, over a helmet stripe
   ["defs",{},[["pattern",{id:"osu-stripe",width:8,height:6,patternUnits:"userSpaceOnUse"},[["path",{d:"M0 0H8V3.600H0Z",fill:"#b4bcc2"}]]]]],
   ["path",{d:DECK+"M772 40V14H874V40Z",transform:"translate(18 12)",fill:"url(#osu-stripe)"}],
@@ -284,7 +306,7 @@ const ART={
   ...[200,1000].map(x=>["path",{"fill-rule":"evenodd",fill:"#ff6a33",d:`M${x-34} 166V36h8V24h12V14h28v10h12v12h8V166ZM${x-15} 138V74q15 -26 30 0V138Z`}]),]};
 
 // [title, short name for the fallback tag]
-const WORLD={nfl:["Prime-Time Spotlight","NFL"],bengals:["Welcome to the Jungle","CIN"],bears:["Monsters of the Midway","CHI"],cfb:["Tailgate Slate","CFB"],osu:["Buckeye Saturday","OSU"]};
+const WORLD={nfl:["Prime-Time Spotlight","NFL"],bengals:["Welcome to the Jungle","CIN"],bears:["Monsters of the Midway","CHI"],cfb:["Saturday on Campus","CFB"],osu:["Buckeye Saturday","OSU"]};
 function emblem(k){
   const t=document.getElementById("emblem-"+k),g=t&&t.content.querySelector("svg");
   if(!g)return el("span",{class:"emblem tag"},WORLD[k][1]);
