@@ -81,7 +81,7 @@ The mood is the menu screens of early and mid 2000s college football video games
 - **White frame:** a 2 px chalk-and-silver border on every card and panel. Corners stay square.
 - **Gloss:** stamps and the active table button are glossy white with dark green text. Lit meter bars are glossy too.
 - **Divider:** a sideline ruler, white with a tick every few yards. No stripe track in this banner.
-- **Height:** 230 px on desktop. On phones the scene sits in its own 112 px strip under the text.
+- **Layout:** the same as the NFL banner. 204 px high on desktop with the text in the left half. At 900 px and below the scene sits in its own 128 px strip under the text.
 
 ## 6. Artwork
 Original artwork only. No team, league, conference, bowl or network logos, and no lookalikes. That rules out the leaping tiger, roaring bear, wishbone C, 25-star shield and 1987 striped O. Never draw mascots or animals.
