@@ -5,7 +5,7 @@
 
 Reads  <dir>/dashboard_data.json, dashboard.html, email_body.html, weekly_snapshot.json; <root>/config, inputs, schemas
 Writes <dir>/run_report.json
-Exit   0 = safe to post the page and create the Gmail draft. 1 = a check failed. 2 = an input file is missing or unreadable.
+Exit   0 = safe to post the page and send the email. 1 = a check failed. 2 = an input file is missing or unreadable.
 
 Every number is worked out again here. Nothing the build step says about itself is trusted.
 """
@@ -337,6 +337,8 @@ class Run:
         bad, need = [], self.cfg["sgp_min_independent_decimal"]
         for n, t, key in self.teams():
             g = self.snap["team_games"].get(key)
+            if n in self.m.get("game_day", []) and not (t["playing"] and utc(t["commence"]).astimezone(ET).date() == self.run.astimezone(ET).date()):
+                bad.append(f"{n}: this is their game-day edition, but the tab has no priced game today")
             out = key == "Ohio State" and (self.over.get("ohio_state") or {}).get("status") == "opted_out"
             want = bool(g and g["bets"] and not out)
             if t["playing"] != want:
@@ -373,11 +375,11 @@ class Run:
         # Only betting text is scanned: season stats and injury news in prose are allowed.
         bets = [t for c in self.cards("cfb") + (osu.get("bets") or []) for t in texts({k: v for k, v in c.items() if k not in ("supporting_metrics",)})]
         words = bets + list(texts([d["cfb"]["overview"], osu.get("preview") or "", osu.get("header") or {}, [r["best_bet"] for r in d["cfb"]["rows"]]]))
-        mail = " ".join(self.email.text)
-        at = mail.find("Top college plays")
-        ben = mail.find("Bengals", at)
-        osu_at = mail.find("Ohio State", ben)
-        words += [mail[at:ben], mail[osu_at:]] + d["alerts"]
+        heads, now = {"Top NFL plays", "Top college plays", "Late-week alerts"} | {n for n, _, _ in self.teams()}, None
+        for t in self.email.text:  # section order differs between Saturday and game-day emails
+            now = t.strip() if t.strip() in heads else now
+            words += [t] if now in ("Top college plays", "Ohio State") else []
+        words += d["alerts"]
         for t in words:
             bad += [f"college prop language: \"{m.group(0)}\"" for r in COLLEGE_PROPS for m in [r.search(t)] if m]
         self.ok("ohio_legal", sorted(set(bad)))
@@ -506,7 +508,7 @@ def main() -> int:
     here = Path(__file__).resolve().parent
     a.add_argument("--dir", type=Path, default=here / "out")
     a.add_argument("--root", type=Path, default=here)
-    a.add_argument("--draft-status", choices=["created", "skipped_no_mcp", "html_only", "skipped_validation_failed", "skipped_preview"], help="record what happened to the Gmail draft")
+    a.add_argument("--draft-status", choices=["sent", "skipped_no_recipients", "created", "skipped_no_mcp", "html_only", "skipped_validation_failed", "skipped_preview"], help="record what happened to the email")
     a.add_argument("--check-url", action="store_true", help="also load dashboard_url over the network")
     a = a.parse_args()
     read = lambda f: json.loads(f.read_text(encoding="utf-8"))
@@ -523,7 +525,11 @@ def main() -> int:
         return 2
     r = Run(d, dash, mail, snap, cfg, notes, over, a.root, datetime.now(timezone.utc))
     good, m, au = r.all(a.check_url), d["meta"], d["audit"]
-    draft = "skipped_validation_failed" if not good else "skipped_preview" if m["preview"] else "html_only" if cfg["email_mode"] == "html_only" else a.draft_status or "ready_to_draft"
+    log = a.root / "data/sent_editions.json"  # edition dates only, never an address: the repository is public
+    sent = read(log) if log.exists() else {}
+    draft = "skipped_validation_failed" if not good else "skipped_preview" if m["preview"] else "html_only" if cfg["email_mode"] == "html_only" else "already_sent" if m["edition_date"] in sent else a.draft_status or ("ready_to_send" if cfg["email_mode"] == "auto_send" else "ready_to_draft")
+    if draft == "sent":
+        log.write_text(json.dumps(sent | {m["edition_date"]: r.now.strftime("%Y-%m-%dT%H:%M:%SZ")}, indent=1), encoding="utf-8")
     report = {"all_passed": good, "gmail_draft_status": draft, "validated_at_utc": r.now.strftime("%Y-%m-%dT%H:%M:%SZ")} | {k: m[k] for k in ("run_timestamp_utc", "slate_start_utc", "slate_end_utc", "season_year", "nfl_phase", "cfb_phase", "cfb_primetime_window", "prop_mode", "preview", "dashboard_url", "odds_captured_utc", "weather_captured_utc")} | {
         "email_mode": cfg["email_mode"], "email_bytes": getattr(r, "email_bytes", None), "odds_credits": au["odds_credits"], "books_sampled": au["books_sampled"], "fallbacks_triggered": au["fallbacks"], "missing_metrics": au["missing_metrics"], "feeds": au["feeds"], "failed_feeds": au["failed_feeds"],
         "data_versions": au["data_versions"], "warnings": r.warnings, "checks": r.checks}
@@ -532,7 +538,7 @@ def main() -> int:
         print("PASS" if c["pass"] else "FAIL", k, "; ".join(c["problems"]))
     for w in r.warnings:
         print("WARN", w)
-    print(f"{'PASSED' if good else 'FAILED'}. Gmail draft: {draft}")
+    print(f"{'PASSED' if good else 'FAILED'}. Email: {draft}. Subject: {m.get('email_subject', 'Saturday Football')}")
     return 0 if good else 1
 
 

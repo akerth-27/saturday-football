@@ -1,7 +1,7 @@
 {
  "all_passed": true,
  "gmail_draft_status": "skipped_preview",
- "validated_at_utc": "2026-12-23T12:11:26Z",
+ "validated_at_utc": "2026-12-23T12:13:50Z",
  "run_timestamp_utc": "2026-12-23T12:11:01Z",
  "slate_start_utc": "2026-12-26T05:00:00Z",
  "slate_end_utc": {
@@ -17,7 +17,7 @@
  "dashboard_url": "https://akerth-27.github.io/saturday-football/",
  "odds_captured_utc": "2026-12-23T12:07:00Z",
  "weather_captured_utc": "2026-12-23T12:07:15Z",
- "email_mode": "draft_only",
+ "email_mode": "auto_send",
  "email_bytes": 12224,
  "odds_credits": {
   "remaining": 470,

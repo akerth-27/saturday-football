@@ -3,6 +3,7 @@ from __future__ import annotations
 import csv, json, math
 from pathlib import Path
 from .common import TEAM_TABS, decimal, parse_utc
+from .config import TEAMS
 from .prob import cover, devig, solve_mu
 
 
@@ -31,9 +32,15 @@ def entries(d: dict) -> list[dict]:
 
 
 def publish(led: dict, d: dict):
-    """A rerun of the same edition replaces its unsettled picks and leaves settled ones alone."""
+    """A rerun of the same edition replaces its unsettled picks and leaves settled ones alone.
+    Each game counts once: a game-day edition adds only the bets of the teams that play that day, and any edition skips a team game that an earlier edition recorded."""
+    date, tabs = d["meta"]["edition_date"], {v[0] for v in TEAM_TABS.values()}
+    today = d["meta"].get("game_day")
+    counts = {t["tab"] for t in TEAMS if t["short"] in today} if today else tabs | {"nfl", "cfb"}
+    done = {(e["tab"], x["game_id"]) for e in led["picks"] if e["edition_date"] != date and e["tab"] in tabs for x in e["legs"]}
     settled = {e["id"] for e in led["picks"] if e["status"] == "settled"}
-    led["picks"] = [e for e in led["picks"] if e["edition_date"] != d["meta"]["edition_date"] or e["id"] in settled] + [e for e in entries(d) if e["id"] not in settled]
+    new = [e for e in entries(d) if e["id"] not in settled and e["tab"] in counts and not any((e["tab"], x["game_id"]) in done for x in e["legs"])]
+    led["picks"] = [e for e in led["picks"] if e["edition_date"] != date or e["id"] in settled] + new
 
 
 def _num(x):
@@ -116,7 +123,7 @@ def scorecard(led: dict, season: int) -> dict:
     out = {}
     for k in ("nfl", "cfb", "total"):
         v = [e for e in done if k in ("total", e["league"])]
-        note = "" if v else f"{waiting} picks are waiting on results." if waiting else "Season tracking starts with the first published Saturday edition."
+        note = "" if v else f"{waiting} picks are waiting on results." if waiting else "Season tracking starts with the first published edition."
         out[k] = {"graded": len(v), "note": note} | _sum(v)
         if k != "total":
             out[k] |= {"by_card": [{"card": c} | _sum([e for e in v if e["card"] == c]) for c in dict.fromkeys(e["card"] for e in v)],

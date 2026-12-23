@@ -335,7 +335,7 @@ def parlay_card(kind, cb, used, cfg, lg, tags=()):
     weak = min(cb, key=lambda x: x[1]["p"] or 0)
     c = {"kind": kind, "pick_label": f"{len(cb)}-leg parlay, {fmt_odds(px['american'])}", "matchup": ", ".join(x["pick"] for x in legs), "kickoff_et": f"{legs[0]['kickoff_et']} to {legs[-1]['kickoff_et']}", "commence": legs[0]["commence"],
          "broadcast": ", ".join(dict.fromkeys(x["broadcast"] for x in legs)), "best_line": f"{px['decimal']:.2f} decimal / {fmt_odds(px['american'])}", "best_book": ", ".join(dict.fromkeys(x["book"] for x in legs)), "sharp_line": None, "consensus_line": "See legs",
-         "model_edge_pct": "N/A" if edge is None else edge, "win_prob": None if joint is None else round(joint, 4), "legs": legs, "supporting_metrics": [f"{x['pick']}: {x['why']}" for x in legs[:3]], "analyst_pulse": "See single-game cards", "confidence": "Low", "tags": list(tags) + tag_edge(edge),
+         "model_edge_pct": "N/A" if edge is None else edge, "win_prob": None if joint is None else round(joint, 4), "legs": legs, "supporting_metrics": ([f"{x['pick']}: {x['why']}" for x in legs] + [f"{label(g, b)}: {t}" for g, b in cb for t in supporting(g, b)[1:]])[:3], "analyst_pulse": "See single-game cards", "confidence": "Low", "tags": list(tags) + tag_edge(edge),
          "combined": {"decimal": px["decimal"], "american": px["american"], "book_implied_prob": px["implied"], "model_joint_prob": None if joint is None else round(joint, 4)},
          "biggest_risk": f"All {len(legs)} legs must hit" + (f"; {label(*weak)} is the least likely at {100 * weak[1]['p']:.0f}% in the model." if weak[1]["p"] else ".")}
     mine = [my_bet(g, b, cfg) for g, b in cb]
@@ -647,7 +647,7 @@ def overview(s, lg, ed, cfg):
     na = [g for g in gs if g["weather_risk"] == "N/A"]
     mv = [g for g in gs if g.get("movement") and abs(g["movement"]["spread"]) >= 1]
     weather = "; ".join(f"{matchup(g)}: wind {g['weather']['wind_mph']} mph, {g['weather']['precip_pct']}% precip" for g in wx) + "." if wx else f"Forecasts are not loaded for {len(na)} outdoor games." if na else "No outdoor game has a wind or rain flag."
-    moves = "; ".join(f"{matchup(g)} moved {g['movement']['spread']:+g}" for g in mv) or "No spread has moved a point or more since tracking began."
+    moves = "; ".join(f"{matchup(g)} moved {(n := abs(g['movement']['spread'])):g} point{'' if n == 1 else 's'} toward {g['home' if g['movement']['spread'] < 0 else 'away']['name']}" for g in mv) or "No spread has moved a point or more since tracking began."
     if lg == "nfl":
         lead = f"{len(gs)} NFL games remain this weekend, starting with {brief(gs[0])}. The best combined records belong to {matchup(top[0])}."
         q = [f"{g['qb'][sd]['name']} ({g[sd]['abbr']}, {g['qb'][sd]['status'].lower()})" for g in gs for sd in ("away", "home") if g["qb"][sd]["status"]]
@@ -656,9 +656,9 @@ def overview(s, lg, ed, cfg):
         hl = [{"title": "Marquee games to watch", "text": "; ".join(map(brief, top)) + "."}, {"title": "Injuries and QB watch", "text": ("Quarterbacks listed: " + ", ".join(q) + ". " if q else "No projected starter is listed. ") + ("Line clusters: " + ", ".join(cl) + "." if cl else "")},
               {"title": "Weather, rest and sharp spots", "text": f"{weather} {('On rest, ' + '; '.join(rest) + '.') if rest else ''} {moves}"}]
     else:
-        lead = f"{len(gs)} FBS games are in the window" + (f" from Saturday through Friday, {sum(g['playoff'] for g in gs)} of them College Football Playoff games. " if cfg["cfb_phase"] == "postseason_bowl_cfp" else ". ") + ("Opt-outs, portal moves and staff changes count for more than season-long ratings this week." if cfg["cfb_phase"] == "postseason_bowl_cfp" else f"The top-ranked matchup is {matchup(top[0])}.")
+        lead = f"{len(gs)} FBS games are in the window" + (f" {'through the coming Friday' if s['game_day'] else 'from Saturday through Friday'}, {sum(g['playoff'] for g in gs)} of them College Football Playoff games. " if cfg["cfb_phase"] == "postseason_bowl_cfp" else ". ") + ("Opt-outs, portal moves and staff changes count for more than season-long ratings this week." if cfg["cfb_phase"] == "postseason_bowl_cfp" else f"The top-ranked matchup is {matchup(top[0])}.")
         r = sorted((g[sd] for g in gs for sd in ("home", "away") if g[sd]["roster"]["badge"] == "High Risk"), key=lambda t: -t["roster"]["score"])[:4]
-        hl = [{"title": "Marquee games to watch", "text": "; ".join(f"{g['label']}: {brief(g)}" for g in top) + "."}, {"title": "Roster, portal and opt-out watch", "text": " ".join(f"{t['name']}: {t['roster']['note'].rstrip('.')}{' (Unconfirmed)' if t['roster']['unconfirmed'] else ''} ({t['roster']['source']})." for t in r) or "No team is flagged High Risk."},
+        hl = [{"title": "Marquee games to watch", "text": "; ".join(f"{g['label']}: {brief(g)}" for g in top) + "."}, {"title": "Roster, portal and opt-out watch", "text": ("High Risk rosters: " + ", ".join(t["name"] for t in r) + ". The table lists who is out.") if r else "No team is flagged High Risk."},
               {"title": "Weather, motivation and market moves", "text": f"{weather} {moves}"}]
     mine = [(k, full.split()[-1]) for k, (_, full, _) in NFL_TABS.items()] if lg == "nfl" else [("Ohio State", "Ohio State")]
     line_ = lambda g, name: f"{matchup(g)}, {et_label(g['commence'])}. See the {name} tab." if g else f"No {name} game this week. See the {name} tab."

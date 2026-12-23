@@ -194,7 +194,7 @@ def build(root: Path, cfg: dict, now: datetime) -> dict:
     history_f = root / "data/line_history.json"
     history = json.loads(history_f.read_text()) if history_f.exists() else {}
     opened = val("cfbd_lines") or {}
-    snap = {k: cfg[k] for k in ("run_timestamp_utc", "slate_start_utc", "slate_end_utc", "season_year", "nfl_phase", "cfb_phase", "cfb_primetime_window", "prop_mode", "preview")} | {
+    snap = {k: cfg[k] for k in ("run_timestamp_utc", "slate_start_utc", "slate_end_utc", "season_year", "nfl_phase", "cfb_phase", "cfb_primetime_window", "prop_mode", "preview", "game_day")} | {
         "freshness": fresh, "odds_credits": val("odds_credits"), "backtest": json.loads((root / "config/backtest.json").read_text()), "unmatched": [], "team_games": {}}
 
     for lg in ("nfl", "cfb"):

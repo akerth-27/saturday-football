@@ -161,6 +161,17 @@
     },
     "preview": {
      "type": "boolean"
+    },
+    "game_day": {
+     "type": "array",
+     "items": {
+      "type": "string"
+     },
+     "description": "Our teams that play today, on a non-Saturday edition. Empty on Saturdays."
+    },
+    "email_subject": {
+     "type": "string",
+     "minLength": 1
     }
    },
    "required": [
