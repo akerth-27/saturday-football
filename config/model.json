@@ -1,0 +1,17 @@
+{
+  "_help": "Constants for model_spec.md. epa, home, elo and total come from tools/backtest.py. sd_margin values are the ones set in the project brief; the measured 2015-2025 NFL figure is 12.7.",
+  "nfl": {
+    "epa": 64.96, "home": 2.28, "total": [28.72, 44.77], "sd_margin": 13.45, "sd_total": 13.2, "market_weight": 0.75,
+    "key_numbers": {"0": 0.12, "1": 0.84, "2": 0.86, "3": 2.82, "4": 0.89, "5": 0.87, "6": 1.40, "7": 1.81, "8": 0.92, "9": 0.38, "10": 1.11, "11": 0.52, "12": 0.48, "13": 0.56, "14": 1.49}
+  },
+  "cfb": {
+    "epa": 35.93, "home": 3.26, "elo": 0.02446, "total": [25.51, 53.04], "sd_margin": 16.5, "sd_total": 15.9, "market_weight": 0.75, "market_weight_postseason": 0.82,
+    "key_numbers": {},
+    "bridge": {
+      "epa_elo": {"weight": 0.35, "points": 1.0}, "sp": {"weight": 0.20, "points": 1.0}, "fpi": {"weight": 0.15, "points": 1.0},
+      "fei": {"weight": 0.15, "points": 11.0}, "core": {"weight": 0.10, "points": 0.7}, "srs": {"weight": 0.05, "points": 1.0}
+    }
+  },
+  "qb_dropbacks": 34,
+  "max_qb_adjustment": 7.0
+}

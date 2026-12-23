@@ -1,0 +1,203 @@
+{
+ "all_passed": true,
+ "gmail_draft_status": "skipped_preview",
+ "validated_at_utc": "2026-12-23T02:02:21Z",
+ "run_timestamp_utc": "2026-12-23T01:45:44Z",
+ "slate_start_utc": "2026-12-26T05:00:00Z",
+ "slate_end_utc": {
+  "nfl": "2026-12-29T05:00:00Z",
+  "cfb": "2027-01-02T04:59:00Z"
+ },
+ "season_year": 2026,
+ "nfl_phase": "regular_season",
+ "cfb_phase": "postseason_bowl_cfp",
+ "cfb_primetime_window": "sat_to_fri",
+ "prop_mode": "ohio_legal",
+ "preview": true,
+ "dashboard_url": "https://akerth-27.github.io/saturday-football/",
+ "odds_captured_utc": "2026-12-23T00:59:04Z",
+ "weather_captured_utc": "2026-12-23T01:42:13Z",
+ "email_mode": "draft_only",
+ "email_bytes": 10961,
+ "odds_credits": null,
+ "books_sampled": [
+  "DraftKings"
+ ],
+ "fallbacks_triggered": [
+  "Roof not confirmed: Cincinnati Bengals at Indianapolis Colts",
+  "Roof not confirmed: Tampa Bay Buccaneers at Atlanta Falcons",
+  "Roof not confirmed: Jacksonville Jaguars at Dallas Cowboys",
+  "Roof not confirmed: #7 Miami vs. #2 Utah",
+  "Roof not confirmed: Baylor vs. Missouri",
+  "Roof not confirmed: #11 Iowa vs. #3 Notre Dame",
+  "Roof not confirmed: #8 BYU vs. #1 Georgia"
+ ],
+ "missing_metrics": [
+  "NFL: PFF grades (overall, QB, OL, pass rush, coverage, run defense)",
+  "NFL: Turnover-worthy play rate",
+  "NFL: FTN DVOA",
+  "NFL: Strength of record",
+  "NFL: Roster continuity / returning production",
+  "CFB: PFF grades (overall, QB, OL, pass rush, coverage, run defense)",
+  "CFB: Turnover-worthy play rate",
+  "CFB: FTN DVOA",
+  "CFB: Pressure rate",
+  "CFB: Special teams EPA per play",
+  "CFB: SP+",
+  "CFB: FPI",
+  "CFB: SRS",
+  "CFB: CORE",
+  "CFB: Returning production",
+  "CFB: Game Control",
+  "Kickoff weather for 7 outdoor games",
+  "Consensus lines (only one sportsbook in the feed)",
+  "Sharp lines (Pinnacle is not in the feed)"
+ ],
+ "feeds": {
+  "espn_cfb": {
+   "source": "ESPN scoreboard",
+   "fetched_at": "2026-12-23T00:59:17Z"
+  },
+  "espn_nfl": {
+   "source": "ESPN scoreboard",
+   "fetched_at": "2026-12-23T00:59:16Z"
+  },
+  "espn_osu": {
+   "source": "ESPN team schedule",
+   "fetched_at": "2026-12-23T01:42:08Z"
+  },
+  "fei": {
+   "source": "BCF Toys",
+   "fetched_at": "2026-12-23T01:42:09Z"
+  },
+  "injuries_nfl": {
+   "source": "ESPN injury report",
+   "fetched_at": "2026-12-23T01:42:09Z"
+  },
+  "odds_cfb": {
+   "source": "DraftKings (Ohio)",
+   "fetched_at": "2026-12-23T00:59:04Z"
+  },
+  "odds_nfl": {
+   "source": "DraftKings (Ohio)",
+   "fetched_at": "2026-12-23T00:59:16Z"
+  },
+  "props_cin": {
+   "source": "DraftKings (Ohio)",
+   "fetched_at": "2026-12-23T01:00:27Z"
+  }
+ },
+ "failed_feeds": {
+  "odds_nfl": "RuntimeError: ODDS_API_KEY is not set",
+  "odds_cfb": "RuntimeError: ODDS_API_KEY is not set",
+  "cfbd_sp": "RuntimeError: CFBD_API_KEY is not set",
+  "cfbd_fpi": "RuntimeError: CFBD_API_KEY is not set",
+  "cfbd_srs": "RuntimeError: CFBD_API_KEY is not set",
+  "cfbd_elo": "RuntimeError: CFBD_API_KEY is not set",
+  "cfbd_core": "RuntimeError: CFBD_API_KEY is not set",
+  "cfbd_resume": "RuntimeError: CFBD_API_KEY is not set",
+  "cfbd_teams": "RuntimeError: CFBD_API_KEY is not set",
+  "cfbd_cfp": "RuntimeError: CFBD_API_KEY is not set",
+  "cfbd_advanced": "RuntimeError: CFBD_API_KEY is not set",
+  "cfbd_havoc": "RuntimeError: CFBD_API_KEY is not set",
+  "cfbd_returning": "RuntimeError: CFBD_API_KEY is not set",
+  "cfbd_lines": "RuntimeError: CFBD_API_KEY is not set",
+  "podcast_raw": "RuntimeError: no podcast feed could be read",
+  "wx_401874424": "RuntimeError: Open-Meteo: HTTP Error 429: Too Many Requests; National Weather Service: kickoff is beyond the forecast range",
+  "wx_401874425": "RuntimeError: Open-Meteo: HTTP Error 429: Too Many Requests; National Weather Service: kickoff is beyond the forecast range",
+  "wx_401874427": "RuntimeError: Open-Meteo: HTTP Error 429: Too Many Requests; National Weather Service: kickoff is beyond the forecast range",
+  "wx_401874428": "RuntimeError: Open-Meteo: HTTP Error 429: Too Many Requests; National Weather Service: kickoff is beyond the forecast range",
+  "wx_401874429": "RuntimeError: Open-Meteo: HTTP Error 429: Too Many Requests; National Weather Service: kickoff is beyond the forecast range",
+  "wx_401874396": "RuntimeError: Open-Meteo: HTTP Error 429: Too Many Requests; National Weather Service: kickoff is beyond the forecast range",
+  "wx_401874321": "RuntimeError: Open-Meteo: HTTP Error 429: Too Many Requests; National Weather Service: kickoff is beyond the forecast range"
+ },
+ "data_versions": {
+  "nfl_games.csv": "Wed, 23 Dec 2026 01:36:01 GMT",
+  "nfl_pbp_2026.parquet": "Tue, 22 Dec 2026 10:01:25 GMT",
+  "nfl_pbp_2025.parquet": "Thu, 17 Dec 2026 17:03:17 GMT",
+  "nfl_snaps.csv": "Tue, 22 Dec 2026 12:06:39 GMT",
+  "nfl_players.csv": "Tue, 22 Dec 2026 10:02:13 GMT",
+  "cfb_pbp_2026.parquet": "Tue, 22 Dec 2026 12:20:30 GMT"
+ },
+ "warnings": [
+  "The Odds API was not called, so its credit balance is unknown"
+ ],
+ "checks": {
+  "01_schema": {
+   "pass": true,
+   "problems": []
+  },
+  "02_game_window": {
+   "pass": true,
+   "problems": []
+  },
+  "03_eastern_time": {
+   "pass": true,
+   "problems": []
+  },
+  "04_fbs_only_and_garbage_flag": {
+   "pass": true,
+   "problems": []
+  },
+  "05_spread_sign": {
+   "pass": true,
+   "problems": []
+  },
+  "06_prices_and_edges": {
+   "pass": true,
+   "problems": []
+  },
+  "07_card_fields": {
+   "pass": true,
+   "problems": []
+  },
+  "08_game_uniqueness": {
+   "pass": true,
+   "problems": []
+  },
+  "09_parlay_math": {
+   "pass": true,
+   "problems": []
+  },
+  "10_roster_stability": {
+   "pass": true,
+   "problems": []
+  },
+  "11_team_tabs": {
+   "pass": true,
+   "problems": []
+  },
+  "12_ohio_legal": {
+   "pass": true,
+   "problems": []
+  },
+  "13_analyst_allowlist": {
+   "pass": true,
+   "problems": []
+  },
+  "14_roof_and_weather": {
+   "pass": true,
+   "problems": []
+  },
+  "15_overview_not_copied": {
+   "pass": true,
+   "problems": []
+  },
+  "16_dashboard_safe": {
+   "pass": true,
+   "problems": []
+  },
+  "17_email_safe": {
+   "pass": true,
+   "problems": []
+  },
+  "18_freshness_and_credits": {
+   "pass": true,
+   "problems": []
+  },
+  "19_dashboard_url": {
+   "pass": true,
+   "problems": []
+  }
+ }
+}

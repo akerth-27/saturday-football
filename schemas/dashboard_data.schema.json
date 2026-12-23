@@ -1,0 +1,1741 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "title": "dashboard_data.json",
+ "description": "The one file that the page, the email and validate_run.py read. Python writes every number. Claude writes only the prose fields: overview, preview, alerts, email_snapshot and preheader, through inputs/editorial.json.",
+ "type": "object",
+ "required": [
+  "schema_version",
+  "sample",
+  "meta",
+  "nfl",
+  "cfb",
+  "bengals",
+  "ohio_state",
+  "alerts",
+  "scorecard"
+ ],
+ "additionalProperties": false,
+ "properties": {
+  "schema_version": {
+   "const": "2.0"
+  },
+  "sample": {
+   "type": "boolean"
+  },
+  "meta": {
+   "type": "object",
+   "properties": {
+    "edition_date": {
+     "type": "string",
+     "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+    },
+    "subtitle": {
+     "type": "string",
+     "minLength": 1
+    },
+    "updated_label": {
+     "type": "string",
+     "minLength": 1
+    },
+    "run_timestamp_utc": {
+     "type": "string",
+     "pattern": "^\\d{4}-\\d{2}-\\d{2}T\\d{2}:\\d{2}:\\d{2}Z$"
+    },
+    "season_year": {
+     "type": "integer"
+    },
+    "nfl_phase": {
+     "enum": [
+      "regular_season",
+      "playoffs",
+      "offseason"
+     ]
+    },
+    "cfb_phase": {
+     "enum": [
+      "regular_season",
+      "conf_championships",
+      "postseason_bowl_cfp",
+      "offseason"
+     ]
+    },
+    "prop_mode": {
+     "enum": [
+      "ohio_legal",
+      "national_fun"
+     ]
+    },
+    "dashboard_url": {
+     "type": "string",
+     "minLength": 1
+    },
+    "odds_captured_utc": {
+     "anyOf": [
+      {
+       "type": "string",
+       "pattern": "^\\d{4}-\\d{2}-\\d{2}T\\d{2}:\\d{2}:\\d{2}Z$"
+      },
+      {
+       "type": "null"
+      }
+     ]
+    },
+    "weather_captured_utc": {
+     "anyOf": [
+      {
+       "type": "string",
+       "pattern": "^\\d{4}-\\d{2}-\\d{2}T\\d{2}:\\d{2}:\\d{2}Z$"
+      },
+      {
+       "type": "null"
+      }
+     ]
+    },
+    "slate_end_utc": {
+     "type": "object",
+     "properties": {
+      "nfl": {
+       "type": "string",
+       "pattern": "^\\d{4}-\\d{2}-\\d{2}T\\d{2}:\\d{2}:\\d{2}Z$"
+      },
+      "cfb": {
+       "type": "string",
+       "pattern": "^\\d{4}-\\d{2}-\\d{2}T\\d{2}:\\d{2}:\\d{2}Z$"
+      }
+     },
+     "required": [
+      "nfl",
+      "cfb"
+     ],
+     "additionalProperties": false
+    },
+    "freshness_hours": {
+     "type": "object",
+     "properties": {
+      "odds": {
+       "type": "number"
+      },
+      "weather": {
+       "type": "number"
+      }
+     },
+     "required": [
+      "odds",
+      "weather"
+     ],
+     "additionalProperties": false
+    },
+    "notices": {
+     "type": "array",
+     "items": {
+      "type": "string",
+      "minLength": 1
+     }
+    },
+    "preheader": {
+     "type": "string",
+     "minLength": 1
+    },
+    "email_snapshot": {
+     "type": "string",
+     "minLength": 1
+    },
+    "footer": {
+     "type": "array",
+     "items": {
+      "type": "string",
+      "minLength": 1
+     },
+     "minItems": 1
+    },
+    "slate_start_utc": {
+     "type": "string",
+     "pattern": "^\\d{4}-\\d{2}-\\d{2}T\\d{2}:\\d{2}:\\d{2}Z$"
+    },
+    "cfb_primetime_window": {
+     "enum": [
+      "saturday_only",
+      "sat_to_fri"
+     ]
+    },
+    "preview": {
+     "type": "boolean"
+    }
+   },
+   "required": [
+    "edition_date",
+    "subtitle",
+    "updated_label",
+    "run_timestamp_utc",
+    "season_year",
+    "nfl_phase",
+    "cfb_phase",
+    "prop_mode",
+    "dashboard_url",
+    "odds_captured_utc",
+    "weather_captured_utc",
+    "slate_end_utc",
+    "freshness_hours",
+    "notices",
+    "preheader",
+    "email_snapshot",
+    "footer"
+   ],
+   "additionalProperties": false
+  },
+  "nfl": {
+   "type": "object",
+   "properties": {
+    "overview": {
+     "$ref": "#/$defs/overview"
+    },
+    "cards": {
+     "type": "array",
+     "items": {
+      "$ref": "#/$defs/nfl_card"
+     },
+     "minItems": 4,
+     "maxItems": 4
+    },
+    "rows": {
+     "type": "array",
+     "items": {
+      "$ref": "#/$defs/row"
+     }
+    }
+   },
+   "required": [
+    "overview",
+    "cards",
+    "rows"
+   ],
+   "additionalProperties": false
+  },
+  "cfb": {
+   "type": "object",
+   "properties": {
+    "overview": {
+     "$ref": "#/$defs/overview"
+    },
+    "cards": {
+     "type": "array",
+     "items": {
+      "$ref": "#/$defs/cfb_card"
+     },
+     "minItems": 4,
+     "maxItems": 4
+    },
+    "rows": {
+     "type": "array",
+     "items": {
+      "$ref": "#/$defs/row"
+     }
+    }
+   },
+   "required": [
+    "overview",
+    "cards",
+    "rows"
+   ],
+   "additionalProperties": false
+  },
+  "bengals": {
+   "$ref": "#/$defs/team"
+  },
+  "ohio_state": {
+   "$ref": "#/$defs/team"
+  },
+  "alerts": {
+   "type": "array",
+   "items": {
+    "type": "string",
+    "minLength": 1
+   }
+  },
+  "scorecard": {
+   "type": "object",
+   "properties": {
+    "nfl": {
+     "$ref": "#/$defs/score"
+    },
+    "cfb": {
+     "$ref": "#/$defs/score"
+    },
+    "total": {
+     "type": "object",
+     "properties": {
+      "graded": {
+       "type": "integer"
+      },
+      "note": {
+       "type": "string"
+      },
+      "w": {
+       "type": "integer"
+      },
+      "l": {
+       "type": "integer"
+      },
+      "p": {
+       "type": "integer"
+      },
+      "units": {
+       "type": "number"
+      },
+      "clv": {
+       "type": [
+        "number",
+        "null"
+       ]
+      }
+     },
+     "required": [
+      "graded",
+      "note",
+      "w",
+      "l",
+      "p",
+      "units",
+      "clv"
+     ],
+     "additionalProperties": false
+    }
+   },
+   "required": [
+    "nfl",
+    "cfb",
+    "total"
+   ],
+   "additionalProperties": false
+  },
+  "audit": {
+   "type": "object",
+   "properties": {
+    "fallbacks": {
+     "type": "array",
+     "items": {
+      "type": "string",
+      "minLength": 1
+     }
+    },
+    "missing_metrics": {
+     "type": "array",
+     "items": {
+      "type": "string",
+      "minLength": 1
+     }
+    },
+    "books_sampled": {
+     "type": "array",
+     "items": {
+      "type": "string",
+      "minLength": 1
+     }
+    },
+    "odds_credits": {
+     "type": [
+      "object",
+      "null"
+     ]
+    },
+    "feeds": {
+     "type": "object"
+    },
+    "failed_feeds": {
+     "type": "object"
+    },
+    "data_versions": {
+     "type": "object"
+    }
+   },
+   "required": [
+    "fallbacks",
+    "missing_metrics",
+    "books_sampled",
+    "odds_credits",
+    "feeds",
+    "failed_feeds",
+    "data_versions"
+   ],
+   "additionalProperties": false
+  }
+ },
+ "if": {
+  "properties": {
+   "sample": {
+    "const": false
+   }
+  }
+ },
+ "then": {
+  "required": [
+   "audit"
+  ]
+ },
+ "$defs": {
+  "overview": {
+   "type": "object",
+   "properties": {
+    "lead": {
+     "type": "string",
+     "minLength": 1
+    },
+    "highlights": {
+     "type": "array",
+     "items": {
+      "type": "object",
+      "properties": {
+       "title": {
+        "type": "string",
+        "minLength": 1
+       },
+       "text": {
+        "type": "string",
+        "minLength": 1
+       }
+      },
+      "required": [
+       "title",
+       "text"
+      ],
+      "additionalProperties": false
+     },
+     "minItems": 3,
+     "maxItems": 4
+    }
+   },
+   "required": [
+    "lead",
+    "highlights"
+   ],
+   "additionalProperties": false
+  },
+  "parlay_leg": {
+   "type": "object",
+   "properties": {
+    "pick": {
+     "type": "string",
+     "minLength": 1
+    },
+    "price": {
+     "anyOf": [
+      {
+       "type": "integer",
+       "maximum": -100
+      },
+      {
+       "type": "integer",
+       "minimum": 100
+      }
+     ]
+    },
+    "book": {
+     "type": "string",
+     "minLength": 1
+    },
+    "matchup": {
+     "type": "string",
+     "minLength": 1
+    },
+    "kickoff_et": {
+     "type": "string",
+     "minLength": 1
+    },
+    "commence": {
+     "type": "string",
+     "pattern": "^\\d{4}-\\d{2}-\\d{2}T\\d{2}:\\d{2}:\\d{2}Z$"
+    },
+    "broadcast": {
+     "type": "string",
+     "minLength": 1
+    },
+    "edge": {
+     "anyOf": [
+      {
+       "type": "number"
+      },
+      {
+       "const": "N/A"
+      }
+     ]
+    },
+    "p": {
+     "anyOf": [
+      {
+       "type": "number",
+       "minimum": 0,
+       "maximum": 1
+      },
+      {
+       "type": "null"
+      }
+     ]
+    },
+    "badge": {
+     "anyOf": [
+      {
+       "enum": [
+        "Stable",
+        "Moderate",
+        "High Risk",
+        "Not checked",
+        "N/A"
+       ]
+      },
+      {
+       "type": "null"
+      }
+     ]
+    },
+    "why": {
+     "type": "string",
+     "minLength": 1
+    },
+    "game_id": {
+     "type": "string",
+     "minLength": 1
+    },
+    "market": {
+     "enum": [
+      "spreads",
+      "h2h",
+      "totals"
+     ]
+    },
+    "side": {
+     "enum": [
+      "home",
+      "away",
+      "over",
+      "under"
+     ]
+    },
+    "point": {
+     "type": [
+      "number",
+      "null"
+     ]
+    },
+    "also_featured": {
+     "type": "boolean"
+    }
+   },
+   "required": [
+    "pick",
+    "price",
+    "book",
+    "matchup",
+    "kickoff_et",
+    "commence",
+    "broadcast",
+    "edge",
+    "p",
+    "badge",
+    "why"
+   ],
+   "additionalProperties": false
+  },
+  "sgp_leg": {
+   "type": "object",
+   "properties": {
+    "pick": {
+     "type": "string",
+     "minLength": 1
+    },
+    "price": {
+     "anyOf": [
+      {
+       "anyOf": [
+        {
+         "type": "integer",
+         "maximum": -100
+        },
+        {
+         "type": "integer",
+         "minimum": 100
+        }
+       ]
+      },
+      {
+       "type": "null"
+      }
+     ]
+    },
+    "book": {
+     "type": "string",
+     "minLength": 1
+    },
+    "why": {
+     "type": "string",
+     "minLength": 1
+    },
+    "market": {
+     "type": "string",
+     "minLength": 1
+    },
+    "side": {
+     "enum": [
+      "home",
+      "away",
+      "over",
+      "under"
+     ]
+    },
+    "point": {
+     "type": [
+      "number",
+      "null"
+     ]
+    },
+    "edge": {
+     "type": [
+      "number",
+      "null"
+     ]
+    },
+    "category": {
+     "type": "string",
+     "minLength": 1
+    }
+   },
+   "required": [
+    "pick",
+    "price",
+    "book",
+    "why"
+   ],
+   "additionalProperties": false
+  },
+  "card": {
+   "type": "object",
+   "properties": {
+    "kind": {
+     "type": "string",
+     "minLength": 1
+    },
+    "pick_label": {
+     "type": "string",
+     "minLength": 1
+    },
+    "matchup": {
+     "type": "string",
+     "minLength": 1
+    },
+    "kickoff_et": {
+     "type": "string",
+     "minLength": 1
+    },
+    "broadcast": {
+     "type": "string",
+     "minLength": 1
+    },
+    "best_line": {
+     "type": "string",
+     "minLength": 1
+    },
+    "best_book": {
+     "type": "string",
+     "minLength": 1
+    },
+    "consensus_line": {
+     "type": "string",
+     "minLength": 1
+    },
+    "model_edge_pct": {
+     "anyOf": [
+      {
+       "type": "number"
+      },
+      {
+       "const": "N/A"
+      }
+     ]
+    },
+    "supporting_metrics": {
+     "type": "array",
+     "items": {
+      "type": "string",
+      "minLength": 1
+     },
+     "minItems": 3,
+     "maxItems": 3
+    },
+    "analyst_pulse": {
+     "type": "string",
+     "minLength": 1
+    },
+    "biggest_risk": {
+     "type": "string",
+     "minLength": 1
+    },
+    "confidence": {
+     "enum": [
+      "Low",
+      "Med",
+      "High"
+     ]
+    },
+    "tags": {
+     "type": "array",
+     "items": {
+      "enum": [
+       "Low-Edge Lean",
+       "Qualitative Lean",
+       "Caution — Thin Slate Fallback"
+      ]
+     }
+    },
+    "game_id": {
+     "type": "string",
+     "minLength": 1
+    },
+    "commence": {
+     "type": "string",
+     "pattern": "^\\d{4}-\\d{2}-\\d{2}T\\d{2}:\\d{2}:\\d{2}Z$"
+    },
+    "sharp_line": {
+     "type": [
+      "string",
+      "null"
+     ]
+    },
+    "sharp_or_consensus_line": {
+     "type": "string",
+     "minLength": 1
+    },
+    "win_prob": {
+     "anyOf": [
+      {
+       "type": "number",
+       "minimum": 0,
+       "maximum": 1
+      },
+      {
+       "type": "null"
+      }
+     ]
+    },
+    "market": {
+     "enum": [
+      "spreads",
+      "h2h",
+      "totals"
+     ]
+    },
+    "side": {
+     "enum": [
+      "home",
+      "away",
+      "over",
+      "under"
+     ]
+    },
+    "point": {
+     "type": [
+      "number",
+      "null"
+     ]
+    },
+    "price": {
+     "anyOf": [
+      {
+       "type": "integer",
+       "maximum": -100
+      },
+      {
+       "type": "integer",
+       "minimum": 100
+      }
+     ]
+    },
+    "ml_price": {
+     "anyOf": [
+      {
+       "anyOf": [
+        {
+         "type": "integer",
+         "maximum": -100
+        },
+        {
+         "type": "integer",
+         "minimum": 100
+        }
+       ]
+      },
+      {
+       "type": "null"
+      }
+     ]
+    },
+    "empty": {
+     "type": "boolean"
+    },
+    "secondary": {
+     "type": "string",
+     "minLength": 1
+    },
+    "environment": {
+     "type": "string",
+     "minLength": 1
+    },
+    "injury_snapshot": {
+     "type": "string",
+     "minLength": 1
+    },
+    "window_note": {
+     "type": "string",
+     "minLength": 1
+    },
+    "bowl_or_week_label": {
+     "type": "string",
+     "minLength": 1
+    },
+    "venue_type": {
+     "enum": [
+      "Home",
+      "Road",
+      "Neutral",
+      "Mixed",
+      "N/A"
+     ]
+    },
+    "roster_stability_badge": {
+     "enum": [
+      "Stable",
+      "Moderate",
+      "High Risk",
+      "Not checked",
+      "N/A"
+     ]
+    },
+    "backed_stability": {
+     "enum": [
+      "Stable",
+      "Moderate",
+      "High Risk",
+      "Not checked",
+      "N/A"
+     ]
+    },
+    "opp_stability": {
+     "anyOf": [
+      {
+       "enum": [
+        "Stable",
+        "Moderate",
+        "High Risk",
+        "Not checked",
+        "N/A"
+       ]
+      },
+      {
+       "type": "null"
+      }
+     ]
+    },
+    "roster_note": {
+     "type": "string",
+     "minLength": 1
+    },
+    "legs": {
+     "type": "array",
+     "items": {
+      "$ref": "#/$defs/parlay_leg"
+     },
+     "minItems": 2,
+     "maxItems": 4
+    },
+    "combined": {
+     "type": "object",
+     "properties": {
+      "decimal": {
+       "type": "number",
+       "exclusiveMinimum": 1
+      },
+      "american": {
+       "type": "integer"
+      },
+      "book_implied_prob": {
+       "anyOf": [
+        {
+         "type": "number",
+         "minimum": 0,
+         "maximum": 1
+        },
+        {
+         "type": "null"
+        }
+       ]
+      },
+      "model_joint_prob": {
+       "anyOf": [
+        {
+         "type": "number",
+         "minimum": 0,
+         "maximum": 1
+        },
+        {
+         "type": "null"
+        }
+       ]
+      }
+     },
+     "required": [
+      "decimal",
+      "american",
+      "book_implied_prob",
+      "model_joint_prob"
+     ],
+     "additionalProperties": false
+    }
+   },
+   "required": [
+    "kind",
+    "pick_label",
+    "matchup",
+    "kickoff_et",
+    "broadcast",
+    "best_line",
+    "best_book",
+    "consensus_line",
+    "model_edge_pct",
+    "supporting_metrics",
+    "analyst_pulse",
+    "biggest_risk",
+    "confidence",
+    "tags"
+   ],
+   "additionalProperties": false
+  },
+  "nfl_card": {
+   "allOf": [
+    {
+     "$ref": "#/$defs/card"
+    },
+    {
+     "required": [
+      "sharp_or_consensus_line"
+     ]
+    }
+   ]
+  },
+  "cfb_card": {
+   "allOf": [
+    {
+     "$ref": "#/$defs/card"
+    },
+    {
+     "required": [
+      "bowl_or_week_label",
+      "venue_type",
+      "roster_stability_badge",
+      "roster_note"
+     ]
+    }
+   ]
+  },
+  "metric": {
+   "type": "object",
+   "properties": {
+    "label": {
+     "type": "string",
+     "minLength": 1
+    },
+    "col": {
+     "type": [
+      "string",
+      "null"
+     ]
+    },
+    "group": {
+     "enum": [
+      "Efficiency",
+      "Trenches",
+      "Context"
+     ]
+    },
+    "away": {
+     "type": "string",
+     "minLength": 1
+    },
+    "home": {
+     "type": "string",
+     "minLength": 1
+    },
+    "diff": {
+     "type": [
+      "number",
+      "null"
+     ]
+    }
+   },
+   "required": [
+    "label",
+    "col",
+    "group",
+    "away",
+    "home",
+    "diff"
+   ],
+   "additionalProperties": false
+  },
+  "book_bet": {
+   "type": "object",
+   "properties": {
+    "best_bet": {
+     "type": "string",
+     "minLength": 1
+    },
+    "best_price": {
+     "anyOf": [
+      {
+       "type": "integer",
+       "maximum": -100
+      },
+      {
+       "type": "integer",
+       "minimum": 100
+      }
+     ]
+    },
+    "best_book": {
+     "type": "string",
+     "minLength": 1
+    },
+    "edge": {
+     "type": [
+      "number",
+      "null"
+     ]
+    }
+   },
+   "required": [
+    "best_bet",
+    "best_price",
+    "best_book",
+    "edge"
+   ],
+   "additionalProperties": false
+  },
+  "row": {
+   "type": "object",
+   "properties": {
+    "id": {
+     "type": "string",
+     "minLength": 1
+    },
+    "game": {
+     "type": "string",
+     "minLength": 1
+    },
+    "away": {
+     "type": "string",
+     "minLength": 1
+    },
+    "home": {
+     "type": "string",
+     "minLength": 1
+    },
+    "short": {
+     "type": "string",
+     "minLength": 1
+    },
+    "short_long": {
+     "type": "string",
+     "minLength": 1
+    },
+    "commence": {
+     "type": "string",
+     "pattern": "^\\d{4}-\\d{2}-\\d{2}T\\d{2}:\\d{2}:\\d{2}Z$"
+    },
+    "kick_short": {
+     "type": "string",
+     "minLength": 1
+    },
+    "broadcast": {
+     "type": [
+      "string",
+      "null"
+     ]
+    },
+    "label": {
+     "type": [
+      "string",
+      "null"
+     ]
+    },
+    "books": {
+     "type": "array",
+     "items": {
+      "type": "string",
+      "minLength": 1
+     }
+    },
+    "by_book": {
+     "type": "object",
+     "additionalProperties": {
+      "$ref": "#/$defs/book_bet"
+     }
+    },
+    "spread": {
+     "type": [
+      "number",
+      "null"
+     ]
+    },
+    "model_spread": {
+     "type": [
+      "number",
+      "null"
+     ]
+    },
+    "total": {
+     "type": [
+      "number",
+      "null"
+     ]
+    },
+    "model_total": {
+     "type": [
+      "number",
+      "null"
+     ]
+    },
+    "market_margin": {
+     "type": [
+      "number",
+      "null"
+     ]
+    },
+    "model_margin": {
+     "type": [
+      "number",
+      "null"
+     ]
+    },
+    "best_bet": {
+     "type": "string",
+     "minLength": 1
+    },
+    "best_price": {
+     "anyOf": [
+      {
+       "anyOf": [
+        {
+         "type": "integer",
+         "maximum": -100
+        },
+        {
+         "type": "integer",
+         "minimum": 100
+        }
+       ]
+      },
+      {
+       "type": "null"
+      }
+     ]
+    },
+    "best_book": {
+     "type": [
+      "string",
+      "null"
+     ]
+    },
+    "edge": {
+     "type": [
+      "number",
+      "null"
+     ]
+    },
+    "weather_risk": {
+     "enum": [
+      "High",
+      "Medium",
+      "Low",
+      "N/A",
+      "Roof TBD",
+      "Indoors"
+     ]
+    },
+    "wx_sort": {
+     "type": "integer"
+    },
+    "weather_text": {
+     "type": "string",
+     "minLength": 1
+    },
+    "rest_sort": {
+     "type": "integer"
+    },
+    "rest_text": {
+     "type": "string",
+     "minLength": 1
+    },
+    "travel_sort": {
+     "type": [
+      "number",
+      "null"
+     ]
+    },
+    "travel_text": {
+     "type": "string",
+     "minLength": 1
+    },
+    "move_sort": {
+     "type": "number"
+    },
+    "move_text": {
+     "type": "string",
+     "minLength": 1
+    },
+    "metrics": {
+     "type": "array",
+     "items": {
+      "$ref": "#/$defs/metric"
+     }
+    },
+    "context": {
+     "type": "string",
+     "minLength": 1
+    },
+    "home_is_fbs": {
+     "type": "boolean"
+    },
+    "away_is_fbs": {
+     "type": "boolean"
+    },
+    "roof_type": {
+     "enum": [
+      "outdoor",
+      "dome",
+      "retractable_open",
+      "retractable_closed",
+      "retractable_unknown"
+     ]
+    },
+    "badge": {
+     "enum": [
+      "Stable",
+      "Moderate",
+      "High Risk",
+      "Not checked",
+      "N/A"
+     ]
+    },
+    "roster_teams": {
+     "type": "string",
+     "minLength": 1
+    }
+   },
+   "required": [
+    "id",
+    "game",
+    "away",
+    "home",
+    "short",
+    "short_long",
+    "commence",
+    "kick_short",
+    "broadcast",
+    "label",
+    "books",
+    "by_book",
+    "spread",
+    "model_spread",
+    "total",
+    "model_total",
+    "market_margin",
+    "model_margin",
+    "best_bet",
+    "best_price",
+    "best_book",
+    "edge",
+    "weather_risk",
+    "wx_sort",
+    "weather_text",
+    "rest_sort",
+    "rest_text",
+    "travel_sort",
+    "travel_text",
+    "move_sort",
+    "move_text",
+    "metrics",
+    "context"
+   ],
+   "additionalProperties": false
+  },
+  "sgp": {
+   "type": "object",
+   "properties": {
+    "kind": {
+     "type": "string",
+     "minLength": 1
+    },
+    "pick_label": {
+     "type": "string",
+     "minLength": 1
+    },
+    "legs": {
+     "type": "array",
+     "items": {
+      "$ref": "#/$defs/sgp_leg"
+     },
+     "minItems": 2,
+     "maxItems": 3
+    },
+    "sgp_label": {
+     "const": "SGP — Verify live book quote & eligibility"
+    },
+    "logic": {
+     "type": "string",
+     "minLength": 1
+    },
+    "target_note": {
+     "type": "string",
+     "minLength": 1
+    },
+    "correlation": {
+     "enum": [
+      "mild",
+      "strong"
+     ]
+    },
+    "clears_haircut": {
+     "type": [
+      "boolean",
+      "null"
+     ]
+    }
+   },
+   "required": [
+    "kind",
+    "pick_label",
+    "legs",
+    "sgp_label"
+   ],
+   "additionalProperties": false
+  },
+  "team": {
+   "type": "object",
+   "required": [
+    "playing",
+    "off"
+   ],
+   "properties": {
+    "playing": {
+     "type": "boolean"
+    },
+    "game_id": {
+     "type": "string",
+     "minLength": 1
+    },
+    "commence": {
+     "type": "string",
+     "pattern": "^\\d{4}-\\d{2}-\\d{2}T\\d{2}:\\d{2}:\\d{2}Z$"
+    },
+    "preview": {
+     "type": "string",
+     "minLength": 1
+    },
+    "correlation_note": {
+     "type": "string",
+     "minLength": 1
+    },
+    "header": {
+     "type": "object",
+     "properties": {
+      "opponent": {
+       "type": "string",
+       "minLength": 1
+      },
+      "matchup": {
+       "type": "string",
+       "minLength": 1
+      },
+      "kickoff_et": {
+       "type": "string",
+       "minLength": 1
+      },
+      "broadcast": {
+       "type": "string",
+       "minLength": 1
+      },
+      "venue": {
+       "type": "string",
+       "minLength": 1
+      },
+      "roof": {
+       "type": "string",
+       "minLength": 1
+      },
+      "weather": {
+       "type": [
+        "object",
+        "null"
+       ]
+      },
+      "records": {
+       "type": "string",
+       "minLength": 1
+      },
+      "spread": {
+       "type": "string",
+       "minLength": 1
+      },
+      "ml": {
+       "type": "string",
+       "minLength": 1
+      },
+      "total": {
+       "type": "string",
+       "minLength": 1
+      },
+      "movement": {
+       "type": "string",
+       "minLength": 1
+      },
+      "injuries": {
+       "type": "object",
+       "additionalProperties": {
+        "type": "array",
+        "items": {
+         "type": "string",
+         "minLength": 1
+        }
+       }
+      },
+      "home_spread": {
+       "type": [
+        "number",
+        "null"
+       ]
+      },
+      "opponent_is_fbs": {
+       "type": "boolean"
+      },
+      "flag": {
+       "const": "FCS / Garbage-Time Starter-Pull Risk"
+      }
+     },
+     "required": [
+      "opponent",
+      "matchup",
+      "kickoff_et",
+      "broadcast",
+      "venue",
+      "roof",
+      "weather",
+      "records",
+      "spread",
+      "ml",
+      "total",
+      "movement",
+      "injuries"
+     ],
+     "additionalProperties": false
+    },
+    "bets": {
+     "type": "array",
+     "minItems": 3,
+     "maxItems": 3,
+     "prefixItems": [
+      {
+       "$ref": "#/$defs/card"
+      },
+      {
+       "$ref": "#/$defs/sgp"
+      },
+      {
+       "$ref": "#/$defs/sgp"
+      }
+     ]
+    },
+    "off": {
+     "anyOf": [
+      {
+       "type": "null"
+      },
+      {
+       "type": "object",
+       "properties": {
+        "reason": {
+         "enum": [
+          "Bye Week",
+          "Played Earlier This Week",
+          "Season Complete",
+          "Season Complete / Offseason",
+          "Opted Out — No Bowl",
+          "Lines Not Posted"
+         ]
+        },
+        "last": {
+         "type": "string",
+         "minLength": 1
+        },
+        "record": {
+         "type": "string",
+         "minLength": 1
+        },
+        "next": {
+         "type": "string",
+         "minLength": 1
+        },
+        "next_commence": {
+         "type": [
+          "string",
+          "null"
+         ]
+        },
+        "box": {
+         "type": [
+          "string",
+          "null"
+         ]
+        },
+        "reason_note": {
+         "type": [
+          "string",
+          "null"
+         ]
+        },
+        "results": {
+         "type": "array",
+         "items": {
+          "type": "object",
+          "properties": {
+           "text": {
+            "type": "string",
+            "minLength": 1
+           },
+           "won": {
+            "type": "boolean"
+           }
+          },
+          "required": [
+           "text",
+           "won"
+          ],
+          "additionalProperties": false
+         }
+        },
+        "stat_ranks": {
+         "type": "array",
+         "items": {
+          "type": "object",
+          "properties": {
+           "label": {
+            "type": "string",
+            "minLength": 1
+           },
+           "value": {
+            "type": "string",
+            "minLength": 1
+           },
+           "rank": {
+            "type": [
+             "integer",
+             "null"
+            ]
+           },
+           "of": {
+            "type": [
+             "integer",
+             "null"
+            ]
+           }
+          },
+          "required": [
+           "label",
+           "value",
+           "rank",
+           "of"
+          ],
+          "additionalProperties": false
+         }
+        },
+        "portal": {
+         "type": "array",
+         "items": {
+          "type": "string",
+          "minLength": 1
+         }
+        },
+        "draft": {
+         "type": "array",
+         "items": {
+          "type": "string",
+          "minLength": 1
+         }
+        },
+        "sources": {
+         "type": "array",
+         "items": {
+          "type": "string",
+          "minLength": 1
+         }
+        }
+       },
+       "required": [
+        "reason",
+        "last",
+        "record",
+        "next",
+        "next_commence"
+       ],
+       "additionalProperties": false
+      }
+     ]
+    }
+   },
+   "additionalProperties": false,
+   "if": {
+    "properties": {
+     "playing": {
+      "const": true
+     }
+    }
+   },
+   "then": {
+    "required": [
+     "game_id",
+     "commence",
+     "header",
+     "preview",
+     "correlation_note",
+     "bets"
+    ]
+   },
+   "else": {
+    "not": {
+     "required": [
+      "bets"
+     ]
+    },
+    "properties": {
+     "off": {
+      "type": "object"
+     }
+    }
+   }
+  },
+  "score": {
+   "type": "object",
+   "properties": {
+    "graded": {
+     "type": "integer"
+    },
+    "note": {
+     "type": "string"
+    },
+    "w": {
+     "type": "integer"
+    },
+    "l": {
+     "type": "integer"
+    },
+    "p": {
+     "type": "integer"
+    },
+    "units": {
+     "type": "number"
+    },
+    "clv": {
+     "type": [
+      "number",
+      "null"
+     ]
+    },
+    "by_card": {
+     "type": "array",
+     "items": {
+      "type": "object",
+      "properties": {
+       "card": {
+        "type": "string",
+        "minLength": 1
+       },
+       "w": {
+        "type": "integer"
+       },
+       "l": {
+        "type": "integer"
+       },
+       "p": {
+        "type": "integer"
+       },
+       "units": {
+        "type": "number"
+       },
+       "clv": {
+        "type": [
+         "number",
+         "null"
+        ]
+       }
+      },
+      "required": [
+       "card",
+       "w",
+       "l",
+       "p",
+       "units",
+       "clv"
+      ],
+      "additionalProperties": false
+     }
+    },
+    "recent": {
+     "type": "array",
+     "items": {
+      "type": "object",
+      "properties": {
+       "date": {
+        "type": "string",
+        "minLength": 1
+       },
+       "card": {
+        "type": "string",
+        "minLength": 1
+       },
+       "pick": {
+        "type": "string",
+        "minLength": 1
+       },
+       "result": {
+        "enum": [
+         "W",
+         "L",
+         "P"
+        ]
+       },
+       "units": {
+        "type": "number"
+       }
+      },
+      "required": [
+       "date",
+       "card",
+       "pick",
+       "result",
+       "units"
+      ],
+      "additionalProperties": false
+     }
+    }
+   },
+   "required": [
+    "graded",
+    "note",
+    "w",
+    "l",
+    "p",
+    "units",
+    "clv",
+    "by_card",
+    "recent"
+   ],
+   "additionalProperties": false
+  }
+ }
+}
