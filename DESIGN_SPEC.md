@@ -66,7 +66,7 @@ Layers, back to front: `--bg`, landmark art at reduced strength, one stripe trac
 | Cincinnati Bengals | Roebling Suspension Bridge: two stone towers with arched portals and domed turrets, fanned cables and a deck truss over the river. Downtown Cincinnati behind it, with the Great American Tower's tiara | "CIN" block cut by tiger stripes | WELCOME TO THE JUNGLE |
 | Chicago Bears | Chicago skyline, not Soldier Field: Willis Tower and the Hancock Center in orange on the right, blue downtown towers behind | Varsity "CHI" block with four city-flag stars | MONSTERS OF THE MIDWAY |
 | CFB | Campus Saturday scene | Leather football over crossed pennants, with a "CFB" ribbon | SATURDAY ON CAMPUS |
-| Ohio State Buckeyes | Ohio Stadium | A buckeye leaf inside a 3D cutout of the state of Ohio: scarlet edge, white face, scarlet speed stripes in the south, gray sides | DEFEND THE 'SHOE |
+| Ohio State Buckeyes | Ohio Stadium rotunda: coffered half dome, three tall arched doors and stepped pylons, with the horseshoe wall running left. No Block O | A buckeye leaf inside a 3D cutout of the state of Ohio: scarlet edge, white face, scarlet speed stripes in the south, gray sides | DEFEND THE 'SHOE |
 
 - The caption comes from the data and follows the game's own venue. With no game, it shows the off-week reason.
 - Height: 204 px on desktop, 148 px on phones.
