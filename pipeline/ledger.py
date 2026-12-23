@@ -2,8 +2,7 @@
 from __future__ import annotations
 import csv, json, math
 from pathlib import Path
-from .common import decimal, parse_utc
-from .config import TEAMS
+from .common import TEAM_TABS, decimal, parse_utc
 from .prob import cover, devig, solve_mu
 
 
@@ -18,7 +17,7 @@ def _leg(x: dict) -> dict:
 def entries(d: dict) -> list[dict]:
     """One entry per published card. Same-game parlays are kept for the record but carry no price, so they never count in units."""
     out, m = [], d["meta"]
-    for tab, lg, cards in (("nfl", "nfl", d["nfl"]["cards"]), ("cfb", "cfb", d["cfb"]["cards"]), ("bengals", "nfl", d["bengals"].get("bets") or []), ("ohio_state", "cfb", d["ohio_state"].get("bets") or [])):
+    for tab, lg, cards in [("nfl", "nfl", d["nfl"]["cards"]), ("cfb", "cfb", d["cfb"]["cards"])] + [(k, lg, d[k].get("bets") or []) for k, _, lg in TEAM_TABS.values()]:
         for i, c in enumerate(cards):
             if c.get("empty"):
                 continue
@@ -34,7 +33,7 @@ def entries(d: dict) -> list[dict]:
 def publish(led: dict, d: dict):
     """A rerun of the same edition replaces its unsettled picks and leaves settled ones alone.
     Each game counts once: a game-day edition adds only team-tab bets, and any edition skips a team game that an earlier edition recorded."""
-    date, tabs = d["meta"]["edition_date"], {t["tab"] for t in TEAMS}
+    date, tabs = d["meta"]["edition_date"], {v[0] for v in TEAM_TABS.values()}
     done = {(e["tab"], x["game_id"]) for e in led["picks"] if e["edition_date"] != date and e["tab"] in tabs for x in e["legs"]}
     settled = {e["id"] for e in led["picks"] if e["status"] == "settled"}
     new = [e for e in entries(d) if e["id"] not in settled and (e["tab"] in tabs or not d["meta"].get("game_day")) and not any((e["tab"], x["game_id"]) in done for x in e["legs"])]

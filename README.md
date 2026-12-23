@@ -1,6 +1,6 @@
 # Saturday Football
 
-Builds a four-tab NFL and college dashboard, an email digest and an audit report every Saturday. For entertainment with friends.
+Builds a five-tab NFL and college dashboard, an email digest and an audit report every Saturday. For entertainment with friends.
 
 - `MASTER_INSTRUCTIONS.md`: the project prompt, with every default at the top
 - `model_spec.md`: every formula, constant and data source

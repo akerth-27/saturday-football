@@ -33,7 +33,7 @@ Model constants live in `config/model.json` and are explained in `model_spec.md`
 |---|---|
 | Phase names | Second: `nfl_phase`, `cfb_phase`, and `conf_championships`. |
 | Results file | Second: `history_ledger.json` replaces `results_log.json`. |
-| Bengals and Ohio State on the main tabs | Second: never on NFL Cards 1 to 3 or CFB Cards 1 to 2. Card 4 may feature them. |
+| Bengals, Bears and Ohio State on the main tabs | Second: never on NFL Cards 1 to 3 or CFB Cards 1 to 2. Card 4 may feature them. |
 | No Sunday night game | Second: "Final Prime-Time Window". First's "TBD — Flex Pending" is used only while the NFL has not set the time. |
 | NFL parlay | Second: decimal over 6.00 and up to 26.00, with a minimum value per leg. |
 | Roster score | First's point weights, plus Second's rules: starting quarterback out is always High Risk, both teams are scored, and only the backed team is blocked. |
@@ -43,7 +43,7 @@ Model constants live in `config/model.json` and are explained in `model_spec.md`
 | "None noted" | Second: two versions, one for no mention and one for a feed that was unavailable. |
 | Stale data | Second: a visible warning, not a failure. |
 | Who builds the page | Second: Python builds it. Claude writes only short prose. |
-| Tab names | Your latest message: NFL, Cincinnati Bengals, CFB, Ohio State Buckeyes. |
+| Tab names | Your latest messages: NFL, Cincinnati Bengals, Chicago Bears, CFB, Ohio State Buckeyes. |
 | Parlay legs that repeat a game from Card 1, 2 or 4 | Allowed only when needed, and tagged "Also Featured". |
 
 ### Corrections found while checking sources
@@ -127,16 +127,16 @@ Set `for_slate` to the Saturday date, or the file is ignored. Any field left out
 | Field | Rule |
 |---|---|
 | `nfl.lead`, `cfb.lead` | 2 to 3 sentences: stakes, prime-time games, weather |
-| `nfl.highlights` | Marquee games; injuries and quarterbacks; weather, rest and sharp spots; optional Bengals line |
+| `nfl.highlights` | Marquee games; injuries and quarterbacks; weather, rest and sharp spots; optional Bengals and Bears line |
 | `cfb.highlights` | Marquee games; roster, portal and opt-outs; weather, motivation and market moves; optional Ohio State line |
-| `bengals_preview`, `ohio_state_preview` | **1 to 2 sentences**: sharpest statistical edge plus the main quarterback, injury or weather story |
+| `bengals_preview`, `bears_preview`, `ohio_state_preview` | **1 to 2 sentences**: sharpest statistical edge plus the main quarterback, injury or weather story |
 | `email_snapshot` | 2 to 3 sentences covering both leagues |
 | `preheader` | One line |
 | `alerts` | Late quarterback, line, weather, opt-out, coaching and portal news |
 
 Name the source in the sentence. Write "Unconfirmed" where it applies. Never copy card text into an overview.
 
-## 8. THE FOUR TABS
+## 8. THE FIVE TABS
 The NFL and CFB tabs share a layout: Season Scorecard, Weekend Overview, four cards, model chart, and a sortable table with Summary, Efficiency, Trenches and Context columns.
 
 **Selection order:** Card 4 first, then Cards 1 and 2, then the parlay. Cards 1, 2 and 4 are always three different games. Cards 1 and 4 and Bet 1 never use alternate lines or prices worse than -200.
@@ -149,7 +149,8 @@ The NFL and CFB tabs share a layout: Season Scorecard, Weekend Overview, four ca
 3. **+500 Parlay.** 3 or 4 legs from different games. Fewer than three games left: "Thin Slate — Insufficient Independent Games".
 4. **Sunday Night Football.** Pick, second lean, confidence, weather and injuries.
 
-### Cincinnati Bengals
+### Cincinnati Bengals and Chicago Bears
+Two tabs with the same layout and rules, one per team. Each opens with a banner in its club's colors: the Roebling Bridge and tiger stripes for Cincinnati, the skyline and city flag for Chicago. No club logos.
 - **Game within 168 hours:** header, matchup preview, correlation note, three bets.
 - **No game:** the reason (Bye Week, Played Earlier This Week, or Season Complete), last result, next game. No bets. If the game has no odds yet: "Lines Not Posted".
 - **Bet 1:** best side. **Bet 2:** that side plus the total. **Bet 3:** three legs from three market categories, aimed above +100, with the featured team in leg 1.

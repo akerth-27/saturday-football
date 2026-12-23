@@ -3,11 +3,11 @@ from __future__ import annotations
 import csv, json
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
-from .common import ET, iso, parse_utc
+from .common import ET, TEAM_TABS, iso, parse_utc
 
 
-# Teams with a tab of their own. key: nflverse abbreviation, or the school name in the college schedule.
-TEAMS = [{"tab": "bengals", "short": "Bengals", "league": "nfl", "key": "CIN"}, {"tab": "ohio_state", "short": "Ohio State", "league": "cfb", "key": "Ohio State"}]
+# One entry per team tab. "short" is what the notices, email and subject call the team.
+TEAMS = [{"tab": tab, "short": full.split()[-1] if lg == "nfl" else key, "league": lg, "key": key} for key, (tab, full, lg) in TEAM_TABS.items()]
 
 
 def slate_start(now: datetime) -> datetime:
@@ -88,5 +88,5 @@ def resolve(root: Path, now: datetime, game_day: bool = False) -> dict:
 
 
 def odds_windows(cfg: dict, now: datetime) -> dict:
-    """Slate end, or seven days out if later, so the Bengals and Ohio State tabs can see a weekday game. Slate rows are cut at slate_end_utc."""
+    """Slate end, or seven days out if later, so the team tabs can see a weekday game. Slate rows are cut at slate_end_utc."""
     return {lg: (now, max(parse_utc(cfg["slate_end_utc"][lg]), now + timedelta(hours=168))) for lg in ("nfl", "cfb")}

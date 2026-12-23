@@ -3,7 +3,7 @@ from __future__ import annotations
 import math
 from datetime import timedelta
 from itertools import combinations, product
-from .common import ET, cdf, decimal, et_label, fmt_odds, fmt_pt, implied, parlay, parse_utc
+from .common import ET, NFL_TABS, TEAM_TABS, cdf, decimal, et_label, fmt_odds, fmt_pt, implied, parlay, parse_utc
 from .snapshot import norm_player, same_team
 
 SGP = "SGP — Verify live book quote & eligibility"
@@ -385,7 +385,7 @@ def nfl_cards(s, notes, cfg, log):
         c4 = primetime_card(kind, snf, notes, cfg, note)
     elif games == []:
         c4 = na_card(kind, "No NFL game has a posted price yet.", "nfl")
-    rest = [g for g in games if not is_team(g, "CIN")]  # the Bengals never appear on Cards 1 to 3
+    rest = [g for g in games if not any(is_team(g, k) for k in NFL_TABS)]  # teams with their own tab never appear on Cards 1 to 3
     side = [g for g in rest if g is not snf]
     healthy = lambda q: q["is_season_starter"] and q["status"] in (None, "Questionable")
     pool = [(g, "home") for g in side if not g["neutral"] and g["consensus"].get("home_spread", 0) >= 0.5 and healthy(g["qb"]["home"]) and len(g["home"]["ol_out"]) + len(g["home"]["dl_out"]) < 4]
@@ -439,7 +439,7 @@ def cfb_cards(s, notes, cfg, log):
     return [c1, dog_card(K[1], dog, notes, cfg, "cfb", "No underdog has a confirmed starting quarterback."), c3, primetime_card(K[3], flag, notes, cfg, note)]
 
 
-# ---------- Bengals ----------
+# ---------- team tabs ----------
 def prop_edges(s, g, total_side, book_props):
     P, opp = s["players"], {g["home"]["key"]: g["away"]["key"], g["away"]["key"]: g["home"]["key"]}
     kinds = {"player_pass_yds": ("pass", "passing yards", 0.24, 25), "player_rush_yds": ("rush", "rushing yards", 0.45, 12), "player_reception_yds": ("rec", "receiving yards", 0.5, 14)}
@@ -493,7 +493,7 @@ def correlation(legs) -> str:
 
 def bet3(s, g, us, b1, tot, cfg, key):
     """Three legs from three market categories. The separate prices are multiplied only to screen for value and that product is never shown."""
-    lg, rows, me = g["league"], (s["cin_props"] if key == "CIN" else s["osu_props"]) or [], g[us]
+    lg, rows, me = g["league"], (s["nfl_props"][key] if key in NFL_TABS else s["osu_props"]) or [], g[us]
     espn = {"full": me["name"], "location": me["name"]}
     ours = [b for b in g["bets"] if b["side"] == us and b["market"] in ("spreads", "h2h") and b["price"] >= -400]
     first = [{"pick": label(g, b), "price": b["price"], "book": b["book"], "my_line": my_line(g, b, cfg), "market": b["market"], "edge": b["edge"], "why": supporting(g, b)[0]} for b in ours if b1["side"] == us or b["market"] == "h2h"]
@@ -501,7 +501,7 @@ def bet3(s, g, us, b1, tot, cfg, key):
         first += [{"pick": f"{short(me, lg)} {fmt_pt(x['point'])} (alt)", "price": x["price"], "book": x["book"], "my_line": my_line(g, x, cfg, rows), "market": "alternate_spreads", "edge": None, "why": "An alternate spread, chosen for its price."} for x in rows if x["market"] == "alternate_spreads" and same_team(x["who"] or x["side"], espn, lg) and -200 <= x["price"] <= 160]
     first = first or [{"pick": f"{short(me, lg)} ML", "price": None, "book": "Pending Book Release", "market": "h2h", "edge": None, "why": "No moneyline is posted yet."}]
     lean = tot["side"] if tot else "over"
-    if key == "CIN":
+    if key in NFL_TABS:
         more = [{"pick": x["label"], "price": x["price"], "book": x["book"], "my_line": my_line(g, x, cfg, rows), "market": x["market"], "edge": x["edge"], "why": x["why"], "name": x["name"]} for x in prop_edges(s, g, lean, [x for x in rows if x["market"].startswith("player_")])][:10]
         spare = [{"pick": f"{t['name']} {t['stat']}", "market": t["market"], "why": t["why"], "name": t["name"]} for t in target_players(s, g, key)]
     elif cfg["prop_mode"] == "national_fun":
@@ -583,9 +583,9 @@ def preview(g, key):
 
 def team_tab(s, key, notes, cfg):
     now = parse_utc(s["run_timestamp_utc"])
-    if key == "CIN":
+    if key in NFL_TABS:
         g = s["team_games"].get(key)
-        gs = s["cin_games"]
+        gs = s["nfl_schedules"][key]
         done = [x for x in gs if x["home_score"]]
         up = [x for x in gs if not x["home_score"] and parse_utc(x["commence"]) > now]
         reason = "Season Complete" if not up else "Played Earlier This Week" if done and now - parse_utc(done[-1]["commence"]) < timedelta(days=3) else "Bye Week"
@@ -660,17 +660,17 @@ def overview(s, lg, ed, cfg):
         r = sorted((g[sd] for g in gs for sd in ("home", "away") if g[sd]["roster"]["badge"] == "High Risk"), key=lambda t: -t["roster"]["score"])[:4]
         hl = [{"title": "Marquee games to watch", "text": "; ".join(f"{g['label']}: {brief(g)}" for g in top) + "."}, {"title": "Roster, portal and opt-out watch", "text": ("High Risk rosters: " + ", ".join(t["name"] for t in r) + ". The table lists who is out.") if r else "No team is flagged High Risk."},
               {"title": "Weather, motivation and market moves", "text": f"{weather} {moves}"}]
-    k, name = ("CIN", "Bengals") if lg == "nfl" else ("Ohio State", "Ohio State")
-    g = s["team_games"].get(k)
-    hl.append({"title": name, "text": f"{matchup(g)}, {et_label(g['commence'])}. See the {name} tab." if g else f"No game this week. See the {name} tab."})
+    mine = [(k, full.split()[-1]) for k, (_, full, _) in NFL_TABS.items()] if lg == "nfl" else [("Ohio State", "Ohio State")]
+    line_ = lambda g, name: f"{matchup(g)}, {et_label(g['commence'])}. See the {name} tab." if g else f"No {name} game this week. See the {name} tab."
+    hl.append({"title": " and ".join(n for _, n in mine), "text": " ".join(line_(s["team_games"].get(k), n) for k, n in mine)})
     return {"lead": lead, "highlights": hl}
 
 
 def make(s, notes, ed, cfg):
     ed, log = ed if ed.get("for_slate") == s["slate_start_utc"][:10] else {}, []
     nc, cc = nfl_cards(s, notes, cfg, log), cfb_cards(s, notes, cfg, log)
-    cin, osu = team_tab(s, "CIN", notes, cfg), team_tab(s, "Ohio State", notes, cfg)
-    for t, k in ((cin, "bengals_preview"), (osu, "ohio_state_preview")):
-        if t["playing"] and ed.get(k):
-            t["preview"] = ed[k]
-    return {"nfl": {"overview": overview(s, "nfl", ed.get("nfl", {}), cfg), "cards": nc}, "cfb": {"overview": overview(s, "cfb", ed.get("cfb", {}), cfg), "cards": cc}, "bengals": cin, "ohio_state": osu, "alerts": ed.get("alerts", []), "email_snapshot": ed.get("email_snapshot"), "preheader": ed.get("preheader"), "fallbacks": log}
+    tabs = {k: team_tab(s, key, notes, cfg) for key, (k, _, _) in TEAM_TABS.items()}
+    for k, t in tabs.items():
+        if t["playing"] and ed.get(f"{k}_preview"):
+            t["preview"] = ed[f"{k}_preview"]
+    return {"nfl": {"overview": overview(s, "nfl", ed.get("nfl", {}), cfg), "cards": nc}, "cfb": {"overview": overview(s, "cfb", ed.get("cfb", {}), cfg), "cards": cc}, **tabs, "alerts": ed.get("alerts", []), "email_snapshot": ed.get("email_snapshot"), "preheader": ed.get("preheader"), "fallbacks": log}

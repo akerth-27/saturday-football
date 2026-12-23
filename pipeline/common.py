@@ -6,6 +6,9 @@ from statistics import NormalDist
 from zoneinfo import ZoneInfo
 
 ET = ZoneInfo("America/New_York")
+# Teams with their own tab. {team key: (data key, full name, league)}
+TEAM_TABS = {"CIN": ("bengals", "Cincinnati Bengals", "nfl"), "CHI": ("bears", "Chicago Bears", "nfl"), "Ohio State": ("ohio_state", "Ohio State Buckeyes", "cfb")}
+NFL_TABS = {k: v for k, v in TEAM_TABS.items() if v[2] == "nfl"}
 _N = NormalDist()
 
 

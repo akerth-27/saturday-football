@@ -119,7 +119,7 @@ class Run:
         return self.d[lg]["cards"]
 
     def teams(self):
-        return (("Bengals", self.d["bengals"], "CIN"), ("Ohio State", self.d["ohio_state"], "Ohio State"))
+        return (("Bengals", self.d["bengals"], "CIN"), ("Bears", self.d["bears"], "CHI"), ("Ohio State", self.d["ohio_state"], "Ohio State"))
 
     # ---- checks ----
     def schema(self):
@@ -259,7 +259,7 @@ class Run:
 
     def unique(self):
         bad = []
-        for lg, team, ex in (("nfl", "CIN", (0, 1, 2)), ("cfb", "Ohio State", (0, 1))):
+        for lg, own, ex in (("nfl", {"CIN", "CHI"}, (0, 1, 2)), ("cfb", {"Ohio State"}, (0, 1))):
             cs = self.cards(lg)
             ids = [cs[i]["game_id"] for i in (0, 1, 3) if not cs[i].get("empty")]
             if len(set(ids)) != len(ids):
@@ -267,8 +267,8 @@ class Run:
             for i in ex:
                 for x in cs[i].get("legs") or [cs[i]]:
                     g = self.G.get(x.get("game_id"))
-                    if g and team in (g["home"]["key"], g["away"]["key"]):
-                        bad.append(f"{cs[i]['kind']}: {team} may only appear on Card 4")
+                    if g and (hit := own & {g["home"]["key"], g["away"]["key"]}):
+                        bad.append(f"{cs[i]['kind']}: {' and '.join(sorted(hit))} may only appear on Card 4")
             for x in cs[2].get("legs") or []:
                 if (x["game_id"] in ids) != bool(x["also_featured"]):
                     bad.append(f"{cs[2]['kind']}: {x['pick']} has the wrong Also Featured tag")
@@ -394,7 +394,7 @@ class Run:
             if n["show"] not in shows["nfl"] | shows["cfb"]: bad.append(f"note from a show that is not allowed: {n['show']}")
             if not timedelta(0) <= age <= timedelta(days=self.cfg["podcast_max_age_days"]): self.warnings.append(f"podcast note ignored, outside {self.cfg['podcast_max_age_days']} days: {n['episode_title']}")
         pulses = [(lg, c["kind"], c["analyst_pulse"]) for lg in ("nfl", "cfb") for c in self.cards(lg) if not c.get("empty") and "legs" not in c]
-        pulses += [(lg, n, t["bets"][0]["analyst_pulse"]) for (n, t, _), lg in zip(self.teams(), ("nfl", "cfb")) if t["playing"]]
+        pulses += [("cfb" if key == "Ohio State" else "nfl", n, t["bets"][0]["analyst_pulse"]) for n, t, key in self.teams() if t["playing"]]
         for lg, k, p in pulses:
             if p not in NONE_NOTED and not any(p == f"{n['show']}: {n['key_stat_or_injury']}" and n["show"] in shows[lg] for n in ns):
                 bad.append(f"{k}: analyst line does not match a note in podcast_notes.json")
@@ -440,8 +440,8 @@ class Run:
             if src and not src.startswith("data:"): bad.append(f"<{t}> loads {src[:60]}")
         code = re.sub(r'<script id="weekly-data".*?</script>', "", self.dash, flags=re.S)
         if re.search(r"\.innerHTML|insertAdjacentHTML|document\.write", code): bad.append("the page writes raw HTML")
-        for t in ("NFL", "Cincinnati Bengals", "CFB", "Ohio State Buckeyes"):
-            if f'"{t}"' not in code: bad.append(f"tab \"{t}\" is missing")
+        for t in ("NFL", "Cincinnati Bengals", "Chicago Bears", "CFB", "Ohio State Buckeyes"):
+            if f'"{t}",()=>' not in code: bad.append(f"tab \"{t}\" is missing")
         self.ok("dashboard_safe", bad)
 
     def email_safe(self):
