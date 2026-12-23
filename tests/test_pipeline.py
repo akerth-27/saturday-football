@@ -5,6 +5,7 @@ import pytest
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
 import build_dashboard, validate_run as V
+from tools import post_edition as E
 from pipeline import common as C, config as G, house as H, ledger as L, picks as P, prob as Q, sources as S, snapshot as N
 
 MODEL = json.loads((ROOT / "config/model.json").read_text())
@@ -290,7 +291,7 @@ def test_validator_catches_another_books_number(tmp_path):
 @built
 def test_validator_catches_html_and_roster_breaks(tmp_path):
     assert "email_safe" in run_validator(tmp_path, mail=lambda t: t.replace("</body>", "<script>1</script></body>"))[1]
-    assert "ohio_legal" in run_validator(tmp_path, mail=lambda t: t.replace(">CFB</h2>", ">College</h2>"))[1]  # an email section the Ohio scan cannot find
+    assert "ohio_legal" in run_validator(tmp_path, mail=lambda t: t.replace("</body>", "Buckeyes QB over 249.5 passing yards</body>"))[1]
     assert "email_safe" in run_validator(tmp_path, mail=lambda t: t.replace("</body>", "<!--" + "x" * 93000 + "--></body>"))[1]
     assert "dashboard_safe" in run_validator(tmp_path, page=lambda t: t.replace("</body>", '<img src="https://x.test/a.png"></body>'))[1]
     d = json.loads((OUT / "dashboard_data.json").read_text())
@@ -349,14 +350,61 @@ def test_fpi_is_read_by_name_and_refused_when_old(monkeypatch):
 
 # ---------- look (DESIGN_SPEC.md) ----------
 @built
-def test_email_sections_and_order():
+def test_the_email_is_a_snapshot_and_one_button():
     d = json.loads((OUT / "dashboard_data.json").read_text(encoding="utf-8"))
-    heads = lambda x: [h.split("<")[0] for h in build_dashboard.email(x).split("<h2 ")[1:] for h in [h.split(">", 1)[1]]]
-    tabs = ["NFL", "Cincinnati Bengals", "Chicago Bears", "CFB", "Ohio State Buckeyes", "Late-week alerts"]
-    d["meta"]["game_day"] = []  # the Saturday order, also when a game-day edition is in out/
-    assert heads(d) == tabs
-    d["meta"]["game_day"] = ["Bears"]
-    assert heads(d) == ["Chicago Bears", "NFL", "Cincinnati Bengals"] + tabs[3:]
+    d["meta"]["game_day"] = []
+    sat = V.Page(build_dashboard.email(d))
+    text = " ".join(sat.text)
+    assert sat.links == [d["meta"]["dashboard_url"]] and d["meta"]["email_snapshot"] in text and "Open the dashboard" in text
+    picks = [c["pick_label"] for lg in ("nfl", "cfb") for c in d[lg]["cards"] if not c.get("empty")]
+    assert picks and not any(p in text for p in picks)
+    d["meta"]["game_day"] = ["Bengals"]
+    assert (d["bengals"]["header"]["matchup"] in " ".join(V.Page(build_dashboard.email(d)).text)) == d["bengals"]["playing"]
+
+
+@built
+def test_validator_catches_a_wrong_email(tmp_path):
+    d = json.loads((OUT / "dashboard_data.json").read_text(encoding="utf-8"))
+    pick = next(c["pick_label"] for c in d["nfl"]["cards"] if not c.get("empty"))
+    for change in (lambda t: t.replace("</body>", f"{pick}</body>"), lambda t: t.replace("</body>", '<a href="https://x.test/">x</a></body>'), lambda t: t.replace("https://example.com/football/", "https://x.test/")):
+        assert "email_safe" in run_validator(tmp_path, mail=change)[1]
+
+
+def test_only_edition_files_post_by_themselves(monkeypatch):
+    f = lambda *n: [{"filename": x} for x in n]
+    assert E.outside(f("out/index.html", "inputs/editorial.json", "data/odds_history.json", "history_ledger.json")) == []
+    assert E.outside(f("out/index.html", "pipeline/picks.py", "config/settings.json", "history_ledger.json.py")) == ["config/settings.json", "history_ledger.json.py", "pipeline/picks.py"]
+    assert E.outside([{"filename": "out/a.py", "previous_filename": "validate_run.py"}]) == ["validate_run.py"]
+
+
+def post_run(monkeypatch, files=("out/index.html",), check="success", post="success", merged=False):
+    """Run post_edition against a fake GitHub. Returns what stopped it, and whether it merged."""
+    calls, same = [], {"full_name": "a/b"}
+    def gh(path, *args):
+        if path.endswith("/merge"):
+            calls.append(args); return {"sha": "M"}
+        if "/files" in path: return [{"filename": n} for n in files]
+        if path.startswith("commits/"):
+            job, end = ("post", post) if "/M/" in path else ("check", check)
+            return {"check_runs": [{"id": 1, "name": job, "status": "completed", "conclusion": end, "html_url": "u"}]}
+        return {"base": {"ref": "main", "repo": same}, "head": {"sha": "H", "repo": same}, "changed_files": len(files), "merged": merged, "merge_commit_sha": "M", "state": "closed" if merged else "open"}
+    monkeypatch.setattr(E, "gh", gh)
+    try:
+        E.post(1)
+    except RuntimeError as x:
+        return str(x), calls
+    return None, calls
+
+
+def test_an_edition_is_posted_only_after_its_check_and_counts_only_when_live(monkeypatch):
+    why, calls = post_run(monkeypatch)
+    assert why is None and "sha=H" in calls[0]
+    assert post_run(monkeypatch, merged=True) == (None, [])
+    for bad in ({"check": "failure"}, {"files": ("out/index.html", "run.py")}, {"files": ("inputs/editorial.json",)}):
+        why, calls = post_run(monkeypatch, **bad)
+        assert why and not calls
+    why, calls = post_run(monkeypatch, post="failure")
+    assert why and calls  # merged but not live: the email must wait
 
 
 def test_missing_emblem_does_not_stop_the_page(tmp_path, monkeypatch):
@@ -411,7 +459,6 @@ def test_picks_show_fanduel_or_say_it_has_no_line():
     d = json.loads((OUT / "dashboard_data.json").read_text())
     d["nfl"]["cards"] = q["nfl"]["cards"]
     pytest.importorskip("jsonschema").validate(d, json.loads((ROOT / "schemas/dashboard_data.schema.json").read_text()))
-    assert "No FanDuel line in today's feed" in __import__("html").unescape(build_dashboard.email(d))
     # The record uses the shown number, and falls back to the chosen one only when FanDuel has none.
     assert L.graded(lock, "my_book")["price"] == lock["price"] and L.graded(lock, "best")["price"] == lock["basis"]["price"] == L.graded(lock2, "my_book")["price"]
     assert L.graded(par, "my_book")["combined"]["decimal"] == par["basis"]["combined"]["decimal"]

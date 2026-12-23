@@ -170,25 +170,18 @@ Micro-headers are fixed labels. The facts under them come only from the data. Ev
 | Header | `#12161C` background, white text |
 | Outer background | `#E9EBEE` |
 | Body | `#FFFFFF` background, `#14181D` text, `#4A5560` secondary text |
-| Button | `#12161C` background, white text |
+| Button | `#0B5BC4` background, white text, full width, 23 px bold |
 
 Order:
 1. Subject and hidden preview line
 2. Dark header: title, date, five-color stripe
-3. Snapshot, then season record
-4. Dashboard button
-5. NFL: red, blue and silver bar
-6. Cincinnati Bengals: black and orange bar
-7. Chicago Bears: navy, gray and burnt orange bar
-8. CFB: turf green bar, with white breaks like yard lines
-9. Ohio State Buckeyes: scarlet, white and gray bar with a green tip
-10. Late-week alerts
-11. Second dashboard button
-12. "For entertainment purposes only."
+3. On game days: matchup, kickoff and channel of each team that plays
+4. Snapshot, one or two sentences
+5. One large button, "Open the dashboard", with one short line under it
+6. "For entertainment purposes only."
 
-- League sections show four picks. Team sections show the game line and Bet 1, or the off-week note.
-- On game days, the teams playing move above NFL and show all three bets.
-- Stripes are colored table cells, on the left edge and top of each section. If a mail app recolors them, every section still has its name in text.
+- The button is the only link and the clear focus. It shows without scrolling on a phone.
+- No picks, prices, tables, notices or season record. They are on the dashboard.
 
 ## 13. Before it goes live
 1. Every text and background pair in this file meets its contrast minimum.

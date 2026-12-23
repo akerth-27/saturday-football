@@ -1,6 +1,6 @@
 # Saturday Football
 
-Builds a five-tab NFL and college dashboard, an email digest and an audit report every Saturday. For entertainment purposes only.
+Builds a five-tab NFL and college dashboard, a short email that links to it, and an audit report every Saturday. For entertainment purposes only.
 
 - `MASTER_INSTRUCTIONS.md`: the project prompt, with every default at the top
 - `model_spec.md`: every formula, constant and data source
@@ -29,7 +29,7 @@ To check an edition on its own: `python validate_run.py`. Add `--check-url` to c
 2. Under Settings, Pages, choose GitHub Actions as the source.
 3. Set `dashboard_url` in `config/settings.json` to the Pages address.
 
-Each change to `out/` on `main` starts `.github/workflows/saturday.yml`. It validates the edition again, deploys only a pass, and confirms the public page opens. Pull requests get the same validation without a deploy. Keep `out/weekly_snapshot.json` in the commit, because the validator reads it. The keys are not needed on GitHub, because the weekly run fetches the data before it pushes.
+Each change to `out/` on `main` starts `.github/workflows/saturday.yml`. It validates the edition again, deploys only a pass, and confirms the public page shows the new edition. `tools/post_edition.py <pull request>` posts a scheduled edition: it merges a pull request that holds only edition files once its check passes, and waits until the page is live. The email goes out after that. Pull requests get the same validation without a deploy. Keep `out/weekly_snapshot.json` in the commit, because the validator reads it. The keys are not needed on GitHub, because the weekly run fetches the data before it pushes.
 
 ## Update each week
 

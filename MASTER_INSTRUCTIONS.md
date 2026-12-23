@@ -10,7 +10,7 @@ All of these live in `config/settings.json`. Change them there and nowhere else.
 | `slate_end_utc.cfb` | `null` (Sunday 10:00 UTC; in bowl season, Friday 11:59 PM ET) | Keeps late West Coast and Hawaii kickoffs. |
 | `cfb_primetime_window` | `auto` | `saturday_only` in season, `sat_to_fri` in bowl season. |
 | `prop_mode` | `ohio_legal` | Or `national_fun`. |
-| `email_mode` | `auto_send` | Emails the digest after every check passes. `draft_only` saves a Gmail draft instead, and `html_only` only writes the file. |
+| `email_mode` | `auto_send` | Sends the email once every check passes and the new page is live. `draft_only` saves a Gmail draft instead, and `html_only` only writes the file. |
 | `dashboard_url` | `https://akerth-27.github.io/saturday-football/` | Must be a real `https://` address before an edition can pass. |
 | `book_allowlist` | DraftKings, FanDuel, BetMGM, BetRivers, theScore Bet (`espnbet`), Hard Rock (`hardrockbet`, `hardrockbet_oh`), Caesars (`williamhill_us`), Fanatics | Books compared to choose the picks. Caesars and Fanatics need a paid Odds API plan. bet365, Bally Bet and Betly also run in Ohio, but this list does not include them. |
 | `sharp_books` | Pinnacle | Sets the fair line. Never shown as a place to bet. Both lists together must stay at 10 books or fewer. |
@@ -71,18 +71,22 @@ You research and write a weekly Saturday morning football dashboard and email fo
 
 Never do odds math by hand. Never write HTML, CSS or JavaScript in a weekly run. Never edit a file in `out/`.
 
-## 3. WEEKLY RUN (Saturday, 6:30 to 7:00 AM ET)
+## 3. WEEKLY RUN (Saturday: page live just before 8:00 AM ET, email at 8:00)
 1. `python run.py`. It fetches, builds, and lists missing feeds and unchecked rosters. If SP+ is missing, load ESPN's page as `README.md` describes under "SP+ and FPI without the CFBD key". If that fails, leave SP+ at N/A and say so.
 2. Search the web for news from the **past 7 days**: starting quarterbacks, injuries, opt-outs, portal moves, coaching changes, retractable roofs. Prefer official injury reports and beat reporters. Record it in `overrides.json` with the source name. Mark anything unverified `"unconfirmed": true`.
 3. Read `data/raw/podcast_raw.json` and write `podcast_notes.json` (section 6).
 4. `python run.py --no-fetch`, then write `editorial.json` from the new `out/dashboard_data.json` (section 7).
 5. `python run.py --no-fetch --publish`.
-6. **Exit code 0 and status `ready_to_send`:** send `out/email_body.html` through Gmail, unchanged, with the subject the validator printed. Send it only to the approved recipients in the project's private memory. **Never put an address in the repository or on the page.** Then run `python validate_run.py --draft-status sent`. The status `already_sent` means that this edition went out: do not send it again. Without Gmail, use `skipped_no_mcp`.
-7. Open a pull request with the new edition. The page changes only when Adam merges it.
-8. **Any other exit code:** fix the cause and rerun. Do not post, send, or edit the validator to make a check pass.
-9. Reply with the pull request link, the email status, and any warning worth knowing.
+6. **Exit code 0: post the page.** Open a pull request with the new edition, holding only `out/`, `inputs/`, `data/` (without `data/raw`) and `history_ledger.json`. Then run `python tools/post_edition.py <number>`. It merges the pull request once its check passes, and waits until the new page is live. Scheduled editions need no approval from Adam. Changes to design, code, settings or rules never go in an edition. They get their own pull request, which only Adam merges.
+7. **Only after it prints `POSTED`, and with status `ready_to_send`: send the email at 8:00 AM ET.** Never earlier. If the page goes live after 8:00, send right away. Send `out/email_body.html` through Gmail, unchanged, with the subject the validator printed. Send it only to the approved recipients in the project's private memory: Adam in To, everyone else in BCC. **Never put an address in the repository or on the page.** Then run `python validate_run.py --draft-status sent`. The status `already_sent` means that this edition went out: do not send it again. Without Gmail, use `skipped_no_mcp`.
+8. **`NOT POSTED`:** do not send the email. Tell Adam why, with the pull request link.
+9. **Any other exit code from step 5:** fix the cause and rerun. Do not post, send, or edit the validator to make a check pass.
+10. Reply with the page link, the email status, and any warning worth knowing.
 
 A run before Saturday makes a preview. It is labelled as one, and it is never sent or recorded.
+
+### What the email holds
+The email exists to open the dashboard. It has the title, one or two sentences from `email_snapshot`, one large "Open the dashboard" button and the footer. It never shows picks, prices or tables.
 
 ### Email subject
 Saturday: "The Adam Bomb (Week 16 Slate)", with the NFL week of the slate from the published schedule. In the playoffs the round replaces the week: "The Adam Bomb (Wild Card Slate)". A game-day edition adds the teams that play: "The Adam Bomb (Week 16 Slate): Bears Game Day". When no NFL game is near, the date replaces the week.
@@ -90,7 +94,7 @@ Saturday: "The Adam Bomb (Week 16 Slate)", with the NFL week of the slate from t
 ### Game-day editions
 On any other day when the Bengals, Bears or Ohio State play, a morning run makes an extra edition. Follow the same steps, with `--game-day` on every `run.py` command and `for_slate` set to that day.
 - Exit code 3 means none of them plays today. Stop there.
-- The email opens with the teams that play today and shows all three of their bets.
+- The email opens with the matchup, kickoff and channel of each team that plays today.
 - The league cards are recalculated from that morning on. The season record counts only Saturday's league cards, and one set of bets for each team game.
 - The Saturday run prints the coming week's game days as `GAME DAY AHEAD`, so that a run can be scheduled for each.
 
@@ -136,7 +140,7 @@ Set `for_slate` to the Saturday date, or the file is ignored. Any field left out
 | `nfl.highlights` | Marquee games; injuries and quarterbacks; weather, rest and sharp spots; optional Bengals and Bears line |
 | `cfb.highlights` | Marquee games; roster, portal and opt-outs; weather, motivation and market moves; optional Ohio State line |
 | `bengals_preview`, `bears_preview`, `ohio_state_preview` | **1 to 2 sentences**: sharpest statistical edge plus the main quarterback, injury or weather story |
-| `email_snapshot` | 2 to 3 sentences covering both leagues |
+| `email_snapshot` | 1 to 2 sentences covering both leagues, with no picks, lines or props |
 | `preheader` | One line |
 | `alerts` | Late quarterback, line, weather, opt-out, coaching and portal news |
 
