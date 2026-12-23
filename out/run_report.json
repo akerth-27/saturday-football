@@ -1,7 +1,7 @@
 {
  "all_passed": true,
  "gmail_draft_status": "skipped_preview",
- "validated_at_utc": "2026-12-23T13:16:26Z",
+ "validated_at_utc": "2026-12-23T13:26:06Z",
  "run_timestamp_utc": "2026-12-23T12:11:01Z",
  "slate_start_utc": "2026-12-26T05:00:00Z",
  "slate_end_utc": {
@@ -18,7 +18,7 @@
  "odds_captured_utc": "2026-12-23T12:07:00Z",
  "weather_captured_utc": "2026-12-23T12:07:15Z",
  "email_mode": "auto_send",
- "email_bytes": 19434,
+ "email_bytes": 19455,
  "odds_credits": {
   "remaining": 470,
   "used": 30,
@@ -35,6 +35,7 @@
   "theScore Bet"
  ],
  "fallbacks_triggered": [
+  "No FanDuel line: bears Bet 3: 3-Leg Plus-Money SGP, Bears PK (alt)",
   "Roof not confirmed: Cincinnati Bengals at Indianapolis Colts",
   "Roof not confirmed: Tampa Bay Buccaneers at Atlanta Falcons",
   "Roof not confirmed: Jacksonville Jaguars at Dallas Cowboys",
@@ -141,7 +142,9 @@
   "nfl_players.csv": "Wed, 23 Dec 2026 10:03:03 GMT",
   "cfb_pbp_2026.parquet": "Tue, 22 Dec 2026 12:20:30 GMT"
  },
- "warnings": [],
+ "warnings": [
+  "No FanDuel line: bears Bet 3: 3-Leg Plus-Money SGP, Bears PK (alt)"
+ ],
  "checks": {
   "01_schema": {
    "pass": true,

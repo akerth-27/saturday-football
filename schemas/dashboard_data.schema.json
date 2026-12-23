@@ -172,6 +172,11 @@
     "email_subject": {
      "type": "string",
      "minLength": 1
+    },
+    "my_book": {
+     "type": "string",
+     "minLength": 1,
+     "description": "The sportsbook whose lines the page shows."
     }
    },
    "required": [
@@ -191,7 +196,8 @@
     "notices",
     "preheader",
     "email_snapshot",
-    "footer"
+    "footer",
+    "my_book"
    ],
    "additionalProperties": false
   },
@@ -435,12 +441,19 @@
     "price": {
      "anyOf": [
       {
-       "type": "integer",
-       "maximum": -100
+       "anyOf": [
+        {
+         "type": "integer",
+         "maximum": -100
+        },
+        {
+         "type": "integer",
+         "minimum": 100
+        }
+       ]
       },
       {
-       "type": "integer",
-       "minimum": 100
+       "type": "null"
       }
      ]
     },
@@ -534,9 +547,12 @@
     "also_featured": {
      "type": "boolean"
     },
-    "my_line": {
+    "elsewhere": {
      "type": "string",
      "minLength": 1
+    },
+    "basis": {
+     "type": "object"
     }
    },
    "required": [
@@ -616,9 +632,12 @@
      "type": "string",
      "minLength": 1
     },
-    "my_line": {
+    "elsewhere": {
      "type": "string",
      "minLength": 1
+    },
+    "basis": {
+     "type": "object"
     }
    },
    "required": [
@@ -652,11 +671,11 @@
      "type": "string",
      "minLength": 1
     },
-    "best_line": {
+    "line": {
      "type": "string",
      "minLength": 1
     },
-    "best_book": {
+    "book": {
      "type": "string",
      "minLength": 1
     },
@@ -762,12 +781,19 @@
     "price": {
      "anyOf": [
       {
-       "type": "integer",
-       "maximum": -100
+       "anyOf": [
+        {
+         "type": "integer",
+         "maximum": -100
+        },
+        {
+         "type": "integer",
+         "minimum": 100
+        }
+       ]
       },
       {
-       "type": "integer",
-       "minimum": 100
+       "type": "null"
       }
      ]
     },
@@ -869,51 +895,62 @@
      "maxItems": 4
     },
     "combined": {
-     "type": "object",
-     "properties": {
-      "decimal": {
-       "type": "number",
-       "exclusiveMinimum": 1
-      },
-      "american": {
-       "type": "integer"
-      },
-      "book_implied_prob": {
-       "anyOf": [
-        {
+     "anyOf": [
+      {
+       "type": "object",
+       "properties": {
+        "decimal": {
          "type": "number",
-         "minimum": 0,
-         "maximum": 1
+         "exclusiveMinimum": 1
         },
-        {
-         "type": "null"
+        "american": {
+         "type": "integer"
+        },
+        "book_implied_prob": {
+         "anyOf": [
+          {
+           "type": "number",
+           "minimum": 0,
+           "maximum": 1
+          },
+          {
+           "type": "null"
+          }
+         ]
+        },
+        "model_joint_prob": {
+         "anyOf": [
+          {
+           "type": "number",
+           "minimum": 0,
+           "maximum": 1
+          },
+          {
+           "type": "null"
+          }
+         ]
         }
-       ]
+       },
+       "required": [
+        "decimal",
+        "american",
+        "book_implied_prob",
+        "model_joint_prob"
+       ],
+       "additionalProperties": false
       },
-      "model_joint_prob": {
-       "anyOf": [
-        {
-         "type": "number",
-         "minimum": 0,
-         "maximum": 1
-        },
-        {
-         "type": "null"
-        }
-       ]
+      {
+       "type": "null"
       }
-     },
-     "required": [
-      "decimal",
-      "american",
-      "book_implied_prob",
-      "model_joint_prob"
-     ],
-     "additionalProperties": false
+     ]
     },
-    "my_line": {
+    "elsewhere": {
      "type": "string",
      "minLength": 1
+    },
+    "basis": {
+     "type": "object",
+     "description": "What the pick was chosen on: the best number across all sportsbooks. The other fields show the same pick at my_book."
     }
    },
    "required": [
@@ -922,8 +959,8 @@
     "matchup",
     "kickoff_et",
     "broadcast",
-    "best_line",
-    "best_book",
+    "line",
+    "book",
     "consensus_line",
     "model_edge_pct",
     "supporting_metrics",
@@ -1013,7 +1050,7 @@
      "type": "string",
      "minLength": 1
     },
-    "best_price": {
+    "price": {
      "anyOf": [
       {
        "type": "integer",
@@ -1025,7 +1062,7 @@
       }
      ]
     },
-    "best_book": {
+    "book": {
      "type": "string",
      "minLength": 1
     },
@@ -1038,8 +1075,8 @@
    },
    "required": [
     "best_bet",
-    "best_price",
-    "best_book",
+    "price",
+    "book",
     "edge"
    ],
    "additionalProperties": false
@@ -1144,7 +1181,7 @@
      "type": "string",
      "minLength": 1
     },
-    "best_price": {
+    "price": {
      "anyOf": [
       {
        "anyOf": [
@@ -1163,7 +1200,7 @@
       }
      ]
     },
-    "best_book": {
+    "book": {
      "type": [
       "string",
       "null"
@@ -1253,6 +1290,17 @@
     "roster_teams": {
      "type": "string",
      "minLength": 1
+    },
+    "top": {
+     "anyOf": [
+      {
+       "$ref": "#/$defs/book_bet"
+      },
+      {
+       "type": "null"
+      }
+     ],
+     "description": "The same bet at its best price. The other fields show it at my_book."
     }
    },
    "required": [
@@ -1275,8 +1323,8 @@
     "market_margin",
     "model_margin",
     "best_bet",
-    "best_price",
-    "best_book",
+    "price",
+    "book",
     "edge",
     "weather_risk",
     "wx_sort",

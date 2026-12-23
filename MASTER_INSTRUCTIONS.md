@@ -12,9 +12,11 @@ All of these live in `config/settings.json`. Change them there and nowhere else.
 | `prop_mode` | `ohio_legal` | Or `national_fun`. |
 | `email_mode` | `auto_send` | Emails the digest after every check passes. `draft_only` saves a Gmail draft instead, and `html_only` only writes the file. |
 | `dashboard_url` | `https://akerth-27.github.io/saturday-football/` | Must be a real `https://` address before an edition can pass. |
-| `book_allowlist` | DraftKings, FanDuel, BetMGM, BetRivers, theScore Bet (`espnbet`), Hard Rock (`hardrockbet`, `hardrockbet_oh`), Caesars (`williamhill_us`), Fanatics | Books whose prices may be shown. Caesars and Fanatics need a paid Odds API plan. bet365, Bally Bet and Betly also run in Ohio, but this list does not include them. |
+| `book_allowlist` | DraftKings, FanDuel, BetMGM, BetRivers, theScore Bet (`espnbet`), Hard Rock (`hardrockbet`, `hardrockbet_oh`), Caesars (`williamhill_us`), Fanatics | Books compared to choose the picks. Caesars and Fanatics need a paid Odds API plan. bet365, Bally Bet and Betly also run in Ohio, but this list does not include them. |
 | `sharp_books` | Pinnacle | Sets the fair line. Never shown as a place to bet. Both lists together must stay at 10 books or fewer. |
-| `my_book` | FanDuel | Its line and price appear on every pick, next to the best price. If it has none, the page says so. |
+| `my_book` | FanDuel | Every line, price, edge and parlay payout shown is FanDuel's. Picks are still chosen, ranked and sized from all books. If FanDuel has no line, the page says so and names the book the pick came from. |
+| `my_book_gap_pct` | 1.0 | A pick also names the best book when FanDuel's edge is at least this many points worse. |
+| `record_price` | `my_book` | The season record grades picks at the FanDuel price shown, or at the price the pick was chosen at if FanDuel has none. `best` always uses the best price at any book. |
 | `sp_plus_url`, `ratings_max_age_days` | ESPN's SP+ article, 10 days | Used while there is no CFBD key. Older ratings read N/A. |
 | `devig_method` | `multiplicative` | Or `shin`. |
 | `freshness_hours` | odds 3, weather 12 | Older data shows an amber warning. |
@@ -90,6 +92,7 @@ On any other day when the Bengals, Bears or Ohio State play, a morning run makes
 - The Saturday run prints the coming week's game days as `GAME DAY AHEAD`, so that a run can be scheduled for each.
 
 ## 4. GROUNDING
+- Any line or price in your own text must be FanDuel's, as in `dashboard_data.json`. Never write another book's number as FanDuel's.
 - Numbers come only from the supplied files. If a value is missing, show `N/A`. If there is a price but no model probability, the pick is a `Qualitative Lean`, ranked by the fallback in `model_spec.md`.
 - **Window:** `run_timestamp_utc < commence_time <= slate_end_utc` for every pick and table row. An overview may mention one finished game, labelled "Final".
 - **Spread sign:** positive `home_spread` means the home team is the underdog. nflverse uses the opposite sign, so it is flipped on the way in.

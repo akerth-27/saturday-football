@@ -5,7 +5,7 @@ import pytest
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
 import build_dashboard, validate_run as V
-from pipeline import common as C, config as G, ledger as L, picks as P, prob as Q, sources as S, snapshot as N
+from pipeline import common as C, config as G, house as H, ledger as L, picks as P, prob as Q, sources as S, snapshot as N
 
 MODEL = json.loads((ROOT / "config/model.json").read_text())
 CFG = json.loads((ROOT / "config/settings.json").read_text())
@@ -142,7 +142,7 @@ def test_ledger_round_trip(monkeypatch):
     d = json.loads((OUT / "dashboard_data.json").read_text())
     led = {"schema_version": "2.0", "picks": []}
     L.publish(led, d); n = len(led["picks"]); L.publish(led, d)
-    assert len(led["picks"]) == n >= 8  # a rerun does not add duplicates
+    assert len(led["picks"]) == n >= (1 if d["meta"]["game_day"] else 8)  # a rerun does not add duplicates
     fake = {x["game_id"]: {"lg": e["league"], "home": 30, "away": 10, "spread": -3.0, "total": 45.0, "sp": (-110, -110), "to": (-110, -110), "ml": (-150, 130)} for e in led["picks"] for x in e["legs"]}
     monkeypatch.setattr(L, "finals", lambda *a: fake)
     L.settle(led, ROOT, 2026, "2026-12-29T12:00:00Z")
@@ -264,6 +264,16 @@ def test_validator_catches(tmp_path, name):
 
 
 @built
+def test_validator_catches_another_books_number(tmp_path):
+    """The best price at another book may never stand in for FanDuel's, and an edge must be the one at the number shown."""
+    def swap(d):
+        c = next(c for t in ("nfl", "cfb") for c in d[t]["cards"] if "legs" not in c and not c.get("empty") and (c["price"], c["point"]) != (c["basis"]["price"], c["basis"]["point"]))
+        c.update({k: c["basis"][k] for k in ("pick_label", "line", "point", "price", "model_edge_pct", "win_prob", "tags")})
+    assert "prices_and_edges" in run_validator(tmp_path, swap)[1]
+    assert "prices_and_edges" in run_validator(tmp_path, _set(["nfl", "rows", 0, "spread"], 1.5))[1]
+
+
+@built
 def test_validator_catches_html_and_roster_breaks(tmp_path):
     assert "email_safe" in run_validator(tmp_path, mail=lambda t: t.replace("</body>", "<script>1</script></body>"))[1]
     assert "ohio_legal" in run_validator(tmp_path, mail=lambda t: t.replace(">CFB</h2>", ">College</h2>"))[1]  # an email section the Ohio scan cannot find
@@ -323,13 +333,6 @@ def test_fpi_is_read_by_name_and_refused_when_old(monkeypatch):
             S.espn_fpi(season, at(day), 10)
 
 
-def test_house_book_shows_its_own_line_or_none():
-    b = {"market": "spreads", "side": "away", "point": 2.5, "price": 100, "book": "BetRivers"}
-    fd = {"key": "fanduel", "spreads": {"home_point": -3.5, "home": -102, "away": -120}}
-    assert P.my_line({"books": {"FanDuel": fd}}, b, CFG) == "FanDuel: +3.5 (-120)"
-    assert P.my_line({"books": {"BetRivers": {"key": "betrivers"}}}, b, CFG) == "FanDuel: no line in today's feed"
-
-
 # ---------- look (DESIGN_SPEC.md) ----------
 @built
 def test_email_sections_and_order():
@@ -345,3 +348,64 @@ def test_missing_emblem_does_not_stop_the_page(tmp_path, monkeypatch):
     assert build_dashboard.emblems().count("<template") == 5
     monkeypatch.setitem(build_dashboard.EMBLEMS, "nfl", "not_there")
     assert build_dashboard.emblems().count("<template") == 4 and "emblem-nfl" not in build_dashboard.emblems()
+
+
+def edition(drop=(), book=None):
+    """Rebuild the saved edition from its snapshot. drop: (game id, market) pairs that FanDuel does not offer. book: another sportsbook to show."""
+    s = json.loads((OUT / "weekly_snapshot.json").read_text())
+    cfg = CFG | {k: s[k] for k in ("season_year", "nfl_phase", "cfb_phase", "cfb_primetime_window", "run_timestamp_utc", "slate_start_utc", "slate_end_utc", "preview", "game_day")}
+    cfg |= {"my_book": book or CFG["my_book"]}
+    for g in {g["id"]: g for g in s["nfl"] + s["cfb"] + [x for x in s["team_games"].values() if x]}.values():
+        mine = {n: {k: v for k, v in b.items() if (g["id"], k) not in drop} for n, b in g["books"].items() if b.get("key") == cfg["my_book"]["key"]}
+        g["house_bets"] = N.candidates(mine, g["fair"], MODEL[g["league"]])
+    for u, g in s["team_games"].items():
+        if g:
+            g["house_bets"] = next((x["house_bets"] for x in s["nfl"] + s["cfb"] if x["id"] == g["id"]), g.get("house_bets"))
+    return P.make(s, {}, {}, cfg), cfg
+
+
+def chosen(p):
+    """The choice behind every pick: what it was, where it was priced and how it ranked."""
+    cards = p["nfl"]["cards"] + p["cfb"]["cards"] + [b for k in ("bengals", "bears", "ohio_state") for b in p[k].get("bets") or []]
+    old = lambda x: x.get("basis", x)
+    return [([{k: old(x).get(k) for k in ("pick", "point", "price", "book", "edge")} for x in c["legs"]] if "legs" in c else [old(c)[k] for k in ("pick_label", "point", "price", "book", "model_edge_pct", "tags")]) for c in cards if not c.get("empty")]
+
+
+@built
+def test_the_display_book_never_changes_a_pick():
+    plain, cfg = edition()
+    want = json.dumps(chosen(plain))
+    assert json.dumps(chosen(H.apply(plain, cfg))) == want
+    for book in ({"key": "draftkings", "name": "DraftKings"}, {"key": "nobody", "name": "Nobody"}):
+        other, c2 = edition(book=book)
+        assert json.dumps(chosen(H.apply(other, c2))) == want
+
+
+@built
+def test_picks_show_fanduel_or_say_it_has_no_line():
+    p, cfg = edition()
+    p = H.apply(p, cfg)
+    lock = p["nfl"]["cards"][0]
+    assert lock["book"] == "FanDuel" and abs(lock["model_edge_pct"] - 100 * (lock["win_prob"] - C.implied(lock["price"]))) < 0.03
+    leg = p["nfl"]["cards"][2]["legs"][0]
+    q, cfg = edition(drop={(lock["game_id"], lock["market"]), (leg["game_id"], leg["market"])})
+    q = H.apply(q, cfg)
+    lock2, par = q["nfl"]["cards"][0], q["nfl"]["cards"][2]
+    assert lock2["price"] is None and lock2["book"] == "N/A" and lock2["model_edge_pct"] == "N/A" and lock2["basis"]["book"] in lock2["elsewhere"]
+    assert par["combined"] is None and par["legs"][0]["price"] is None and par["legs"][0]["basis"]["book"] in par["legs"][0]["elsewhere"]
+    d = json.loads((OUT / "dashboard_data.json").read_text())
+    d["nfl"]["cards"] = q["nfl"]["cards"]
+    pytest.importorskip("jsonschema").validate(d, json.loads((ROOT / "schemas/dashboard_data.schema.json").read_text()))
+    assert "No FanDuel line in today's feed" in __import__("html").unescape(build_dashboard.email(d))
+    # The record uses the shown number, and falls back to the chosen one only when FanDuel has none.
+    assert L.graded(lock, "my_book")["price"] == lock["price"] and L.graded(lock, "best")["price"] == lock["basis"]["price"] == L.graded(lock2, "my_book")["price"]
+    assert L.graded(par, "my_book")["combined"]["decimal"] == par["basis"]["combined"]["decimal"]
+
+
+def test_a_prop_moves_to_fanduels_number():
+    rows = [{"book": "FanDuel", "market": "player_rush_yds", "side": "Over", "who": "A Back", "point": 44.5, "price": -114}]
+    b = {"market": "player_rush_yds", "side": "Over", "who": "A Back", "point": 42.5}
+    x = H.leg({"pick": "A Back over 42.5 rushing yards", "price": -110, "book": "BetRivers", "edge": 1.0, "mine": P.quote({}, b, CFG, rows)}, CFG)
+    assert (x["pick"], x["price"], x["book"], x["edge"]) == ("A Back over 44.5 rushing yards", -114, "FanDuel", None)
+    assert P.quote({}, b | {"who": "Someone Else"}, CFG, rows) is None
+    assert P.quote({}, b | {"market": "alternate_spreads"}, CFG, [rows[0] | {"market": "alternate_spreads"}]) is None  # never a different alternate line

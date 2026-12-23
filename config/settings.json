@@ -11,6 +11,8 @@
   "book_allowlist": ["draftkings", "fanduel", "betmgm", "betrivers", "espnbet", "hardrockbet", "hardrockbet_oh", "williamhill_us", "fanatics"],
   "sharp_books": ["pinnacle"],
   "my_book": {"key": "fanduel", "name": "FanDuel"},
+  "my_book_gap_pct": 1.0,
+  "record_price": "my_book",
   "devig_method": "multiplicative",
   "freshness_hours": {"odds": 3, "weather": 12},
   "odds_credit_reserve": 30,

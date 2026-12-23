@@ -121,6 +121,7 @@ Five slanted bars driven by model edge. The number is always printed beside them
 
 - Unlit bars are `#8594A8` outlines, and `#B9D3B9` on CFB.
 - Caption in the first drawer: "Shows model edge, not the chance of winning."
+- The meter shows the edge at FanDuel's price. If FanDuel has no line, it shows N/A.
 - Ohio State adds one leaf pip per lit bar, up to five, in `#2FBF6B`.
 
 ## 8. Badges
