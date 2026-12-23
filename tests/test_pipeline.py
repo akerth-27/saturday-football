@@ -90,6 +90,9 @@ def test_a_game_counts_once_in_the_ledger():
     for _ in range(2):
         L.publish(led, ed("2026-12-31", ["Bengals"], "g2", "m3"))  # a rerun replaces itself
     assert [e["id"] for e in led["picks"]][2:] == ["2026-12-31:bengals:1"]
+    before = len(led["picks"])
+    L.publish(led, ed("2026-12-25", ["Bears"], "g3", "m4"))  # the Bengals play another day, so their bets wait for that edition
+    assert len(led["picks"]) == before
 
 
 def test_eastern_time_changes_with_daylight_saving():
