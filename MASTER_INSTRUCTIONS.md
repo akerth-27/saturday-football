@@ -84,6 +84,9 @@ Never do odds math by hand. Never write HTML, CSS or JavaScript in a weekly run.
 
 A run before Saturday makes a preview. It is labelled as one, and it is never sent or recorded.
 
+### Email subject
+Saturday: "The Adam Bomb (Week 16 Slate)", with the NFL week of the slate from the published schedule. In the playoffs the round replaces the week: "The Adam Bomb (Wild Card Slate)". A game-day edition adds the teams that play: "The Adam Bomb (Week 16 Slate): Bears Game Day". When no NFL game is near, the date replaces the week.
+
 ### Game-day editions
 On any other day when the Bengals, Bears or Ohio State play, a morning run makes an extra edition. Follow the same steps, with `--game-day` on every `run.py` command and `for_slate` set to that day.
 - Exit code 3 means none of them plays today. Stop there.

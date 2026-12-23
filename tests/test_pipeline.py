@@ -77,6 +77,20 @@ def test_game_day_window():
     assert ("2026-12-31", ["Bengals"]) in G.game_days(ROOT, at("2026-12-26T11:08:00"))
 
 
+def test_the_email_subject_names_the_nfl_week_or_round():
+    rows = [{"game_type": t, "week": w, "gameday": d, "gametime": "13:00"} for t, w, d in (("REG", "1", "2026-09-10"), ("REG", "16", "2026-12-25"), ("REG", "16", "2026-12-28"), ("REG", "17", "2026-12-31"), ("WC", "19", "2027-01-16"), ("DIV", "20", "2027-01-23"), ("CON", "21", "2027-01-31"), ("SB", "22", "2027-02-14"))]
+    lab = lambda a, b: G.slate_label(rows, at(a), at(b))
+    assert lab("2026-12-25T11:08:00", "2026-12-29T05:00:00") == lab("2026-12-26T11:08:00", "2026-12-29T05:00:00") == "Week 16"
+    assert lab("2026-12-31T11:08:00", "2027-01-05T05:00:00") == "Week 17"
+    assert [lab(f"{d}T11:08:00", f"{e}T05:00:00") for d, e in (("2027-01-16", "2027-01-19"), ("2027-01-23", "2027-01-26"), ("2027-01-30", "2027-02-02"), ("2027-02-06", "2027-02-09"))] == ["Wild Card", "Divisional", "Conference Championship", "Super Bowl"]
+    assert lab("2026-09-05T10:08:00", "2026-09-08T05:00:00") == "September 5"  # college starts a week before the NFL
+
+
+@built
+def test_a_wrong_email_subject_stops_the_send(tmp_path):
+    assert "game_window" in run_validator(tmp_path, _set(["meta", "email_subject"], "The Adam Bomb (Week 15 Slate)"))[1]
+
+
 def test_a_game_counts_once_in_the_ledger():
     leg = {"pick_label": "Bengals -3", "kind": "Bet 1", "price": -110, "model_edge_pct": 1.0, "best_book": "FanDuel", "market": "spreads", "side": "home", "point": -3.0, "commence": "2027-01-01T01:15:00Z", "matchup": "Ravens at Bengals"}
     def ed(date, game_day, game, main):
