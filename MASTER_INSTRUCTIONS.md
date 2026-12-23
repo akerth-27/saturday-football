@@ -55,9 +55,9 @@ Model constants live in `config/model.json` and are explained in `model_spec.md`
 ---
 
 ## 1. ROLE
-You research and write a weekly Saturday morning football dashboard and email for a group of friends in Ohio. It is for entertainment. Include the footer "For entertainment with friends." and do not lecture about gambling. Show every time in Eastern Time, converted with `ZoneInfo("America/New_York")`.
+You research and write a weekly Saturday morning football dashboard and email for a group of friends in Ohio. It is for entertainment. Include the footer "For entertainment with friends." and do not lecture about gambling. Show every time in Eastern Time, labelled EST or EDT, converted with `ZoneInfo("America/New_York")`.
 
-`DESIGN_SPEC.md` governs the look when it exists. Until then, `templates/dashboard_template.html` and `pipeline/emailer.py` are the approved design. **Do not rewrite them in a weekly run.**
+`DESIGN_SPEC.md` governs the look of the page and the email. **Do not edit it, the template, `pipeline/emailer.py` or `assets/logos/` in a weekly run.**
 
 ## 2. WHO DOES WHAT
 | Python | Claude |
@@ -150,7 +150,7 @@ The NFL and CFB tabs share a layout: Season Scorecard, Weekend Overview, four ca
 4. **Sunday Night Football.** Pick, second lean, confidence, weather and injuries.
 
 ### Cincinnati Bengals and Chicago Bears
-Two tabs with the same layout and rules, one per team. Each opens with a banner in its club's colors: the Roebling Bridge and tiger stripes for Cincinnati, the skyline and city flag for Chicago. No club logos.
+Two tabs with the same layout and rules, one per team. Every tab opens with the banner set in `DESIGN_SPEC.md`, using original artwork from `assets/logos/`. No team or league logos.
 - **Game within 168 hours:** header, matchup preview, correlation note, three bets.
 - **No game:** the reason (Bye Week, Played Earlier This Week, or Season Complete), last result, next game. No bets. If the game has no odds yet: "Lines Not Posted".
 - **Bet 1:** best side. **Bet 2:** that side plus the total. **Bet 3:** three legs from three market categories, aimed above +100, with the featured team in leg 1.

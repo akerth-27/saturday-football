@@ -46,7 +46,7 @@ def amer(d: float) -> int:
 
 def et_label(s: str) -> str:
     d = utc(s).astimezone(ET)
-    return f"{d:%a, %b} {d.day}, {d.hour % 12 or 12}:{d:%M} {d:%p} ET"
+    return f"{d:%a, %b} {d.day}, {d.hour % 12 or 12}:{d:%M} {d:%p} {d:%Z}"
 
 
 def sentences(t: str) -> int:
@@ -375,10 +375,11 @@ class Run:
         # Only betting text is scanned: season stats and injury news in prose are allowed.
         bets = [t for c in self.cards("cfb") + (osu.get("bets") or []) for t in texts({k: v for k, v in c.items() if k not in ("supporting_metrics",)})]
         words = bets + list(texts([d["cfb"]["overview"], osu.get("preview") or "", osu.get("header") or {}, [r["best_bet"] for r in d["cfb"]["rows"]]]))
-        heads, now = {"Top NFL plays", "Top college plays", "Late-week alerts"} | {n for n, _, _ in self.teams()}, None
+        heads, seen, now = {"NFL", "Cincinnati Bengals", "Chicago Bears", "CFB", "Ohio State Buckeyes", "Late-week alerts"}, set(), None
         for t in self.email.text:  # section order differs between Saturday and game-day emails
-            now = t.strip() if t.strip() in heads else now
-            words += [t] if now in ("Top college plays", "Ohio State") else []
+            if t.strip() in heads: now = t.strip(); seen.add(now)
+            words += [t] if now in ("CFB", "Ohio State Buckeyes") else []
+        bad += [f"email section \"{h}\" is missing, so it could not be scanned" for h in sorted(heads - seen)]
         words += d["alerts"]
         for t in words:
             bad += [f"college prop language: \"{m.group(0)}\"" for r in COLLEGE_PROPS for m in [r.search(t)] if m]

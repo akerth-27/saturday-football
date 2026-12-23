@@ -1,11 +1,19 @@
 """email_body.html from dashboard_data.json. Tables and inline styles only: no scripts, images, SVG or web fonts."""
 from __future__ import annotations
 import html
-from .common import fmt_odds
+from .common import TEAM_TABS, fmt_odds
 from .config import TEAMS
 
 F = "font-family:Arial,Helvetica,sans-serif;"
-INK, MUTE, LINE, TURF, WARN, WARNBG = "#12201a", "#4e5e56", "#d5ddd8", "#14532f", "#6f4700", "#fdf0d5"
+INK, MUTE, LINE, DARK, PAPER, WARN, WARNBG = "#14181d", "#4a5560", "#d3d8dd", "#12161c", "#e9ebee", "#6f4700", "#fdf0d5"
+# Section heading: left bar colour, then the speed stripe across the top as (colour, width in percent). Colours are in DESIGN_SPEC.md.
+STRIPES = {"NFL": ("#d50a0a", (("#d50a0a", 40), ("#0074ee", 35), ("#a5acaf", 25))),
+           "Cincinnati Bengals": ("#fb4f14", (("#000000", 30), ("#fb4f14", 50), ("#000000", 20))),
+           "Chicago Bears": ("#0b162a", (("#0b162a", 45), ("#5a6573", 30), ("#c83803", 25))),
+           "CFB": ("#163f2b", (("#163f2b", 55), ("#d4a017", 45))),
+           "Ohio State Buckeyes": ("#ba0c2f", (("#ba0c2f", 50), ("#ffffff", 8), ("#a7b1b7", 32), ("#10a352", 10))),
+           "Late-week alerts": (MUTE, ((MUTE, 100),))}
+FIVE = (("#0074ee", 20), ("#fb4f14", 20), ("#c83803", 20), ("#d4a017", 20), ("#ba0c2f", 20))
 
 
 def pct(v) -> str:
@@ -20,12 +28,12 @@ def email(d: dict) -> str:
     e = lambda x: html.escape(str(x))
     m, url = d["meta"], d["meta"]["dashboard_url"] or "#"
 
-    def play(c):
+    def play(c, fixture=True):
         cell = f'<tr><td style="{F}padding:12px 0;border-top:1px solid {LINE};font-size:15px;line-height:22px;color:{INK};">'
         if c.get("empty"):
             return f'{cell}<b>{e(c["kind"])}</b><br>{e(c["biggest_risk"])}</td></tr>'
         legs = "".join(f'<br>{e(x["pick"])} ({e(fmt_odds(x["price"]))}), {e(x["matchup"])}' for x in c.get("legs", []))
-        where = legs or f"<br>{e(c['matchup'])}, {e(c['kickoff_et'])}, {e(c['broadcast'])}"
+        where = legs or (f"<br>{e(c['matchup'])}, {e(c['kickoff_et'])}, {e(c['broadcast'])}" if fixture else "")
         tag = f' <span style="color:{WARN};">({e(", ".join(c["tags"]))})</span>' if c["tags"] else ""
         first, bar, ml = c["best_line"].partition(" | ")
         price = e(first) + ("" if legs else f" at {e(c['best_book'])}") + (e(f"{bar}{ml}") if bar else "")
@@ -33,8 +41,16 @@ def email(d: dict) -> str:
         return (f'{cell}<span style="color:{MUTE};">{e(c["kind"])}</span>{tag}<br><b style="font-size:19px;line-height:26px;">{e(c["pick_label"])}</b>{where}<br>'
                 f'<span style="color:{MUTE};">{price}. {e(c["my_line"]) + ". " if c.get("my_line") else ""}Model edge {e(pct(c["model_edge_pct"]))}{rb}</span></td></tr>')
 
+    def stripe(parts, h):
+        cells = "".join(f'<td width="{w}%" height="{h}" bgcolor="{c}" style="background-color:{c};font-size:0;line-height:{h}px;">&nbsp;</td>' for c, w in parts)
+        return f'<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0"><tr>{cells}</tr></table>'
+
     def sec(t, inner):
-        return f'<tr><td style="padding:22px 24px 6px;"><h2 style="{F}margin:0 0 8px;font-size:20px;line-height:26px;color:{TURF};">{e(t)}</h2><table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0">{inner}</table></td></tr>'
+        bar, top = STRIPES[t]
+        return (f'<tr><td style="padding:24px 16px 0;">{stripe(top, 8)}<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0"><tr><td width="6" bgcolor="{bar}" style="width:6px;background-color:{bar};font-size:0;">&nbsp;</td>'
+                f'<td style="padding:12px 0 2px 14px;"><h2 style="{F}margin:0 0 8px;font-size:22px;line-height:27px;font-style:italic;color:{INK};">{e(t)}</h2><table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0">{inner}</table></td></tr></table></td></tr>')
+
+    button = (f'<table role="presentation" cellpadding="0" cellspacing="0" border="0"><tr><td align="center" bgcolor="{DARK}" style="background-color:{DARK};padding:14px 26px;"><a href="{e(url)}" style="{F}font-size:17px;line-height:22px;font-weight:bold;color:#ffffff;text-decoration:none;">Open the full dashboard</a></td></tr></table>')
 
     para = lambda t: f'<tr><td style="{F}font-size:15px;line-height:23px;color:{INK};padding:0 0 8px;">{t}</td></tr>'
     note = lambda t: f'<tr><td bgcolor="{WARNBG}" style="{F}background-color:{WARNBG};font-size:14px;line-height:20px;color:{WARN};padding:10px 14px;border:1px solid {WARN};">{e(t)}</td></tr><tr><td height="10" style="font-size:0;line-height:10px;">&nbsp;</td></tr>'
@@ -42,9 +58,9 @@ def email(d: dict) -> str:
     def call(t):
         if t["playing"]:
             h, b = t["header"], t["bets"][0]
-            return f"{e(h['matchup'])}, {e(h['kickoff_et'])}, {e(h['broadcast'])}. {e(t['preview'])} Our pick is <b>{e(b['pick_label'])}</b> ({e(pct(b['model_edge_pct']))} edge). {e(b['my_line']) + '.' if b.get('my_line') else ''}"
+            return para(f"<b>{e(h['matchup'])}</b><br>{e(h['kickoff_et'])}, {e(h['broadcast'])}. {e(h['spread'])}. Total {e(h['total'])}.") + para(e(t["preview"])) + play(b, fixture=False)
         o = t["off"]
-        return f"{e(o['reason'])}. Record {e(o['record'])}. {e(o['last'])}. Next: {e(o['next'])}."
+        return para(f"<b>{e(o['reason'])}.</b> Record {e(o['record'])}. {e(o['last'])}. Next: {e(o['next'])}.")
 
     def bets(t):
         """Every bet for a team that plays today. A same-game parlay shows its legs and never a combined price."""
@@ -59,25 +75,26 @@ def email(d: dict) -> str:
         return "".join(map(para, out + [f"<b>Watch out:</b> {e(t['correlation_note'])}"] if t.get("correlation_note") else out))
 
     today = m.get("game_day", [])
-    order = sorted(TEAMS, key=lambda t: t["short"] not in today)  # stable: teams that play today come first
-    tab = lambda t: sec(t["short"], bets(d[t["tab"]]) if t["short"] in today and d[t["tab"]]["playing"] else para(call(d[t["tab"]])))
-    first, rest = ("".join(tab(t) for t in order if (t["short"] in today) == x) for x in (True, False))
+    tab = lambda t: sec(TEAM_TABS[t["key"]][1], bets(d[t["tab"]]) if t["short"] in today and d[t["tab"]]["playing"] else call(d[t["tab"]]))
+    group = lambda lg, playing: "".join(tab(t) for t in TEAMS if t["league"] == lg and (t["short"] in today) == playing)
     sc = d["scorecard"]["total"]
     ytd = (f"Season so far: {record(sc)}, {sc['units']:+.2f} units, average closing line value {pct(sc['clv']) if sc['clv'] is not None else 'N/A'}." if sc["graded"] else sc["note"])
     notes = (["SAMPLE DATA. Every line, pick, stat, result and player in this email is made up to show the layout."] if d["sample"] else []) + m["notices"]
     title = ("SAMPLE: " if d["sample"] else "") + (f"{' and '.join(today)} game day" if today else "Saturday Football")
     return f"""<!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="color-scheme" content="light"><meta name="supported-color-schemes" content="light"><title>{title}</title></head>
-<body bgcolor="#e9eeea" style="margin:0;padding:0;background-color:#e9eeea;color-scheme:light;"><div style="display:none;max-height:0;overflow:hidden;font-size:1px;line-height:1px;color:#e9eeea;">{e(m['preheader'])}</div>
-<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" bgcolor="#e9eeea" style="background-color:#e9eeea;"><tr><td align="center" style="padding:20px 10px;">
+<body bgcolor="{PAPER}" style="margin:0;padding:0;background-color:{PAPER};color-scheme:light;"><div style="display:none;max-height:0;overflow:hidden;font-size:1px;line-height:1px;color:{PAPER};">{e(m['preheader'])}</div>
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" bgcolor="{PAPER}" style="background-color:{PAPER};"><tr><td align="center" style="padding:20px 10px;">
 <table role="presentation" width="600" cellpadding="0" cellspacing="0" border="0" bgcolor="#ffffff" style="width:100%;max-width:600px;background-color:#ffffff;border:1px solid {LINE};">
-<tr><td style="padding:26px 24px 6px;"><h1 style="{F}margin:0 0 4px;font-size:28px;line-height:34px;color:{INK};">{title}</h1><p style="{F}margin:0 0 14px;font-size:14px;line-height:20px;color:{MUTE};">{e(m['subtitle'])} Updated: {e(m['updated_label'])}</p>
+<tr><td bgcolor="{DARK}" style="background-color:{DARK};padding:24px 24px 20px;"><h1 style="{F}margin:0 0 4px;font-size:30px;line-height:36px;font-style:italic;color:#ffffff;">{title}</h1><p style="{F}margin:0;font-size:14px;line-height:20px;color:#c5ccd3;">{e(m['subtitle'])} Updated: {e(m['updated_label'])}</p></td></tr>
+<tr><td>{stripe(FIVE, 8)}</td></tr>
+<tr><td style="padding:18px 24px 6px;">
 <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0">{"".join(map(note, notes))}{para(e(m['email_snapshot']))}{para(e(ytd))}</table>
-<table role="presentation" cellpadding="0" cellspacing="0" border="0"><tr><td align="center" bgcolor="{TURF}" style="background-color:{TURF};padding:14px 26px;"><a href="{e(url)}" style="{F}font-size:17px;line-height:22px;font-weight:bold;color:#ffffff;text-decoration:none;">Open the full dashboard</a></td></tr></table><p style="{F}margin:8px 0 0;font-size:13px;line-height:19px;color:{MUTE};">The dashboard may update a little later than this email.</p></td></tr>
-{first}
-{sec("Top NFL plays", "".join(map(play, d["nfl"]["cards"])))}
-{sec("Top college plays", "".join(map(play, d["cfb"]["cards"])))}
-{rest}
+{button}<p style="{F}margin:8px 0 0;font-size:13px;line-height:19px;color:{MUTE};">The dashboard may update a little later than this email.</p></td></tr>
+{group("nfl", True)}{group("cfb", True)}
+{sec("NFL", "".join(map(play, d["nfl"]["cards"])))}{group("nfl", False)}
+{sec("CFB", "".join(map(play, d["cfb"]["cards"])))}{group("cfb", False)}
 {sec("Late-week alerts", "".join(para("&bull; " + e(a)) for a in d["alerts"]))}
+<tr><td style="padding:24px 24px 0;">{button}</td></tr>
 <tr><td style="padding:18px 24px 24px;"><p style="{F}margin:0;font-size:13px;line-height:19px;color:{MUTE};border-top:1px solid {LINE};padding-top:14px;">For entertainment with friends.</p></td></tr>
 </table></td></tr></table></body></html>"""
