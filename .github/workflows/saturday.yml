@@ -35,7 +35,9 @@ jobs:
       - id: pages
         uses: actions/deploy-pages@v5
       # Proves the public address opens without a login.
-      - run: curl -fsSL --retry 6 --retry-all-errors --retry-delay 10 "$PAGE_URL" | grep -q 'id="weekly-data"'
-        shell: bash
+      # Saved to a file first: grep -q stops reading at its match, which curl would report as a failure.
+      - run: |
+          curl -fsSL --retry 6 --retry-all-errors --retry-delay 10 -o page.html "$PAGE_URL"
+          grep -q 'id="weekly-data"' page.html
         env:
           PAGE_URL: ${{ steps.pages.outputs.page_url }}
