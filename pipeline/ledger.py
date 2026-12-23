@@ -15,23 +15,33 @@ def _leg(x: dict) -> dict:
     return {k: x.get(k) for k in ("game_id", "commence", "matchup", "pick", "market", "side", "point", "price", "book")} | {"result": None, "closing_point": None, "closing_price": None, "clv_pct": None}
 
 
-def entries(d: dict) -> list[dict]:
+def graded(c: dict, record: str) -> dict:
+    """The numbers a pick is graded at: my_book's, as shown on the page. When it had no line, or with record "best", the best price that the pick was chosen at."""
+    old = lambda x: x | x["basis"] if "basis" in x else x
+    missing = any(x["price"] is None for x in c["legs"]) if "legs" in c else c["price"] is None
+    if record == "best" or missing and "sgp_label" not in c:
+        return old(c) | ({"legs": [old(x) for x in c["legs"]]} if "legs" in c else {})
+    return c
+
+
+def entries(d: dict, record: str = "my_book") -> list[dict]:
     """One entry per published card. Same-game parlays are kept for the record but carry no price, so they never count in units."""
     out, m = [], d["meta"]
     for tab, lg, cards in [("nfl", "nfl", d["nfl"]["cards"]), ("cfb", "cfb", d["cfb"]["cards"])] + [(k, lg, d[k].get("bets") or []) for k, _, lg in TEAM_TABS.values()]:
         for i, c in enumerate(cards):
             if c.get("empty"):
                 continue
+            c = graded(c, record)
             sgp, legs = "sgp_label" in c, c.get("legs")
             e = {"id": f"{m['edition_date']}:{tab}:{i + 1}", "edition_date": m["edition_date"], "season_year": m["season_year"], "league": lg, "tab": tab, "card": c["kind"], "pick": c["pick_label"], "published_at_utc": m["run_timestamp_utc"],
                  "matchup": c.get("matchup") or d[tab]["header"]["matchup"], "price": None if sgp else c["combined"]["american"] if legs else c["price"], "model_edge_pct": None if sgp or isinstance(c["model_edge_pct"], str) else c["model_edge_pct"],
-                 "legs": [_leg(x | ({"game_id": d[tab]["game_id"], "commence": d[tab]["commence"], "matchup": d[tab]["header"]["matchup"]} if sgp else {})) for x in legs] if legs else [_leg(c | {"pick": c["pick_label"], "book": c["best_book"]})],
+                 "legs": [_leg(x | ({"game_id": d[tab]["game_id"], "commence": d[tab]["commence"], "matchup": d[tab]["header"]["matchup"]} if sgp else {})) for x in legs] if legs else [_leg(c | {"pick": c["pick_label"]})],
                  "stake_units": 0 if sgp else 1, "status": "unpriced" if sgp else "open", "result": None, "units": None, "clv_pct": None, "settled_at_utc": None}
             out.append(e)
     return out
 
 
-def publish(led: dict, d: dict):
+def publish(led: dict, d: dict, record: str = "my_book"):
     """A rerun of the same edition replaces its unsettled picks and leaves settled ones alone.
     Each game counts once: a game-day edition adds only the bets of the teams that play that day, and any edition skips a team game that an earlier edition recorded."""
     date, tabs = d["meta"]["edition_date"], {v[0] for v in TEAM_TABS.values()}
@@ -39,7 +49,7 @@ def publish(led: dict, d: dict):
     counts = {t["tab"] for t in TEAMS if t["short"] in today} if today else tabs | {"nfl", "cfb"}
     done = {(e["tab"], x["game_id"]) for e in led["picks"] if e["edition_date"] != date and e["tab"] in tabs for x in e["legs"]}
     settled = {e["id"] for e in led["picks"] if e["status"] == "settled"}
-    new = [e for e in entries(d) if e["id"] not in settled and e["tab"] in counts and not any((e["tab"], x["game_id"]) in done for x in e["legs"])]
+    new = [e for e in entries(d, record) if e["id"] not in settled and e["tab"] in counts and not any((e["tab"], x["game_id"]) in done for x in e["legs"])]
     led["picks"] = [e for e in led["picks"] if e["edition_date"] != date or e["id"] in settled] + new
 
 

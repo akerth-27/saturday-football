@@ -104,6 +104,7 @@ const el=(t,a={},...k)=>{const e=document.createElement(t);for(const[n,v]of Obje
 const S=(t,a={},...k)=>{const e=document.createElementNS("http://www.w3.org/2000/svg",t);for(const[n,v]of Object.entries(a)){if(n==="on")for(const[x,f]of Object.entries(v))e.addEventListener(x,f);else e.setAttribute(n,v)}for(const c of k.flat())e.append(c);return e};
 const pct=v=>{if(typeof v!=="number")return v;const r=Math.round(v*10)/10;return(r>0?"+":"")+(r===0?0:r).toFixed(1)+"%"};
 const odds=v=>v==null?"Pending":(v>0?"+":"")+v;
+const HOUSE=D.meta.my_book;
 const pt=v=>v==null?"N/A":v===0?"PK":(v>0?"+":"")+(+v.toFixed(1));
 const badge=(t,c="")=>el("span",{class:"badge "+c},t);
 const roster=b=>badge("Roster: "+b,{Stable:"ok",Moderate:"warn","High Risk":"bad"}[b]||"");
@@ -116,9 +117,9 @@ function card(c,lg){
     el("div",{class:"pick"},c.pick_label),
     c.legs?null:el("p",{class:"where"},el("b",{},c.matchup)),
     el("p",{class:"where"},(cfb?c.bowl_or_week_label+" · ":"")+c.kickoff_et+" · "+c.broadcast+(cfb?" · "+c.venue_type+" site":"")),
-    c.legs?el("ul",{class:"legs"},c.legs.map(l=>el("li",{},el("b",{},l.pick),el("b",{},odds(l.price)),el("small",{},l.matchup+", "+l.kickoff_et+" · "+l.book+" · edge "+pct(l.edge)+(l.my_line?" · "+l.my_line:"")+(l.badge?" · roster "+l.badge:"")+(l.also_featured?" · Also Featured":""))))):null,
-    c.combined?facts(["Combined",c.combined.decimal.toFixed(2)+" / "+odds(c.combined.american)],["Book implied",(100*c.combined.book_implied_prob).toFixed(1)+"%"],["Model chance",c.combined.model_joint_prob==null?"N/A":(100*c.combined.model_joint_prob).toFixed(1)+"%"]):facts(["Best line",c.best_book==="N/A"?c.best_line:c.best_line.replace(/^[^|]*?(?= \||$)/,m=>m+" at "+c.best_book)],[c.sharp_line?"Sharp line":"Consensus",c.sharp_line||c.consensus_line],["Model edge",pct(c.model_edge_pct)]),
-    c.my_line?el("p",{},el("b",{},c.my_line)):null,
+    c.legs?el("ul",{class:"legs"},c.legs.map(l=>el("li",{},el("b",{},l.pick),el("b",{},l.price==null?l.book:odds(l.price)),el("small",{},l.matchup+", "+l.kickoff_et+" · "+(l.elsewhere||l.book+" · edge "+pct(l.edge))+(l.badge?" · roster "+l.badge:"")+(l.also_featured?" · Also Featured":""))))):null,
+    c.combined?facts([c.book+" payout",c.combined.decimal.toFixed(2)+" / "+odds(c.combined.american)],["Book implied",(100*c.combined.book_implied_prob).toFixed(1)+"%"],["Model chance",c.combined.model_joint_prob==null?"N/A":(100*c.combined.model_joint_prob).toFixed(1)+"%"],["Model edge",pct(c.model_edge_pct)]):facts([c.book==="N/A"?"Line":c.book+" line",c.line],c.legs?null:[c.sharp_line?"Sharp line":"Consensus",c.sharp_line||c.consensus_line],["Model edge",pct(c.model_edge_pct)]),
+    c.elsewhere?el("p",{},c.elsewhere+"."):null,
     c.window_note?el("p",{},c.window_note):null,
     c.environment?el("p",{},c.environment+(c.injury_snapshot?". Injuries: "+c.injury_snapshot:"")+"."):null,
     cfb&&!c.empty?el("p",{},c.roster_note):null,
@@ -153,16 +154,16 @@ function slate(rows,lg){
   const cfb=lg==="cfb",risk={Stable:"ok",Moderate:"warn","High Risk":"bad"};
   const two=(a,b)=>[a,el("small",{},b)];
   const SUM=[["commence","Kickoff (ET)",r=>r.kick_short],["spread","Home spread",r=>pt(r.spread)],["model_spread","Model spread",r=>pt(r.model_spread)],["total","Total",r=>two(r.total??"N/A","model "+(r.model_total==null?"N/A":r.model_total.toFixed(1)))],
-    ["best_bet","Best bet",r=>two(r.best_bet,r.best_price?odds(r.best_price)+" "+r.best_book:""),"bet"],["edge","Edge",r=>r.edge==null?"N/A":pct(r.edge)],...(cfb?[["badge","Roster",r=>two(badge(r.badge,risk[r.badge]),r.roster_teams)]]:[]),["move_sort","Line move",r=>r.move_text]];
+    ["best_bet","Best bet",r=>two(r.best_bet,r.price?odds(r.price)+" "+r.book:r.top?"No "+HOUSE+" line. "+odds(r.top.price)+" "+r.top.book:""),"bet"],["edge","Edge",r=>r.edge==null?"N/A":pct(r.edge)],...(cfb?[["badge","Roster",r=>two(badge(r.badge,risk[r.badge]),r.roster_teams)]]:[]),["move_sort","Line move",r=>r.move_text]];
   const CTX=[["wx_sort","Weather",r=>r.weather_text],["rest_sort","Rest edge",r=>r.rest_text],["travel_sort","Road trip",r=>r.travel_text]];
   const metric=g=>(rows[0]?rows[0].metrics:[]).map((m,i)=>[m,i]).filter(([m])=>m.group===g&&m.col).map(([m,i])=>["m"+i,m.col,r=>two("A "+r.metrics[i].away,"H "+r.metrics[i].home)]);
   const G={Summary:SUM,Efficiency:metric("Efficiency"),Trenches:metric("Trenches"),Context:[...CTX,...metric("Context")]};
-  const st={g:"Summary",k:"commence",d:1,open:null},F={edge:"any",wx:"any",rest:"any",book:"any"};
+  const st={g:"Summary",k:"commence",d:1,open:null},F={edge:"any",wx:"any",rest:"any",book:"house"};
   const val=(r,k)=>/^m\d+$/.test(k)?r.metrics[+k.slice(1)].diff:k==="game"?r.game:r[k];
   const sel=(k,l,o)=>el("label",{},l,el("select",{on:{change:e=>{F[k]=e.target.value;draw()}}},o.map(([v,t])=>el("option",{value:v},t))));
   const books=[...new Set(rows.flatMap(r=>r.books))].sort(),head=el("tr"),body=el("tbody"),cnt=el("p",{}),tog=el("div",{class:"groups",role:"group","aria-label":"Column group"});
   for(const g of Object.keys(G))tog.append(el("button",{type:"button","aria-pressed":String(g===st.g),on:{click:e=>{st.g=g;st.open=null;for(const b of tog.children)b.setAttribute("aria-pressed",String(b===e.currentTarget));draw()}}},g));
-  const best=r=>F.book==="any"?r:(r.by_book[F.book]?{...r,...r.by_book[F.book]}:null);
+  const best=r=>F.book==="house"?r:F.book==="top"?{...r,...r.top}:(r.by_book[F.book]?{...r,...r.by_book[F.book]}:null);
   function draw(){
     const C=[["game","Game",null],...G[st.g]];
     head.replaceChildren(...C.map(([k,t])=>el("th",{scope:"col","aria-sort":st.k===k?(st.d>0?"ascending":"descending"):"none"},el("button",{type:"button",on:{click:()=>{st.d=st.k===k?-st.d:(k==="edge"||k[0]==="m"&&k!=="model_spread"?-1:1);st.k=k;draw()}}},t))),el("th",{scope:"col"},"Detail"));
@@ -177,7 +178,7 @@ function slate(rows,lg){
   }
   draw();
   return el("div",{class:"panel"},el("h2",{},cfb?"Full FBS slate":"Full NFL slate"),cnt,
-    el("div",{class:"filters"},sel("edge","Minimum edge",[["any","Any"],["0","0% or better"],["1","1% or better"],["2","2% or better"]]),sel("wx","Weather risk",[["any","Any"],...[...new Set(rows.map(r=>r.weather_risk))].map(x=>[x,x])]),sel("rest","Rest gap",[["any","Any"],["1","1+ days"],["3","3+ days"]]),sel("book","Book",[["any","Best price"],...books.map(b=>[b,b])])),
+    el("div",{class:"filters"},sel("edge","Minimum edge",[["any","Any"],["0","0% or better"],["1","1% or better"],["2","2% or better"]]),sel("wx","Weather risk",[["any","Any"],...[...new Set(rows.map(r=>r.weather_risk))].map(x=>[x,x])]),sel("rest","Rest gap",[["any","Any"],["1","1+ days"],["3","3+ days"]]),sel("book","Book",[["house",HOUSE],["top","Best price, any book"],...books.map(b=>[b,b])])),
     tog,el("div",{class:"scroll"},el("table",{class:"slate"},el("thead",{},head),body)));
 }
 const units=v=>v==null?"N/A":(v>0?"+":"")+v.toFixed(2)+"u";
@@ -224,7 +225,7 @@ function team(t,name,k){
       o.results?el("div",{class:"panel"},el("h2",{},"Season results"),el("ul",{class:"res"},o.results.map(r=>el("li",{},el("b",{},r.won?"W":"L"),r.text)))):null),
     o.portal?el("div",{class:"two"},el("div",{class:"panel"},el("h2",{},"Transfer portal"),el("ul",{class:"plain"},(o.portal.length?o.portal:["None noted"]).map(x=>el("li",{},x)))),el("div",{class:"panel"},el("h2",{},"NFL draft and returns"),el("ul",{class:"plain"},(o.draft.length?o.draft:["None noted"]).map(x=>el("li",{},x))))):null];
   const h=t.header,[a,b,c]=t.bets;
-  const leg=l=>el("li",{},el("b",{},l.pick),el("b",{},l.price==null?l.book:odds(l.price)),el("small",{},(l.price==null?"":l.book+" · ")+(l.my_line?l.my_line+" · ":"")+l.why));
+  const leg=l=>el("li",{},el("b",{},l.pick),el("b",{},l.price==null?l.book:odds(l.price)),el("small",{},(l.elsewhere?l.elsewhere+" · ":l.price==null?"":l.book+" · ")+l.why));
   const cfb=name==="Ohio State";
   return[k?club(k,name,h.matchup,h.kickoff_et+", "+h.broadcast+". "+h.venue+"."):null,el("div",{class:"panel"},k?null:el("h2",{},h.matchup),h.flag?badge(h.flag,"bad"):null,
       el("dl",{class:"bar"},...[...(k?[]:[["Kickoff",h.kickoff_et+", "+h.broadcast],["Venue",h.venue]]),["Roof / weather",h.weather?h.weather.temp_f+"°F, wind "+h.weather.wind_mph+" mph":h.roof+(h.roof==="Outdoor"?", forecast N/A":"")],["Records",h.records],["Spread",h.spread],["Moneyline",h.ml],["Total",h.total],["Line movement",h.movement]].map(([x,y])=>el("div",{},el("dt",{},x),el("dd",{},y))),

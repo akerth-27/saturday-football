@@ -16,6 +16,16 @@ def record(x) -> str:
     return f"{x['w']}-{x['l']}" + (f"-{x['p']}" if x["p"] else "")
 
 
+def line(c: dict) -> str:
+    """The pick's line and edge at our sportsbook, and the better number elsewhere when it matters."""
+    here = f"{c['book']}: {c['line']}. Model edge {pct(c['model_edge_pct'])}" if c["book"] != "N/A" else c["line"]
+    return here + (f". {c['elsewhere']}" if c.get("elsewhere") else "")
+
+
+def leg_price(x: dict) -> str:
+    return fmt_odds(x["price"]) if x["price"] is not None else f"{x['book']}, {x['elsewhere']}" if x.get("elsewhere") else x["book"]
+
+
 def email(d: dict) -> str:
     e = lambda x: html.escape(str(x))
     m, url = d["meta"], d["meta"]["dashboard_url"] or "#"
@@ -24,14 +34,12 @@ def email(d: dict) -> str:
         cell = f'<tr><td style="{F}padding:12px 0;border-top:1px solid {LINE};font-size:15px;line-height:22px;color:{INK};">'
         if c.get("empty"):
             return f'{cell}<b>{e(c["kind"])}</b><br>{e(c["biggest_risk"])}</td></tr>'
-        legs = "".join(f'<br>{e(x["pick"])} ({e(fmt_odds(x["price"]))}), {e(x["matchup"])}' for x in c.get("legs", []))
+        legs = "".join(f'<br>{e(x["pick"])} ({e(leg_price(x))}), {e(x["matchup"])}' for x in c.get("legs", []))
         where = legs or f"<br>{e(c['matchup'])}, {e(c['kickoff_et'])}, {e(c['broadcast'])}"
         tag = f' <span style="color:{WARN};">({e(", ".join(c["tags"]))})</span>' if c["tags"] else ""
-        first, bar, ml = c["best_line"].partition(" | ")
-        price = e(first) + ("" if legs else f" at {e(c['best_book'])}") + (e(f"{bar}{ml}") if bar else "")
         rb = f'. Roster: {e(c["roster_stability_badge"])}' if c.get("roster_stability_badge") else ""
         return (f'{cell}<span style="color:{MUTE};">{e(c["kind"])}</span>{tag}<br><b style="font-size:19px;line-height:26px;">{e(c["pick_label"])}</b>{where}<br>'
-                f'<span style="color:{MUTE};">{price}. {e(c["my_line"]) + ". " if c.get("my_line") else ""}Model edge {e(pct(c["model_edge_pct"]))}{rb}</span></td></tr>')
+                f'<span style="color:{MUTE};">{e(line(c))}{rb}</span></td></tr>')
 
     def sec(t, inner):
         return f'<tr><td style="padding:22px 24px 6px;"><h2 style="{F}margin:0 0 8px;font-size:20px;line-height:26px;color:{TURF};">{e(t)}</h2><table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0">{inner}</table></td></tr>'
@@ -42,7 +50,7 @@ def email(d: dict) -> str:
     def call(t):
         if t["playing"]:
             h, b = t["header"], t["bets"][0]
-            return f"{e(h['matchup'])}, {e(h['kickoff_et'])}, {e(h['broadcast'])}. {e(t['preview'])} Our pick is <b>{e(b['pick_label'])}</b> ({e(pct(b['model_edge_pct']))} edge). {e(b['my_line']) + '.' if b.get('my_line') else ''}"
+            return f"{e(h['matchup'])}, {e(h['kickoff_et'])}, {e(h['broadcast'])}. {e(t['preview'])} Our pick is <b>{e(b['pick_label'])}</b>. {e(line(b))}."
         o = t["off"]
         return f"{e(o['reason'])}. Record {e(o['record'])}. {e(o['last'])}. Next: {e(o['next'])}."
 
@@ -51,9 +59,9 @@ def email(d: dict) -> str:
         h, out = t["header"], [f"{e(t['header']['matchup'])}, {e(t['header']['kickoff_et'])}, {e(t['header']['broadcast'])}. {e(t['preview'])}"]
         for b in t["bets"]:
             if "sgp_label" in b:
-                body = "".join(f"<br>{e(x['pick'])}" + (f", {e(fmt_odds(x['price']))} at {e(x['book'])}{'. ' + e(x['my_line']) if x.get('my_line') else ''}" if x.get("price") is not None else " (Pending Book Release)") for x in b["legs"]) + f'<br><span style="color:{WARN};">{e(b["sgp_label"])}</span>'
+                body = "".join(f"<br>{e(x['pick'])}, {e(leg_price(x))}" for x in b["legs"]) + f'<br><span style="color:{WARN};">{e(b["sgp_label"])}</span>'
             else:
-                body = f"<br><b>{e(b['pick_label'])}</b><br>{e(b['best_line'])} at {e(b['best_book'])}. {e(b['my_line']) + '. ' if b.get('my_line') else ''}Model edge {e(pct(b['model_edge_pct']))}"
+                body = f"<br><b>{e(b['pick_label'])}</b><br>{e(line(b))}"
             tag = f' <span style="color:{WARN};">({e(", ".join(b["tags"]))})</span>' if b.get("tags") else ""
             out.append(f'<span style="color:{MUTE};">{e(b["kind"])}</span>{tag}{body}')
         return "".join(map(para, out + [f"<b>Watch out:</b> {e(t['correlation_note'])}"] if t.get("correlation_note") else out))

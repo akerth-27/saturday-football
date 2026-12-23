@@ -333,6 +333,7 @@ def build(root: Path, cfg: dict, now: datetime) -> dict:
             rm, rt = g.pop("_raw")
             g["fair"] = fair_lines(baseline(g["books"], cfg, m), rm, rt - drift if rt is not None else None, w)
             g["bets"] = candidates(allowed(g["books"], cfg), g["fair"], m)
+            g["house_bets"] = candidates({n: b for n, b in g["books"].items() if b.get("key") == cfg["my_book"]["key"]}, g["fair"], m)  # display and grading only
             g["by_book"] = {n: c[0] for n, b in allowed(g["books"], cfg).items() if (c := candidates({n: b}, g["fair"], m))}
         games.sort(key=lambda g: (g["commence"], g["id"]))
         snap[lg] = [g for g in games if g["in_slate"] and g["home_is_fbs"] and g["away_is_fbs"]]

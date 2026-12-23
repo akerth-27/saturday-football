@@ -52,13 +52,15 @@ def context(g):
     return " ".join(f"{g[x]['name']}: {g[x]['roster']['note'].rstrip('.')}{' (' + g[x]['roster']['source'] + ')' if g[x]['roster']['source'] else ''}." for x in ("away", "home"))
 
 
-def rows(s, lg):
+def rows(s, lg, me):
     out, order = [], ["Stable", "Moderate", "Not checked", "High Risk"]
     for g in s[lg]:
         c, fr, w, rest, mv = g["consensus"], g["fair"], g["weather"], g.get("rest") or {}, g.get("movement")
         t = parse_utc(g["commence"]).astimezone(ET)
         gap = rest["home"] - rest["away"] if rest.get("home") and rest.get("away") else 0
-        bet = lambda x: {"best_bet": label(g, x), "best_price": x["price"], "best_book": x["book"], "edge": x["edge"]}
+        bet = lambda x: {"best_bet": label(g, x), "price": x["price"], "book": x["book"], "edge": x["edge"]}
+        mine = {(x["market"], x["side"]): x for x in g.get("house_bets", [])}
+        hs, to = mine.get(("spreads", "home")), mine.get(("totals", "over"))
         if g["roof_type"] in ("outdoor", "retractable_open"):
             wt = f"{w['wind_mph']} mph wind{', gusts ' + str(w['gust_mph']) if w.get('gust_mph') else ''}, {w['precip_pct']}% precip" if w else g["roof"] + ", forecast N/A"
         else:
@@ -68,19 +70,21 @@ def rows(s, lg):
         tt = "N/A" if trip is None else (f"Neutral: {trip:,} / {mi['home']:,} miles" if g["neutral"] and mi.get("home") is not None else f"{trip:,} miles") + (f", {z} time zone{'s' if z > 1 else ''} east" if z and z > 0 else "")
         r = {"id": g["id"], "game": matchup(g), "away": g["away"]["name"], "home": g["home"]["name"], "short": f"{g['away']['abbr']}–{g['home']['abbr']}", "short_long": f"{short(g['away'], lg)} – {short(g['home'], lg)}",
              "home_is_fbs": g["home_is_fbs"], "away_is_fbs": g["away_is_fbs"], "commence": g["commence"], "kick_short": f"{t:%a} {t.month}/{t.day}, {t.hour % 12 or 12}:{t:%M} {t:%p}", "broadcast": g["broadcast"], "label": g["label"] if lg == "cfb" else None,
-             "books": list(g["by_book"]), "by_book": {k: bet(x) for k, x in g["by_book"].items()}, "spread": c.get("home_spread"), "model_spread": -fr["raw_margin"] if fr.get("raw_margin") is not None else None, "total": c.get("total"), "model_total": fr.get("raw_total"),
-             "market_margin": fr.get("market_margin"), "model_margin": fr.get("raw_margin"), "best_bet": "N/A", "best_price": None, "best_book": None, "edge": None, "roof_type": g["roof_type"], "weather_risk": g["weather_risk"],
+             "books": [k for k in g["by_book"] if k != me], "by_book": {k: bet(x) for k, x in g["by_book"].items() if k != me}, "spread": hs["point"] if hs else None, "model_spread": -fr["raw_margin"] if fr.get("raw_margin") is not None else None, "total": to["point"] if to else None, "model_total": fr.get("raw_total"),
+             "market_margin": fr.get("market_margin"), "model_margin": fr.get("raw_margin"), "best_bet": "N/A", "price": None, "book": None, "edge": None, "top": None, "roof_type": g["roof_type"], "weather_risk": g["weather_risk"],
              "wx_sort": {"High": 4, "Medium": 3, "Low": 2, "N/A": 1, "Roof TBD": 0, "Indoors": -1}[g["weather_risk"]], "weather_text": wt, "rest_sort": gap, "rest_text": "N/A" if not (rest.get("home") and rest.get("away")) else "Even" if not gap else f"{g['home' if gap > 0 else 'away']['abbr']} +{abs(gap)}",
              "travel_sort": trip, "travel_text": tt, "move_sort": mv["spread"] if mv else 0, "move_text": f"{mv['spread']:+g}" if mv and mv["spread"] else "None", "metrics": metrics(g), "context": context(g)}
         if g["bets"]:
-            r |= bet(g["bets"][0])
+            x = g["bets"][0]
+            q = mine.get((x["market"], x["side"]))  # the same bet at my_book
+            r |= {"top": bet(x)} | (bet(q) if q else {"best_bet": label(g, x)})
         if lg == "cfb":
             r |= {"badge": max((g[x]["roster"]["badge"] for x in ("away", "home")), key=order.index), "roster_teams": ", ".join(f"{g[x]['abbr']} {g[x]['roster']['badge']}" for x in ("away", "home"))}
         out.append(r)
     return out
 
 
-def missing(s):
+def missing(s, me="FanDuel"):
     m = [f"{lg.upper()}: {n}" for lg in ("nfl", "cfb") for n in NOT_IN_FEED[lg]]
     if s["cfb"]:
         m += [f"CFB: {n}" for k, n in NAMES.items() if all(g["home"]["ratings"].get(k) is None for g in s["cfb"])]
@@ -90,6 +94,8 @@ def missing(s):
         m.append(f"Kickoff weather for {len(wx)} outdoor games")
     if games and all(g["consensus"]["n_books"] < 2 for g in games):
         m.append("Consensus lines (only one sportsbook in the feed)")
+    if games and not any(g.get("house_bets") for g in games):
+        m.append(f"{me} lines")
     if games and not any(g["sharp"] for g in games):
         m.append("Sharp lines (Pinnacle is not in the feed)")
     return m + s["unmatched"]
@@ -99,7 +105,7 @@ def meta(s, cfg, p):
     st = parse_utc(s["slate_start_utc"]).astimezone(ET)
     cap = lambda *k: min((s["freshness"][x]["fetched_at"] for x in k if x in s["freshness"]), default=None)
     odds, wx = cap("odds_nfl", "odds_cfb"), min((v["fetched_at"] for k, v in s["freshness"].items() if k.startswith("wx_")), default=None)
-    now, lim, notes, miss = parse_utc(s["run_timestamp_utc"]), cfg["freshness_hours"], [], missing(s)
+    now, lim, notes, miss = parse_utc(s["run_timestamp_utc"]), cfg["freshness_hours"], [], missing(s, cfg["my_book"]["name"])
     old = lambda t, h: t and (now - parse_utc(t)).total_seconds() > h * 3600
     if s["preview"]:
         notes.append(f"Preview edition for Saturday, {st:%B} {st.day}. Every pick will be recalculated on game day" + (f". Lines were pulled {et_label(odds)}." if odds else "."))
@@ -111,19 +117,21 @@ def meta(s, cfg, p):
         notes.append(f"Stale forecast: weather was pulled {et_label(wx)}.")
     if not odds:
         notes.append("No odds feed today, so there are no priced picks.")
-    gaps = [x.replace("CFB: ", "") for x in miss if x.startswith(("Kickoff", "Consensus", "Sharp")) or x in ("CFB: SP+", "CFB: FEI", "CFB: FPI")]
+    gaps = [x.replace("CFB: ", "") for x in miss if x.startswith(("Kickoff", "Consensus", "Sharp", cfg["my_book"]["name"])) or x in ("CFB: SP+", "CFB: FEI", "CFB: FPI")]
     if gaps:
         notes.append("Not in today's feed: " + "; ".join(gaps) + ". Those fields read N/A, and confidence is lower without them.")
     bt = s["backtest"]
     n, c = bt["nfl"]["spread"], bt["cfb"]["spread"]
+    me = cfg["my_book"]["name"]
     yrs = lambda x: f"{x['seasons'][0]} to {x['seasons'][-1]}"
     lead = lambda k: p[k]["overview"]["lead"].split(". ")[0].rstrip(".") + "."
     return {"edition_date": f"{st:%Y-%m-%d}", "subtitle": f"{'Game day' if s['game_day'] else 'Week of'}{':' if s['game_day'] else ''} {st:%A, %B} {st.day}, {st.year}.", "game_day": s["game_day"],
             "email_subject": f"{' and '.join(s['game_day'])} game day: {st:%A, %B} {st.day}" if s["game_day"] else f"Saturday Football: {st:%B} {st.day}", "updated_label": updated_label(s["run_timestamp_utc"]), "run_timestamp_utc": s["run_timestamp_utc"], "slate_start_utc": s["slate_start_utc"], "slate_end_utc": s["slate_end_utc"],
-            "season_year": s["season_year"], "nfl_phase": s["nfl_phase"], "cfb_phase": s["cfb_phase"], "cfb_primetime_window": s["cfb_primetime_window"], "prop_mode": s["prop_mode"], "preview": s["preview"], "dashboard_url": cfg["dashboard_url"] or "#",
+            "season_year": s["season_year"], "nfl_phase": s["nfl_phase"], "cfb_phase": s["cfb_phase"], "cfb_primetime_window": s["cfb_primetime_window"], "prop_mode": s["prop_mode"], "preview": s["preview"], "my_book": me, "dashboard_url": cfg["dashboard_url"] or "#",
             "odds_captured_utc": odds, "weather_captured_utc": wx, "freshness_hours": lim, "notices": notes, "preheader": p["preheader"] or "This week's NFL and college picks, the Bengals, the Bears and Ohio State.", "email_snapshot": p["email_snapshot"] or f"{lead('nfl')} {lead('cfb')}",
             "footer": ["For entertainment with friends.",
                 f"How the model has done: when it disagreed with past closing lines by two points or more, it picked the right side {100 * n['hit_gap2']:.1f}% of the time in the NFL ({yrs(bt['nfl'])}, {n['n_gap2']} games) and {100 * c['hit_gap2']:.1f}% in college ({yrs(bt['cfb'])}, {c['n_gap2']} games). Break-even at -110 is 52.4%.",
+                f"Every pick comes from comparing all the sportsbooks we track. The lines, prices and edges shown are {me}'s, unless a pick says {me} has no line. " + ("The season record uses the same numbers." if cfg["record_price"] == "my_book" else "The season record uses the best price we found at any book."),
                 "Model edge is the chance the pick wins, by our blended line, minus the chance its price implies. Ranks are in brackets, and 1 is always best.",
                 "Sources: " + ", ".join(sorted({v["source"] for v in s["freshness"].values()} | {"nflverse", "cfbfastR"})) + "."]}
 
@@ -132,6 +140,6 @@ def data(s, p, cfg, scorecard) -> dict:
     alerts = p["alerts"] or [h["text"] for lg in ("nfl", "cfb") for h in p[lg]["overview"]["highlights"][1:3]]
     log = s["fetch_log"]
     books = sorted({b for lg in ("nfl", "cfb") for g in s[lg] for b in g["books"]})
-    return {"schema_version": "2.0", "sample": False, "meta": meta(s, cfg, p), "nfl": p["nfl"] | {"rows": rows(s, "nfl")}, "cfb": p["cfb"] | {"rows": rows(s, "cfb")}, **{k: p[k] for k, _, _ in TEAM_TABS.values()}, "alerts": alerts, "scorecard": scorecard,
-            "audit": {"fallbacks": p["fallbacks"] + [f"Roof not confirmed: {matchup(g)}" for lg in ("nfl", "cfb") for g in s[lg] if g["roof_type"] == "retractable_unknown"], "missing_metrics": missing(s), "books_sampled": books, "odds_credits": s["odds_credits"],
+    return {"schema_version": "2.0", "sample": False, "meta": meta(s, cfg, p), "nfl": p["nfl"] | {"rows": rows(s, "nfl", cfg["my_book"]["name"])}, "cfb": p["cfb"] | {"rows": rows(s, "cfb", cfg["my_book"]["name"])}, **{k: p[k] for k, _, _ in TEAM_TABS.values()}, "alerts": alerts, "scorecard": scorecard,
+            "audit": {"fallbacks": p["fallbacks"] + [f"Roof not confirmed: {matchup(g)}" for lg in ("nfl", "cfb") for g in s[lg] if g["roof_type"] == "retractable_unknown"], "missing_metrics": missing(s, cfg["my_book"]["name"]), "books_sampled": books, "odds_credits": s["odds_credits"],
                       "feeds": {k: v for k, v in s["freshness"].items() if not k.startswith(("wx_", "loc_"))}, "failed_feeds": {k: v.get("error") for k, v in log.items() if not v.get("ok")}, "data_versions": {k: v["published"] for k, v in log.items() if v.get("published")}}}
