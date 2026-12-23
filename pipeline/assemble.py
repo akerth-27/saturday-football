@@ -1,6 +1,6 @@
 """Snapshot + picks -> dashboard_data.json, the one file the page, the email and the validator all read."""
 from __future__ import annotations
-from .common import ET, et_label, parse_utc, updated_label
+from .common import ET, TEAM_TABS, et_label, parse_utc, updated_label
 from .picks import f, label, matchup, short
 
 # label, metric key, kind, table column (None = detail view only), column group
@@ -118,7 +118,7 @@ def meta(s, cfg, p):
     lead = lambda k: p[k]["overview"]["lead"].split(". ")[0].rstrip(".") + "."
     return {"edition_date": f"{st:%Y-%m-%d}", "subtitle": f"Week of {st:%A, %B} {st.day}, {st.year}.", "updated_label": updated_label(s["run_timestamp_utc"]), "run_timestamp_utc": s["run_timestamp_utc"], "slate_start_utc": s["slate_start_utc"], "slate_end_utc": s["slate_end_utc"],
             "season_year": s["season_year"], "nfl_phase": s["nfl_phase"], "cfb_phase": s["cfb_phase"], "cfb_primetime_window": s["cfb_primetime_window"], "prop_mode": s["prop_mode"], "preview": s["preview"], "dashboard_url": cfg["dashboard_url"] or "#",
-            "odds_captured_utc": odds, "weather_captured_utc": wx, "freshness_hours": lim, "notices": notes, "preheader": p["preheader"] or "This week's NFL and college picks, the Bengals and Ohio State.", "email_snapshot": p["email_snapshot"] or f"{lead('nfl')} {lead('cfb')}",
+            "odds_captured_utc": odds, "weather_captured_utc": wx, "freshness_hours": lim, "notices": notes, "preheader": p["preheader"] or "This week's NFL and college picks, the Bengals, the Bears and Ohio State.", "email_snapshot": p["email_snapshot"] or f"{lead('nfl')} {lead('cfb')}",
             "footer": ["For entertainment with friends.",
                 f"How the model has done: when it disagreed with past closing lines by two points or more, it picked the right side {100 * n['hit_gap2']:.1f}% of the time in the NFL ({yrs(bt['nfl'])}, {n['n_gap2']} games) and {100 * c['hit_gap2']:.1f}% in college ({yrs(bt['cfb'])}, {c['n_gap2']} games). Break-even at -110 is 52.4%.",
                 "Model edge is the chance the pick wins, by our blended line, minus the chance its price implies. Ranks are in brackets, and 1 is always best.",
@@ -129,6 +129,6 @@ def data(s, p, cfg, scorecard) -> dict:
     alerts = p["alerts"] or [h["text"] for lg in ("nfl", "cfb") for h in p[lg]["overview"]["highlights"][1:3]]
     log = s["fetch_log"]
     books = sorted({b for lg in ("nfl", "cfb") for g in s[lg] for b in g["books"]})
-    return {"schema_version": "2.0", "sample": False, "meta": meta(s, cfg, p), "nfl": p["nfl"] | {"rows": rows(s, "nfl")}, "cfb": p["cfb"] | {"rows": rows(s, "cfb")}, "bengals": p["bengals"], "ohio_state": p["ohio_state"], "alerts": alerts, "scorecard": scorecard,
+    return {"schema_version": "2.0", "sample": False, "meta": meta(s, cfg, p), "nfl": p["nfl"] | {"rows": rows(s, "nfl")}, "cfb": p["cfb"] | {"rows": rows(s, "cfb")}, **{k: p[k] for k, _, _ in TEAM_TABS.values()}, "alerts": alerts, "scorecard": scorecard,
             "audit": {"fallbacks": p["fallbacks"] + [f"Roof not confirmed: {matchup(g)}" for lg in ("nfl", "cfb") for g in s[lg] if g["roof_type"] == "retractable_unknown"], "missing_metrics": missing(s), "books_sampled": books, "odds_credits": s["odds_credits"],
                       "feeds": {k: v for k, v in s["freshness"].items() if not k.startswith(("wx_", "loc_"))}, "failed_feeds": {k: v.get("error") for k, v in log.items() if not v.get("ok")}, "data_versions": {k: v["published"] for k, v in log.items() if v.get("published")}}}

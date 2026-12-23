@@ -10,6 +10,7 @@
   "nfl",
   "cfb",
   "bengals",
+  "bears",
   "ohio_state",
   "alerts",
   "scorecard"
@@ -240,6 +241,9 @@
    "additionalProperties": false
   },
   "bengals": {
+   "$ref": "#/$defs/team"
+  },
+  "bears": {
    "$ref": "#/$defs/team"
   },
   "ohio_state": {

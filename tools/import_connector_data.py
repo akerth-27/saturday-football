@@ -6,7 +6,7 @@ import json, sys
 from datetime import datetime, timezone
 from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
-from pipeline.common import iso, parse_utc
+from pipeline.common import NFL_TABS, iso, parse_utc
 from pipeline.sources import Cache
 
 cache = Cache(Path(sys.argv[1]))
@@ -51,7 +51,7 @@ def espn(e):
     return r
 
 
-props, prop_ts = [], None
+props, prop_ts = {}, None
 for f in sys.argv[2:]:
     for call in json.loads(Path(f).read_text())["data"]["alexandria"]:
         d, cap = call.get("data"), call["capability"].split("/")[-1]
@@ -68,11 +68,14 @@ for f in sys.argv[2:]:
                                                              for t in d["teams"] for i in t["injuries"]], ts(d))
         elif cap == "event_markets":
             prop_ts = ts(d)
+            mine = [k for k, (_, full, _) in NFL_TABS.items() if any(p["name"].endswith(full.split()[-1]) for p in d["event"]["participants"])]
             for m in d["markets"]:
                 k = next((v for n, v in PROPS.items() if m["name"].endswith(n)), {"Anytime TD Scorer": "player_anytime_td", "Spread Alternate": "alternate_spreads"}.get(m["name"]))
                 for s in m["selections"] if k else []:
                     who = m["name"].rsplit(" ", 3)[0] if k in PROPS.values() else s["label"]
-                    props.append({"market": k, "side": s["label"] if k in PROPS.values() else ("Yes" if k == "player_anytime_td" else s["label"]), "who": who, "point": s.get("points"), "price": s["odds"]["american_value"], "book": "DraftKings"})
-if props:
-    cache.put("props_cin", "DraftKings (Ohio)", props, prop_ts)
+                    row = {"market": k, "side": s["label"] if k in PROPS.values() else ("Yes" if k == "player_anytime_td" else s["label"]), "who": who, "point": s.get("points"), "price": s["odds"]["american_value"], "book": "DraftKings"}
+                    for t in mine:
+                        props.setdefault(t, []).append(row)
+for t, rows in props.items():
+    cache.put(f"props_{t.lower()}", "DraftKings (Ohio)", rows, prop_ts)
 print(sorted(x.name for x in cache.root.glob("*.json")))

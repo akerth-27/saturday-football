@@ -8,7 +8,7 @@ from __future__ import annotations
 import html, json, os, re, unicodedata, urllib.parse, urllib.request
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
-from .common import ET, iso, parse_utc
+from .common import ET, NFL_TABS, iso, parse_utc
 
 UA = {"User-Agent": "saturday-football-dashboard/1.0"}
 NFLVERSE = "https://github.com/nflverse/nflverse-data/releases/download"
@@ -133,7 +133,7 @@ PLAYER_MARKETS = ["player_pass_yds", "player_rush_yds", "player_reception_yds", 
 
 
 def odds_api_event(sport: str, event_id: str, cfg: dict, player_props: bool) -> list[dict]:
-    """Props, alternate and first-half lines for ONE game (Bengals or Ohio State only)."""
+    """Props, alternate and first-half lines for ONE game (the team tabs only)."""
     mk = (["alternate_spreads", "alternate_totals"] + PLAYER_MARKETS) if player_props else POINT_MARKETS
     q = urllib.parse.urlencode({"apiKey": need_key("ODDS_API_KEY"), "bookmakers": ",".join(cfg["book_allowlist"]), "markets": ",".join(mk), "oddsFormat": "american"})
     ev = get_json(f"{ODDS}/{sport}/events/{event_id}/odds?{q}")
@@ -435,6 +435,7 @@ def podcast_descriptions(shows: dict, now: datetime, days: int) -> dict:
                 feed = next(h["feedUrl"] for h in hits if h.get("feedUrl") and h.get("collectionName", "").lower().startswith(show.lower()[:18]))
             for it in X.fromstring(get(feed)).iter("item"):
                 d = parsedate_to_datetime(it.findtext("pubDate"))
+                d = d if d.tzinfo else d.replace(tzinfo=timezone.utc)  # "-0000" is parsed without a zone
                 if now - timedelta(days=days) <= d <= now:
                     out["episodes"].append({"show": show, "episode_title": it.findtext("title"), "published_at_utc": iso(d), "source_url": it.findtext("link") or feed, "description": re.sub(r"<[^>]+>", " ", it.findtext("description") or "")[:4000]})
             out["feeds"][show] = "ok"
@@ -467,8 +468,8 @@ def fetch_all(root: Path, cfg: dict, now: datetime, windows: dict) -> dict:
     c.log["espn_sp"] = {"ok": False, "error": "not loaded yet: save the page, then run tools/import_sp_plus.py"}
     c.fetch("fei", "BCF Toys", lambda: bcf_all(s))
     c.fetch("podcast_raw", "Podcast RSS", lambda: podcast_descriptions(cfg["podcasts"]["nfl"] | cfg["podcasts"]["cfb"], now, cfg["podcast_max_age_days"]))
-    # Single-game markets: Bengals and Ohio State only.
-    for name, src, sport, team, props in (("props_cin", "odds_nfl", "americanfootball_nfl", "Cincinnati Bengals", True),
+    # Single-game markets: the team tabs only.
+    for name, src, sport, team, props in (*((f"props_{k.lower()}", "odds_nfl", "americanfootball_nfl", full, True) for k, (_, full, _) in NFL_TABS.items()),
                                           ("props_osu", "odds_cfb", "americanfootball_ncaaf", "Ohio State Buckeyes", cfg["prop_mode"] == "national_fun")):
         ev = next((e for e in (c.read(src) or {}).get("data", []) if team in (e["home"], e["away"]) and now < parse_utc(e["commence"]) <= now + timedelta(hours=168)), None)
         if ev:

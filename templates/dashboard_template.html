@@ -4,12 +4,18 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Saturday Football</title>
-<meta name="claude:search" content="Weekly football dashboard for a group of friends, with four tabs: NFL, Cincinnati Bengals, CFB and Ohio State Buckeyes. Shows picks, a sortable game slate, a model versus market chart, a season scorecard and drawers explaining each play. For entertainment.">
+<meta name="claude:search" content="Weekly football dashboard for a group of friends, with five tabs: NFL, Cincinnati Bengals, Chicago Bears, CFB and Ohio State Buckeyes. Shows picks, a sortable game slate, a model versus market chart, a season scorecard and drawers explaining each play. For entertainment.">
 <style>
 /*FONTS*/
 :root{color-scheme:light;--bg:#e9eeea;--card:#fff;--ink:#12201a;--mute:#4e5e56;--line:#cdd7d0;--soft:#f3f6f4;--turf:#14532f;--turf-ink:#fff;--market:#1f6fd1;--model:#d9580d;--warn-bg:#fdf0d5;--warn:#6f4700;--bad-bg:#fbe3df;--bad:#8d2013;--ok-bg:#e0f0e5;--ok:#155c31}
 @media (prefers-color-scheme:dark){:root:where(:not([data-theme=light])){color-scheme:dark;--bg:#0e1512;--card:#17211c;--ink:#eaf1ec;--mute:#a3b3aa;--line:#2d3b34;--soft:#1e2a24;--turf:#8fd6a9;--turf-ink:#0d1d14;--market:#4a94ec;--model:#d9651f;--warn-bg:#3a2d10;--warn:#f3cf86;--bad-bg:#451d17;--bad:#ffb9ad;--ok-bg:#183524;--ok:#a4e0b8}}
 :root[data-theme=dark]{color-scheme:dark;--bg:#0e1512;--card:#17211c;--ink:#eaf1ec;--mute:#a3b3aa;--line:#2d3b34;--soft:#1e2a24;--turf:#8fd6a9;--turf-ink:#0d1d14;--market:#4a94ec;--model:#d9651f;--warn-bg:#3a2d10;--warn:#f3cf86;--bad-bg:#451d17;--bad:#ffb9ad;--ok-bg:#183524;--ok:#a4e0b8}
+/* team tabs take the club's colours: body[data-tab] is set when a tab opens */
+body[data-tab=bengals]{--bg:#efebe7;--ink:#17120f;--mute:#5b514a;--line:#d8cfc8;--soft:#f7f3f0;--turf:#c93c05;--head:#17120f}
+body[data-tab=bears]{--bg:#e5eaf1;--ink:#0b162a;--mute:#48556b;--line:#c8d1de;--soft:#f0f4f9;--turf:#c83803;--head:#0b162a}
+@media (prefers-color-scheme:dark){:root:where(:not([data-theme=light])) body[data-tab=bengals]{--bg:#0d0b0a;--card:#1b1613;--ink:#f6f0ec;--mute:#b8aba2;--line:#372d27;--soft:#261f1a;--turf:#fb5a22;--turf-ink:#17120f;--head:#c93c05}:root:where(:not([data-theme=light])) body[data-tab=bears]{--bg:#070d18;--card:#111c31;--ink:#edf1f8;--mute:#a7b3c7;--line:#283753;--soft:#18253f;--turf:#ff7a45;--turf-ink:#0b162a;--head:#c83803}}
+:root[data-theme=dark] body[data-tab=bengals]{--bg:#0d0b0a;--card:#1b1613;--ink:#f6f0ec;--mute:#b8aba2;--line:#372d27;--soft:#261f1a;--turf:#fb5a22;--turf-ink:#17120f;--head:#c93c05}
+:root[data-theme=dark] body[data-tab=bears]{--bg:#070d18;--card:#111c31;--ink:#edf1f8;--mute:#a7b3c7;--line:#283753;--soft:#18253f;--turf:#ff7a45;--turf-ink:#0b162a;--head:#c83803}
 *{box-sizing:border-box}
 body{margin:0;background:var(--bg);color:var(--ink);font:400 16px/1.5 Barlow,system-ui,sans-serif;font-variant-numeric:tabular-nums}
 .wrap{max-width:1180px;margin:0 auto;padding:0 20px}
@@ -74,6 +80,10 @@ td.n{white-space:nowrap}td small{display:block;color:var(--mute);font-size:13px}
 .big{font:700 42px/1 "Barlow Condensed",sans-serif;margin:0 0 6px}
 .two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
 .plain{margin:8px 0 0;padding-left:18px}.res{list-style:none;padding:0;margin:10px 0 0;font-size:15px}.res li{display:flex;gap:10px;padding:5px 0;border-bottom:1px solid var(--line)}.res b{width:1.2em}
+.club{border-radius:8px;overflow:hidden;color:#fff}.club.bengals{background:#17120f}.club.bears{background:#0b162a}
+.club div{padding:24px 24px 0}.club p{margin:0;font-size:17px;color:#e4e7ec}.club .name{font-weight:600}.club.bengals .name{color:#ff7a45}.club.bears .name{color:#ff8a5c}
+.club h2{font-size:clamp(32px,5vw,50px);margin:4px 0 8px}.club svg{display:block;width:100%;height:clamp(140px,17vw,200px);margin-top:4px}
+.themed .bar{margin-top:0}.themed .cards .kind{margin:-20px -20px 4px;padding:11px 20px;background:var(--head);color:#fff;border-radius:8px 8px 0 0;min-height:48px}
 footer.wrap{border-top:1px solid var(--line);padding-top:18px;padding-bottom:40px;color:var(--mute);font-size:14px}footer p{margin:0 0 8px;max-width:85ch}
 @media (max-width:860px){.over,.cards,.cards.three,.two{grid-template-columns:minmax(0,1fr)}}
 @media (max-width:520px){.wrap{padding-left:14px;padding-right:14px}.facts{grid-template-columns:repeat(2,minmax(0,1fr))}.bar .wide{grid-column:auto}.slate>tbody>tr>td:first-child:not([colspan]){min-width:128px;max-width:140px}.slate>tbody>tr>td:first-child:not([colspan]) small{display:none}.slate{min-width:940px}.tabs button{padding:12px 9px 9px;font-size:17px}.scroll{margin:0 -20px}}
@@ -181,10 +191,34 @@ function score(x,t){
 }
 const detail=r=>el("div",{},el("p",{},r.context),el("table",{class:"cmp"},el("thead",{},el("tr",{},el("th",{},"Metric (rank)"),el("th",{},r.away),el("th",{},r.home))),el("tbody",{},r.metrics.map(m=>el("tr",{},el("td",{},m.label),el("td",{class:"n"},m.away),el("td",{class:"n"},m.home))))));
 
-function team(t,name){
+// Banner art, drawn from simple shapes: [tag, attributes]. No club logos.
+const star=(x,y,r)=>["path",{d:"M"+[...Array(12)].map((_,i)=>{const a=Math.PI*i/6-Math.PI/2,q=i%2?r*.5:r;return(x+q*Math.cos(a)).toFixed(1)+" "+(y+q*Math.sin(a)).toFixed(1)}).join("L")+"Z",fill:"#d0103a"}];
+const blocks=(c,b,v)=>["path",{fill:c,d:v.map(([x,w,h])=>`M${x} ${b}v${-h}h${w}v${h}z`).join("")}];
+const ART={
+ bears:[ // Chicago skyline over the city flag
+  blocks("#20355c",166,[[0,46,52],[50,38,78],[94,52,60],[152,34,92],[250,44,70],[300,36,98],[420,40,84],[540,46,72],[664,34,96],[704,44,64],[812,38,86],[906,50,70],[962,36,94],[1004,52,58],[1062,40,80],[1108,92,48]]),
+  blocks("#c83803",166,[[196,22,64],[222,20,86],[345,64,84],[345,44,112],[356,33,136],[362,3,164],[379,3,164],[470,40,118],[546,30,62],[716,42,82],[722,30,108],[732,8,130],[735,2,156],[850,44,58],[1030,24,70]]),
+  ["path",{d:"M764 166L776 26H806L818 166Z",fill:"#c83803"}],["path",{d:"M781 26V4h2.500V26M799 26V4h2.500V26",fill:"#c83803",stroke:"#c83803","stroke-width":1}],
+  ["path",{d:"M776 26L811 80L771 80L806 26M771 80L815 128L767 128L811 80M767 128L818 166M815 128L764 166",fill:"none",stroke:"#0b162a","stroke-width":2.5}],
+  ...[606,650].map(x=>["path",{d:`M${x-4} 166V136H${x+36}V166Z`+[...Array(9)].map((_,i)=>`M${x-3} ${134-i*10}q-5 -4 0 -8h38q5 4 0 8z`).join(""),fill:"#e65a24"}]),
+  ["path",{d:"M352 66h41M352 90h52M476 60h28M476 74h28M476 88h28M476 102h28",stroke:"#0b162a","stroke-width":2.5}],
+  ["path",{d:"M0 166H1200V204H0Z",fill:"#fff"}],["path",{d:"M0 166H1200V173H0ZM0 197H1200V204H0Z",fill:"#6fc4ec"}],...[522,574,626,678].map(x=>star(x,185,10))],
+ bengals:[ // Roebling Bridge and downtown Cincinnati over tiger stripes
+  blocks("#4a2a1b",150,[[0,60,40],[66,40,58],[112,54,46],[262,44,64],[312,36,88],[318,24,104],[326,8,118],[356,50,58],[412,40,76],[520,46,92],[572,38,66],[616,52,82],[676,40,58],[722,34,100],[762,48,70],[876,42,62],[924,50,44],[1040,46,54],[1092,108,38]]),
+  ["path",{d:"M520 58Q543 14 566 58M529 58Q543 30 557 58M543 36V58",fill:"none",stroke:"#7a4529","stroke-width":3}],
+  ["path",{d:"M0 128Q130 118 200 40Q600 212 1000 40Q1070 118 1200 128",fill:"none",stroke:"#fb4f14","stroke-width":5}],
+  ["path",{d:[...Array(38)].map((_,i)=>{const x=220+i*20.500,t=(x-200)/800,y=40+344*t*(1-t);return`M${x} ${y.toFixed(1)}V142`}).join("")+[40,70,100,130,155,175].map((x,i)=>`M${x} ${[124,120,112,99,83,66][i]}V142M${1200-x} ${[124,120,112,99,83,66][i]}V142`).join(""),stroke:"#fb4f14","stroke-width":1.5}],
+  ["path",{d:"M0 138H1200V147H0Z",fill:"#fb4f14"}],
+  ...[200,1000].map(x=>["path",{"fill-rule":"evenodd",fill:"#ff6a33",d:`M${x-34} 166V36h8V24h12V14h28v10h12v12h8V166ZM${x-15} 138V74q15 -26 30 0V138Z`}]),
+  ["path",{d:"M0 162H1200V204H0Z",fill:"#fb4f14"}],
+  ["path",{fill:"#17120f",d:[...Array(20)].map((_,i)=>{const x=i*62+(i%3)*7;return i%2?`M${x} 204Q${x+12} 184 ${x+30} 172Q${x+24} 190 ${x+26} 204Z`:`M${x} 162Q${x+8} 182 ${x-10} 196Q${x+22} 186 ${x+24} 162Z`}).join("")}]]};
+const club=(k,name,title,line)=>el("div",{class:"club "+k},el("div",{},el("p",{class:"name"},name),el("h2",{},title),el("p",{},line)),S("svg",{viewBox:"0 0 1200 204",preserveAspectRatio:(k==="bengals"?"xMin":"xMid")+"YMax slice","aria-hidden":"true"},ART[k].map(([t,a])=>S(t,a))));
+
+// k names a club with its own banner, or is empty for the plain layout.
+function team(t,name,k){
   const o=t.off;
-  if(!t.playing)return[
-    el("div",{class:"panel"},el("p",{class:"big",style:"color:var(--ink)"},o.reason),o.reason_note?el("p",{class:"lead"},o.reason_note):null,o.box?el("p",{class:"lead"},o.box):null,
+  if(!t.playing)return[k?club(k,name,o.reason,"Next: "+o.next):null,
+    el("div",{class:"panel"},k?null:el("p",{class:"big",style:"color:var(--ink)"},o.reason),o.reason_note?el("p",{class:"lead"},o.reason_note):null,o.box?el("p",{class:"lead"},o.box):null,
       el("dl",{class:"bar"},...[["Record",o.record],["Last game",o.last],["Next game",o.next],["Countdown",o.next_commence?countdown(o.next_commence):"N/A"]].map(([a,b])=>el("div",{},el("dt",{},a),el("dd",{},b))))),
     el("div",{class:"two"},o.stat_ranks?el("div",{class:"panel"},el("h2",{},"Season ranks"),el("table",{},el("tbody",{},o.stat_ranks.map(s=>el("tr",{},el("td",{},s.label),el("td",{class:"n"},s.value),el("td",{class:"n"},s.rank?s.rank+" of "+s.of:"N/A")))))):null,
       o.results?el("div",{class:"panel"},el("h2",{},"Season results"),el("ul",{class:"res"},o.results.map(r=>el("li",{},el("b",{},r.won?"W":"L"),r.text)))):null),
@@ -192,8 +226,8 @@ function team(t,name){
   const h=t.header,[a,b,c]=t.bets;
   const leg=l=>el("li",{},el("b",{},l.pick),el("b",{},l.price==null?l.book:odds(l.price)),el("small",{},(l.price==null?"":l.book+" · ")+(l.my_line?l.my_line+" · ":"")+l.why));
   const cfb=name==="Ohio State";
-  return[el("div",{class:"panel"},el("h2",{},h.matchup),h.flag?badge(h.flag,"bad"):null,
-      el("dl",{class:"bar"},...[["Kickoff",h.kickoff_et+", "+h.broadcast],["Venue",h.venue],["Roof / weather",h.weather?h.weather.temp_f+"°F, wind "+h.weather.wind_mph+" mph":h.roof+(h.roof==="Outdoor"?", forecast N/A":"")],["Records",h.records],["Spread",h.spread],["Moneyline",h.ml],["Total",h.total],["Line movement",h.movement]].map(([x,y])=>el("div",{},el("dt",{},x),el("dd",{},y))),
+  return[k?club(k,name,h.matchup,h.kickoff_et+", "+h.broadcast+". "+h.venue+"."):null,el("div",{class:"panel"},k?null:el("h2",{},h.matchup),h.flag?badge(h.flag,"bad"):null,
+      el("dl",{class:"bar"},...[...(k?[]:[["Kickoff",h.kickoff_et+", "+h.broadcast],["Venue",h.venue]]),["Roof / weather",h.weather?h.weather.temp_f+"°F, wind "+h.weather.wind_mph+" mph":h.roof+(h.roof==="Outdoor"?", forecast N/A":"")],["Records",h.records],["Spread",h.spread],["Moneyline",h.ml],["Total",h.total],["Line movement",h.movement]].map(([x,y])=>el("div",{},el("dt",{},x),el("dd",{},y))),
         ...Object.entries(h.injuries).map(([k,v])=>el("div",{class:"wide"},el("dt",{},k+" availability"),el("dd",{},v.length?v.join(", "):"No key players listed"))))),
     el("div",{class:"panel"},el("h2",{},"Matchup preview"),el("p",{class:"lead",style:"color:var(--ink);margin-top:8px"},t.preview)),
     t.correlation_note?el("p",{class:"note"},t.correlation_note):null,
@@ -204,7 +238,8 @@ function team(t,name){
 const countdown=d=>{const n=Math.ceil((new Date(d.length===10?d+"T12:00:00-04:00":d)-Date.now())/864e5);return n>1?n+" days":n===1?"1 day":"Today"};
 
 const TABS=[["nfl","NFL",()=>[score(D.scorecard.nfl,"NFL"),overview(D.nfl.overview,"NFL weekend"),el("div",{class:"cards"},D.nfl.cards.map(c=>card(c,"nfl"))),chart(D.nfl.rows,"nfl"),slate(D.nfl.rows,"nfl")]],
- ["bengals","Cincinnati Bengals",()=>team(D.bengals,"Bengals")],
+ ["bengals","Cincinnati Bengals",()=>team(D.bengals,"Cincinnati Bengals","bengals")],
+ ["bears","Chicago Bears",()=>team(D.bears,"Chicago Bears","bears")],
  ["cfb","CFB",()=>[score(D.scorecard.cfb,"College"),overview(D.cfb.overview,D.meta.cfb_phase==="postseason_bowl_cfp"?"Bowl week":"College weekend"),el("div",{class:"cards"},D.cfb.cards.map(c=>card(c,"cfb"))),chart(D.cfb.rows,"cfb"),slate(D.cfb.rows,"cfb")]],
  ["osu","Ohio State Buckeyes",()=>team(D.ohio_state,"Ohio State")]];
 document.getElementById("sub").textContent=D.meta.subtitle+" Updated: "+D.meta.updated_label;
@@ -213,8 +248,8 @@ const age=(Date.now()-new Date(D.meta.odds_captured_utc))/36e5,last=Math.max(0,.
 const stale=D.sample?null:last&&Date.now()>last?"This edition is over: every game on it has kicked off.":age>D.meta.freshness_hours.odds?"These lines are "+(age<48?Math.round(age)+" hours":Math.round(age/24)+" days")+" old. Check your book before relying on a price.":null;
 document.getElementById("notes").append(...[stale,...D.meta.notices].filter(Boolean).map(n=>el("p",{class:"note"},n)));
 const bar=document.getElementById("tabs"),main=document.getElementById("main");
-for(const[id,t,f]of TABS){bar.append(el("button",{type:"button",role:"tab",id:"t-"+id,"aria-controls":"p-"+id,on:{click:()=>go(id),keydown:e=>{const i=TABS.findIndex(x=>x[0]===id),n=e.key==="ArrowRight"?i+1:e.key==="ArrowLeft"?i-1:null;if(n!=null){const k=TABS[(n+4)%4][0];go(k);document.getElementById("t-"+k).focus()}}}},t));main.append(el("section",{role:"tabpanel",id:"p-"+id,"aria-labelledby":"t-"+id,hidden:""},f()))}
-function go(id){for(const[k]of TABS){const on=k===id,b=document.getElementById("t-"+k);b.setAttribute("aria-selected",on);b.tabIndex=on?0:-1;document.getElementById("p-"+k).hidden=!on}try{history.replaceState(null,"","#"+id)}catch(e){}}
+for(const[id,t,f]of TABS){bar.append(el("button",{type:"button",role:"tab",id:"t-"+id,"aria-controls":"p-"+id,on:{click:()=>go(id),keydown:e=>{const i=TABS.findIndex(x=>x[0]===id),n=e.key==="ArrowRight"?i+1:e.key==="ArrowLeft"?i-1:null;if(n!=null){const k=TABS[(n+TABS.length)%TABS.length][0];go(k);document.getElementById("t-"+k).focus()}}}},t));main.append(el("section",{role:"tabpanel",id:"p-"+id,"aria-labelledby":"t-"+id,hidden:"",class:["bengals","bears"].includes(id)?"themed":null},f().filter(Boolean)))}
+function go(id){document.body.dataset.tab=id;for(const[k]of TABS){const on=k===id,b=document.getElementById("t-"+k);b.setAttribute("aria-selected",on);b.tabIndex=on?0:-1;document.getElementById("p-"+k).hidden=!on}try{history.replaceState(null,"","#"+id)}catch(e){}}
 go(TABS.some(t=>"#"+t[0]===location.hash)?location.hash.slice(1):"nfl");
 document.getElementById("foot").append(...D.meta.footer.map(x=>el("p",{},x)));
 </script>
