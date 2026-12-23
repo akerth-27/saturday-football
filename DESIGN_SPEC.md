@@ -64,7 +64,7 @@ Layers, back to front: `--bg`, landmark art at reduced strength, one stripe trac
 |---|---|---|---|
 | NFL | Stadium lights | Star-and-chrome crest | PRIME-TIME SPOTLIGHT |
 | Cincinnati Bengals | Roebling Bridge | "CIN" block cut by tiger stripes | WELCOME TO THE JUNGLE |
-| Chicago Bears | Chicago skyline, not Soldier Field | Varsity "CHI" block with four city-flag stars | MONSTERS OF THE MIDWAY |
+| Chicago Bears | Chicago skyline, not Soldier Field: Willis Tower and the Hancock Center in orange on the right, blue downtown towers behind | Varsity "CHI" block with four city-flag stars | MONSTERS OF THE MIDWAY |
 | CFB | Campus Saturday scene | Leather football over crossed pennants, with a "CFB" ribbon | SATURDAY ON CAMPUS |
 | Ohio State Buckeyes | Ohio Stadium | A buckeye leaf inside a 3D cutout of the state of Ohio: scarlet edge, white face, scarlet speed stripes in the south, gray sides | DEFEND THE 'SHOE |
 
