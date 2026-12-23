@@ -432,11 +432,7 @@ class Run:
         # Only betting text is scanned: season stats and injury news in prose are allowed.
         bets = [t for c in self.cards("cfb") + (osu.get("bets") or []) for t in texts({k: v for k, v in c.items() if k not in ("supporting_metrics",)})]
         words = bets + list(texts([d["cfb"]["overview"], osu.get("preview") or "", osu.get("header") or {}, [r["best_bet"] for r in d["cfb"]["rows"]]]))
-        heads, seen, now = {"NFL", "Cincinnati Bengals", "Chicago Bears", "CFB", "Ohio State Buckeyes", "Late-week alerts"}, set(), None
-        for t in self.email.text:  # section order differs between Saturday and game-day emails
-            if t.strip() in heads: now = t.strip(); seen.add(now)
-            words += [t] if now in ("CFB", "Ohio State Buckeyes") else []
-        bad += [f"email section \"{h}\" is missing, so it could not be scanned" for h in sorted(heads - seen)]
+        words += self.email.text  # a short snapshot, with no section to skip
         words += d["alerts"]
         for t in words:
             bad += [f"college prop language: \"{m.group(0)}\"" for r in COLLEGE_PROPS for m in [r.search(t)] if m]
@@ -512,9 +508,11 @@ class Run:
         if "color-scheme" not in self.mail: bad.append("no color-scheme for dark mode")
         if "max-width:600px" not in self.mail: bad.append("no 600px layout")
         if "display:none" not in self.mail: bad.append("no hidden preheader")
-        if self.m["dashboard_url"] not in e.links: bad.append("the button does not link to dashboard_url")
+        if list(e.links) != [self.m["dashboard_url"]]: bad.append("the email needs exactly one link, the button to dashboard_url")
         t = " ".join(e.text)
-        bad += [f"\"{x}\" is missing from the email" for x in ["For entertainment purposes only", self.m["updated_label"]] + [c["pick_label"] for lg in ("nfl", "cfb") for c in self.cards(lg) if not c.get("empty")] if x not in t]
+        games = [x["header"]["matchup"] for n, x, _ in self.teams() if n in self.m.get("game_day", []) and x["playing"]]
+        bad += [f"\"{x[:60]}\" is missing from the email" for x in ["For entertainment purposes only.", self.m["updated_label"], self.m["email_snapshot"]] + games if x not in t]
+        bad += [f"the email shows a pick, which belongs on the dashboard: {c['pick_label']}" for lg in ("nfl", "cfb") for c in self.cards(lg) if not c.get("empty") and c["pick_label"] in t]
         self.ok("email_safe", bad)
         self.email_bytes = n
 
@@ -533,13 +531,12 @@ class Run:
     def fresh(self):
         """Old data is a visible warning, not a failure. A missing warning is the failure."""
         bad, lim = [], self.m["freshness_hours"]
-        note, mail = " ".join(self.m["notices"]), " ".join(self.email.text)
+        note = " ".join(self.m["notices"])
         for k, name in (("odds", "Stale lines"), ("weather", "Stale forecast")):
             t = self.m[f"{k}_captured_utc"]
             if t and self.run - utc(t) > timedelta(hours=lim[k]):
                 self.warnings.append(f"{k} data is {(self.run - utc(t)).total_seconds() / 3600:.1f} hours old, target {lim[k]}")
                 if name not in note and not (k == "odds" and self.m["preview"]): bad.append(f"{k} is stale but the page has no warning")
-        bad += [f"notice is missing from the email: {n[:60]}" for n in self.m["notices"] if n not in mail]
         if not self.m["odds_captured_utc"]:
             self.warnings.append("there is no odds feed in this run")
         c = self.snap.get("odds_credits")

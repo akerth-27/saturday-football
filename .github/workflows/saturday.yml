@@ -10,6 +10,8 @@ permissions:
 jobs:
   check:
     runs-on: ubuntu-latest
+    outputs:
+      page: ${{ steps.page.outputs.sha }}
     steps:
       - uses: actions/checkout@v7
       - uses: actions/setup-python@v7
@@ -18,6 +20,8 @@ jobs:
       # Exits non-zero if any check fails, so a bad edition is never posted.
       - run: python validate_run.py
       - run: mkdir site && cp out/index.html out/dashboard.html site/
+      - id: page
+        run: echo "sha=$(sha256sum < site/index.html | cut -d' ' -f1)" >> "$GITHUB_OUTPUT"
       - uses: actions/upload-pages-artifact@v5
         with: {path: site}
   post:
@@ -34,10 +38,14 @@ jobs:
     steps:
       - id: pages
         uses: actions/deploy-pages@v5
-      # Proves the public address opens without a login.
-      # Saved to a file first: grep -q stops reading at its match, which curl would report as a failure.
+      # Proves the public address opens without a login and already shows this edition, because the email goes out next.
       - run: |
-          curl -fsSL --retry 6 --retry-all-errors --retry-delay 10 -o page.html "$PAGE_URL"
-          grep -q 'id="weekly-data"' page.html
+          for i in $(seq 1 20); do
+            curl -fsSL -o page.html "$PAGE_URL" && [ "$(sha256sum < page.html | cut -d' ' -f1)" = "$PAGE_SHA" ] && exit 0
+            sleep 15
+          done
+          echo "The public page does not show this edition yet."
+          exit 1
         env:
           PAGE_URL: ${{ steps.pages.outputs.page_url }}
+          PAGE_SHA: ${{ needs.check.outputs.page }}
