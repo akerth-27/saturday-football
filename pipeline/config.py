@@ -61,5 +61,5 @@ def resolve(root: Path, now: datetime) -> dict:
 
 
 def odds_windows(cfg: dict, now: datetime) -> dict:
-    """Slate end, or seven days out if later, so the Bengals and Ohio State tabs can see a weekday game. Slate rows are cut at slate_end_utc."""
+    """Slate end, or seven days out if later, so the team tabs can see a weekday game. Slate rows are cut at slate_end_utc."""
     return {lg: (now, max(parse_utc(cfg["slate_end_utc"][lg]), now + timedelta(hours=168))) for lg in ("nfl", "cfb")}

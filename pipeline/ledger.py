@@ -2,7 +2,7 @@
 from __future__ import annotations
 import csv, json, math
 from pathlib import Path
-from .common import decimal, parse_utc
+from .common import TEAM_TABS, decimal, parse_utc
 from .prob import cover, devig, solve_mu
 
 
@@ -17,7 +17,7 @@ def _leg(x: dict) -> dict:
 def entries(d: dict) -> list[dict]:
     """One entry per published card. Same-game parlays are kept for the record but carry no price, so they never count in units."""
     out, m = [], d["meta"]
-    for tab, lg, cards in (("nfl", "nfl", d["nfl"]["cards"]), ("cfb", "cfb", d["cfb"]["cards"]), ("bengals", "nfl", d["bengals"].get("bets") or []), ("ohio_state", "cfb", d["ohio_state"].get("bets") or [])):
+    for tab, lg, cards in [("nfl", "nfl", d["nfl"]["cards"]), ("cfb", "cfb", d["cfb"]["cards"])] + [(k, lg, d[k].get("bets") or []) for k, _, lg in TEAM_TABS.values()]:
         for i, c in enumerate(cards):
             if c.get("empty"):
                 continue

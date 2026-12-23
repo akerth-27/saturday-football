@@ -148,6 +148,31 @@ def test_ohio_state_week_has_points_markets_only():
         assert 1 <= V.sentences(t["preview"]) <= 2
 
 
+@built
+def test_bears_tab_mirrors_the_bengals_tab():
+    s = json.loads((OUT / "weekly_snapshot.json").read_text())
+    for key, (tab, name, _) in C.NFL_TABS.items():
+        g = copy.deepcopy(next(g for g in s["nfl"] if g["bets"]))
+        g["home"] |= {"key": key, "name": name}
+        s["team_games"][key] = g
+        t = P.team_tab(s, key, {}, CFG | {"run_timestamp_utc": s["run_timestamp_utc"]})
+        assert t["playing"] and len(t["bets"]) == 3 and len({x["category"] for x in t["bets"][2]["legs"]}) == 3
+        assert name.split()[-1] in t["bets"][2]["legs"][0]["pick"]
+        s["team_games"][key] = None
+        off = P.team_tab(s, key, {}, CFG)
+        assert not off["playing"] and off["off"]["record"] != "0-0" and key in off["off"]["last"]
+
+
+@built
+def test_teams_with_their_own_tab_stay_off_cards_one_to_three():
+    s = json.loads((OUT / "weekly_snapshot.json").read_text())
+    base = P.nfl_cards(s, {}, G.resolve(ROOT, C.parse_utc(s["run_timestamp_utc"])), [])
+    gid = base[0]["game_id"]
+    next(g for g in s["nfl"] if g["id"] == gid)["home"]["key"] = "CHI"
+    cards = P.nfl_cards(s, {}, G.resolve(ROOT, C.parse_utc(s["run_timestamp_utc"])), [])
+    assert all(x.get("game_id") != gid for c in cards[:3] for x in c.get("legs") or [c])
+
+
 # ---------- validator: break a good edition one way at a time ----------
 def run_validator(tmp_path, change=None, page=None, mail=None, over=None):
     root = tmp_path / "root"
@@ -217,6 +242,12 @@ def test_validator_catches_html_and_roster_breaks(tmp_path):
     c = d["cfb"]["cards"][0]
     team = next(g for g in json.loads((OUT / "weekly_snapshot.json").read_text())["cfb"] if g["id"] == c["game_id"])[c["side"] if c["side"] in ("home", "away") else "home"]["key"]
     assert "roster_stability" in run_validator(tmp_path, over=lambda o: o["roster"].update({team: {"qb_out": True}}))[1]
+
+
+@built
+def test_validator_checks_the_bears_tab(tmp_path):
+    assert "dashboard_safe" in run_validator(tmp_path, page=lambda t: t.replace('"Chicago Bears",()=>', '"Bears",()=>'))[1]
+    assert "team_tabs" in run_validator(tmp_path, lambda d: d["bears"].update(preview="One. Two is here. Three is here."))[1]
 
 
 def test_page_data_cannot_close_its_own_script():

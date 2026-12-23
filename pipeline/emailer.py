@@ -59,6 +59,7 @@ def email(d: dict) -> str:
 {sec("Top NFL plays", "".join(map(play, d["nfl"]["cards"])))}
 {sec("Top college plays", "".join(map(play, d["cfb"]["cards"])))}
 {sec("Bengals", para(call(d["bengals"])))}
+{sec("Bears", para(call(d["bears"])))}
 {sec("Ohio State", para(call(d["ohio_state"])))}
 {sec("Late-week alerts", "".join(para("&bull; " + e(a)) for a in d["alerts"]))}
 <tr><td style="padding:18px 24px 24px;"><p style="{F}margin:0;font-size:13px;line-height:19px;color:{MUTE};border-top:1px solid {LINE};padding-top:14px;">For entertainment with friends.</p></td></tr>

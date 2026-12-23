@@ -149,7 +149,7 @@
    "properties": {
     "id": {
      "type": "string",
-     "pattern": "^\\d{4}-\\d{2}-\\d{2}:(nfl|cfb|bengals|ohio_state):[1-4]$"
+     "pattern": "^\\d{4}-\\d{2}-\\d{2}:(nfl|cfb|bengals|bears|ohio_state):[1-4]$"
     },
     "edition_date": {
      "type": "string",
@@ -169,6 +169,7 @@
       "nfl",
       "cfb",
       "bengals",
+      "bears",
       "ohio_state"
      ]
     },

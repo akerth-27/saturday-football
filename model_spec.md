@@ -26,7 +26,7 @@ For a two-way price with implied chances `x` and `y`, and `s = x + y`:
 
 **Fair line:** Pinnacle for each market it quotes. Otherwise, the median across the allowlisted books. The shown price is always the best one at an allowlisted book, never Pinnacle's.
 
-**Request cost:** `bookmakers=` with 10 books or fewer counts as one region. Three markets for two leagues cost 6 credits a run. The Bengals and Ohio State game calls cost one credit per market returned, up to 6 and 7. That is at most 19 credits a run, against 500 free each month.
+**Request cost:** `bookmakers=` with 10 books or fewer counts as one region. Three markets for two leagues cost 6 credits a run. The Bengals, Bears and Ohio State game calls cost one credit per market returned, up to 6, 6 and 7. That is at most 25 credits a run, against 500 free each month.
 
 ## 3. Ratings to margin and total
 `EPA` is opponent-adjusted EPA per play: a ridge regression on offense, defense and home field, with recent games weighted more.
@@ -173,7 +173,7 @@ Fallback is `N/A` unless the table says otherwise. "PBP" means computed here fro
 | Travel and time zones | Haversine from `pipeline/venues.py`; flag for a road team going 2 or more zones east to a kickoff before 2 PM ET | Haversine from CFBD `/teams/fbs` | N/A |
 | Weather | Open-Meteo hourly, `fahrenheit`, `mph`, `inch`, `unixtime`, with `wind_gusts_10m` | Same | National Weather Service (US, about 6 days, no gusts or rain amount) |
 | Odds | The Odds API `/odds` with `commenceTimeFrom` and `commenceTimeTo` | Same | No priced picks |
-| Bengals and Ohio State markets | The Odds API `/events/{id}/odds` | Same | "Pending Book Release" |
+| Bengals, Bears and Ohio State markets | The Odds API `/events/{id}/odds` | Same | "Pending Book Release" |
 | Opening line | First line this pipeline saw | CFBD `/lines` | First line seen |
 
 `run_report.json` lists the publish date of every nflverse and cfbfastR file under `data_versions`.

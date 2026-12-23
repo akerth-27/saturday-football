@@ -8,7 +8,7 @@ from pathlib import Path
 from statistics import median
 import polars as pl
 from . import ratings as R, sources as S, venues as V
-from .common import ET, implied, iso, parse_utc, quantile, shifted
+from .common import ET, NFL_TABS, TEAM_TABS, implied, iso, parse_utc, quantile, shifted
 from .config import nfl_kick
 from .prob import cover, devig, solve_mu
 
@@ -230,7 +230,7 @@ def build(root: Path, cfg: dict, now: datetime) -> dict:
         for k in ("sp", "fpi") if lg == "cfb" else ():
             ext[k] = ext[k] or val(f"espn_{k}") or {}  # one source for the whole table, never a mix
         w = 1 - m["market_weight_postseason" if lg == "cfb" and cfg["cfb_phase"] == "postseason_bowl_cfp" else "market_weight"]
-        end, us = parse_utc(cfg["slate_end_utc"][lg]), "CIN" if lg == "nfl" else "Ohio State"
+        end, us = parse_utc(cfg["slate_end_utc"][lg]), {k for k, v in TEAM_TABS.items() if v[2] == lg}
         snap[f"{lg}_through_week"] = wk - 1
 
         def key(e):
@@ -245,7 +245,7 @@ def build(root: Path, cfg: dict, now: datetime) -> dict:
             hk, ak = key(e["home"]), key(e["away"])
             in_slate = start <= t <= end if cfg["preview"] else now < t <= end
             is_fbs = {"home": fbs is None or hk in fbs, "away": fbs is None or ak in fbs}
-            ours = us in (hk, ak) and t <= now + timedelta(hours=168)
+            ours = bool(us & {hk, ak}) and t <= now + timedelta(hours=168)
             if not ours and not (in_slate and all(is_fbs.values())):
                 continue
             near = [o for o in odds if abs(parse_utc(o["commence"]) - t) < timedelta(hours=36)]
@@ -336,13 +336,13 @@ def build(root: Path, cfg: dict, now: datetime) -> dict:
             g["by_book"] = {n: c[0] for n, b in allowed(g["books"], cfg).items() if (c := candidates({n: b}, g["fair"], m))}
         games.sort(key=lambda g: (g["commence"], g["id"]))
         snap[lg] = [g for g in games if g["in_slate"] and g["home_is_fbs"] and g["away_is_fbs"]]
-        snap["team_games"][us] = next((g for g in games if us in (g["home"]["key"], g["away"]["key"]) and parse_utc(g["commence"]) <= now + timedelta(hours=168)), None)
+        for u in us:
+            snap["team_games"][u] = next((g for g in games if u in (g["home"]["key"], g["away"]["key"]) and parse_utc(g["commence"]) <= now + timedelta(hours=168)), None)
         if lg == "nfl":
-            cin = [r for r in sched.values() if "CIN" in (r["home_team"], r["away_team"])]
             tv = {e["id"]: e["broadcast"] for e in espn}
-            snap["cin_games"] = sorted(({"commence": iso(nfl_kick(r)), "week": r["week"], "home": r["home_team"], "away": r["away_team"], "home_score": r["home_score"], "away_score": r["away_score"], "broadcast": tv.get(r["espn"]),
-                                        "box": box_score(p, r["game_id"], r["home_team"], r["away_team"]) if r["home_score"] else None} for r in cin), key=lambda r: r["commence"])
-            snap["cin_props"], snap["players"] = val("props_cin"), _players(raw, p)
+            snap["nfl_schedules"] = {k: sorted(({"commence": iso(nfl_kick(r)), "week": r["week"], "home": r["home_team"], "away": r["away_team"], "home_score": r["home_score"], "away_score": r["away_score"], "broadcast": tv.get(r["espn"]),
+                                        "box": box_score(p, r["game_id"], r["home_team"], r["away_team"]) if r["home_score"] else None} for r in sched.values() if k in (r["home_team"], r["away_team"])), key=lambda r: r["commence"]) for k in NFL_TABS}
+            snap["nfl_props"], snap["players"] = {k: val(f"props_{k.lower()}") for k in NFL_TABS}, _players(raw, p)
         else:
             snap["osu_games"], snap["osu_props"] = val("espn_osu") or [], val("props_osu")
             done = [x for x in snap["osu_games"] if x["status"] == "post"]
@@ -375,7 +375,7 @@ def _flip(b: dict) -> dict:
 
 
 def _players(raw: Path, p) -> dict:
-    """Per-game yardage for Bengals and this week's opponent, plus how each defense does by yardage type."""
+    """Per-game yardage for every player, plus how each defense does by yardage type."""
     if p is None or not (raw / "nfl_players.csv").exists():
         return {"players": {}, "def_factor": {}}
     d = pl.read_csv(raw / "nfl_players.csv", infer_schema_length=20000).filter(pl.col("season_type") == "REG")

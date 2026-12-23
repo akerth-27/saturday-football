@@ -1,8 +1,8 @@
 {
  "all_passed": true,
  "gmail_draft_status": "skipped_preview",
- "validated_at_utc": "2026-12-23T11:56:51Z",
- "run_timestamp_utc": "2026-12-23T11:56:35Z",
+ "validated_at_utc": "2026-12-23T12:11:26Z",
+ "run_timestamp_utc": "2026-12-23T12:11:01Z",
  "slate_start_utc": "2026-12-26T05:00:00Z",
  "slate_end_utc": {
   "nfl": "2026-12-29T05:00:00Z",
@@ -15,13 +15,13 @@
  "prop_mode": "ohio_legal",
  "preview": true,
  "dashboard_url": "https://akerth-27.github.io/saturday-football/",
- "odds_captured_utc": "2026-12-23T11:55:21Z",
- "weather_captured_utc": "2026-12-23T11:55:32Z",
+ "odds_captured_utc": "2026-12-23T12:07:00Z",
+ "weather_captured_utc": "2026-12-23T12:07:15Z",
  "email_mode": "draft_only",
- "email_bytes": 11095,
+ "email_bytes": 12224,
  "odds_credits": {
-  "remaining": 488,
-  "used": 12,
+  "remaining": 470,
+  "used": 30,
   "last": 6
  },
  "books_sampled": [
@@ -63,47 +63,55 @@
  "feeds": {
   "espn_cfb": {
    "source": "ESPN scoreboard",
-   "fetched_at": "2026-12-23T11:55:27Z"
+   "fetched_at": "2026-12-23T12:07:08Z"
   },
   "espn_fpi": {
    "source": "ESPN FPI",
-   "fetched_at": "2026-12-23T11:55:28Z"
+   "fetched_at": "2026-12-23T12:07:10Z"
   },
   "espn_nfl": {
    "source": "ESPN scoreboard",
-   "fetched_at": "2026-12-23T11:55:24Z"
+   "fetched_at": "2026-12-23T12:07:04Z"
   },
   "espn_osu": {
    "source": "ESPN team schedule",
-   "fetched_at": "2026-12-23T11:55:28Z"
+   "fetched_at": "2026-12-23T12:07:09Z"
   },
   "espn_sp": {
    "source": "ESPN SP+ (Dec 20)",
-   "fetched_at": "2026-12-23T11:56:00Z"
+   "fetched_at": "2026-12-23T12:08:22Z"
   },
   "fei": {
    "source": "BCF Toys",
-   "fetched_at": "2026-12-23T11:55:29Z"
+   "fetched_at": "2026-12-23T12:07:11Z"
   },
   "injuries_nfl": {
    "source": "ESPN injury report",
-   "fetched_at": "2026-12-23T11:55:28Z"
+   "fetched_at": "2026-12-23T12:07:10Z"
   },
   "odds_cfb": {
    "source": "The Odds API",
-   "fetched_at": "2026-12-23T11:55:21Z"
+   "fetched_at": "2026-12-23T12:07:00Z"
   },
   "odds_credits": {
    "source": "The Odds API",
-   "fetched_at": "2026-12-23T11:55:32Z"
+   "fetched_at": "2026-12-23T12:07:14Z"
   },
   "odds_nfl": {
    "source": "The Odds API",
-   "fetched_at": "2026-12-23T11:55:21Z"
+   "fetched_at": "2026-12-23T12:07:00Z"
+  },
+  "podcast_raw": {
+   "source": "Podcast RSS",
+   "fetched_at": "2026-12-23T12:07:14Z"
+  },
+  "props_chi": {
+   "source": "The Odds API",
+   "fetched_at": "2026-12-23T12:07:14Z"
   },
   "props_cin": {
    "source": "The Odds API",
-   "fetched_at": "2026-12-23T11:55:32Z"
+   "fetched_at": "2026-12-23T12:07:14Z"
   }
  },
  "failed_feeds": {
@@ -119,7 +127,6 @@
   "cfbd_havoc": "RuntimeError: CFBD_API_KEY is not set",
   "cfbd_returning": "RuntimeError: CFBD_API_KEY is not set",
   "cfbd_lines": "RuntimeError: CFBD_API_KEY is not set",
-  "podcast_raw": "RuntimeError: no podcast feed could be read",
   "wx_401874427": "RuntimeError: Open-Meteo: HTTP Error 429: Too Many Requests; National Weather Service: kickoff is beyond the forecast range",
   "wx_401874428": "RuntimeError: Open-Meteo: HTTP Error 429: Too Many Requests; National Weather Service: kickoff is beyond the forecast range",
   "wx_401874429": "RuntimeError: Open-Meteo: HTTP Error 429: Too Many Requests; National Weather Service: kickoff is beyond the forecast range",
