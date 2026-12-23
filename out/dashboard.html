@@ -345,13 +345,22 @@ const ART={
   ["path",{d:"M558 166V104A42 42 0 0 1 642 104V166Z",fill:"#b4bcc2"}],["path",{d:"M563 166V104A37 37 0 0 1 637 104V166Z",fill:"#a80010"}],
   ["path",{d:"M573 104A27 27 0 0 1 627 104M584 104A16 16 0 0 1 616 104"+[-60,-30,0,30,60].map(a=>{const t=a*Math.PI/180;return`M${(600+16*Math.sin(t)).toFixed(1)} ${(104-16*Math.cos(t)).toFixed(1)}L${(600+37*Math.sin(t)).toFixed(1)} ${(104-37*Math.cos(t)).toFixed(1)}`}).join(""),fill:"none",stroke:"#e58b91","stroke-width":1.800}],
   ["path",{d:"M563 104H637V110H563ZM576 110H581V166H576ZM597.500 110H602.500V166H597.500ZM619 110H624V166H619Z",fill:"#fff"}],],
- bears:[ // Chicago skyline over the city flag
-  blocks("#20355c",166,[[0,46,52],[50,38,78],[94,52,60],[152,34,92],[250,44,70],[300,36,98],[420,40,84],[540,46,72],[664,34,96],[704,44,64],[812,38,86],[906,50,70],[962,36,94],[1004,52,58],[1062,40,80],[1108,92,48]]),
-  blocks("#c83803",166,[[196,22,64],[222,20,86],[345,64,84],[345,44,112],[356,33,136],[362,3,164],[379,3,164],[470,40,118],[546,30,62],[716,42,82],[722,30,108],[732,8,130],[735,2,156],[850,44,58],[1030,24,70]]),
-  ["path",{d:"M764 166L776 26H806L818 166Z",fill:"#c83803"}],["path",{d:"M781 26V4h2.500V26M799 26V4h2.500V26",fill:"#c83803",stroke:"#c83803","stroke-width":1}],
-  ["path",{d:"M776 26L811 80L771 80L806 26M771 80L815 128L767 128L811 80M767 128L818 166M815 128L764 166",fill:"none",stroke:"#0b162a","stroke-width":2.5}],
-  ...[606,650].map(x=>["path",{d:`M${x-4} 166V136H${x+36}V166Z`+[...Array(9)].map((_,i)=>`M${x-3} ${134-i*10}q-5 -4 0 -8h38q5 4 0 8z`).join(""),fill:"#e65a24"}]),
-  ["path",{d:"M352 66h41M352 90h52M476 60h28M476 74h28M476 88h28M476 102h28",stroke:"#0b162a","stroke-width":2.5}],],
+ bears:[ // Chicago skyline from the lake. The landmarks stand on the right, where phones and wide screens both leave the art clear.
+  blocks("#263f6e",166,[[0,46,52],[50,38,78],[94,52,60],[152,34,92],[190,50,70],[246,36,98],[288,44,64],[338,40,84],[384,46,108],[436,34,72],[476,44,96],[526,38,62],[570,50,86],[626,36,112],[668,44,74],[718,34,100],[758,46,80],[806,30,104],[838,40,66],[900,34,92],[956,30,110],[1024,30,84],[1066,36,104],[1112,30,72],[1146,54,60]]),
+  // Marina City: two round towers of stacked balconies
+  ...[806,840].map(x=>["path",{d:`M${x+3} 166V74H${x+25}V166ZM${x+9} 74v-8h10v8z`+[...Array(9)].map((_,i)=>`M${x} ${84+i*9}q-3 -3.500 0 -7h28q3 3.500 0 7z`).join(""),fill:"#4d76bf"}]),
+  // Trump Tower's three setbacks and spire, the Aon Center slab, Two Prudential's point, and the slanted diamond roof on Michigan Avenue
+  ["path",{d:"M880 166V84H888V62H896V44H903L904.500 14L906 44H914V62H920V166Z",fill:"#4469ad"}],
+  ["path",{d:"M928 166V38H958V166Z",fill:"#5a86d2"}],["path",{d:"M932.500 42V166M937.500 42V166M943 42V166M948.500 42V166M953.500 42V166",stroke:"#20355c","stroke-width":1.500}],
+  ["path",{d:"M968 166V72L972 64V58L976 50L980.500 40L981.500 16L982.500 40L987 50L991 58V64L995 72V166Z",fill:"#4469ad"}],["path",{d:"M981.500 46V166M975 62V166M988 62V166",stroke:"#6f92d0","stroke-width":1.200}],
+  ["path",{d:"M1004 166V92L1020 58L1036 82V166Z",fill:"#4d76bf"}],["path",{d:"M1004 92L1020 58L1036 82L1020 112Z",fill:"#a9bfe6"}],["path",{d:"M1020 58V112M1010 80L1028 97M1015 69L1032 88",stroke:"#2b4a80","stroke-width":1.500}],
+  // Hancock Center: tapered, cross-braced, twin masts
+  ["path",{d:"M1072 166L1083 50H1111L1122 166Z",fill:"#c83803"}],["path",{d:"M1088 50V14h2.400V50ZM1103.600 50V14h2.400V50Z",fill:"#ff8a52"}],["path",{d:"M1082.500 55H1111.500V60H1082Z",fill:"#0b162a"}],
+  ["path",{d:"M1083 60L1114 88H1079.500L1111.500 60M1079.500 88L1117.500 124H1076L1114.500 88M1076 124L1122 166M1117.500 124L1072 166",fill:"none",stroke:"#0b162a","stroke-width":2.400}],["path",{d:"M1072 166L1083 50M1122 166L1111 50",stroke:"#ff8a52","stroke-width":1.600}],
+  // Willis Tower: bundled tubes that stop at different heights, dark bands, twin antennas
+  ["path",{d:"M1134 166V92H1146V66H1158V34H1178V66H1184V92H1196V166Z",fill:"#c83803"}],["path",{d:"M1134 166V92H1146V166ZM1158 66H1146V92H1158Z",fill:"#ec5a1e"}],["path",{d:"M1184 92V166H1196V92ZM1178 66V92H1184V66Z",fill:"#9a2b02"}],
+  ["path",{d:"M1158 38H1178V42H1158ZM1146 70H1184V74.500H1146ZM1134 97H1196V101.500H1134ZM1134 134H1196V138.500H1134Z",fill:"#0b162a"}],["path",{d:"M1164.700 42V166M1171.300 42V166M1158 66V166M1178 66V166M1146 92V166M1184 92V166M1140 102V166M1152 75V166M1190 102V166",stroke:"#0b162a","stroke-width":1,opacity:.6}],
+  ["path",{d:"M1161.500 34V20H1163V4H1164.600V20H1166V34ZM1170 34V20H1171.400V4H1173V20H1174.500V34Z",fill:"#ff8a52"}],],
  bengals:[ // Roebling Bridge and downtown Cincinnati over tiger stripes
   blocks("#4a2a1b",150,[[0,60,40],[66,40,58],[112,54,46],[262,44,64],[312,36,88],[318,24,104],[326,8,118],[356,50,58],[412,40,76],[520,46,92],[572,38,66],[616,52,82],[676,40,58],[722,34,100],[762,48,70],[876,42,62],[924,50,44],[1040,46,54],[1092,108,38]]),
   ["path",{d:"M520 58Q543 14 566 58M529 58Q543 30 557 58M543 36V58",fill:"none",stroke:"#7a4529","stroke-width":3}],
@@ -368,7 +377,7 @@ function emblem(k){
   const n=document.importNode(g,true);n.setAttribute("class","emblem");n.setAttribute("aria-hidden","true");return n;
 }
 // One banner and one divider per tab.
-const banner=(k,line,small,title)=>[el("div",{class:"banner"},S("svg",{class:"art",viewBox:({osu:"-150",bears:"-110"}[k]||"0")+" 0 1200 166",preserveAspectRatio:"xMaxYMax slice","aria-hidden":"true"},ART[k].map(shape)),el("span",{class:"track"}),emblem(k),el("div",{},el("h2",{},title||WORLD[k][0]),el("p",{},el("b",{},line)),el("p",{},small))),el("div",{class:"divider"})];
+const banner=(k,line,small,title)=>[el("div",{class:"banner"},S("svg",{class:"art",viewBox:(k==="osu"?"-150":"0")+" 0 1200 166",preserveAspectRatio:"xMaxYMax slice","aria-hidden":"true"},ART[k].map(shape)),el("span",{class:"track"}),emblem(k),el("div",{},el("h2",{},title||WORLD[k][0]),el("p",{},el("b",{},line)),el("p",{},small))),el("div",{class:"divider"})];
 
 const games=l=>l.rows.length+(l.rows.length===1?" game":" games")+" on the board";
 const prime=l=>{const c=l.cards[l.cards.length-1];return c&&!c.empty?"In prime time: "+c.matchup+", "+c.kickoff_et+".":D.meta.subtitle};
