@@ -1,5 +1,5 @@
 {
- "run_timestamp_utc": "2026-12-23T21:41:46Z",
+ "run_timestamp_utc": "2026-12-23T21:44:07Z",
  "slate_start_utc": "2026-12-26T05:00:00Z",
  "slate_end_utc": {
   "nfl": "2026-12-29T05:00:00Z",
@@ -332,6 +332,673 @@
  },
  "unmatched": [],
  "team_games": {
+  "CIN": {
+   "id": "401873145",
+   "league": "nfl",
+   "commence": "2026-12-26T21:30:00Z",
+   "tbd": false,
+   "in_slate": true,
+   "broadcast": "NFL Net",
+   "venue": "Lucas Oil Stadium",
+   "city": "Indianapolis, IN",
+   "neutral": false,
+   "home_is_fbs": true,
+   "away_is_fbs": true,
+   "books": {
+    "DraftKings": {
+     "h2h": {
+      "home": 263,
+      "away": -325
+     },
+     "spreads": {
+      "home_point": 7.0,
+      "home": -113,
+      "away": -106
+     },
+     "totals": {
+      "point": 53.5,
+      "over": -119,
+      "under": -101
+     },
+     "key": "draftkings"
+    },
+    "FanDuel": {
+     "h2h": {
+      "home": 295,
+      "away": -370
+     },
+     "spreads": {
+      "home_point": 7.5,
+      "home": -120,
+      "away": 100
+     },
+     "totals": {
+      "point": 53.5,
+      "over": -115,
+      "under": -105
+     },
+     "key": "fanduel"
+    },
+    "theScore Bet": {
+     "h2h": {
+      "home": 280,
+      "away": -360
+     },
+     "spreads": {
+      "home_point": 7.0,
+      "home": -110,
+      "away": -110
+     },
+     "totals": {
+      "point": 53.5,
+      "over": -120,
+      "under": 100
+     },
+     "key": "espnbet"
+    },
+    "BetRivers": {
+     "h2h": {
+      "home": 270,
+      "away": -360
+     },
+     "spreads": {
+      "home_point": 7.0,
+      "home": -112,
+      "away": -118
+     },
+     "totals": {
+      "point": 53.5,
+      "over": -112,
+      "under": -110
+     },
+     "key": "betrivers"
+    },
+    "BetMGM": {
+     "h2h": {
+      "home": 275,
+      "away": -350
+     },
+     "spreads": {
+      "home_point": 7.0,
+      "home": -108,
+      "away": -110
+     },
+     "totals": {
+      "point": 54.0,
+      "over": -105,
+      "under": -112
+     },
+     "key": "betmgm"
+    },
+    "Pinnacle": {
+     "h2h": {
+      "home": 267,
+      "away": -321
+     },
+     "spreads": {
+      "home_point": 7.5,
+      "home": -125,
+      "away": 111
+     },
+     "totals": {
+      "point": 53.5,
+      "over": -111,
+      "under": -104
+     },
+     "key": "pinnacle"
+    },
+    "Hard Rock Bet": {
+     "h2h": {
+      "home": 275,
+      "away": -350
+     },
+     "spreads": {
+      "home_point": 7.0,
+      "home": -110,
+      "away": -110
+     },
+     "totals": {
+      "point": 54.0,
+      "over": -110,
+      "under": -110
+     },
+     "key": "hardrockbet"
+    },
+    "Hard Rock Bet (OH)": {
+     "h2h": {
+      "home": 275,
+      "away": -350
+     },
+     "spreads": {
+      "home_point": 7.0,
+      "home": -110,
+      "away": -110
+     },
+     "totals": {
+      "point": 54.0,
+      "over": -110,
+      "under": -110
+     },
+     "key": "hardrockbet_oh"
+    }
+   },
+   "roof_type": "retractable_unknown",
+   "roof": "Roof Status Unconfirmed",
+   "weather": null,
+   "weather_risk": "Roof TBD",
+   "home": {
+    "key": "IND",
+    "name": "Indianapolis Colts",
+    "abbr": "IND",
+    "rank": null,
+    "record": "4-10",
+    "metrics": {
+     "off_epa": -0.076,
+     "off_pass_epa": -0.1356,
+     "off_rush_epa": 0.0045,
+     "off_success": 0.4118,
+     "off_pass_success": 0.3919,
+     "off_rush_success": 0.4386,
+     "off_expl_pass": 0.0579,
+     "off_expl_rush": 0.1044,
+     "off_expl": 0.0777,
+     "off_line_yards": 2.8031,
+     "off_third": 0.366,
+     "off_havoc": 0.1665,
+     "off_int_rate": 0.027,
+     "off_fumble_rate": 0.02,
+     "off_sack_rate": 0.0618,
+     "off_pressure": 0.1564,
+     "off_st_epa": -0.1227,
+     "off_rz_td": 0.5556,
+     "off_finish": 3.7612,
+     "off_start_ytg": 69.7197,
+     "def_epa": 0.0191,
+     "def_pass_epa": 0.0428,
+     "def_rush_epa": -0.0138,
+     "def_success": 0.4342,
+     "def_pass_success": 0.422,
+     "def_rush_success": 0.4513,
+     "def_expl_pass": 0.092,
+     "def_expl_rush": 0.1114,
+     "def_expl": 0.1001,
+     "def_line_yards": 3.107,
+     "def_third": 0.3295,
+     "def_havoc": 0.1467,
+     "def_int_rate": 0.01,
+     "def_fumble_rate": 0.0116,
+     "def_sack_rate": 0.07,
+     "def_pressure": 0.136,
+     "def_st_epa": -0.1159,
+     "def_rz_td": 0.5556,
+     "def_finish": 3.9275,
+     "def_start_ytg": 69.0592,
+     "adj_net": -0.06199563986089563
+    },
+    "ranks": {
+     "off_epa": 31,
+     "off_pass_epa": 32,
+     "off_rush_epa": 9,
+     "off_success": 28,
+     "off_pass_success": 31,
+     "off_rush_success": 9,
+     "off_expl": 22,
+     "off_expl_pass": 31,
+     "off_expl_rush": 9,
+     "off_line_yards": 16,
+     "off_third": 27,
+     "off_rz_td": 23,
+     "off_finish": 22,
+     "off_st_epa": 24,
+     "off_havoc": 26,
+     "off_int_rate": 28,
+     "off_fumble_rate": 30,
+     "off_sack_rate": 17,
+     "off_pressure": 21,
+     "off_start_ytg": 18,
+     "def_epa": 15,
+     "def_pass_epa": 14,
+     "def_rush_epa": 26,
+     "def_success": 11,
+     "def_pass_success": 6,
+     "def_rush_success": 28,
+     "def_expl": 30,
+     "def_expl_pass": 27,
+     "def_expl_rush": 28,
+     "def_line_yards": 30,
+     "def_third": 2,
+     "def_rz_td": 9,
+     "def_finish": 14,
+     "def_havoc": 15,
+     "def_int_rate": 29,
+     "def_sack_rate": 10,
+     "def_pressure": 21,
+     "adj_net": 26
+    },
+    "sos": {
+     "value": -0.0148,
+     "rank": 31
+    },
+    "ol_out": [],
+    "dl_out": [
+     "Grover Stewart"
+    ]
+   },
+   "away": {
+    "key": "CIN",
+    "name": "Cincinnati Bengals",
+    "abbr": "CIN",
+    "rank": null,
+    "record": "9-5",
+    "metrics": {
+     "off_epa": 0.1063,
+     "off_pass_epa": 0.1868,
+     "off_rush_epa": -0.0617,
+     "off_success": 0.4961,
+     "off_pass_success": 0.5383,
+     "off_rush_success": 0.4077,
+     "off_expl_pass": 0.0786,
+     "off_expl_rush": 0.1185,
+     "off_expl": 0.0915,
+     "off_line_yards": 2.9415,
+     "off_third": 0.4885,
+     "off_havoc": 0.1322,
+     "off_int_rate": 0.0134,
+     "off_fumble_rate": 0.0113,
+     "off_sack_rate": 0.0485,
+     "off_pressure": 0.1622,
+     "off_st_epa": -0.0522,
+     "off_rz_td": 0.6538,
+     "off_finish": 4.4026,
+     "off_start_ytg": 68.8667,
+     "def_epa": 0.0392,
+     "def_pass_epa": 0.0773,
+     "def_rush_epa": -0.0272,
+     "def_success": 0.4576,
+     "def_pass_success": 0.4862,
+     "def_rush_success": 0.4079,
+     "def_expl_pass": 0.0953,
+     "def_expl_rush": 0.1057,
+     "def_expl": 0.0991,
+     "def_line_yards": 2.7459,
+     "def_third": 0.4656,
+     "def_havoc": 0.1399,
+     "def_int_rate": 0.0139,
+     "def_fumble_rate": 0.0209,
+     "def_sack_rate": 0.0624,
+     "def_pressure": 0.1317,
+     "def_st_epa": -0.049,
+     "def_rz_td": 0.4286,
+     "def_finish": 3.8904,
+     "def_start_ytg": 73.1007,
+     "adj_net": 0.026082339990923888
+    },
+    "ranks": {
+     "off_epa": 5,
+     "off_pass_epa": 5,
+     "off_rush_epa": 19,
+     "off_success": 5,
+     "off_pass_success": 2,
+     "off_rush_success": 20,
+     "off_expl": 7,
+     "off_expl_pass": 17,
+     "off_expl_rush": 4,
+     "off_line_yards": 5,
+     "off_third": 3,
+     "off_rz_td": 9,
+     "off_finish": 8,
+     "off_st_epa": 10,
+     "off_havoc": 9,
+     "off_int_rate": 8,
+     "off_fumble_rate": 7,
+     "off_sack_rate": 8,
+     "off_pressure": 25,
+     "off_start_ytg": 11,
+     "def_epa": 21,
+     "def_pass_epa": 17,
+     "def_rush_epa": 21,
+     "def_success": 22,
+     "def_pass_success": 25,
+     "def_rush_success": 12,
+     "def_expl": 29,
+     "def_expl_pass": 29,
+     "def_expl_rush": 27,
+     "def_line_yards": 13,
+     "def_third": 27,
+     "def_rz_td": 3,
+     "def_finish": 13,
+     "def_havoc": 20,
+     "def_int_rate": 25,
+     "def_sack_rate": 14,
+     "def_pressure": 23,
+     "adj_net": 13
+    },
+    "sos": {
+     "value": -0.0095,
+     "rank": 25
+    },
+    "ol_out": [],
+    "dl_out": []
+   },
+   "label": "Week 16",
+   "divisional": false,
+   "rest": {
+    "home": 7,
+    "away": 7
+   },
+   "travel_miles": {
+    "home": 0,
+    "away": 99
+   },
+   "zones_east": 0,
+   "body_clock": false,
+   "injuries": {
+    "home": [
+     {
+      "player": "Akeem Davis-Gaither",
+      "pos": "LB",
+      "status": "Injured Reserve",
+      "out": true,
+      "snap_share": 0.92,
+      "games": 8,
+      "note": "The Colts designated Davis-Gaither (knee) to return from injured reserve Tuesday, Aaron Wilson of KPRC 2 Houston reports.",
+      "date": "2026-12-23T00:39Z"
+     },
+     {
+      "player": "CJ Allen",
+      "pos": "LB",
+      "status": "Injured Reserve",
+      "out": true,
+      "snap_share": 0.64,
+      "games": 11,
+      "note": "The Colts placed Allen (hamstring) on injured reserve Tuesday.",
+      "date": "2026-12-22T19:32Z"
+     },
+     {
+      "player": "Grover Stewart",
+      "pos": "DT",
+      "status": "Injured Reserve",
+      "out": true,
+      "snap_share": 0.59,
+      "games": 14,
+      "note": "The Colts placed Stewart (calf) on injured reserve Tuesday.",
+      "date": "2026-12-22T19:24Z"
+     },
+     {
+      "player": "Justin Walley",
+      "pos": "CB",
+      "status": "Questionable",
+      "out": false,
+      "snap_share": 0.75,
+      "games": 12,
+      "note": "Walley (concussion) has been ruled out for the remainder of Sunday's game against the Titans, James Boyd of The Athletic reports.",
+      "date": "2026-12-20T19:09Z"
+     }
+    ],
+    "away": [
+     {
+      "player": "Joe Burrow",
+      "pos": "QB",
+      "status": "Questionable",
+      "out": false,
+      "snap_share": 0.98,
+      "games": 14,
+      "note": "Burrow (ribs) was spotted doing some throwing during the media-access portion of Wednesday's practice, Ben Baby of ESPN.com reports.",
+      "date": "2026-12-23T19:13Z"
+     },
+     {
+      "player": "Chase Brown",
+      "pos": "RB",
+      "status": "Questionable",
+      "out": false,
+      "snap_share": 0.69,
+      "games": 14,
+      "note": "Brown (ankle) expressed some optimism Wednesday that he'll be able to play Saturday against the Colts, Paul Dehner Jr. of The Athletic reports.",
+      "date": "2026-12-23T20:39Z"
+     }
+    ]
+   },
+   "qb": {
+    "home": {
+     "name": "Anthony Richardson",
+     "season_starter": "D.Jones",
+     "is_season_starter": false,
+     "dropback_share": 0.2,
+     "adjustment_pts": -0.7,
+     "status": null,
+     "confirmed": false,
+     "note": null
+    },
+    "away": {
+     "name": "Joe Burrow",
+     "season_starter": "J.Burrow",
+     "is_season_starter": true,
+     "dropback_share": 0.99,
+     "adjustment_pts": 0.0,
+     "status": null,
+     "confirmed": true,
+     "note": "Limited Tuesday and Wednesday with a rib injury; Zac Taylor says he will play (Bengals.com, NBC Sports)"
+    }
+   },
+   "consensus": {
+    "n_books": 7,
+    "home_spread": 7.0,
+    "total": 53.5
+   },
+   "sharp": {
+    "book": "Pinnacle",
+    "h2h": {
+     "home": 267,
+     "away": -321
+    },
+    "spreads": {
+     "home_point": 7.5,
+     "home": -125,
+     "away": 111
+    },
+    "totals": {
+     "point": 53.5,
+     "over": -111,
+     "under": -104
+    }
+   },
+   "movement": {
+    "since": "2026-12-23T01:06:49Z",
+    "spread": 0.0,
+    "total": 0.0,
+    "open_spread": 7,
+    "open_total": 53.5
+   },
+   "fair": {
+    "market_margin": -6.161,
+    "center": -7.694,
+    "market_total": 53.759,
+    "p_home_ml": 0.263,
+    "source": "sharp",
+    "raw_margin": -4.184,
+    "raw_total": 45.286,
+    "weight": 0.25,
+    "margin": -5.667,
+    "total": 51.641
+   },
+   "bets": [
+    {
+     "market": "totals",
+     "side": "under",
+     "point": 53.5,
+     "price": 100,
+     "book": "theScore Bet",
+     "p": 0.556,
+     "edge": 5.6
+    },
+    {
+     "market": "h2h",
+     "side": "home",
+     "point": null,
+     "price": 295,
+     "book": "FanDuel",
+     "p": 0.2751,
+     "edge": 2.2
+    },
+    {
+     "market": "spreads",
+     "side": "home",
+     "point": 7.0,
+     "price": -108,
+     "book": "BetMGM",
+     "p": 0.5297,
+     "edge": 1.04
+    },
+    {
+     "market": "h2h",
+     "side": "away",
+     "point": null,
+     "price": -325,
+     "book": "DraftKings",
+     "p": 0.7249,
+     "edge": -3.98
+    },
+    {
+     "market": "spreads",
+     "side": "away",
+     "point": -7.0,
+     "price": -106,
+     "book": "DraftKings",
+     "p": 0.4703,
+     "edge": -4.42
+    },
+    {
+     "market": "totals",
+     "side": "over",
+     "point": 53.5,
+     "price": -112,
+     "book": "BetRivers",
+     "p": 0.444,
+     "edge": -8.43
+    }
+   ],
+   "house_bets": [
+    {
+     "market": "totals",
+     "side": "under",
+     "point": 53.5,
+     "price": -105,
+     "book": "FanDuel",
+     "p": 0.556,
+     "edge": 4.38
+    },
+    {
+     "market": "h2h",
+     "side": "home",
+     "point": null,
+     "price": 295,
+     "book": "FanDuel",
+     "p": 0.2751,
+     "edge": 2.2
+    },
+    {
+     "market": "spreads",
+     "side": "home",
+     "point": 7.5,
+     "price": -120,
+     "book": "FanDuel",
+     "p": 0.5541,
+     "edge": 0.86
+    },
+    {
+     "market": "spreads",
+     "side": "away",
+     "point": -7.5,
+     "price": 100,
+     "book": "FanDuel",
+     "p": 0.4459,
+     "edge": -5.41
+    },
+    {
+     "market": "h2h",
+     "side": "away",
+     "point": null,
+     "price": -370,
+     "book": "FanDuel",
+     "p": 0.7249,
+     "edge": -6.24
+    },
+    {
+     "market": "totals",
+     "side": "over",
+     "point": 53.5,
+     "price": -115,
+     "book": "FanDuel",
+     "p": 0.444,
+     "edge": -9.09
+    }
+   ],
+   "by_book": {
+    "DraftKings": {
+     "market": "totals",
+     "side": "under",
+     "point": 53.5,
+     "price": -101,
+     "book": "DraftKings",
+     "p": 0.556,
+     "edge": 5.35
+    },
+    "FanDuel": {
+     "market": "totals",
+     "side": "under",
+     "point": 53.5,
+     "price": -105,
+     "book": "FanDuel",
+     "p": 0.556,
+     "edge": 4.38
+    },
+    "theScore Bet": {
+     "market": "totals",
+     "side": "under",
+     "point": 53.5,
+     "price": 100,
+     "book": "theScore Bet",
+     "p": 0.556,
+     "edge": 5.6
+    },
+    "BetRivers": {
+     "market": "totals",
+     "side": "under",
+     "point": 53.5,
+     "price": -110,
+     "book": "BetRivers",
+     "p": 0.556,
+     "edge": 3.22
+    },
+    "BetMGM": {
+     "market": "totals",
+     "side": "under",
+     "point": 54.0,
+     "price": -112,
+     "book": "BetMGM",
+     "p": 0.573,
+     "edge": 4.47
+    },
+    "Hard Rock Bet": {
+     "market": "totals",
+     "side": "under",
+     "point": 54.0,
+     "price": -110,
+     "book": "Hard Rock Bet",
+     "p": 0.573,
+     "edge": 4.92
+    },
+    "Hard Rock Bet (OH)": {
+     "market": "totals",
+     "side": "under",
+     "point": 54.0,
+     "price": -110,
+     "book": "Hard Rock Bet (OH)",
+     "p": 0.573,
+     "edge": 4.92
+    }
+   }
+  },
   "CHI": {
    "id": "401873141",
    "league": "nfl",
@@ -647,7 +1314,7 @@
      "off_rush_success": 27,
      "off_expl": 5,
      "off_expl_pass": 1,
-     "off_expl_rush": 20,
+     "off_expl_rush": 21,
      "off_line_yards": 29,
      "off_third": 16,
      "off_rz_td": 15,
@@ -1026,673 +1693,6 @@
     }
    }
   },
-  "CIN": {
-   "id": "401873145",
-   "league": "nfl",
-   "commence": "2026-12-26T21:30:00Z",
-   "tbd": false,
-   "in_slate": true,
-   "broadcast": "NFL Net",
-   "venue": "Lucas Oil Stadium",
-   "city": "Indianapolis, IN",
-   "neutral": false,
-   "home_is_fbs": true,
-   "away_is_fbs": true,
-   "books": {
-    "DraftKings": {
-     "h2h": {
-      "home": 263,
-      "away": -325
-     },
-     "spreads": {
-      "home_point": 7.0,
-      "home": -113,
-      "away": -106
-     },
-     "totals": {
-      "point": 53.5,
-      "over": -119,
-      "under": -101
-     },
-     "key": "draftkings"
-    },
-    "FanDuel": {
-     "h2h": {
-      "home": 295,
-      "away": -370
-     },
-     "spreads": {
-      "home_point": 7.5,
-      "home": -120,
-      "away": 100
-     },
-     "totals": {
-      "point": 53.5,
-      "over": -115,
-      "under": -105
-     },
-     "key": "fanduel"
-    },
-    "theScore Bet": {
-     "h2h": {
-      "home": 280,
-      "away": -360
-     },
-     "spreads": {
-      "home_point": 7.0,
-      "home": -110,
-      "away": -110
-     },
-     "totals": {
-      "point": 53.5,
-      "over": -120,
-      "under": 100
-     },
-     "key": "espnbet"
-    },
-    "BetRivers": {
-     "h2h": {
-      "home": 270,
-      "away": -360
-     },
-     "spreads": {
-      "home_point": 7.0,
-      "home": -112,
-      "away": -118
-     },
-     "totals": {
-      "point": 53.5,
-      "over": -112,
-      "under": -110
-     },
-     "key": "betrivers"
-    },
-    "BetMGM": {
-     "h2h": {
-      "home": 275,
-      "away": -350
-     },
-     "spreads": {
-      "home_point": 7.0,
-      "home": -108,
-      "away": -110
-     },
-     "totals": {
-      "point": 54.0,
-      "over": -105,
-      "under": -112
-     },
-     "key": "betmgm"
-    },
-    "Pinnacle": {
-     "h2h": {
-      "home": 267,
-      "away": -321
-     },
-     "spreads": {
-      "home_point": 7.5,
-      "home": -125,
-      "away": 111
-     },
-     "totals": {
-      "point": 53.5,
-      "over": -111,
-      "under": -104
-     },
-     "key": "pinnacle"
-    },
-    "Hard Rock Bet": {
-     "h2h": {
-      "home": 275,
-      "away": -350
-     },
-     "spreads": {
-      "home_point": 7.0,
-      "home": -110,
-      "away": -110
-     },
-     "totals": {
-      "point": 54.0,
-      "over": -110,
-      "under": -110
-     },
-     "key": "hardrockbet"
-    },
-    "Hard Rock Bet (OH)": {
-     "h2h": {
-      "home": 275,
-      "away": -350
-     },
-     "spreads": {
-      "home_point": 7.0,
-      "home": -110,
-      "away": -110
-     },
-     "totals": {
-      "point": 54.0,
-      "over": -110,
-      "under": -110
-     },
-     "key": "hardrockbet_oh"
-    }
-   },
-   "roof_type": "retractable_unknown",
-   "roof": "Roof Status Unconfirmed",
-   "weather": null,
-   "weather_risk": "Roof TBD",
-   "home": {
-    "key": "IND",
-    "name": "Indianapolis Colts",
-    "abbr": "IND",
-    "rank": null,
-    "record": "4-10",
-    "metrics": {
-     "off_epa": -0.076,
-     "off_pass_epa": -0.1356,
-     "off_rush_epa": 0.0045,
-     "off_success": 0.4118,
-     "off_pass_success": 0.3919,
-     "off_rush_success": 0.4386,
-     "off_expl_pass": 0.0579,
-     "off_expl_rush": 0.1044,
-     "off_expl": 0.0777,
-     "off_line_yards": 2.8031,
-     "off_third": 0.366,
-     "off_havoc": 0.1665,
-     "off_int_rate": 0.027,
-     "off_fumble_rate": 0.02,
-     "off_sack_rate": 0.0618,
-     "off_pressure": 0.1564,
-     "off_st_epa": -0.1227,
-     "off_rz_td": 0.5556,
-     "off_finish": 3.7612,
-     "off_start_ytg": 69.7197,
-     "def_epa": 0.0191,
-     "def_pass_epa": 0.0428,
-     "def_rush_epa": -0.0138,
-     "def_success": 0.4342,
-     "def_pass_success": 0.422,
-     "def_rush_success": 0.4513,
-     "def_expl_pass": 0.092,
-     "def_expl_rush": 0.1114,
-     "def_expl": 0.1001,
-     "def_line_yards": 3.107,
-     "def_third": 0.3295,
-     "def_havoc": 0.1467,
-     "def_int_rate": 0.01,
-     "def_fumble_rate": 0.0116,
-     "def_sack_rate": 0.07,
-     "def_pressure": 0.136,
-     "def_st_epa": -0.1159,
-     "def_rz_td": 0.5556,
-     "def_finish": 3.9275,
-     "def_start_ytg": 69.0592,
-     "adj_net": -0.06199563986089563
-    },
-    "ranks": {
-     "off_epa": 31,
-     "off_pass_epa": 32,
-     "off_rush_epa": 9,
-     "off_success": 28,
-     "off_pass_success": 31,
-     "off_rush_success": 9,
-     "off_expl": 22,
-     "off_expl_pass": 31,
-     "off_expl_rush": 9,
-     "off_line_yards": 16,
-     "off_third": 27,
-     "off_rz_td": 23,
-     "off_finish": 22,
-     "off_st_epa": 24,
-     "off_havoc": 26,
-     "off_int_rate": 28,
-     "off_fumble_rate": 30,
-     "off_sack_rate": 17,
-     "off_pressure": 20,
-     "off_start_ytg": 18,
-     "def_epa": 15,
-     "def_pass_epa": 14,
-     "def_rush_epa": 26,
-     "def_success": 11,
-     "def_pass_success": 6,
-     "def_rush_success": 28,
-     "def_expl": 30,
-     "def_expl_pass": 27,
-     "def_expl_rush": 28,
-     "def_line_yards": 30,
-     "def_third": 2,
-     "def_rz_td": 9,
-     "def_finish": 14,
-     "def_havoc": 15,
-     "def_int_rate": 29,
-     "def_sack_rate": 10,
-     "def_pressure": 21,
-     "adj_net": 26
-    },
-    "sos": {
-     "value": -0.0148,
-     "rank": 31
-    },
-    "ol_out": [],
-    "dl_out": [
-     "Grover Stewart"
-    ]
-   },
-   "away": {
-    "key": "CIN",
-    "name": "Cincinnati Bengals",
-    "abbr": "CIN",
-    "rank": null,
-    "record": "9-5",
-    "metrics": {
-     "off_epa": 0.1063,
-     "off_pass_epa": 0.1868,
-     "off_rush_epa": -0.0617,
-     "off_success": 0.4961,
-     "off_pass_success": 0.5383,
-     "off_rush_success": 0.4077,
-     "off_expl_pass": 0.0786,
-     "off_expl_rush": 0.1185,
-     "off_expl": 0.0915,
-     "off_line_yards": 2.9415,
-     "off_third": 0.4885,
-     "off_havoc": 0.1322,
-     "off_int_rate": 0.0134,
-     "off_fumble_rate": 0.0113,
-     "off_sack_rate": 0.0485,
-     "off_pressure": 0.1622,
-     "off_st_epa": -0.0522,
-     "off_rz_td": 0.6538,
-     "off_finish": 4.4026,
-     "off_start_ytg": 68.8667,
-     "def_epa": 0.0392,
-     "def_pass_epa": 0.0773,
-     "def_rush_epa": -0.0272,
-     "def_success": 0.4576,
-     "def_pass_success": 0.4862,
-     "def_rush_success": 0.4079,
-     "def_expl_pass": 0.0953,
-     "def_expl_rush": 0.1057,
-     "def_expl": 0.0991,
-     "def_line_yards": 2.7459,
-     "def_third": 0.4656,
-     "def_havoc": 0.1399,
-     "def_int_rate": 0.0139,
-     "def_fumble_rate": 0.0209,
-     "def_sack_rate": 0.0624,
-     "def_pressure": 0.1317,
-     "def_st_epa": -0.049,
-     "def_rz_td": 0.4286,
-     "def_finish": 3.8904,
-     "def_start_ytg": 73.1007,
-     "adj_net": 0.026082339990923888
-    },
-    "ranks": {
-     "off_epa": 5,
-     "off_pass_epa": 5,
-     "off_rush_epa": 19,
-     "off_success": 5,
-     "off_pass_success": 2,
-     "off_rush_success": 20,
-     "off_expl": 7,
-     "off_expl_pass": 17,
-     "off_expl_rush": 4,
-     "off_line_yards": 5,
-     "off_third": 3,
-     "off_rz_td": 9,
-     "off_finish": 8,
-     "off_st_epa": 10,
-     "off_havoc": 9,
-     "off_int_rate": 8,
-     "off_fumble_rate": 7,
-     "off_sack_rate": 7,
-     "off_pressure": 25,
-     "off_start_ytg": 11,
-     "def_epa": 21,
-     "def_pass_epa": 17,
-     "def_rush_epa": 21,
-     "def_success": 22,
-     "def_pass_success": 25,
-     "def_rush_success": 12,
-     "def_expl": 29,
-     "def_expl_pass": 29,
-     "def_expl_rush": 27,
-     "def_line_yards": 13,
-     "def_third": 27,
-     "def_rz_td": 3,
-     "def_finish": 13,
-     "def_havoc": 20,
-     "def_int_rate": 25,
-     "def_sack_rate": 14,
-     "def_pressure": 23,
-     "adj_net": 13
-    },
-    "sos": {
-     "value": -0.0095,
-     "rank": 25
-    },
-    "ol_out": [],
-    "dl_out": []
-   },
-   "label": "Week 16",
-   "divisional": false,
-   "rest": {
-    "home": 7,
-    "away": 7
-   },
-   "travel_miles": {
-    "home": 0,
-    "away": 99
-   },
-   "zones_east": 0,
-   "body_clock": false,
-   "injuries": {
-    "home": [
-     {
-      "player": "Akeem Davis-Gaither",
-      "pos": "LB",
-      "status": "Injured Reserve",
-      "out": true,
-      "snap_share": 0.92,
-      "games": 8,
-      "note": "The Colts designated Davis-Gaither (knee) to return from injured reserve Tuesday, Aaron Wilson of KPRC 2 Houston reports.",
-      "date": "2026-12-23T00:39Z"
-     },
-     {
-      "player": "CJ Allen",
-      "pos": "LB",
-      "status": "Injured Reserve",
-      "out": true,
-      "snap_share": 0.64,
-      "games": 11,
-      "note": "The Colts placed Allen (hamstring) on injured reserve Tuesday.",
-      "date": "2026-12-22T19:32Z"
-     },
-     {
-      "player": "Grover Stewart",
-      "pos": "DT",
-      "status": "Injured Reserve",
-      "out": true,
-      "snap_share": 0.59,
-      "games": 14,
-      "note": "The Colts placed Stewart (calf) on injured reserve Tuesday.",
-      "date": "2026-12-22T19:24Z"
-     },
-     {
-      "player": "Justin Walley",
-      "pos": "CB",
-      "status": "Questionable",
-      "out": false,
-      "snap_share": 0.75,
-      "games": 12,
-      "note": "Walley (concussion) has been ruled out for the remainder of Sunday's game against the Titans, James Boyd of The Athletic reports.",
-      "date": "2026-12-20T19:09Z"
-     }
-    ],
-    "away": [
-     {
-      "player": "Joe Burrow",
-      "pos": "QB",
-      "status": "Questionable",
-      "out": false,
-      "snap_share": 0.98,
-      "games": 14,
-      "note": "Burrow (ribs) was spotted doing some throwing during the media-access portion of Wednesday's practice, Ben Baby of ESPN.com reports.",
-      "date": "2026-12-23T19:13Z"
-     },
-     {
-      "player": "Chase Brown",
-      "pos": "RB",
-      "status": "Questionable",
-      "out": false,
-      "snap_share": 0.69,
-      "games": 14,
-      "note": "Brown (ankle) expressed some optimism Wednesday that he'll be able to play Saturday against the Colts, Paul Dehner Jr. of The Athletic reports.",
-      "date": "2026-12-23T20:39Z"
-     }
-    ]
-   },
-   "qb": {
-    "home": {
-     "name": "Anthony Richardson",
-     "season_starter": "D.Jones",
-     "is_season_starter": false,
-     "dropback_share": 0.2,
-     "adjustment_pts": -0.7,
-     "status": null,
-     "confirmed": false,
-     "note": null
-    },
-    "away": {
-     "name": "Joe Burrow",
-     "season_starter": "J.Burrow",
-     "is_season_starter": true,
-     "dropback_share": 0.99,
-     "adjustment_pts": 0.0,
-     "status": null,
-     "confirmed": true,
-     "note": "Limited Tuesday and Wednesday with a rib injury; Zac Taylor says he will play (Bengals.com, NBC Sports)"
-    }
-   },
-   "consensus": {
-    "n_books": 7,
-    "home_spread": 7.0,
-    "total": 53.5
-   },
-   "sharp": {
-    "book": "Pinnacle",
-    "h2h": {
-     "home": 267,
-     "away": -321
-    },
-    "spreads": {
-     "home_point": 7.5,
-     "home": -125,
-     "away": 111
-    },
-    "totals": {
-     "point": 53.5,
-     "over": -111,
-     "under": -104
-    }
-   },
-   "movement": {
-    "since": "2026-12-23T01:06:49Z",
-    "spread": 0.0,
-    "total": 0.0,
-    "open_spread": 7,
-    "open_total": 53.5
-   },
-   "fair": {
-    "market_margin": -6.161,
-    "center": -7.694,
-    "market_total": 53.759,
-    "p_home_ml": 0.263,
-    "source": "sharp",
-    "raw_margin": -4.184,
-    "raw_total": 45.286,
-    "weight": 0.25,
-    "margin": -5.667,
-    "total": 51.641
-   },
-   "bets": [
-    {
-     "market": "totals",
-     "side": "under",
-     "point": 53.5,
-     "price": 100,
-     "book": "theScore Bet",
-     "p": 0.556,
-     "edge": 5.6
-    },
-    {
-     "market": "h2h",
-     "side": "home",
-     "point": null,
-     "price": 295,
-     "book": "FanDuel",
-     "p": 0.2751,
-     "edge": 2.2
-    },
-    {
-     "market": "spreads",
-     "side": "home",
-     "point": 7.0,
-     "price": -108,
-     "book": "BetMGM",
-     "p": 0.5297,
-     "edge": 1.04
-    },
-    {
-     "market": "h2h",
-     "side": "away",
-     "point": null,
-     "price": -325,
-     "book": "DraftKings",
-     "p": 0.7249,
-     "edge": -3.98
-    },
-    {
-     "market": "spreads",
-     "side": "away",
-     "point": -7.0,
-     "price": -106,
-     "book": "DraftKings",
-     "p": 0.4703,
-     "edge": -4.42
-    },
-    {
-     "market": "totals",
-     "side": "over",
-     "point": 53.5,
-     "price": -112,
-     "book": "BetRivers",
-     "p": 0.444,
-     "edge": -8.43
-    }
-   ],
-   "house_bets": [
-    {
-     "market": "totals",
-     "side": "under",
-     "point": 53.5,
-     "price": -105,
-     "book": "FanDuel",
-     "p": 0.556,
-     "edge": 4.38
-    },
-    {
-     "market": "h2h",
-     "side": "home",
-     "point": null,
-     "price": 295,
-     "book": "FanDuel",
-     "p": 0.2751,
-     "edge": 2.2
-    },
-    {
-     "market": "spreads",
-     "side": "home",
-     "point": 7.5,
-     "price": -120,
-     "book": "FanDuel",
-     "p": 0.5541,
-     "edge": 0.86
-    },
-    {
-     "market": "spreads",
-     "side": "away",
-     "point": -7.5,
-     "price": 100,
-     "book": "FanDuel",
-     "p": 0.4459,
-     "edge": -5.41
-    },
-    {
-     "market": "h2h",
-     "side": "away",
-     "point": null,
-     "price": -370,
-     "book": "FanDuel",
-     "p": 0.7249,
-     "edge": -6.24
-    },
-    {
-     "market": "totals",
-     "side": "over",
-     "point": 53.5,
-     "price": -115,
-     "book": "FanDuel",
-     "p": 0.444,
-     "edge": -9.09
-    }
-   ],
-   "by_book": {
-    "DraftKings": {
-     "market": "totals",
-     "side": "under",
-     "point": 53.5,
-     "price": -101,
-     "book": "DraftKings",
-     "p": 0.556,
-     "edge": 5.35
-    },
-    "FanDuel": {
-     "market": "totals",
-     "side": "under",
-     "point": 53.5,
-     "price": -105,
-     "book": "FanDuel",
-     "p": 0.556,
-     "edge": 4.38
-    },
-    "theScore Bet": {
-     "market": "totals",
-     "side": "under",
-     "point": 53.5,
-     "price": 100,
-     "book": "theScore Bet",
-     "p": 0.556,
-     "edge": 5.6
-    },
-    "BetRivers": {
-     "market": "totals",
-     "side": "under",
-     "point": 53.5,
-     "price": -110,
-     "book": "BetRivers",
-     "p": 0.556,
-     "edge": 3.22
-    },
-    "BetMGM": {
-     "market": "totals",
-     "side": "under",
-     "point": 54.0,
-     "price": -112,
-     "book": "BetMGM",
-     "p": 0.573,
-     "edge": 4.47
-    },
-    "Hard Rock Bet": {
-     "market": "totals",
-     "side": "under",
-     "point": 54.0,
-     "price": -110,
-     "book": "Hard Rock Bet",
-     "p": 0.573,
-     "edge": 4.92
-    },
-    "Hard Rock Bet (OH)": {
-     "market": "totals",
-     "side": "under",
-     "point": 54.0,
-     "price": -110,
-     "book": "Hard Rock Bet (OH)",
-     "p": 0.573,
-     "edge": 4.92
-    }
-   }
-  },
   "Ohio State": null
  },
  "nfl_through_week": 15,
@@ -1920,7 +1920,7 @@
      "off_int_rate": 28,
      "off_fumble_rate": 30,
      "off_sack_rate": 17,
-     "off_pressure": 20,
+     "off_pressure": 21,
      "off_start_ytg": 18,
      "def_epa": 15,
      "def_pass_epa": 14,
@@ -2017,7 +2017,7 @@
      "off_havoc": 9,
      "off_int_rate": 8,
      "off_fumble_rate": 7,
-     "off_sack_rate": 7,
+     "off_sack_rate": 8,
      "off_pressure": 25,
      "off_start_ytg": 11,
      "def_epa": 21,
@@ -2576,7 +2576,7 @@
      "off_pass_success": 22,
      "off_rush_success": 19,
      "off_expl": 14,
-     "off_expl_pass": 22,
+     "off_expl_pass": 21,
      "off_expl_rush": 12,
      "off_line_yards": 12,
      "off_third": 20,
@@ -2690,7 +2690,7 @@
      "def_rush_epa": 7,
      "def_success": 20,
      "def_pass_success": 21,
-     "def_rush_success": 17,
+     "def_rush_success": 16,
      "def_expl": 4,
      "def_expl_pass": 14,
      "def_expl_rush": 2,
@@ -4100,7 +4100,7 @@
      "def_pass_epa": 4,
      "def_rush_epa": 18,
      "def_success": 9,
-     "def_pass_success": 9,
+     "def_pass_success": 10,
      "def_rush_success": 7,
      "def_expl": 10,
      "def_expl_pass": 8,
@@ -5411,7 +5411,7 @@
      "off_pass_success": 20,
      "off_rush_success": 12,
      "off_expl": 10,
-     "off_expl_pass": 21,
+     "off_expl_pass": 22,
      "off_expl_rush": 7,
      "off_line_yards": 22,
      "off_third": 30,
@@ -5422,7 +5422,7 @@
      "off_int_rate": 15,
      "off_fumble_rate": 22,
      "off_sack_rate": 16,
-     "off_pressure": 21,
+     "off_pressure": 20,
      "off_start_ytg": 26,
      "def_epa": 17,
      "def_pass_epa": 18,
@@ -6204,7 +6204,7 @@
      "off_expl_pass": 27,
      "off_expl_rush": 13,
      "off_line_yards": 26,
-     "off_third": 17,
+     "off_third": 18,
      "off_rz_td": 21,
      "off_finish": 29,
      "off_st_epa": 21,
@@ -8092,7 +8092,7 @@
      "off_finish": 11,
      "off_st_epa": 22,
      "off_havoc": 1,
-     "off_int_rate": 11,
+     "off_int_rate": 12,
      "off_fumble_rate": 23,
      "off_sack_rate": 1,
      "off_pressure": 14,
@@ -8101,7 +8101,7 @@
      "def_pass_epa": 3,
      "def_rush_epa": 5,
      "def_success": 7,
-     "def_pass_success": 10,
+     "def_pass_success": 9,
      "def_rush_success": 8,
      "def_expl": 3,
      "def_expl_pass": 2,
@@ -8200,7 +8200,7 @@
      "def_rush_epa": 4,
      "def_success": 14,
      "def_pass_success": 11,
-     "def_rush_success": 16,
+     "def_rush_success": 17,
      "def_expl": 1,
      "def_expl_pass": 5,
      "def_expl_rush": 1,
@@ -8759,7 +8759,7 @@
      "off_finish": 2,
      "off_st_epa": 23,
      "off_havoc": 7,
-     "off_int_rate": 12,
+     "off_int_rate": 11,
      "off_fumble_rate": 9,
      "off_sack_rate": 3,
      "off_pressure": 8,
@@ -9473,7 +9473,7 @@
      "off_expl_pass": 9,
      "off_expl_rush": 1,
      "off_line_yards": 4,
-     "off_third": 18,
+     "off_third": 17,
      "off_rz_td": 7,
      "off_finish": 5,
      "off_st_epa": 14,
@@ -9562,7 +9562,7 @@
      "adj_net": -0.004020159213824925
     },
     "ranks": {
-     "off_epa": 12,
+     "off_epa": 13,
      "off_pass_epa": 14,
      "off_rush_epa": 18,
      "off_success": 20,
@@ -78271,165 +78271,165 @@
    }
   },
   "def_factor": {
-   "CLE": {
-    "pass": 0.939,
-    "rush": 1.001,
-    "rec": 0.939
-   },
-   "CHI": {
-    "pass": 1.041,
-    "rush": 0.985,
-    "rec": 1.041
-   },
-   "WAS": {
-    "pass": 1.117,
-    "rush": 0.89,
-    "rec": 1.117
-   },
-   "TEN": {
-    "pass": 1.158,
-    "rush": 1.068,
-    "rec": 1.158
-   },
-   "ATL": {
-    "pass": 1.041,
-    "rush": 1.034,
-    "rec": 1.041
-   },
-   "NYJ": {
-    "pass": 0.933,
-    "rush": 1.084,
-    "rec": 0.933
-   },
-   "DET": {
-    "pass": 1.127,
-    "rush": 0.806,
-    "rec": 1.127
-   },
-   "SEA": {
-    "pass": 0.768,
-    "rush": 0.803,
-    "rec": 0.768
-   },
-   "CIN": {
-    "pass": 1.058,
-    "rush": 1.107,
-    "rec": 1.058
-   },
-   "IND": {
-    "pass": 0.98,
-    "rush": 1.158,
-    "rec": 0.98
-   },
-   "TB": {
-    "pass": 1.023,
-    "rush": 0.827,
-    "rec": 1.023
-   },
    "LV": {
     "pass": 1.089,
     "rush": 1.197,
     "rec": 1.089
-   },
-   "LAC": {
-    "pass": 1.042,
-    "rush": 1.044,
-    "rec": 1.042
-   },
-   "ARI": {
-    "pass": 0.996,
-    "rush": 1.102,
-    "rec": 0.996
    },
    "SF": {
     "pass": 1.026,
     "rush": 0.734,
     "rec": 1.026
    },
+   "LA": {
+    "pass": 0.885,
+    "rush": 0.865,
+    "rec": 0.885
+   },
+   "LAC": {
+    "pass": 1.042,
+    "rush": 1.044,
+    "rec": 1.042
+   },
+   "CHI": {
+    "pass": 1.041,
+    "rush": 0.985,
+    "rec": 1.041
+   },
    "PIT": {
     "pass": 0.991,
     "rush": 0.737,
     "rec": 0.991
-   },
-   "CAR": {
-    "pass": 1.079,
-    "rush": 1.087,
-    "rec": 1.079
-   },
-   "MIN": {
-    "pass": 0.835,
-    "rush": 0.968,
-    "rec": 0.835
    },
    "KC": {
     "pass": 0.879,
     "rush": 0.946,
     "rec": 0.879
    },
-   "DAL": {
-    "pass": 1.042,
-    "rush": 1.342,
-    "rec": 1.042
+   "JAX": {
+    "pass": 0.995,
+    "rush": 0.75,
+    "rec": 0.995
+   },
+   "ATL": {
+    "pass": 1.041,
+    "rush": 1.034,
+    "rec": 1.041
+   },
+   "CAR": {
+    "pass": 1.079,
+    "rush": 1.087,
+    "rec": 1.079
+   },
+   "NE": {
+    "pass": 1.018,
+    "rush": 0.988,
+    "rec": 1.018
+   },
+   "TEN": {
+    "pass": 1.158,
+    "rush": 1.068,
+    "rec": 1.158
+   },
+   "TB": {
+    "pass": 1.023,
+    "rush": 0.827,
+    "rec": 1.023
    },
    "MIA": {
     "pass": 0.976,
     "rush": 1.037,
     "rec": 0.976
    },
-   "BUF": {
-    "pass": 1.074,
-    "rush": 0.885,
-    "rec": 1.074
+   "DEN": {
+    "pass": 0.98,
+    "rush": 1.093,
+    "rec": 0.98
    },
-   "HOU": {
-    "pass": 0.978,
-    "rush": 0.985,
-    "rec": 0.978
+   "CIN": {
+    "pass": 1.058,
+    "rush": 1.107,
+    "rec": 1.058
+   },
+   "ARI": {
+    "pass": 0.996,
+    "rush": 1.102,
+    "rec": 0.996
    },
    "NO": {
     "pass": 1.034,
     "rush": 1.18,
     "rec": 1.034
    },
-   "GB": {
-    "pass": 0.889,
-    "rush": 1.143,
-    "rec": 0.889
+   "MIN": {
+    "pass": 0.835,
+    "rush": 0.968,
+    "rec": 0.835
    },
-   "PHI": {
-    "pass": 1.041,
-    "rush": 1.165,
-    "rec": 1.041
-   },
-   "JAX": {
-    "pass": 0.995,
-    "rush": 0.75,
-    "rec": 0.995
-   },
-   "DEN": {
-    "pass": 0.98,
-    "rush": 1.093,
-    "rec": 0.98
-   },
-   "LA": {
-    "pass": 0.885,
-    "rush": 0.865,
-    "rec": 0.885
-   },
-   "BAL": {
-    "pass": 1.043,
-    "rush": 0.9,
-    "rec": 1.043
+   "NYJ": {
+    "pass": 0.933,
+    "rush": 1.084,
+    "rec": 0.933
    },
    "NYG": {
     "pass": 0.919,
     "rush": 1.09,
     "rec": 0.919
    },
-   "NE": {
-    "pass": 1.018,
-    "rush": 0.988,
-    "rec": 1.018
+   "CLE": {
+    "pass": 0.939,
+    "rush": 1.001,
+    "rec": 0.939
+   },
+   "BUF": {
+    "pass": 1.074,
+    "rush": 0.885,
+    "rec": 1.074
+   },
+   "SEA": {
+    "pass": 0.768,
+    "rush": 0.803,
+    "rec": 0.768
+   },
+   "IND": {
+    "pass": 0.98,
+    "rush": 1.158,
+    "rec": 0.98
+   },
+   "BAL": {
+    "pass": 1.043,
+    "rush": 0.9,
+    "rec": 1.043
+   },
+   "PHI": {
+    "pass": 1.041,
+    "rush": 1.165,
+    "rec": 1.041
+   },
+   "DET": {
+    "pass": 1.127,
+    "rush": 0.806,
+    "rec": 1.127
+   },
+   "HOU": {
+    "pass": 0.978,
+    "rush": 0.985,
+    "rec": 0.978
+   },
+   "WAS": {
+    "pass": 1.117,
+    "rush": 0.89,
+    "rec": 1.117
+   },
+   "DAL": {
+    "pass": 1.042,
+    "rush": 1.342,
+    "rec": 1.042
+   },
+   "GB": {
+    "pass": 0.889,
+    "rush": 1.143,
+    "rec": 0.889
    }
   }
  },
@@ -78658,7 +78658,7 @@
      "def_rush_success": 119,
      "def_expl": 59,
      "def_expl_pass": 13,
-     "def_expl_rush": 121,
+     "def_expl_rush": 120,
      "def_line_yards": 89,
      "def_third": 84,
      "def_rz_td": 92,
@@ -78795,8 +78795,8 @@
      "def_finish": 77,
      "def_havoc": 59,
      "def_int_rate": 15,
-     "def_sack_rate": 78,
-     "def_pressure": 78,
+     "def_sack_rate": 77,
+     "def_pressure": 77,
      "adj_net": 59
     },
     "sos": {
@@ -79272,10 +79272,10 @@
      "off_line_yards": 55,
      "off_third": 108,
      "off_rz_td": 100,
-     "off_finish": 94,
+     "off_finish": 95,
      "off_st_epa": 106,
      "off_havoc": 43,
-     "off_int_rate": 117,
+     "off_int_rate": 116,
      "off_fumble_rate": 83,
      "off_sack_rate": 34,
      "off_pressure": 34,
@@ -79292,9 +79292,9 @@
      "def_line_yards": 1,
      "def_third": 66,
      "def_rz_td": 59,
-     "def_finish": 55,
+     "def_finish": 54,
      "def_havoc": 9,
-     "def_int_rate": 28,
+     "def_int_rate": 27,
      "def_sack_rate": 62,
      "def_pressure": 62,
      "adj_net": 102
@@ -79392,7 +79392,7 @@
     },
     "ranks": {
      "off_epa": 26,
-     "off_pass_epa": 27,
+     "off_pass_epa": 28,
      "off_rush_epa": 36,
      "off_success": 29,
      "off_pass_success": 20,
@@ -79411,7 +79411,7 @@
      "off_sack_rate": 12,
      "off_pressure": 12,
      "off_start_ytg": 2,
-     "def_epa": 43,
+     "def_epa": 44,
      "def_pass_epa": 47,
      "def_rush_epa": 55,
      "def_success": 26,
@@ -79426,8 +79426,8 @@
      "def_finish": 40,
      "def_havoc": 63,
      "def_int_rate": 68,
-     "def_sack_rate": 26,
-     "def_pressure": 26,
+     "def_sack_rate": 27,
+     "def_pressure": 27,
      "adj_net": 32
     },
     "sos": {
@@ -79894,7 +79894,7 @@
      "off_epa": 47,
      "off_pass_epa": 47,
      "off_rush_epa": 66,
-     "off_success": 21,
+     "off_success": 20,
      "off_pass_success": 13,
      "off_rush_success": 48,
      "off_expl": 87,
@@ -79907,7 +79907,7 @@
      "off_st_epa": 64,
      "off_havoc": 60,
      "off_int_rate": 79,
-     "off_fumble_rate": 74,
+     "off_fumble_rate": 73,
      "off_sack_rate": 93,
      "off_pressure": 93,
      "off_start_ytg": 65,
@@ -79925,7 +79925,7 @@
      "def_rz_td": 30,
      "def_finish": 36,
      "def_havoc": 133,
-     "def_int_rate": 54,
+     "def_int_rate": 53,
      "def_sack_rate": 108,
      "def_pressure": 108,
      "adj_net": 35
@@ -80554,7 +80554,7 @@
      "def_expl_rush": 83,
      "def_line_yards": 137,
      "def_third": 117,
-     "def_rz_td": 100,
+     "def_rz_td": 101,
      "def_finish": 90,
      "def_havoc": 127,
      "def_int_rate": 18,
@@ -80684,10 +80684,10 @@
      "def_expl_pass": 123,
      "def_expl_rush": 79,
      "def_line_yards": 121,
-     "def_third": 17,
+     "def_third": 18,
      "def_rz_td": 91,
      "def_finish": 67,
-     "def_havoc": 114,
+     "def_havoc": 115,
      "def_int_rate": 32,
      "def_sack_rate": 124,
      "def_pressure": 124,
@@ -81156,7 +81156,7 @@
      "adj_net": -0.02111638564911918
     },
     "ranks": {
-     "off_epa": 77,
+     "off_epa": 76,
      "off_pass_epa": 58,
      "off_rush_epa": 104,
      "off_success": 77,
@@ -81307,7 +81307,7 @@
      "def_pass_epa": 39,
      "def_rush_epa": 84,
      "def_success": 51,
-     "def_pass_success": 36,
+     "def_pass_success": 35,
      "def_rush_success": 72,
      "def_expl": 121,
      "def_expl_pass": 112,
@@ -81802,7 +81802,7 @@
      "off_st_epa": 71,
      "off_havoc": 122,
      "off_int_rate": 32,
-     "off_fumble_rate": 111,
+     "off_fumble_rate": 110,
      "off_sack_rate": 115,
      "off_pressure": 115,
      "off_start_ytg": 47,
@@ -81818,7 +81818,7 @@
      "def_line_yards": 25,
      "def_third": 73,
      "def_rz_td": 87,
-     "def_finish": 79,
+     "def_finish": 78,
      "def_havoc": 16,
      "def_int_rate": 129,
      "def_sack_rate": 70,
@@ -81946,7 +81946,7 @@
      "def_expl_rush": 90,
      "def_line_yards": 131,
      "def_third": 135,
-     "def_rz_td": 110,
+     "def_rz_td": 108,
      "def_finish": 122,
      "def_havoc": 138,
      "def_int_rate": 82,
@@ -82433,7 +82433,7 @@
      "off_st_epa": 50,
      "off_havoc": 100,
      "off_int_rate": 24,
-     "off_fumble_rate": 32,
+     "off_fumble_rate": 33,
      "off_sack_rate": 95,
      "off_pressure": 95,
      "off_start_ytg": 117,
@@ -82444,14 +82444,14 @@
      "def_pass_success": 13,
      "def_rush_success": 89,
      "def_expl": 64,
-     "def_expl_pass": 30,
+     "def_expl_pass": 31,
      "def_expl_rush": 92,
      "def_line_yards": 93,
      "def_third": 61,
-     "def_rz_td": 36,
+     "def_rz_td": 37,
      "def_finish": 23,
      "def_havoc": 76,
-     "def_int_rate": 117,
+     "def_int_rate": 116,
      "def_sack_rate": 33,
      "def_pressure": 33,
      "adj_net": 27
@@ -82555,7 +82555,7 @@
      "off_expl_rush": 11,
      "off_line_yards": 116,
      "off_third": 72,
-     "off_rz_td": 50,
+     "off_rz_td": 54,
      "off_finish": 48,
      "off_st_epa": 78,
      "off_havoc": 39,
@@ -82575,7 +82575,7 @@
      "def_expl_rush": 51,
      "def_line_yards": 18,
      "def_third": 25,
-     "def_rz_td": 32,
+     "def_rz_td": 33,
      "def_finish": 14,
      "def_havoc": 74,
      "def_int_rate": 133,
@@ -83060,7 +83060,7 @@
      "off_st_epa": 84,
      "off_havoc": 56,
      "off_int_rate": 104,
-     "off_fumble_rate": 106,
+     "off_fumble_rate": 107,
      "off_sack_rate": 67,
      "off_pressure": 67,
      "off_start_ytg": 111,
@@ -83075,7 +83075,7 @@
      "def_expl_rush": 45,
      "def_line_yards": 52,
      "def_third": 87,
-     "def_rz_td": 62,
+     "def_rz_td": 60,
      "def_finish": 83,
      "def_havoc": 106,
      "def_int_rate": 126,
@@ -83189,9 +83189,9 @@
      "off_st_epa": 122,
      "off_havoc": 62,
      "off_int_rate": 50,
-     "off_fumble_rate": 78,
-     "off_sack_rate": 55,
-     "off_pressure": 55,
+     "off_fumble_rate": 79,
+     "off_sack_rate": 54,
+     "off_pressure": 54,
      "off_start_ytg": 46,
      "def_epa": 11,
      "def_pass_epa": 22,
@@ -83199,7 +83199,7 @@
      "def_success": 15,
      "def_pass_success": 28,
      "def_rush_success": 19,
-     "def_expl": 95,
+     "def_expl": 94,
      "def_expl_pass": 45,
      "def_expl_rush": 114,
      "def_line_yards": 6,
@@ -83207,7 +83207,7 @@
      "def_rz_td": 43,
      "def_finish": 39,
      "def_havoc": 2,
-     "def_int_rate": 29,
+     "def_int_rate": 28,
      "def_sack_rate": 47,
      "def_pressure": 47,
      "adj_net": 74
@@ -83701,7 +83701,7 @@
      "def_success": 17,
      "def_pass_success": 4,
      "def_rush_success": 66,
-     "def_expl": 94,
+     "def_expl": 95,
      "def_expl_pass": 46,
      "def_expl_rush": 122,
      "def_line_yards": 103,
@@ -83811,16 +83811,16 @@
      "off_pass_success": 9,
      "off_rush_success": 23,
      "off_expl": 17,
-     "off_expl_pass": 22,
-     "off_expl_rush": 30,
+     "off_expl_pass": 23,
+     "off_expl_rush": 31,
      "off_line_yards": 27,
      "off_third": 93,
-     "off_rz_td": 51,
+     "off_rz_td": 53,
      "off_finish": 22,
      "off_st_epa": 44,
      "off_havoc": 11,
-     "off_int_rate": 88,
-     "off_fumble_rate": 68,
+     "off_int_rate": 89,
+     "off_fumble_rate": 69,
      "off_sack_rate": 8,
      "off_pressure": 8,
      "off_start_ytg": 63,
@@ -84952,7 +84952,7 @@
      "def_pass_success": 63,
      "def_rush_success": 79,
      "def_expl": 61,
-     "def_expl_pass": 70,
+     "def_expl_pass": 71,
      "def_expl_rush": 53,
      "def_line_yards": 30,
      "def_third": 85,
@@ -85053,7 +85053,7 @@
     },
     "ranks": {
      "off_epa": 14,
-     "off_pass_epa": 28,
+     "off_pass_epa": 27,
      "off_rush_epa": 8,
      "off_success": 23,
      "off_pass_success": 33,
@@ -85063,12 +85063,12 @@
      "off_expl_rush": 4,
      "off_line_yards": 74,
      "off_third": 36,
-     "off_rz_td": 52,
+     "off_rz_td": 50,
      "off_finish": 44,
      "off_st_epa": 12,
      "off_havoc": 106,
      "off_int_rate": 17,
-     "off_fumble_rate": 69,
+     "off_fumble_rate": 68,
      "off_sack_rate": 48,
      "off_pressure": 48,
      "off_start_ytg": 11,
@@ -85083,7 +85083,7 @@
      "def_expl_rush": 30,
      "def_line_yards": 88,
      "def_third": 13,
-     "def_rz_td": 37,
+     "def_rz_td": 36,
      "def_finish": 18,
      "def_havoc": 41,
      "def_int_rate": 21,
@@ -85559,14 +85559,14 @@
      "off_expl_rush": 42,
      "off_line_yards": 25,
      "off_third": 81,
-     "off_rz_td": 104,
+     "off_rz_td": 105,
      "off_finish": 77,
      "off_st_epa": 109,
      "off_havoc": 42,
-     "off_int_rate": 16,
+     "off_int_rate": 15,
      "off_fumble_rate": 94,
-     "off_sack_rate": 103,
-     "off_pressure": 103,
+     "off_sack_rate": 102,
+     "off_pressure": 102,
      "off_start_ytg": 48,
      "def_epa": 69,
      "def_pass_epa": 61,
@@ -85678,7 +85678,7 @@
      "off_epa": 50,
      "off_pass_epa": 34,
      "off_rush_epa": 88,
-     "off_success": 70,
+     "off_success": 71,
      "off_pass_success": 41,
      "off_rush_success": 106,
      "off_expl": 86,
@@ -85706,7 +85706,7 @@
      "def_expl_rush": 105,
      "def_line_yards": 31,
      "def_third": 2,
-     "def_rz_td": 99,
+     "def_rz_td": 98,
      "def_finish": 49,
      "def_havoc": 23,
      "def_int_rate": 33,
@@ -86186,7 +86186,7 @@
      "off_st_epa": 15,
      "off_havoc": 129,
      "off_int_rate": 86,
-     "off_fumble_rate": 99,
+     "off_fumble_rate": 98,
      "off_sack_rate": 79,
      "off_pressure": 79,
      "off_start_ytg": 29,
@@ -86309,11 +86309,11 @@
      "off_line_yards": 45,
      "off_third": 7,
      "off_rz_td": 21,
-     "off_finish": 4,
+     "off_finish": 5,
      "off_st_epa": 42,
      "off_havoc": 2,
      "off_int_rate": 10,
-     "off_fumble_rate": 17,
+     "off_fumble_rate": 18,
      "off_sack_rate": 27,
      "off_pressure": 27,
      "off_start_ytg": 75,
@@ -86805,8 +86805,8 @@
      "off_finish": 19,
      "off_st_epa": 33,
      "off_havoc": 44,
-     "off_int_rate": 58,
-     "off_fumble_rate": 16,
+     "off_int_rate": 59,
+     "off_fumble_rate": 17,
      "off_sack_rate": 38,
      "off_pressure": 38,
      "off_start_ytg": 93,
@@ -86946,13 +86946,13 @@
      "def_pass_success": 98,
      "def_rush_success": 63,
      "def_expl": 14,
-     "def_expl_pass": 31,
+     "def_expl_pass": 30,
      "def_expl_rush": 23,
      "def_line_yards": 76,
      "def_third": 121,
      "def_rz_td": 118,
      "def_finish": 104,
-     "def_havoc": 27,
+     "def_havoc": 28,
      "def_int_rate": 102,
      "def_sack_rate": 12,
      "def_pressure": 12,
@@ -87440,7 +87440,7 @@
      "def_success": 2,
      "def_pass_success": 1,
      "def_rush_success": 10,
-     "def_expl": 23,
+     "def_expl": 22,
      "def_expl_pass": 66,
      "def_expl_rush": 13,
      "def_line_yards": 20,
@@ -87559,7 +87559,7 @@
      "off_st_epa": 37,
      "off_havoc": 40,
      "off_int_rate": 57,
-     "off_fumble_rate": 60,
+     "off_fumble_rate": 61,
      "off_sack_rate": 29,
      "off_pressure": 29,
      "off_start_ytg": 13,
@@ -87571,9 +87571,9 @@
      "def_rush_success": 115,
      "def_expl": 57,
      "def_expl_pass": 47,
-     "def_expl_rush": 71,
+     "def_expl_rush": 72,
      "def_line_yards": 79,
-     "def_third": 55,
+     "def_third": 56,
      "def_rz_td": 130,
      "def_finish": 135,
      "def_havoc": 60,
@@ -88054,7 +88054,7 @@
      "off_st_epa": 49,
      "off_havoc": 8,
      "off_int_rate": 78,
-     "off_fumble_rate": 77,
+     "off_fumble_rate": 78,
      "off_sack_rate": 15,
      "off_pressure": 15,
      "off_start_ytg": 88,
@@ -88066,10 +88066,10 @@
      "def_rush_success": 82,
      "def_expl": 83,
      "def_expl_pass": 90,
-     "def_expl_rush": 75,
+     "def_expl_rush": 76,
      "def_line_yards": 62,
      "def_third": 114,
-     "def_rz_td": 33,
+     "def_rz_td": 32,
      "def_finish": 66,
      "def_havoc": 29,
      "def_int_rate": 58,
@@ -88175,14 +88175,14 @@
      "off_rush_success": 36,
      "off_expl": 48,
      "off_expl_pass": 43,
-     "off_expl_rush": 67,
+     "off_expl_rush": 65,
      "off_line_yards": 65,
      "off_third": 14,
      "off_rz_td": 57,
      "off_finish": 28,
      "off_st_epa": 28,
      "off_havoc": 19,
-     "off_int_rate": 77,
+     "off_int_rate": 76,
      "off_fumble_rate": 66,
      "off_sack_rate": 7,
      "off_pressure": 7,
@@ -88194,7 +88194,7 @@
      "def_pass_success": 105,
      "def_rush_success": 53,
      "def_expl": 55,
-     "def_expl_pass": 110,
+     "def_expl_pass": 109,
      "def_expl_rush": 25,
      "def_line_yards": 33,
      "def_third": 77,
@@ -88678,7 +88678,7 @@
      "off_st_epa": 46,
      "off_havoc": 21,
      "off_int_rate": 37,
-     "off_fumble_rate": 40,
+     "off_fumble_rate": 39,
      "off_sack_rate": 4,
      "off_pressure": 4,
      "off_start_ytg": 26,
@@ -88803,10 +88803,10 @@
      "off_expl_rush": 121,
      "off_line_yards": 96,
      "off_third": 77,
-     "off_rz_td": 107,
+     "off_rz_td": 106,
      "off_finish": 117,
      "off_st_epa": 26,
-     "off_havoc": 67,
+     "off_havoc": 68,
      "off_int_rate": 22,
      "off_fumble_rate": 87,
      "off_sack_rate": 64,
@@ -89301,10 +89301,10 @@
      "off_line_yards": 14,
      "off_third": 15,
      "off_rz_td": 22,
-     "off_finish": 5,
+     "off_finish": 4,
      "off_st_epa": 1,
      "off_havoc": 1,
-     "off_int_rate": 12,
+     "off_int_rate": 11,
      "off_fumble_rate": 1,
      "off_sack_rate": 1,
      "off_pressure": 1,
@@ -89320,12 +89320,12 @@
      "def_expl_rush": 2,
      "def_line_yards": 27,
      "def_third": 69,
-     "def_rz_td": 26,
+     "def_rz_td": 25,
      "def_finish": 20,
      "def_havoc": 32,
      "def_int_rate": 6,
-     "def_sack_rate": 49,
-     "def_pressure": 49,
+     "def_sack_rate": 48,
+     "def_pressure": 48,
      "adj_net": 1
     },
     "sos": {
@@ -89440,7 +89440,7 @@
      "def_pass_epa": 55,
      "def_rush_epa": 2,
      "def_success": 25,
-     "def_pass_success": 48,
+     "def_pass_success": 49,
      "def_rush_success": 12,
      "def_expl": 5,
      "def_expl_pass": 20,
@@ -89451,8 +89451,8 @@
      "def_finish": 4,
      "def_havoc": 62,
      "def_int_rate": 67,
-     "def_sack_rate": 25,
-     "def_pressure": 25,
+     "def_sack_rate": 26,
+     "def_pressure": 26,
      "adj_net": 16
     },
     "sos": {
@@ -89940,7 +89940,7 @@
      "def_expl_rush": 17,
      "def_line_yards": 55,
      "def_third": 22,
-     "def_rz_td": 106,
+     "def_rz_td": 111,
      "def_finish": 24,
      "def_havoc": 37,
      "def_int_rate": 36,
@@ -90047,7 +90047,7 @@
      "off_expl_rush": 70,
      "off_line_yards": 64,
      "off_third": 9,
-     "off_rz_td": 34,
+     "off_rz_td": 35,
      "off_finish": 17,
      "off_st_epa": 36,
      "off_havoc": 66,
@@ -90536,7 +90536,7 @@
      "off_pass_success": 8,
      "off_rush_success": 25,
      "off_expl": 8,
-     "off_expl_pass": 7,
+     "off_expl_pass": 6,
      "off_expl_rush": 20,
      "off_line_yards": 12,
      "off_third": 3,
@@ -90560,7 +90560,7 @@
      "def_expl_rush": 37,
      "def_line_yards": 34,
      "def_third": 44,
-     "def_rz_td": 29,
+     "def_rz_td": 28,
      "def_finish": 13,
      "def_havoc": 69,
      "def_int_rate": 125,
@@ -90665,18 +90665,18 @@
      "off_pass_success": 75,
      "off_rush_success": 65,
      "off_expl": 85,
-     "off_expl_pass": 75,
+     "off_expl_pass": 74,
      "off_expl_rush": 79,
      "off_line_yards": 80,
      "off_third": 68,
-     "off_rz_td": 59,
+     "off_rz_td": 58,
      "off_finish": 11,
      "off_st_epa": 82,
      "off_havoc": 128,
-     "off_int_rate": 89,
-     "off_fumble_rate": 79,
-     "off_sack_rate": 114,
-     "off_pressure": 114,
+     "off_int_rate": 88,
+     "off_fumble_rate": 77,
+     "off_sack_rate": 113,
+     "off_pressure": 113,
      "off_start_ytg": 38,
      "def_epa": 4,
      "def_pass_epa": 6,
@@ -91236,7 +91236,7 @@
    "off_success": 6,
    "off_pass_success": 6,
    "off_rush_success": 12,
-   "off_expl": 51,
+   "off_expl": 50,
    "off_expl_pass": 25,
    "off_expl_rush": 104,
    "off_line_yards": 16,
@@ -91260,8 +91260,8 @@
    "def_expl_pass": 3,
    "def_expl_rush": 11,
    "def_line_yards": 5,
-   "def_third": 82,
-   "def_rz_td": 52,
+   "def_third": 81,
+   "def_rz_td": 51,
    "def_finish": 61,
    "def_havoc": 57,
    "def_int_rate": 118,
