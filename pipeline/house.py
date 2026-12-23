@@ -70,7 +70,7 @@ def leg(x: dict, cfg: dict) -> dict:
     return out
 
 
-def multi(c: dict, cfg: dict) -> dict:
+def multi(c: dict, cfg: dict, lg: str) -> dict:
     """A cross-game parlay: the legs, the payout and the edge at my_book. No payout is shown unless every leg has a line there."""
     me = cfg["my_book"]["name"]
     c["basis"] = {k: c[k] for k in BASIS if k in c}
@@ -89,7 +89,7 @@ def multi(c: dict, cfg: dict) -> dict:
           "combined": {"decimal": px["decimal"], "american": px["american"], "book_implied_prob": px["implied"], "model_joint_prob": None if joint is None else round(joint, 4)}}
     weak = min(L, key=lambda x: x["p"] or 0)
     c["biggest_risk"] = f"All {len(L)} legs must hit" + (f"; {weak['pick']} is the least likely at {100 * weak['p']:.0f}% in the model." if weak["p"] else ".")
-    if c["kind"].startswith("+500") and px["decimal"] <= 6:
+    if lg == "nfl" and px["decimal"] <= 6:
         c["window_note"] = f"{me} pays less than +500 on these legs."
     return c
 
@@ -110,15 +110,15 @@ def sgp(b: dict, cfg: dict) -> dict:
 
 def apply(p: dict, cfg: dict) -> dict:
     """picks.make() output in, the same picks at my_book out."""
-    card = lambda c: c if c.get("empty") else multi(c, cfg) if "legs" in c else single(c, cfg)
+    card = lambda c, lg: c if c.get("empty") else multi(c, cfg, lg) if "legs" in c else single(c, cfg)
     for lg in ("nfl", "cfb"):
-        p[lg]["cards"] = [card(c) for c in p[lg]["cards"]]
+        p[lg]["cards"] = [card(c, lg) for c in p[lg]["cards"]]
     for t in p.values():
         if isinstance(t, dict) and t.get("playing"):
             a, b, c = t["bets"]
-            t["bets"] = [card(a), sgp(b, cfg), sgp(c, cfg)]
+            t["bets"] = [single(a, cfg) if not a.get("empty") else a, sgp(b, cfg), sgp(c, cfg)]
     me = cfg["my_book"]["name"]
-    for name, c in [(c["kind"], c) for lg in ("nfl", "cfb") for c in p[lg]["cards"]] + [(f"{k} {b['kind']}", b) for k, t in p.items() if isinstance(t, dict) and t.get("playing") for b in t["bets"]]:
+    for name, c in [(f"{lg.upper()} {c['kind']}", c) for lg in ("nfl", "cfb") for c in p[lg]["cards"]] + [(f"{k} {b['kind']}", b) for k, t in p.items() if isinstance(t, dict) and t.get("playing") for b in t["bets"]]:
         for x in c.get("legs") or [c]:
             if "elsewhere" in x and x["price"] is None:
                 p["fallbacks"].append(f"No {me} line: {name}, {x.get('pick') or x['pick_label']}")

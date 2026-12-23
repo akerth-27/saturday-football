@@ -142,7 +142,7 @@ class Run:
             end, start = utc(self.m["slate_end_utc"][lg]), utc(self.m["slate_start_utc"])
             seen = [("row " + r["game"], r["commence"], r["id"]) for r in self.d[lg]["rows"]]
             for c in self.cards(lg):
-                seen += [(c["kind"], x["commence"], x["game_id"]) for x in (c.get("legs") or [c]) if not c.get("empty")]
+                seen += [(f"{lg.upper()} {c['kind']}", x["commence"], x["game_id"]) for x in (c.get("legs") or [c]) if not c.get("empty")]
             for name, t, i in seen:
                 if not self.run < utc(t) <= end or utc(t) < min(start, end) and self.m["preview"]:
                     bad.append(f"{name} kicks off at {t}, outside {self.m['run_timestamp_utc']} to {self.m['slate_end_utc'][lg]}")
@@ -184,8 +184,12 @@ class Run:
             if dog["side"] != "home" or g["neutral"] or g["consensus"].get("home_spread", 0) < 0.5 or dog["basis"]["point"] < 0.5:
                 bad.append("Home Dog is not a home underdog in sportsbook sign")
         dog = self.cards("cfb")[1]
-        if not dog.get("empty") and dog["basis"]["point"] < 0.5:
-            bad.append("Underdog card is not getting points")
+        if self.d["cfb"]["cards"][1]["kind"] != "Underdog of the Week":
+            bad.append("the second college card is not named Underdog of the Week")
+        if not dog.get("empty"):
+            home = self.G[dog["game_id"]]["consensus"].get("home_spread") or 0
+            if dog["market"] != "h2h" or dog["basis"]["price"] < 100 or home * (1 if dog["side"] == "home" else -1) < 0.5:
+                bad.append("Underdog of the Week is not a betting underdog to win outright")
         self.ok("spread_sign", bad)
 
     def prices(self):
@@ -251,6 +255,11 @@ class Run:
                         bad.append(f"{name}: the pick does not name {me['name']}'s number {want}")
                     if not many and "N/A" not in (o["model_edge_pct"], c["model_edge_pct"]) and (o["model_edge_pct"] - c["model_edge_pct"] >= gap) != bool(c.get("elsewhere")):
                         bad.append(f"{name}: the note about a better number elsewhere is wrong")
+            if "spread_line" in c:
+                b = next((b for b in self.G[c["game_id"]]["books"].values() if b.get("key") == me["key"]), {}).get("spreads")
+                want = f"{text('spreads', c['side'], at(b, 'spreads', c['side']))} ({b[c['side']]:+d})" if b else "N/A"
+                if c["spread_line"] != want:
+                    bad.append(f"{name}: spread {c['spread_line']}, {me['name']} has {want}")
             if "ml_price" in c:
                 ml = next((b for b in self.G[c["game_id"]]["books"].values() if b.get("key") == me["key"]), {}).get("h2h", {}).get(c["side"]) if c["price"] is not None else None
                 if c["ml_price"] != ml:

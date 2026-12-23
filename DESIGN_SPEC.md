@@ -151,7 +151,7 @@ Micro-headers are fixed labels. The facts under them come only from the data. Ev
 | Ohio State Buckeyes | Defend the 'Shoe, Buckeye Leaf Breakdown, Classic O Read |
 
 ## 10. Numbers and motion
-- Spreads always carry `+` or `-`. Underdog picks show spread and moneyline.
+- Spreads always carry `+` or `-`. Underdog picks show spread and moneyline. The college underdog is a moneyline pick, with the spread beside it.
 - Parlay prices show decimal and American side by side. Same-game parlays never show a combined price.
 - Kickoffs read `EST` or `EDT`, by date, in place of today's `ET`. The page builder and the validator must change together.
 - Drawers open and close in 150 ms or less, with CSS only. No motion when the device asks for reduced motion. No looping animation.
