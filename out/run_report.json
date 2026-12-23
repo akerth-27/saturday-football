@@ -1,8 +1,8 @@
 {
  "all_passed": true,
  "gmail_draft_status": "skipped_preview",
- "validated_at_utc": "2026-12-23T21:27:05Z",
- "run_timestamp_utc": "2026-12-23T12:11:01Z",
+ "validated_at_utc": "2026-12-23T21:41:49Z",
+ "run_timestamp_utc": "2026-12-23T21:41:46Z",
  "slate_start_utc": "2026-12-26T05:00:00Z",
  "slate_end_utc": {
   "nfl": "2026-12-29T05:00:00Z",
@@ -15,13 +15,13 @@
  "prop_mode": "ohio_legal",
  "preview": true,
  "dashboard_url": "https://akerth-27.github.io/saturday-football/",
- "odds_captured_utc": "2026-12-23T12:07:00Z",
- "weather_captured_utc": "2026-12-23T12:07:15Z",
+ "odds_captured_utc": "2026-12-23T21:38:51Z",
+ "weather_captured_utc": "2026-12-23T21:39:06Z",
  "email_mode": "auto_send",
  "email_bytes": 3366,
  "odds_credits": {
-  "remaining": 470,
-  "used": 30,
+  "remaining": 380,
+  "used": 120,
   "last": 6
  },
  "books_sampled": [
@@ -64,55 +64,55 @@
  "feeds": {
   "espn_cfb": {
    "source": "ESPN scoreboard",
-   "fetched_at": "2026-12-23T12:07:08Z"
+   "fetched_at": "2026-12-23T21:38:59Z"
   },
   "espn_fpi": {
    "source": "ESPN FPI",
-   "fetched_at": "2026-12-23T12:07:10Z"
+   "fetched_at": "2026-12-23T21:39:01Z"
   },
   "espn_nfl": {
    "source": "ESPN scoreboard",
-   "fetched_at": "2026-12-23T12:07:04Z"
+   "fetched_at": "2026-12-23T21:38:55Z"
   },
   "espn_osu": {
    "source": "ESPN team schedule",
-   "fetched_at": "2026-12-23T12:07:09Z"
+   "fetched_at": "2026-12-23T21:39:00Z"
   },
   "espn_sp": {
    "source": "ESPN SP+ (Dec 20)",
-   "fetched_at": "2026-12-23T12:08:22Z"
+   "fetched_at": "2026-12-23T21:40:15Z"
   },
   "fei": {
    "source": "BCF Toys",
-   "fetched_at": "2026-12-23T12:07:11Z"
+   "fetched_at": "2026-12-23T21:39:02Z"
   },
   "injuries_nfl": {
    "source": "ESPN injury report",
-   "fetched_at": "2026-12-23T12:07:10Z"
+   "fetched_at": "2026-12-23T21:39:01Z"
   },
   "odds_cfb": {
    "source": "The Odds API",
-   "fetched_at": "2026-12-23T12:07:00Z"
+   "fetched_at": "2026-12-23T21:38:51Z"
   },
   "odds_credits": {
    "source": "The Odds API",
-   "fetched_at": "2026-12-23T12:07:14Z"
+   "fetched_at": "2026-12-23T21:39:05Z"
   },
   "odds_nfl": {
    "source": "The Odds API",
-   "fetched_at": "2026-12-23T12:07:00Z"
+   "fetched_at": "2026-12-23T21:38:51Z"
   },
   "podcast_raw": {
    "source": "Podcast RSS",
-   "fetched_at": "2026-12-23T12:07:14Z"
+   "fetched_at": "2026-12-23T21:39:05Z"
   },
   "props_chi": {
    "source": "The Odds API",
-   "fetched_at": "2026-12-23T12:07:14Z"
+   "fetched_at": "2026-12-23T21:39:05Z"
   },
   "props_cin": {
    "source": "The Odds API",
-   "fetched_at": "2026-12-23T12:07:14Z"
+   "fetched_at": "2026-12-23T21:39:05Z"
   }
  },
  "failed_feeds": {
@@ -135,12 +135,12 @@
   "wx_401874321": "RuntimeError: Open-Meteo: HTTP Error 429: Too Many Requests; National Weather Service: kickoff is beyond the forecast range"
  },
  "data_versions": {
-  "nfl_games.csv": "Wed, 23 Dec 2026 11:46:10 GMT",
+  "nfl_games.csv": "Wed, 23 Dec 2026 21:36:07 GMT",
   "nfl_pbp_2026.parquet": "Wed, 23 Dec 2026 10:01:35 GMT",
   "nfl_pbp_2025.parquet": "Thu, 17 Dec 2026 17:03:17 GMT",
   "nfl_snaps.csv": "Tue, 22 Dec 2026 12:06:39 GMT",
   "nfl_players.csv": "Wed, 23 Dec 2026 10:03:03 GMT",
-  "cfb_pbp_2026.parquet": "Tue, 22 Dec 2026 12:20:30 GMT"
+  "cfb_pbp_2026.parquet": "Wed, 23 Dec 2026 12:11:18 GMT"
  },
  "warnings": [
   "No FanDuel line: bears Bet 3: 3-Leg Plus-Money SGP, Bears PK (alt)"
