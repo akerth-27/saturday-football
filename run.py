@@ -10,7 +10,7 @@ import argparse, json, subprocess, sys
 from datetime import datetime, timezone
 from pathlib import Path
 import build_dashboard
-from pipeline import assemble, config, ledger, picks, snapshot, sources
+from pipeline import assemble, config, house, ledger, picks, snapshot, sources
 from pipeline.common import iso, parse_utc
 
 ROOT = Path(__file__).resolve().parent
@@ -46,7 +46,7 @@ def main() -> int:
         return 3
     s = snapshot.build(ROOT, cfg, now)
     read = lambda n: json.loads(f.read_text(encoding="utf-8")) if (f := ROOT / "inputs" / n).exists() else {}
-    p = picks.make(s, read("podcast_notes.json"), read("editorial.json"), cfg)
+    p = house.apply(picks.make(s, read("podcast_notes.json"), read("editorial.json"), cfg), cfg)
     book = ROOT / "history_ledger.json"
     led = ledger.load(book)
     ledger.settle(led, ROOT, cfg["season_year"], iso(now))
@@ -62,7 +62,7 @@ def main() -> int:
     code = subprocess.run([sys.executable, str(ROOT / "validate_run.py"), "--dir", str(out), "--root", str(ROOT)] + (["--draft-status", a.draft_status] if a.draft_status else [])).returncode
     ledger.save(led, book)  # results of earlier weeks are kept whatever happens to this edition
     if a.publish and code == 0 and not s["preview"]:
-        ledger.publish(led, d); ledger.save(led, book)
+        ledger.publish(led, d, cfg["record_price"]); ledger.save(led, book)
         print("Picks recorded in history_ledger.json")
     elif a.publish:
         print("Picks not recorded: " + ("this is a preview" if s["preview"] else "validation failed"))

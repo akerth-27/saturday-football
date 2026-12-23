@@ -20,8 +20,8 @@ ET = ZoneInfo("America/New_York")
 SGP = "SGP — Verify live book quote & eligibility"
 NONE_NOTED = ("None noted (no mention in past 6d)", "None noted (feed unavailable)")
 GARBAGE = "FCS / Garbage-Time Starter-Pull Risk"
-CARD_FIELDS = {"nfl": "pick_label matchup kickoff_et broadcast best_line best_book sharp_or_consensus_line model_edge_pct supporting_metrics analyst_pulse biggest_risk".split(),
-               "cfb": "pick_label matchup bowl_or_week_label kickoff_et broadcast venue_type best_line best_book consensus_line model_edge_pct roster_stability_badge roster_note supporting_metrics analyst_pulse biggest_risk".split()}
+CARD_FIELDS = {"nfl": "pick_label matchup kickoff_et broadcast line book sharp_or_consensus_line model_edge_pct supporting_metrics analyst_pulse biggest_risk".split(),
+               "cfb": "pick_label matchup bowl_or_week_label kickoff_et broadcast venue_type line book consensus_line model_edge_pct roster_stability_badge roster_note supporting_metrics analyst_pulse biggest_risk".split()}
 CATEGORY = {"h2h": "side", "spreads": "side", "alternate_spreads": "side", "totals": "game total", "alternate_totals": "game total"}
 STAT = r"(?:pass(?:ing)?|rush(?:ing)?|receiving|reception|receptions|completions?|attempts|carries|sacks?|interceptions?|td|tds|touchdowns?|yds|yards?)"
 # "Name over 71.5 receiving yards", "anytime TD", "team passing yards over 200.5", "o/u 249.5 pass yds"
@@ -181,65 +181,95 @@ class Run:
         dog = self.cards("nfl")[1]
         if not dog.get("empty"):
             g = self.G[dog["game_id"]]
-            if dog["side"] != "home" or g["neutral"] or g["consensus"].get("home_spread", 0) < 0.5 or dog["point"] < 0.5:
+            if dog["side"] != "home" or g["neutral"] or g["consensus"].get("home_spread", 0) < 0.5 or dog["basis"]["point"] < 0.5:
                 bad.append("Home Dog is not a home underdog in sportsbook sign")
         dog = self.cards("cfb")[1]
-        if not dog.get("empty") and dog["point"] < 0.5:
+        if not dog.get("empty") and dog["basis"]["point"] < 0.5:
             bad.append("Underdog card is not getting points")
         self.ok("spread_sign", bad)
 
     def prices(self):
-        """Every pick must be a real price at a real, allowed book, and its edge must follow from its probability."""
-        bad, allow = [], self.cfg["book_allowlist"]
+        """Every pick was chosen at a real price at a real, allowed book (`basis`), and is shown at my_book's own number, or says that my_book has none.
+        Both edges must follow from the model chance at that number."""
+        bad, allow, me, gap = [], self.cfg["book_allowlist"], self.cfg["my_book"], self.cfg["my_book_gap_pct"]
+        MAIN = ("spreads", "h2h", "totals")
 
-        def look(name, x, g):
-            books = {n: b for n, b in g["books"].items() if not allow or b.get("key") in allow}
-            b = books.get(x.get("book") or x.get("best_book"), {}).get(x["market"])
-            if x["market"] not in ("spreads", "h2h", "totals"):
-                return
-            if not b:
-                return bad.append(f"{name}: no {x['market']} price at that book in the snapshot")
-            pt = None if x["market"] == "h2h" else b["point"] if x["market"] == "totals" else b["home_point"] * (1 if x["side"] == "home" else -1)
-            if b[x["side"]] != x["price"] or pt != x["point"]:
-                bad.append(f"{name}: shows {x['point']} at {x['price']}, snapshot has {pt} at {b[x['side']]}")
+        def at(b, market, side):
+            return None if market == "h2h" else b["point"] if market == "totals" else b["home_point"] * (1 if side == "home" else -1)
 
-        me = self.cfg["my_book"]
-
-        def mine(name, x, g):
-            """The house book's line must be that book's own number, or say it has none."""
-            b = next((b for b in g["books"].values() if b.get("key") == me["key"]), {}).get(x["market"])
-            if x["market"] not in ("spreads", "h2h", "totals"):
-                return
-            if b:
-                pt = "ML" if x["market"] == "h2h" else f"{x['side'][0].upper()} {b['point']:g}" if x["market"] == "totals" else f"{v:+g}" if (v := b["home_point"] * (1 if x["side"] == "home" else -1)) else "PK"
-                want = f"{me['name']}: {pt} ({b[x['side']]:+d})"
-            else:
-                want = f"{me['name']}: no line in today's feed"
-            if x.get("my_line", "").split(" | ")[0] != want:
-                bad.append(f"{name}: shows \"{x.get('my_line')}\", snapshot has \"{want}\"")
+        def text(market, side, pt):
+            return "ML" if market == "h2h" else f"{side[0].upper()} {pt:g}" if market == "totals" else f"{pt:+g}" if pt else "PK"
 
         def edge(name, e, p, price):
             if p is None:
-                return bad.append(f"{name}: an edge is shown without a model probability") if e != "N/A" else None
-            if e == "N/A" or abs(e - 100 * (p - 1 / dec(price))) > 0.03:
+                return bad.append(f"{name}: an edge is shown without a model probability") if e not in ("N/A", None) else None
+            if e in ("N/A", None) or abs(e - 100 * (p - 1 / dec(price))) > 0.03:
                 bad.append(f"{name}: edge {e} does not equal {100 * (p - 1 / dec(price)):.2f}")
+
+        def chosen(name, o, market, side, g):
+            b = {n: b for n, b in g["books"].items() if not allow or b.get("key") in allow}.get(o["book"], {}).get(market)
+            if not b:
+                bad.append(f"{name}: no {market} price at {o['book']} in the snapshot")
+            elif b[side] != o["price"] or at(b, market, side) != o["point"]:
+                bad.append(f"{name}: chosen at {o['point']} / {o['price']}, snapshot has {at(b, market, side)} / {b[side]}")
+
+        def shown(name, x, market, side, g):
+            """True when my_book has this bet and its own number is on the page."""
+            b = next((b for b in g["books"].values() if b.get("key") == me["key"]), {}).get(market)
+            if not b:
+                if x["price"] is not None or not x.get("elsewhere"):
+                    bad.append(f"{name}: {me['name']} has no line, but the page shows {x['price']} at {x['book']}")
+                return False
+            if (x["price"], x["point"], x["book"]) != (b[side], at(b, market, side), me["name"]):
+                bad.append(f"{name}: shows {x['point']} / {x['price']} at {x['book']}, {me['name']} has {at(b, market, side)} / {b[side]}")
+            return True
+
+        def chance(name, x, p, g):
+            """The model chance must be the one for my_book's number, not for the number the pick was chosen at."""
+            q = next((q for q in g["house_bets"] if (q["market"], q["side"]) == (x["market"], x["side"])), {})
+            if p != q.get("p"):
+                bad.append(f"{name}: model chance {p} is not the one for {me['name']}'s number ({q.get('p')})")
 
         singles = [(c["kind"], c) for lg in ("nfl", "cfb") for c in self.cards(lg)] + [(f"{n} Bet 1", t["bets"][0]) for n, t, _ in self.teams() if t["playing"]]
         for name, c in singles:
             if c.get("empty"):
                 continue
             for x in c.get("legs") or [c]:
-                look(name, x, self.G[x["game_id"]])
-                mine(name, x, self.G[x["game_id"]])
-                edge(name, x["edge"] if "legs" in c else x["model_edge_pct"], x["p"] if "legs" in c else x["win_prob"], x["price"])
-                if "legs" not in c and (x["market"] not in ("spreads", "h2h", "totals") or x["price"] < -200 and "Dog" not in name and "Underdog" not in name):
+                g, o, many = self.G[x["game_id"]], x["basis"], "legs" in c
+                if x["market"] not in MAIN or not many and o["price"] < -200 and "Dog" not in name and "Underdog" not in name:
                     bad.append(f"{name}: alternate line or juice worse than -200")
+                chosen(name, o, x["market"], x["side"], g)
+                edge(f"{name} (chosen)", o["edge" if many else "model_edge_pct"], o["p" if many else "win_prob"], o["price"])
+                if shown(name, x, x["market"], x["side"], g):
+                    p = x["p" if many else "win_prob"]
+                    edge(name, x["edge" if many else "model_edge_pct"], p, x["price"])
+                    chance(name, x, p, g)
+                    want = text(x["market"], x["side"], x["point"])
+                    if not many and not c["line"].startswith(f"{want} ({x['price']:+d})"):
+                        bad.append(f"{name}: line reads \"{c['line']}\", expected {want} ({x['price']:+d})")
+                    if want.lstrip("OU ") not in (x["pick"] if many else c["pick_label"]):
+                        bad.append(f"{name}: the pick does not name {me['name']}'s number {want}")
+                    if not many and "N/A" not in (o["model_edge_pct"], c["model_edge_pct"]) and (o["model_edge_pct"] - c["model_edge_pct"] >= gap) != bool(c.get("elsewhere")):
+                        bad.append(f"{name}: the note about a better number elsewhere is wrong")
+            if "ml_price" in c:
+                ml = next((b for b in self.G[c["game_id"]]["books"].values() if b.get("key") == me["key"]), {}).get("h2h", {}).get(c["side"]) if c["price"] is not None else None
+                if c["ml_price"] != ml:
+                    bad.append(f"{name}: moneyline {c['ml_price']}, {me['name']} has {ml}")
         for n, t, _ in self.teams():
             if t["playing"]:
+                g = self.G[t["game_id"]]
                 for x in t["bets"][1]["legs"]:
-                    if x["price"] is not None:
-                        look(f"{n} Bet 2", x, self.G[t["game_id"]])
-                        mine(f"{n} Bet 2", x, self.G[t["game_id"]])
+                    if x["basis"]["price"] is not None:
+                        chosen(f"{n} Bet 2", x["basis"], x["market"], x["side"], g)
+                        shown(f"{n} Bet 2", x, x["market"], x["side"], g)
+                bad += [f"{n} Bet 3: {x['pick']} shows a price at {x['book']}, not {me['name']}" for x in t["bets"][2]["legs"] if x["price"] is not None and x["book"] != me["name"]]
+        for lg in ("nfl", "cfb"):
+            for r in self.d[lg]["rows"]:
+                b = next((b for b in self.G[r["id"]]["books"].values() if b.get("key") == me["key"]), {})
+                if (r["spread"], r["total"]) != (b.get("spreads", {}).get("home_point"), b.get("totals", {}).get("point")):
+                    bad.append(f"{r['game']}: table shows {r['spread']} / {r['total']}, which are not {me['name']}'s numbers")
+                if r["price"] is not None and r["book"] != me["name"]:
+                    bad.append(f"{r['game']}: table shows a price at {r['book']}")
         self.ok("prices_and_edges", bad)
 
     def fields(self):
@@ -253,7 +283,7 @@ class Run:
                 if len(c["supporting_metrics"]) != 3:
                     bad.append(f"{c['kind']}: {len(c['supporting_metrics'])} supporting metrics")
                 e = c["model_edge_pct"]
-                if not c.get("empty") and ((e == "N/A") != ("Qualitative Lean" in c["tags"]) or (e != "N/A" and (round(e, 1) <= 0) != ("Low-Edge Lean" in c["tags"]))):
+                if not c.get("empty") and c["book"] != "N/A" and ((e == "N/A") != ("Qualitative Lean" in c["tags"]) or (e != "N/A" and (round(e, 1) <= 0) != ("Low-Edge Lean" in c["tags"]))):
                     bad.append(f"{c['kind']}: edge {e} carries the wrong label {c['tags']}")
         self.ok("card_fields", bad)
 
@@ -274,31 +304,44 @@ class Run:
                     bad.append(f"{cs[2]['kind']}: {x['pick']} has the wrong Also Featured tag")
         self.ok("game_uniqueness", bad)
 
+    @staticmethod
+    def payout(o, X):
+        d, ps, k, j = math.prod(dec(x["price"]) for x in X), [x["p"] for x in X], o["combined"], o["combined"]["model_joint_prob"]
+        bad = []
+        if abs(d - k["decimal"]) > 1e-3 or k["american"] != amer(d): bad.append(f"combined price should be {d:.4f} / {amer(d):+d}")
+        if f"{amer(d):+d}" not in o["pick_label"]: bad.append("the pick does not name its payout")
+        if abs(k["book_implied_prob"] - 1 / d) > 1e-4: bad.append("book implied chance is wrong")
+        if (j is None) != (None in ps) or (j is not None and abs(j - math.prod(ps)) > 1e-3): bad.append("model joint chance is wrong")
+        if j is not None and abs(o["model_edge_pct"] - 100 * (j - 1 / d)) > 0.05: bad.append("parlay edge is wrong")
+        return bad
+
     def parlay(self, name, c, sizes, lo, hi, markets, floor):
         if c.get("empty"):
             if "Thin Slate" not in c["pick_label"]:
                 self.warnings.append(f"{name}: {c['biggest_risk']}")
             return []
-        L, bad = c["legs"], []
-        d = math.prod(dec(x["price"]) for x in L)
-        ps = [x["p"] for x in L]
+        L, bad, me = c["legs"], [], self.cfg["my_book"]["name"]
+        B = [x["basis"] for x in L]
+        d = math.prod(dec(x["price"]) for x in B)
         if len(L) not in sizes and not (c["kind"] == f"Thin Slate — {len(L)}-Leg Parlay" and len(L) >= 2): bad.append(f"{len(L)} legs")
         if len({x["game_id"] for x in L}) != len(L): bad.append("two legs share a game")
         if not lo < d <= hi: bad.append(f"combined decimal {d:.3f} is outside {lo} to {hi}")
-        if abs(d - c["combined"]["decimal"]) > 1e-3 or c["combined"]["american"] != amer(d): bad.append(f"combined price should be {d:.4f} / {amer(d):+d}")
-        if abs(c["combined"]["book_implied_prob"] - 1 / d) > 1e-4: bad.append("book implied chance is wrong")
-        j = c["combined"]["model_joint_prob"]
-        if (j is None) != (None in ps) or (j is not None and abs(j - math.prod(ps)) > 1e-3): bad.append("model joint chance is wrong")
-        if j is not None and abs(c["model_edge_pct"] - 100 * (j - 1 / d)) > 0.05: bad.append("parlay edge is wrong")
+        for o, X, who in ((c["basis"], B, "chosen"), (c, L, me)):
+            if o["combined"] is None:
+                if all(x["price"] is not None for x in X): bad.append(f"{who}: the payout is missing")
+                continue
+            if any(x["price"] is None for x in X):
+                bad.append(f"{who}: a payout is shown, but a leg has no price"); continue
+            bad += [f"{who}: {b}" for b in self.payout(o, X)]
         bad += [f"{x['pick']}: {x['market']} is not allowed" for x in L if x["market"] not in markets]
-        bad += [f"{x['pick']}: edge {x['edge']} is under the {floor} floor" for x in L if x["edge"] != "N/A" and x["edge"] < floor]
+        bad += [f"{x['pick']}: edge {x['edge']} is under the {floor} floor" for x in B if x["edge"] != "N/A" and x["edge"] < floor]
         return [f"{name}: {b}" for b in bad]
 
     def parlays(self):
         n, c = self.cfg["parlay_nfl"], self.cfg["parlay_cfb"]
         bad = self.parlay("NFL parlay", self.cards("nfl")[2], (3, 4), n["min_decimal"], n["max_decimal"], {"spreads", "totals", "h2h"}, n["leg_edge_floor_pct"])
         bad += self.parlay("College parlay", self.cards("cfb")[2], (4,), 1.0, c["max_decimal"], {"spreads", "h2h"}, c["leg_edge_floor_pct"])
-        bad += [f"College parlay: {x['pick']} at {x['price']} is worse than {c['worst_price']}" for x in self.cards("cfb")[2].get("legs") or [] if x["price"] < c["worst_price"]]
+        bad += [f"College parlay: {x['basis']['pick']} at {x['basis']['price']} is worse than {c['worst_price']}" for x in self.cards("cfb")[2].get("legs") or [] if x["basis"]["price"] < c["worst_price"]]
         self.ok("parlay_math", bad)
 
     def roster(self):
@@ -355,7 +398,7 @@ class Run:
             if len({CATEGORY.get(x["market"], x["market"]) for x in b3["legs"]}) != 3: bad.append(f"{n} Bet 3: legs are not from three market categories")
             for b in (b2, b3):
                 if {"combined", "price", "decimal", "american"} & b.keys(): bad.append(f"{n}: a same-game parlay carries a combined price")
-            ps = [x["price"] for x in b3["legs"]]
+            ps = [x["basis"]["price"] for x in b3["legs"]]
             if None not in ps:
                 met = math.prod(map(dec, ps)) >= need[b3["correlation"]]
                 if met != b3["clears_haircut"]: bad.append(f"{n} Bet 3: correlation screen is wrong")
@@ -491,6 +534,7 @@ class Run:
             self.warnings.append(f"only {c['remaining']} Odds API credits are left this month")
         n = len(set(self.cfg["book_allowlist"] + self.cfg["sharp_books"]))
         if n > 10: bad.append(f"{n} books requested: more than 10 counts as two regions and doubles the cost")
+        self.warnings += [x for x in self.d["audit"]["fallbacks"] if x.startswith(f"No {self.cfg['my_book']['name']} line")]
         self.ok("freshness_and_credits", bad)
 
     def all(self, live):
