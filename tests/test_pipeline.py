@@ -96,7 +96,7 @@ def test_a_game_counts_once_in_the_ledger():
 
 
 def test_eastern_time_changes_with_daylight_saving():
-    assert C.et_label("2026-10-31T17:00:00Z").endswith("1:00 PM ET") and C.et_label("2026-11-01T18:00:00Z").endswith("1:00 PM ET")
+    assert C.et_label("2026-10-31T17:00:00Z").endswith("1:00 PM EDT") and C.et_label("2026-11-01T18:00:00Z").endswith("1:00 PM EST")
 
 
 # ---------- rosters ----------
@@ -240,7 +240,7 @@ def _set(path, v):
 
 BREAKS = {
     "game_window": _set(["nfl", "rows", 0, "commence"], "2027-01-03T18:00:00Z"),
-    "eastern_time": _set(["nfl", "cards", 0, "kickoff_et"], "Sun, Dec 27, 9:05 PM ET"),
+    "eastern_time": _set(["nfl", "cards", 0, "kickoff_et"], "Sun, Dec 27, 9:05 PM EST"),
     "fbs_only_and_garbage_flag": _set(["cfb", "rows", 0, "away_is_fbs"], False),
     "prices_and_edges": _set(["nfl", "cards", 0, "model_edge_pct"], 9.9),
     "card_fields": _set(["nfl", "cards", 0, "biggest_risk"], ""),
@@ -276,6 +276,7 @@ def test_validator_catches_another_books_number(tmp_path):
 @built
 def test_validator_catches_html_and_roster_breaks(tmp_path):
     assert "email_safe" in run_validator(tmp_path, mail=lambda t: t.replace("</body>", "<script>1</script></body>"))[1]
+    assert "ohio_legal" in run_validator(tmp_path, mail=lambda t: t.replace(">CFB</h2>", ">College</h2>"))[1]  # an email section the Ohio scan cannot find
     assert "email_safe" in run_validator(tmp_path, mail=lambda t: t.replace("</body>", "<!--" + "x" * 93000 + "--></body>"))[1]
     assert "dashboard_safe" in run_validator(tmp_path, page=lambda t: t.replace("</body>", '<img src="https://x.test/a.png"></body>'))[1]
     d = json.loads((OUT / "dashboard_data.json").read_text())
@@ -330,6 +331,23 @@ def test_fpi_is_read_by_name_and_refused_when_old(monkeypatch):
     for season, day in ((2026, "2027-01-20T11:00:00"), (2025, "2026-12-26T11:00:00")):
         with pytest.raises(RuntimeError):
             S.espn_fpi(season, at(day), 10)
+
+
+# ---------- look (DESIGN_SPEC.md) ----------
+@built
+def test_email_sections_and_order():
+    d = json.loads((OUT / "dashboard_data.json").read_text(encoding="utf-8"))
+    heads = lambda x: [h.split("<")[0] for h in build_dashboard.email(x).split("<h2 ")[1:] for h in [h.split(">", 1)[1]]]
+    tabs = ["NFL", "Cincinnati Bengals", "Chicago Bears", "CFB", "Ohio State Buckeyes", "Late-week alerts"]
+    assert heads(d) == tabs
+    d["meta"]["game_day"] = ["Bears"]
+    assert heads(d) == ["Chicago Bears", "NFL", "Cincinnati Bengals"] + tabs[3:]
+
+
+def test_missing_emblem_does_not_stop_the_page(tmp_path, monkeypatch):
+    assert build_dashboard.emblems().count("<template") == 5
+    monkeypatch.setitem(build_dashboard.EMBLEMS, "nfl", "not_there")
+    assert build_dashboard.emblems().count("<template") == 4 and "emblem-nfl" not in build_dashboard.emblems()
 
 
 def edition(drop=(), book=None):

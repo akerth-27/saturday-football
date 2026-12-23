@@ -23,12 +23,12 @@ def iso(d: datetime) -> str:
 
 def et_label(s: str) -> str:
     d = parse_utc(s).astimezone(ET)
-    return f"{d:%a, %b} {d.day}, {d.hour % 12 or 12}:{d:%M} {d:%p} ET"
+    return f"{d:%a, %b} {d.day}, {d.hour % 12 or 12}:{d:%M} {d:%p} {d:%Z}"
 
 
 def updated_label(s: str) -> str:
     d = parse_utc(s).astimezone(ET)
-    return f"{d:%a, %b} {d.day}, {d.year} — {d.hour % 12 or 12}:{d:%M} {d:%p} ET"
+    return f"{d:%a, %b} {d.day}, {d.year} — {d.hour % 12 or 12}:{d:%M} {d:%p} {d:%Z}"
 
 
 def decimal(american: int) -> float:
