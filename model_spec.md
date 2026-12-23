@@ -106,6 +106,7 @@ Confidence: High at 4 or more, Med at 1.5 or more, else Low. A Lock must also be
 - `book_implied_prob = 1 / combined`, and `model_joint_prob = product of the legs' p`. They are always shown separately.
 - Legs come from different games, so the multiplication is fair.
 - **NFL:** 3 or 4 legs, `6.00 < combined <= 26.00`, each leg's edge at least -1.0%, prices from -200 to +200, and at most one under in bad weather.
+- **College Underdog of the Week:** the moneyline with the best ranking value among teams getting at least 0.5 points in the median spread, at +100 or better.
 - **College:** 4 legs, spreads and moneylines only, prices from -300 to +250, combined up to 26.00.
 - The choice is the highest expected return among parlays that reuse the fewest games from other cards.
 

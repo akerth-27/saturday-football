@@ -281,6 +281,16 @@ def dog_options(pool):
     return sorted(out, key=lambda x: (-x[0], x[1]["id"]))
 
 
+def outright_options(pool):
+    """Betting underdogs to win outright, ranked on the moneyline: at least half a point in the market's median spread, at a plus price."""
+    out = []
+    for g, side in pool:
+        ml = next((b for b in g["bets"] if (b["market"], b["side"]) == ("h2h", side)), None)
+        if ml and ml["price"] >= 100 and (g["consensus"].get("home_spread") or 0) * (1 if side == "home" else -1) >= 0.5:
+            out.append((value(g, ml), g, ml))
+    return sorted(out, key=lambda x: (-x[0], x[1]["id"]))
+
+
 def lock_and_dog(plays, dogs):
     """Two different games. If the lock would take the only underdog, the lock moves to its next choice."""
     lock = plays[0] if plays else None
@@ -296,6 +306,15 @@ def dog_card(kind, dog, notes, cfg, lg, why):
     _, g, bs = dog
     ml = bs.get("h2h")
     return card(kind, g, bs["spreads"], notes, cfg, {"pick_label": f"{label(g, bs['spreads'])} / {fmt_odds(ml and ml['price'])} ML", "ml_price": ml and ml["price"], "ml_book": ml and ml["book"], "mine_ml": quote(g, ml, cfg) if ml else None})
+
+
+def outright_card(kind, dog, notes, cfg, why):
+    """An underdog to win outright. The spread at our sportsbook is shown beside it, for context only."""
+    if not dog:
+        return na_card(kind, why, "cfb")
+    _, g, ml = dog
+    q = quote(g, {"market": "spreads", "side": ml["side"]}, cfg)
+    return card(kind, g, ml, notes, cfg, {"spread_line": q["line"] if q else "N/A"})
 
 
 def best_parlay(pool, sizes, lo, hi, used):
@@ -385,7 +404,7 @@ def nfl_cards(s, notes, cfg, log):
 
 
 def cfb_cards(s, notes, cfg, log):
-    K = ("Lock of the Week", "Underdog / Cover of the Week", "4-Leg Parlay of the Week", "Prime Time Special")
+    K = ("Lock of the Week", "Underdog of the Week", "4-Leg Parlay of the Week", "Prime Time Special")
     games, post = [g for g in s["cfb"] if g["bets"]], cfg["cfb_phase"] == "postseason_bowl_cfp"
     if not games:
         return [na_card(k, "No priced FBS games are in this window.", "cfb") for k in K]
@@ -403,7 +422,7 @@ def cfb_cards(s, notes, cfg, log):
     plays, t1 = lock_plays(side, safe), []
     if not plays and post and lock_plays(side, known):
         plays, t1 = lock_plays(side, known), [THIN]; log.append("College lock: High Risk rule relaxed on a thin slate")
-    dogs = dog_options([(g, sd) for g in side for sd in ("home", "away") if g[sd]["roster"]["checked"] and not g[sd]["roster"]["qb_out"]])
+    dogs = outright_options([(g, sd) for g in side for sd in ("home", "away") if g[sd]["roster"]["checked"] and not g[sd]["roster"]["qb_out"]])
     lock, dog = lock_and_dog(plays, dogs)
     used = {x["id"] for x in (flag, lock and lock[1], dog and dog[1]) if x}
     r = cfg["parlay_cfb"]
@@ -420,7 +439,7 @@ def cfb_cards(s, notes, cfg, log):
     c3 = parlay_card(kind, cb, used, cfg, "cfb", t3) if cb else na_card(K[2], "Fewer than two games have a checked, steady roster and a fair price.", "cfb", "Thin Slate — Insufficient Independent Games")
     c1 = card(K[0], lock[1], lock[2], notes, cfg) if lock else na_card(K[0], "No other game has a checked, steady roster on the side we would back.", "cfb")
     c1["tags"] = t1 + c1["tags"] if lock else c1["tags"]
-    return [c1, dog_card(K[1], dog, notes, cfg, "cfb", "No underdog has a confirmed starting quarterback."), c3, primetime_card(K[3], flag, notes, cfg, note)]
+    return [c1, outright_card(K[1], dog, notes, cfg, "No betting underdog at a plus price has a confirmed starting quarterback."), c3, primetime_card(K[3], flag, notes, cfg, note)]
 
 
 # ---------- team tabs ----------

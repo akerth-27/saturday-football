@@ -339,6 +339,7 @@ def test_email_sections_and_order():
     d = json.loads((OUT / "dashboard_data.json").read_text(encoding="utf-8"))
     heads = lambda x: [h.split("<")[0] for h in build_dashboard.email(x).split("<h2 ")[1:] for h in [h.split(">", 1)[1]]]
     tabs = ["NFL", "Cincinnati Bengals", "Chicago Bears", "CFB", "Ohio State Buckeyes", "Late-week alerts"]
+    d["meta"]["game_day"] = []  # the Saturday order, also when a game-day edition is in out/
     assert heads(d) == tabs
     d["meta"]["game_day"] = ["Bears"]
     assert heads(d) == ["Chicago Bears", "NFL", "Cincinnati Bengals"] + tabs[3:]
@@ -400,6 +401,29 @@ def test_picks_show_fanduel_or_say_it_has_no_line():
     # The record uses the shown number, and falls back to the chosen one only when FanDuel has none.
     assert L.graded(lock, "my_book")["price"] == lock["price"] and L.graded(lock, "best")["price"] == lock["basis"]["price"] == L.graded(lock2, "my_book")["price"]
     assert L.graded(par, "my_book")["combined"]["decimal"] == par["basis"]["combined"]["decimal"]
+
+
+@built
+def test_the_college_underdog_is_picked_to_win_outright(tmp_path):
+    s = json.loads((OUT / "weekly_snapshot.json").read_text())
+    p, cfg = edition()
+    dog = H.apply(p, cfg)["cfb"]["cards"][1]
+    assert dog["kind"] == "Underdog of the Week" and dog["market"] == "h2h" and dog["basis"]["price"] >= 100 and dog["pick_label"].endswith(" ML")
+    e = L.graded(dog, "my_book")
+    assert (e["market"], e["price"]) == ("h2h", dog["price"])  # graded as a bet to win, at FanDuel's price
+    side = lambda g, sd: g["consensus"]["home_spread"] * (1 if sd == "home" else -1)
+    assert side(next(g for g in s["cfb"] if g["id"] == dog["game_id"]), dog["side"]) >= 0.5
+    # Only plus prices on the market's underdog count, and the best value comes first.
+    game = lambda i, spread, price, edge: {"id": i, "league": "cfb", "weather_risk": "Low", "consensus": {"home_spread": spread}, "home": {"roster": {"badge": "Stable", "score": 0}}, "away": {"roster": {"badge": "Stable", "score": 0}}, "bets": [{"market": "h2h", "side": "home", "price": price, "edge": edge, "p": 0.4}]}
+    pool = [(game("a", 3, 130, 1.0), "home"), (game("b", 3, 140, 2.0), "home"), (game("c", -3, 130, 9.0), "home"), (game("d", 1, -102, 9.0), "home")]
+    assert [x[1]["id"] for x in P.outright_options(pool)] == ["b", "a"]
+
+    def flip(d):
+        c = d["cfb"]["cards"][1]
+        c["side"] = "home" if c["side"] == "away" else "away"
+    assert "spread_sign" in run_validator(tmp_path, flip)[1]
+    assert "spread_sign" in run_validator(tmp_path, _set(["cfb", "cards", 1, "kind"], "Underdog / Cover of the Week"))[1]
+    assert "prices_and_edges" in run_validator(tmp_path, _set(["cfb", "cards", 1, "spread_line"], "+9 (-110)"))[1]
 
 
 def test_a_prop_moves_to_fanduels_number():

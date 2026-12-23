@@ -835,6 +835,10 @@
      "type": "string",
      "minLength": 1
     },
+    "spread_line": {
+     "type": "string",
+     "minLength": 1
+    },
     "bowl_or_week_label": {
      "type": "string",
      "minLength": 1

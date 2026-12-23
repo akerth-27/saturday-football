@@ -27,6 +27,8 @@ def record(x) -> str:
 def line(c: dict) -> str:
     """The pick's line and edge at our sportsbook, and the better number elsewhere when it matters."""
     here = f"{c['book']}: {c['line']}. Model edge {pct(c['model_edge_pct'])}" if c["book"] != "N/A" else c["line"]
+    if c.get("spread_line"):  # an underdog to win outright: the chance matters as much as the edge
+        here += (f". Model chance to win {100 * c['win_prob']:.0f}%" if c["win_prob"] is not None else "") + f". Spread {c['spread_line']}"
     return here + (f". {c['elsewhere']}" if c.get("elsewhere") else "")
 
 

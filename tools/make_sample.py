@@ -77,7 +77,7 @@ def scorecard(cards, w, l, p, units, clv):
 
 def sample() -> dict:
     n, c = "nfl", "cfb"
-    nk, ck = ["Lock of the Week", "Home Dog of the Week", "+500 Parlay of the Week", "Sunday Night Football"], ["Lock of the Week", "Underdog / Cover of the Week", "4-Leg Parlay of the Week", "Prime Time Special"]
+    nk, ck = ["Lock of the Week", "Home Dog of the Week", "+500 Parlay of the Week", "Sunday Night Football"], ["Lock of the Week", "Underdog of the Week", "4-Leg Parlay of the Week", "Prime Time Special"]
     sup = ["Success rate: sample offense 48.0% (5th) vs. sample defense 46.0% (27th)", "Line yards per carry: sample offense 3.02 (4th) vs. sample defense 3.05 (29th)", "Third-down conversions: sample offense 44.0% (6th) vs. sample defense 43.0% (25th)"]
     run = at(0, 6, 41)
     nfl_cards = [card(nk[0], "Colts -4.5", "Titans at Colts", at(1, 13), "FOX", "-4.5 (-108)", "FanDuel", "-5 (Pinnacle)", 2.6, sup, "Division games run closer than the numbers.", confidence="High", pulse="Sample analyst note would appear here."),
@@ -86,7 +86,7 @@ def sample() -> dict:
                  card(nk[3], "Under 48.5", "Cowboys at Eagles", at(1, 20, 20), "NBC", "U 48.5 (-110)", "FanDuel", "48 (Pinnacle)", 1.9, sup, "One defensive score can sink an under.", secondary="Eagles -4.5 (-110, edge +0.3%)", environment="58°F, wind 7 mph, 5% precip", injury_snapshot="Player A (LT, Questionable), Player B (CB, Out)")]
     rs = lambda b="Stable", o="Stable", note="Sample note: no major departures.": {"roster_stability_badge": b, "opp_stability": o, "roster_note": note, "bowl_or_week_label": "Week 6"}
     cfb_cards = [card(ck[0], "Iowa -13.5", "Purdue at Iowa", at(0, 12), "FS1", "-13.5 (-110)", "FanDuel", "-14 (Pinnacle)", 2.2, sup, "Low totals make big spreads harder to cover.", confidence="High", venue_type="Home", **rs()),
-                 card(ck[1], "Oklahoma +6.5 / +205 ML", "Texas at Oklahoma", at(0, 15, 30), "ABC", "+6.5 (-110) | ML +205", "FanDuel", "+6 (Pinnacle)", 1.7, sup, "Sample opponent has the better red-zone defense.", venue_type="Neutral", **rs()),
+                 card(ck[1], "Oklahoma ML", "Texas at Oklahoma", at(0, 15, 30), "ABC", "ML (+205)", "FanDuel", "+200 (Pinnacle)", 1.7, sup, "Sample opponent has the better red-zone defense.", spread_line="+6.5 (-110)", win_prob=.345, venue_type="Neutral", **rs()),
                  parlay_card(ck[2], [leg("Tennessee ML", -280, "Kentucky at Tennessee", at(0, 16, 15), "SEC Network", .9, "Stable"), leg("Indiana -3.5", -110, "Indiana at Illinois", at(0, 12), "FOX", 1.2, "Stable"), leg("Utah ML", -118, "Utah at Arizona State", at(0, 22, 15), "ESPN", .6, "Stable"), leg("Oklahoma +6.5", -110, "Texas at Oklahoma", at(0, 15, 30), "ABC", 1.7, "Stable") | {"also_featured": True}], venue_type="Mixed", **(rs() | {"opp_stability": None, "bowl_or_week_label": "4 games"})),
                  card(ck[3], "LSU +5.5", "LSU at Alabama", at(0, 19, 30), "ABC", "+5.5 (-108)", "FanDuel", "+5 (Pinnacle)", .8, sup, "Night road games are hard on young quarterbacks.", secondary="Under 49.5 (-110, edge +0.2%)", confidence="Low", venue_type="Road", **rs(o="Moderate", note="Sample note: opponent changed coordinators in September."))]
     sg = "SGP — Verify live book quote & eligibility"
