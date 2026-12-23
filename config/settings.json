@@ -6,7 +6,7 @@
   "cfb_primetime_window": "auto",
   "slate_end_utc": {"nfl": null, "cfb": null},
   "prop_mode": "ohio_legal",
-  "email_mode": "draft_only",
+  "email_mode": "auto_send",
   "dashboard_url": "https://akerth-27.github.io/saturday-football/",
   "book_allowlist": ["draftkings", "fanduel", "betmgm", "betrivers", "espnbet", "hardrockbet", "hardrockbet_oh", "williamhill_us", "fanatics"],
   "sharp_books": ["pinnacle"],

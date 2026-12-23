@@ -6,6 +6,10 @@ from pathlib import Path
 from .common import ET, iso, parse_utc
 
 
+# Teams with a tab of their own. key: nflverse abbreviation, or the school name in the college schedule.
+TEAMS = [{"tab": "bengals", "short": "Bengals", "league": "nfl", "key": "CIN"}, {"tab": "ohio_state", "short": "Ohio State", "league": "cfb", "key": "Ohio State"}]
+
+
 def slate_start(now: datetime) -> datetime:
     """Run day if it is Saturday, otherwise the coming Saturday 00:00 ET. Never before `now`."""
     d = now.astimezone(ET)
@@ -37,24 +41,39 @@ def _phase(games: list[tuple], start: datetime) -> str:
     return max(set(week), key=week.count) if week else up[0][1]
 
 
-def resolve(root: Path, now: datetime) -> dict:
+def playing_today(nfl: list[dict], cfb: list[dict], now: datetime) -> list[str]:
+    """Short names of our teams with a kickoff later today, Eastern Time."""
+    games = {"nfl": [(nfl_kick(r), r["home_team"], r["away_team"]) for r in nfl], "cfb": [(parse_utc(r["start_date"]), r["home_team"], r["away_team"]) for r in cfb]}
+    day = now.astimezone(ET).date()
+    return [t["short"] for t in TEAMS if any(t["key"] in (h, a) and k > now and k.astimezone(ET).date() == day for k, h, a in games[t["league"]])]
+
+
+def resolve(root: Path, now: datetime, game_day: bool = False) -> dict:
+    """game_day: on a day other than Saturday, make a full edition from now on if one of our teams plays today."""
     cfg = json.loads((root / "config/settings.json").read_text(encoding="utf-8"))
     et = now.astimezone(ET)
     if cfg["season_year"] == "auto":
         cfg["season_year"] = et.year if et.month >= 3 else et.year - 1
-    start, y = slate_start(now), str(cfg["season_year"])
-    nfl = [(nfl_kick(r), "regular_season" if r["game_type"] == "REG" else "playoffs") for r in _rows(root / "data/raw/nfl_games.csv") if r["season"] == y and r["gameday"]]
+    y = str(cfg["season_year"])
+    nfl_rows = [r for r in _rows(root / "data/raw/nfl_games.csv") if r["season"] == y and r["gameday"]]
+    cfb_rows = [r for r in _rows(root / "data/raw/cfb_schedule.csv") if r["start_date"]]
+    cfg["game_day"] = playing_today(nfl_rows, cfb_rows, now) if game_day and et.weekday() != 5 else []
+    start = now if cfg["game_day"] else slate_start(now)
+    nfl = [(nfl_kick(r), "regular_season" if r["game_type"] == "REG" else "playoffs") for r in nfl_rows]
     cfb = [(parse_utc(r["start_date"]), "postseason_bowl_cfp" if r["season_type"] == "postseason" else "conf_championships" if "Championship" in (r["notes"] or "") else "regular_season")
-           for r in _rows(root / "data/raw/cfb_schedule.csv") if r["start_date"]]
+           for r in cfb_rows]
     for lg, games in (("nfl", nfl), ("cfb", cfb)):
         if cfg[f"{lg}_phase"] == "auto":
             cfg[f"{lg}_phase"] = _phase(games, start)
     post = cfg["cfb_phase"] == "postseason_bowl_cfp"
     if cfg["cfb_primetime_window"] == "auto":
         cfg["cfb_primetime_window"] = "sat_to_fri" if post else "saturday_only"
-    sat = start.astimezone(ET).replace(hour=0, minute=0, second=0, microsecond=0)
+    day = start.astimezone(ET).replace(hour=23, minute=59, second=0, microsecond=0)
+    fri = day + timedelta(days=(4 - day.weekday()) % 7)
+    if cfg["game_day"] and not any(start < t <= fri for t, _ in cfb):
+        fri += timedelta(days=7)  # no bowl is left before this Friday, so show the next week of bowls
     auto = {"nfl": _next(start, 1, 5),  # Tuesday 05:00 UTC keeps Monday night and drops Thursday
-            "cfb": (sat + timedelta(days=6)).replace(hour=23, minute=59) if cfg["cfb_primetime_window"] == "sat_to_fri" else _next(start, 6, 10)}
+            "cfb": fri if cfg["cfb_primetime_window"] == "sat_to_fri" else _next(start, 6, 10)}
     cfg["slate_end_utc"] = {lg: cfg["slate_end_utc"].get(lg) or iso(auto[lg]) for lg in ("nfl", "cfb")}
     cfg |= {"run_timestamp_utc": iso(now), "slate_start_utc": iso(start), "preview": now < start}
     return cfg

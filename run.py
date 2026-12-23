@@ -1,9 +1,10 @@
 """Weekly run.
   python run.py                fetch everything, build, validate
   python run.py --no-fetch     rebuild from the data/raw cache after editing inputs/
+  python run.py --game-day     on a day other than Saturday: a full edition if the Bengals, Bears or Ohio State play today, otherwise stop with exit code 3
   python run.py --publish      after a pass, also record this edition's picks in history_ledger.json
 Outputs in out/: dashboard_data.json, dashboard.html, index.html (same page), email_body.html, weekly_snapshot.json, run_report.json
-Exit code 0 means every check passed. Anything else means do not post the page and do not create the email draft.
+Exit code 0 means every check passed. Anything else means do not post the page and do not send the email.
 """
 import argparse, json, subprocess, sys
 from datetime import datetime, timezone
@@ -19,6 +20,7 @@ def main() -> int:
     a = argparse.ArgumentParser()
     a.add_argument("--no-fetch", action="store_true")
     a.add_argument("--publish", action="store_true")
+    a.add_argument("--game-day", action="store_true")
     a.add_argument("--now", help="UTC timestamp to use as the run time (testing)")
     a.add_argument("--draft-status", default="", help="passed through to validate_run.py")
     a = a.parse_args()
@@ -28,14 +30,20 @@ def main() -> int:
     if not a.no_fetch:
         season = config.resolve(ROOT, now)["season_year"]
         log = sources.download_files(raw, season)  # schedules first: phases and windows come from them
-        cfg = config.resolve(ROOT, now)
+        cfg = config.resolve(ROOT, now, a.game_day)
+        if a.game_day and not cfg["game_day"] and cfg["preview"]:
+            print("NO GAME TODAY for our teams. Nothing was built.")
+            return 3
         log |= sources.fetch_all(raw, cfg, now, config.odds_windows(cfg, now))
         snapshot.fetch_weather(ROOT, cfg, now, log)
         (raw / "fetch_log.json").write_text(json.dumps(log, indent=1))
         for k, v in log.items():
             if not v["ok"]:
                 print(f"MISSING {k}: {v['error']}")
-    cfg = config.resolve(ROOT, now)
+    cfg = config.resolve(ROOT, now, a.game_day)
+    if a.game_day and not cfg["game_day"] and cfg["preview"]:
+        print("NO GAME TODAY for our teams. Nothing was built.")
+        return 3
     s = snapshot.build(ROOT, cfg, now)
     read = lambda n: json.loads(f.read_text(encoding="utf-8")) if (f := ROOT / "inputs" / n).exists() else {}
     p = picks.make(s, read("podcast_notes.json"), read("editorial.json"), cfg)

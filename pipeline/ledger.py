@@ -3,6 +3,7 @@ from __future__ import annotations
 import csv, json, math
 from pathlib import Path
 from .common import decimal, parse_utc
+from .config import TEAMS
 from .prob import cover, devig, solve_mu
 
 
@@ -31,9 +32,13 @@ def entries(d: dict) -> list[dict]:
 
 
 def publish(led: dict, d: dict):
-    """A rerun of the same edition replaces its unsettled picks and leaves settled ones alone."""
+    """A rerun of the same edition replaces its unsettled picks and leaves settled ones alone.
+    Each game counts once: a game-day edition adds only team-tab bets, and any edition skips a team game that an earlier edition recorded."""
+    date, tabs = d["meta"]["edition_date"], {t["tab"] for t in TEAMS}
+    done = {(e["tab"], x["game_id"]) for e in led["picks"] if e["edition_date"] != date and e["tab"] in tabs for x in e["legs"]}
     settled = {e["id"] for e in led["picks"] if e["status"] == "settled"}
-    led["picks"] = [e for e in led["picks"] if e["edition_date"] != d["meta"]["edition_date"] or e["id"] in settled] + [e for e in entries(d) if e["id"] not in settled]
+    new = [e for e in entries(d) if e["id"] not in settled and (e["tab"] in tabs or not d["meta"].get("game_day")) and not any((e["tab"], x["game_id"]) in done for x in e["legs"])]
+    led["picks"] = [e for e in led["picks"] if e["edition_date"] != date or e["id"] in settled] + new
 
 
 def _num(x):

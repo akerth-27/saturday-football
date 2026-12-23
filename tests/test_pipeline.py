@@ -65,6 +65,32 @@ def test_slate_window(tmp_path):
     assert G.resolve(ROOT, at("2026-12-05T11:45:00"))["cfb_phase"] == "conf_championships"
 
 
+def test_game_day_window():
+    day = lambda t: G.resolve(ROOT, at(t), True)
+    thu = day("2026-12-31T11:08:00")  # Ravens at Bengals, Thursday night
+    assert thu["game_day"] == ["Bengals"] and not thu["preview"] and thu["slate_start_utc"] == "2026-12-31T11:08:00Z"
+    assert thu["slate_end_utc"] == {"nfl": "2027-01-05T05:00:00Z", "cfb": "2027-01-02T04:59:00Z"}
+    assert day("2027-01-01T03:00:00")["game_day"] == []  # already kicked off
+    assert day("2026-12-26T11:08:00")["game_day"] == []  # Saturday is the normal edition
+    assert day("2026-12-29T11:08:00")["game_day"] == [] and day("2026-12-29T11:08:00")["preview"]
+    assert G.resolve(ROOT, at("2026-12-31T11:08:00"))["preview"]  # only on request
+
+
+def test_a_game_counts_once_in_the_ledger():
+    leg = {"pick_label": "Bengals -3", "kind": "Bet 1", "price": -110, "model_edge_pct": 1.0, "best_book": "FanDuel", "market": "spreads", "side": "home", "point": -3.0, "commence": "2027-01-01T01:15:00Z", "matchup": "Ravens at Bengals"}
+    def ed(date, game_day, game, main):
+        off = {"bets": None}
+        return {t["tab"]: off for t in G.TEAMS} | {"meta": {"edition_date": date, "season_year": 2026, "run_timestamp_utc": date + "T11:08:00Z", "game_day": game_day}, "nfl": {"cards": [leg | {"game_id": main}]}, "cfb": {"cards": []},
+                "bengals": {"bets": [leg | {"game_id": game}], "game_id": game, "commence": leg["commence"], "header": {"matchup": leg["matchup"]}}}
+    led = {"schema_version": "2.0", "picks": []}
+    L.publish(led, ed("2026-12-26", [], "g1", "m1"))
+    L.publish(led, ed("2026-12-27", ["Bengals"], "g1", "m2"))  # same team game again, plus a league card
+    assert [e["id"] for e in led["picks"]] == ["2026-12-26:nfl:1", "2026-12-26:bengals:1"]
+    for _ in range(2):
+        L.publish(led, ed("2026-12-31", ["Bengals"], "g2", "m3"))  # a rerun replaces itself
+    assert [e["id"] for e in led["picks"]][2:] == ["2026-12-31:bengals:1"]
+
+
 def test_eastern_time_changes_with_daylight_saving():
     assert C.et_label("2026-10-31T17:00:00Z").endswith("1:00 PM ET") and C.et_label("2026-11-01T18:00:00Z").endswith("1:00 PM ET")
 
@@ -173,7 +199,7 @@ def run_validator(tmp_path, change=None, page=None, mail=None, over=None):
 @built
 def test_validator_passes_a_good_edition(tmp_path):
     code, bad, rep = run_validator(tmp_path)
-    assert code == 0 and not bad and rep["gmail_draft_status"] == ("skipped_preview" if rep["preview"] else "ready_to_draft")
+    assert code == 0 and not bad and rep["gmail_draft_status"] == ("skipped_preview" if rep["preview"] else "ready_to_send")
 
 
 def _set(path, v):
