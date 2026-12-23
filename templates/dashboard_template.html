@@ -117,7 +117,7 @@ function card(c,lg){
     c.legs?null:el("p",{class:"where"},el("b",{},c.matchup)),
     el("p",{class:"where"},(cfb?c.bowl_or_week_label+" · ":"")+c.kickoff_et+" · "+c.broadcast+(cfb?" · "+c.venue_type+" site":"")),
     c.legs?el("ul",{class:"legs"},c.legs.map(l=>el("li",{},el("b",{},l.pick),el("b",{},odds(l.price)),el("small",{},l.matchup+", "+l.kickoff_et+" · "+l.book+" · edge "+pct(l.edge)+(l.my_line?" · "+l.my_line:"")+(l.badge?" · roster "+l.badge:"")+(l.also_featured?" · Also Featured":""))))):null,
-    c.combined?facts(["Combined",c.combined.decimal.toFixed(2)+" / "+odds(c.combined.american)],["Book implied",(100*c.combined.book_implied_prob).toFixed(1)+"%"],["Model chance",c.combined.model_joint_prob==null?"N/A":(100*c.combined.model_joint_prob).toFixed(1)+"%"]):facts(["Best line",c.best_line+(c.best_book==="N/A"?"":" at "+c.best_book)],[c.sharp_line?"Sharp line":"Consensus",c.sharp_line||c.consensus_line],["Model edge",pct(c.model_edge_pct)]),
+    c.combined?facts(["Combined",c.combined.decimal.toFixed(2)+" / "+odds(c.combined.american)],["Book implied",(100*c.combined.book_implied_prob).toFixed(1)+"%"],["Model chance",c.combined.model_joint_prob==null?"N/A":(100*c.combined.model_joint_prob).toFixed(1)+"%"]):facts(["Best line",c.best_book==="N/A"?c.best_line:c.best_line.replace(/^[^|]*?(?= \||$)/,m=>m+" at "+c.best_book)],[c.sharp_line?"Sharp line":"Consensus",c.sharp_line||c.consensus_line],["Model edge",pct(c.model_edge_pct)]),
     c.my_line?el("p",{},el("b",{},c.my_line)):null,
     c.window_note?el("p",{},c.window_note):null,
     c.environment?el("p",{},c.environment+(c.injury_snapshot?". Injuries: "+c.injury_snapshot:"")+"."):null,

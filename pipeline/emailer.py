@@ -27,7 +27,8 @@ def email(d: dict) -> str:
         legs = "".join(f'<br>{e(x["pick"])} ({e(fmt_odds(x["price"]))}), {e(x["matchup"])}' for x in c.get("legs", []))
         where = legs or f"<br>{e(c['matchup'])}, {e(c['kickoff_et'])}, {e(c['broadcast'])}"
         tag = f' <span style="color:{WARN};">({e(", ".join(c["tags"]))})</span>' if c["tags"] else ""
-        price = e(c["best_line"]) + ("" if legs else f" at {e(c['best_book'])}")
+        first, bar, ml = c["best_line"].partition(" | ")
+        price = e(first) + ("" if legs else f" at {e(c['best_book'])}") + (e(f"{bar}{ml}") if bar else "")
         rb = f'. Roster: {e(c["roster_stability_badge"])}' if c.get("roster_stability_badge") else ""
         return (f'{cell}<span style="color:{MUTE};">{e(c["kind"])}</span>{tag}<br><b style="font-size:19px;line-height:26px;">{e(c["pick_label"])}</b>{where}<br>'
                 f'<span style="color:{MUTE};">{price}. {e(c["my_line"]) + ". " if c.get("my_line") else ""}Model edge {e(pct(c["model_edge_pct"]))}{rb}</span></td></tr>')
@@ -50,7 +51,7 @@ def email(d: dict) -> str:
         h, out = t["header"], [f"{e(t['header']['matchup'])}, {e(t['header']['kickoff_et'])}, {e(t['header']['broadcast'])}. {e(t['preview'])}"]
         for b in t["bets"]:
             if "sgp_label" in b:
-                body = "".join(f"<br>{e(x['pick'])}" + (f" ({e(fmt_odds(x['price']))} at {e(x['book'])}{', ' + e(x['my_line']) if x.get('my_line') else ''})" if x.get("price") is not None else " (Pending Book Release)") for x in b["legs"]) + f'<br><span style="color:{WARN};">{e(b["sgp_label"])}</span>'
+                body = "".join(f"<br>{e(x['pick'])}" + (f", {e(fmt_odds(x['price']))} at {e(x['book'])}{'. ' + e(x['my_line']) if x.get('my_line') else ''}" if x.get("price") is not None else " (Pending Book Release)") for x in b["legs"]) + f'<br><span style="color:{WARN};">{e(b["sgp_label"])}</span>'
             else:
                 body = f"<br><b>{e(b['pick_label'])}</b><br>{e(b['best_line'])} at {e(b['best_book'])}. {e(b['my_line']) + '. ' if b.get('my_line') else ''}Model edge {e(pct(b['model_edge_pct']))}"
             tag = f' <span style="color:{WARN};">({e(", ".join(b["tags"]))})</span>' if b.get("tags") else ""

@@ -647,7 +647,7 @@ def overview(s, lg, ed, cfg):
     na = [g for g in gs if g["weather_risk"] == "N/A"]
     mv = [g for g in gs if g.get("movement") and abs(g["movement"]["spread"]) >= 1]
     weather = "; ".join(f"{matchup(g)}: wind {g['weather']['wind_mph']} mph, {g['weather']['precip_pct']}% precip" for g in wx) + "." if wx else f"Forecasts are not loaded for {len(na)} outdoor games." if na else "No outdoor game has a wind or rain flag."
-    moves = "; ".join(f"{matchup(g)} moved {g['movement']['spread']:+g}" for g in mv) or "No spread has moved a point or more since tracking began."
+    moves = "; ".join(f"{matchup(g)} moved {(n := abs(g['movement']['spread'])):g} point{'' if n == 1 else 's'} toward {g['home' if g['movement']['spread'] < 0 else 'away']['name']}" for g in mv) or "No spread has moved a point or more since tracking began."
     if lg == "nfl":
         lead = f"{len(gs)} NFL games remain this weekend, starting with {brief(gs[0])}. The best combined records belong to {matchup(top[0])}."
         q = [f"{g['qb'][sd]['name']} ({g[sd]['abbr']}, {g['qb'][sd]['status'].lower()})" for g in gs for sd in ("away", "home") if g["qb"][sd]["status"]]
