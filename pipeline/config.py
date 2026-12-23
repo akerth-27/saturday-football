@@ -41,6 +41,23 @@ def _phase(games: list[tuple], start: datetime) -> str:
     return max(set(week), key=week.count) if week else up[0][1]
 
 
+NFL_ROUND = {"WC": "Wild Card", "DIV": "Divisional", "CON": "Conference Championship", "SB": "Super Bowl"}
+
+
+def nfl_week(r: dict) -> str:
+    """"Week 16", or the name of the playoff round."""
+    return NFL_ROUND.get(r.get("game_type")) or f"Week {r.get('week', '?')}"
+
+
+def slate_label(nfl: list[dict], start: datetime, end: datetime) -> str:
+    """The NFL week or round of this slate, for the email subject. In a playoff gap it is the next round; with no NFL near, the date."""
+    up = sorted((r for r in nfl if nfl_kick(r) > start), key=nfl_kick)
+    if up and (nfl_kick(up[0]) <= end or up[0]["game_type"] in NFL_ROUND):
+        return nfl_week(up[0])
+    d = start.astimezone(ET)
+    return f"{d:%B} {d.day}"
+
+
 def playing_today(nfl: list[dict], cfb: list[dict], now: datetime) -> list[str]:
     """Short names of our teams with a kickoff later today, Eastern Time."""
     games = {"nfl": [(nfl_kick(r), r["home_team"], r["away_team"]) for r in nfl], "cfb": [(parse_utc(r["start_date"]), r["home_team"], r["away_team"]) for r in cfb]}
@@ -83,6 +100,7 @@ def resolve(root: Path, now: datetime, game_day: bool = False) -> dict:
     auto = {"nfl": _next(start, 1, 5),  # Tuesday 05:00 UTC keeps Monday night and drops Thursday
             "cfb": fri if cfg["cfb_primetime_window"] == "sat_to_fri" else _next(start, 6, 10)}
     cfg["slate_end_utc"] = {lg: cfg["slate_end_utc"].get(lg) or iso(auto[lg]) for lg in ("nfl", "cfb")}
+    cfg["slate_label"] = slate_label(nfl_rows, start, parse_utc(cfg["slate_end_utc"]["nfl"]))
     cfg |= {"run_timestamp_utc": iso(now), "slate_start_utc": iso(start), "preview": now < start}
     return cfg
 

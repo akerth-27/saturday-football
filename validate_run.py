@@ -150,6 +150,11 @@ class Run:
                     bad.append(f"{name}: game {i} is not in the snapshot")
                 elif self.G[i]["commence"] != t:
                     bad.append(f"{name}: kickoff differs from the snapshot")
+        nfl = min(self.snap["nfl"], key=lambda g: g["commence"], default=None)
+        days = f": {' and '.join(self.m['game_day'])} Game Day" if self.m.get("game_day") else ""
+        want = f"The Adam Bomb ({nfl['label'] if nfl else self.snap['slate_label']} Slate){days}"
+        if self.m["email_subject"] != want:
+            bad.append(f"the email subject is '{self.m['email_subject']}', but this slate is '{want}'")
         self.ok("game_window", bad)
 
     def kickoffs(self):
@@ -592,7 +597,7 @@ def main() -> int:
         print("PASS" if c["pass"] else "FAIL", k, "; ".join(c["problems"]))
     for w in r.warnings:
         print("WARN", w)
-    print(f"{'PASSED' if good else 'FAILED'}. Email: {draft}. Subject: {m.get('email_subject', 'Saturday Football')}")
+    print(f"{'PASSED' if good else 'FAILED'}. Email: {draft}. Subject: {m.get('email_subject', 'N/A')}")
     return 0 if good else 1
 
 

@@ -90972,5 +90972,6 @@
    "error": "RuntimeError: Open-Meteo: HTTP Error 429: Too Many Requests; National Weather Service: kickoff is beyond the forecast range"
   }
  },
- "game_day": []
+ "game_day": [],
+ "slate_label": "Week 16"
 }

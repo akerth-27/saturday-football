@@ -126,7 +126,7 @@ def meta(s, cfg, p):
     yrs = lambda x: f"{x['seasons'][0]} to {x['seasons'][-1]}"
     lead = lambda k: p[k]["overview"]["lead"].split(". ")[0].rstrip(".") + "."
     return {"edition_date": f"{st:%Y-%m-%d}", "subtitle": f"{'Game day' if s['game_day'] else 'Week of'}{':' if s['game_day'] else ''} {st:%A, %B} {st.day}, {st.year}.", "game_day": s["game_day"],
-            "email_subject": f"{' and '.join(s['game_day'])} game day: {st:%A, %B} {st.day}" if s["game_day"] else f"Saturday Football: {st:%B} {st.day}", "updated_label": updated_label(s["run_timestamp_utc"]), "run_timestamp_utc": s["run_timestamp_utc"], "slate_start_utc": s["slate_start_utc"], "slate_end_utc": s["slate_end_utc"],
+            "email_subject": f"The Adam Bomb ({s['slate_label']} Slate)" + (f": {' and '.join(s['game_day'])} Game Day" if s["game_day"] else ""), "updated_label": updated_label(s["run_timestamp_utc"]), "run_timestamp_utc": s["run_timestamp_utc"], "slate_start_utc": s["slate_start_utc"], "slate_end_utc": s["slate_end_utc"],
             "season_year": s["season_year"], "nfl_phase": s["nfl_phase"], "cfb_phase": s["cfb_phase"], "cfb_primetime_window": s["cfb_primetime_window"], "prop_mode": s["prop_mode"], "preview": s["preview"], "my_book": me, "dashboard_url": cfg["dashboard_url"] or "#",
             "odds_captured_utc": odds, "weather_captured_utc": wx, "freshness_hours": lim, "notices": notes, "preheader": p["preheader"] or "This week's NFL and college picks, the Bengals, the Bears and Ohio State.", "email_snapshot": p["email_snapshot"] or f"{lead('nfl')} {lead('cfb')}",
             "footer": ["For entertainment with friends.",

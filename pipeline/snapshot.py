@@ -9,7 +9,7 @@ from statistics import median
 import polars as pl
 from . import ratings as R, sources as S, venues as V
 from .common import ET, NFL_TABS, TEAM_TABS, implied, iso, parse_utc, quantile, shifted
-from .config import nfl_kick
+from .config import nfl_kick, nfl_week
 from .prob import cover, devig, solve_mu
 
 OL, DL = {"OT", "G", "C", "OL", "OG", "T"}, {"DE", "DT", "NT", "DL", "EDGE"}
@@ -194,7 +194,7 @@ def build(root: Path, cfg: dict, now: datetime) -> dict:
     history_f = root / "data/line_history.json"
     history = json.loads(history_f.read_text()) if history_f.exists() else {}
     opened = val("cfbd_lines") or {}
-    snap = {k: cfg[k] for k in ("run_timestamp_utc", "slate_start_utc", "slate_end_utc", "season_year", "nfl_phase", "cfb_phase", "cfb_primetime_window", "prop_mode", "preview", "game_day")} | {
+    snap = {k: cfg[k] for k in ("run_timestamp_utc", "slate_start_utc", "slate_end_utc", "season_year", "nfl_phase", "cfb_phase", "cfb_primetime_window", "prop_mode", "preview", "game_day", "slate_label")} | {
         "freshness": fresh, "odds_credits": val("odds_credits"), "backtest": json.loads((root / "config/backtest.json").read_text()), "unmatched": [], "team_games": {}}
 
     for lg in ("nfl", "cfb"):
@@ -273,7 +273,7 @@ def build(root: Path, cfg: dict, now: datetime) -> dict:
                 total = m["total"][0] * (H["off"] + H["def"] + A["off"] + A["def"]) + m["total"][1]
             loc = val(f"loc_{e['id']}")
             if lg == "nfl":
-                g["label"], g["divisional"] = f"Week {s.get('week', '?')}", s.get("div_game") == "1"
+                g["label"], g["divisional"] = nfl_week(s), s.get("div_game") == "1"
                 g["rest"] = {"home": int(s["home_rest"]), "away": int(s["away_rest"])} if s else None
                 g["travel_miles"] = {"home": 0, "away": V.miles(ak, hk)} if not e["neutral"] else {sd: V.haversine(*V.NFL[k][:2], *loc) if loc else None for sd, k in (("home", hk), ("away", ak))}
                 g["zones_east"] = V.zones_east(ak, hk) if not e["neutral"] else None
