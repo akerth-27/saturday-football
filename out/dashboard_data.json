@@ -6,8 +6,8 @@
   "subtitle": "Week of Saturday, December 26, 2026.",
   "game_day": [],
   "email_subject": "The Adam Bomb (Week 16 Slate)",
-  "updated_label": "Wed, Dec 23, 2026 — 4:41 PM EST",
-  "run_timestamp_utc": "2026-12-23T21:41:46Z",
+  "updated_label": "Wed, Dec 23, 2026 — 4:44 PM EST",
+  "run_timestamp_utc": "2026-12-23T21:44:07Z",
   "slate_start_utc": "2026-12-26T05:00:00Z",
   "slate_end_utc": {
    "nfl": "2026-12-29T05:00:00Z",
@@ -59,7 +59,7 @@
     },
     {
      "title": "Bengals and Bears",
-     "text": "Cincinnati is a seven-point road favorite in Indianapolis. The 11-3 Bears host the Packers on Christmas Day, before this weekend's window opens. Each team has its own tab."
+     "text": "Cincinnati is a 7.5-point road favorite in Indianapolis at FanDuel. The 11-3 Bears host the Packers on Christmas Day, before this weekend's window opens. Each team has its own tab."
     }
    ]
   },
@@ -565,14 +565,14 @@
       "col": null,
       "group": "Trenches",
       "away": "16.2% (25)",
-      "home": "15.6% (20)",
+      "home": "15.6% (21)",
       "diff": -0.0058
      },
      {
       "label": "Sack rate allowed",
       "col": null,
       "group": "Trenches",
-      "away": "4.9% (7)",
+      "away": "4.9% (8)",
       "home": "6.2% (17)",
       "diff": 0.0133
      },
@@ -878,7 +878,7 @@
       "col": null,
       "group": "Efficiency",
       "away": "9.3% (5)",
-      "home": "7.5% (22)",
+      "home": "7.5% (21)",
       "diff": -0.0177
      },
      {
@@ -2322,7 +2322,7 @@
       "col": null,
       "group": "Efficiency",
       "away": "8.2% (14)",
-      "home": "7.5% (21)",
+      "home": "7.5% (22)",
       "diff": -0.0065
      },
      {
@@ -2370,7 +2370,7 @@
       "col": null,
       "group": "Trenches",
       "away": "18.4% (32)",
-      "home": "15.6% (21)",
+      "home": "15.6% (20)",
       "diff": -0.0279
      },
      {
@@ -2778,7 +2778,7 @@
       "label": "Third-down conversions",
       "col": null,
       "group": "Context",
-      "away": "40.8% (17)",
+      "away": "40.8% (18)",
       "home": "34.9% (31)",
       "diff": -0.0588
      },
@@ -3878,7 +3878,7 @@
       "col": null,
       "group": "Context",
       "away": "1.4% (9)",
-      "home": "1.5% (11)",
+      "home": "1.5% (12)",
       "diff": 0.0008
      },
      {
@@ -4239,7 +4239,7 @@
       "col": null,
       "group": "Context",
       "away": "2.5% (25)",
-      "home": "1.5% (12)",
+      "home": "1.5% (11)",
       "diff": -0.0096
      },
      {
@@ -4407,7 +4407,7 @@
       "label": "Offensive EPA per play",
       "col": "Off. EPA",
       "group": "Efficiency",
-      "away": "+0.031 (12)",
+      "away": "+0.031 (13)",
       "home": "+0.121 (4)",
       "diff": 0.0892
      },
@@ -4584,7 +4584,7 @@
       "col": null,
       "group": "Context",
       "away": "41.4% (14)",
-      "home": "40.8% (18)",
+      "home": "40.8% (17)",
       "diff": -0.0056
      },
      {
@@ -4720,7 +4720,7 @@
     "supporting_metrics": [
      "SP+: James Madison 14.1, opponent 3.7",
      "Success rate: James Madison defense 40.2% (26th) vs. Pittsburgh offense 39.7% (116th)",
-     "EPA per pass: James Madison offense +0.190 (27th) vs. Pittsburgh defense +0.129 (97th)"
+     "EPA per pass: James Madison offense +0.190 (28th) vs. Pittsburgh defense +0.129 (97th)"
     ],
     "analyst_pulse": "None noted (no mention in past 6d)",
     "biggest_risk": "Pittsburgh defense has the edge in EPA per rush (-0.239, 1st, against +0.069, 36th).",
@@ -4903,7 +4903,7 @@
       "book": "FanDuel",
       "edge": -1.2,
       "p": 0.5229,
-      "why": "Red-zone TD rate: BYU offense 66.7% (34th) vs. Georgia defense 66.7% (106th)",
+      "why": "Red-zone TD rate: BYU offense 66.7% (35th) vs. Georgia defense 66.7% (111th)",
       "badge": "Stable",
       "also_featured": false,
       "basis": {
@@ -5593,7 +5593,7 @@
       "label": "Defensive EPA per play allowed",
       "col": "Def. EPA",
       "group": "Efficiency",
-      "away": "-0.003 (43)",
+      "away": "-0.003 (44)",
       "home": "-0.032 (31)",
       "diff": -0.0292
      },
@@ -5625,7 +5625,7 @@
       "label": "Passing EPA",
       "col": null,
       "group": "Efficiency",
-      "away": "+0.190 (27)",
+      "away": "+0.190 (28)",
       "home": "-0.069 (114)",
       "diff": -0.2592
      },
@@ -5738,7 +5738,7 @@
       "col": "Finishing",
       "group": "Trenches",
       "away": "4.65 (18)",
-      "home": "3.63 (94)",
+      "home": "3.63 (95)",
       "diff": -1.0267
      },
      {
@@ -5762,7 +5762,7 @@
       "col": null,
       "group": "Context",
       "away": "1.6% (34)",
-      "home": "3.2% (117)",
+      "home": "3.2% (116)",
       "diff": 0.0159
      },
      {
@@ -6110,7 +6110,7 @@
       "col": "Success",
       "group": "Efficiency",
       "away": "44.2% (46)",
-      "home": "47.5% (21)",
+      "home": "47.5% (20)",
       "diff": 0.0325
      },
      {
@@ -6270,7 +6270,7 @@
       "col": null,
       "group": "Context",
       "away": "0.7% (15)",
-      "home": "1.3% (74)",
+      "home": "1.3% (73)",
       "diff": 0.0055
      },
      {
@@ -6713,7 +6713,7 @@
       "label": "Havoc rate (defense)",
       "col": "Havoc",
       "group": "Trenches",
-      "away": "7.8% (114)",
+      "away": "7.8% (115)",
       "home": "7.4% (127)",
       "diff": -0.0044
      },
@@ -6730,7 +6730,7 @@
       "col": null,
       "group": "Trenches",
       "away": "63.9% (91)",
-      "home": "65.8% (100)",
+      "home": "65.8% (101)",
       "diff": 0.0196
      },
      {
@@ -6753,7 +6753,7 @@
       "label": "Third-down conversions allowed",
       "col": null,
       "group": "Context",
-      "away": "33.3% (17)",
+      "away": "33.3% (18)",
       "home": "45.1% (117)",
       "diff": 0.1178
      },
@@ -7086,7 +7086,7 @@
       "col": "Off. EPA",
       "group": "Efficiency",
       "away": "-0.115 (131)",
-      "home": "+0.021 (77)",
+      "home": "+0.021 (76)",
       "diff": 0.1367
      },
      {
@@ -7729,7 +7729,7 @@
       "label": "Red-zone TD rate allowed",
       "col": null,
       "group": "Trenches",
-      "away": "66.7% (110)",
+      "away": "66.7% (108)",
       "home": "63.6% (87)",
       "diff": -0.0303
      },
@@ -7770,7 +7770,7 @@
       "col": null,
       "group": "Context",
       "away": "0.4% (4)",
-      "home": "1.7% (111)",
+      "home": "1.7% (110)",
       "diff": 0.0123
      },
      {
@@ -8221,7 +8221,7 @@
       "label": "Red-zone TD rate",
       "col": "Red zone",
       "group": "Trenches",
-      "away": "62.5% (50)",
+      "away": "62.5% (54)",
       "home": "63.0% (49)",
       "diff": 0.0054
      },
@@ -8229,8 +8229,8 @@
       "label": "Red-zone TD rate allowed",
       "col": null,
       "group": "Trenches",
-      "away": "53.3% (32)",
-      "home": "54.0% (36)",
+      "away": "53.3% (33)",
+      "home": "54.0% (37)",
       "diff": 0.0072
      },
      {
@@ -8270,7 +8270,7 @@
       "col": null,
       "group": "Context",
       "away": "0.7% (13)",
-      "home": "1.0% (32)",
+      "home": "1.0% (33)",
       "diff": 0.0026
      },
      {
@@ -8681,7 +8681,7 @@
       "label": "Explosive plays allowed",
       "col": null,
       "group": "Efficiency",
-      "away": "10.8% (95)",
+      "away": "10.8% (94)",
       "home": "9.1% (47)",
       "diff": -0.0166
      },
@@ -8705,7 +8705,7 @@
       "label": "Sack rate allowed",
       "col": null,
       "group": "Trenches",
-      "away": "5.7% (55)",
+      "away": "5.7% (54)",
       "home": "6.1% (67)",
       "diff": 0.0035
      },
@@ -8730,7 +8730,7 @@
       "col": null,
       "group": "Trenches",
       "away": "54.5% (43)",
-      "home": "60.0% (62)",
+      "home": "60.0% (60)",
       "diff": 0.0545
      },
      {
@@ -8769,8 +8769,8 @@
       "label": "Fumble rate",
       "col": null,
       "group": "Context",
-      "away": "1.3% (78)",
-      "home": "1.6% (106)",
+      "away": "1.3% (79)",
+      "home": "1.6% (107)",
       "diff": 0.0032
      },
      {
@@ -9165,7 +9165,7 @@
       "label": "Explosive pass rate",
       "col": null,
       "group": "Efficiency",
-      "away": "12.8% (22)",
+      "away": "12.8% (23)",
       "home": "7.7% (120)",
       "diff": -0.0507
      },
@@ -9173,7 +9173,7 @@
       "label": "Explosive rush rate",
       "col": null,
       "group": "Efficiency",
-      "away": "11.1% (30)",
+      "away": "11.1% (31)",
       "home": "10.5% (46)",
       "diff": -0.0061
      },
@@ -9182,7 +9182,7 @@
       "col": null,
       "group": "Efficiency",
       "away": "11.5% (111)",
-      "home": "10.8% (94)",
+      "home": "10.8% (95)",
       "diff": -0.0072
      },
      {
@@ -9221,7 +9221,7 @@
       "label": "Red-zone TD rate",
       "col": "Red zone",
       "group": "Trenches",
-      "away": "62.5% (51)",
+      "away": "62.5% (53)",
       "home": "41.9% (135)",
       "diff": -0.2056
      },
@@ -9261,7 +9261,7 @@
       "label": "Interception rate",
       "col": null,
       "group": "Context",
-      "away": "2.5% (88)",
+      "away": "2.5% (89)",
       "home": "2.2% (68)",
       "diff": -0.0035
      },
@@ -9269,7 +9269,7 @@
       "label": "Fumble rate",
       "col": null,
       "group": "Context",
-      "away": "1.3% (68)",
+      "away": "1.3% (69)",
       "home": "1.7% (116)",
       "diff": 0.0048
      },
@@ -10125,7 +10125,7 @@
       "label": "Passing EPA",
       "col": null,
       "group": "Efficiency",
-      "away": "+0.190 (28)",
+      "away": "+0.190 (27)",
       "home": "+0.007 (87)",
       "diff": -0.1829
      },
@@ -10221,7 +10221,7 @@
       "label": "Red-zone TD rate",
       "col": "Red zone",
       "group": "Trenches",
-      "away": "62.5% (52)",
+      "away": "62.5% (50)",
       "home": "60.0% (65)",
       "diff": -0.025
      },
@@ -10229,7 +10229,7 @@
       "label": "Red-zone TD rate allowed",
       "col": null,
       "group": "Trenches",
-      "away": "54.0% (37)",
+      "away": "54.0% (36)",
       "home": "52.6% (27)",
       "diff": -0.0142
      },
@@ -10269,7 +10269,7 @@
       "label": "Fumble rate",
       "col": null,
       "group": "Context",
-      "away": "1.3% (69)",
+      "away": "1.3% (68)",
       "home": "1.3% (82)",
       "diff": 0.0006
      },
@@ -10609,7 +10609,7 @@
       "label": "Success rate",
       "col": "Success",
       "group": "Efficiency",
-      "away": "43.0% (70)",
+      "away": "43.0% (71)",
       "home": "47.2% (24)",
       "diff": 0.0424
      },
@@ -10706,7 +10706,7 @@
       "col": null,
       "group": "Trenches",
       "away": "5.7% (50)",
-      "home": "8.1% (103)",
+      "home": "8.1% (102)",
       "diff": 0.0241
      },
      {
@@ -10722,14 +10722,14 @@
       "col": "Red zone",
       "group": "Trenches",
       "away": "64.4% (41)",
-      "home": "54.4% (104)",
+      "home": "54.4% (105)",
       "diff": -0.1009
      },
      {
       "label": "Red-zone TD rate allowed",
       "col": null,
       "group": "Trenches",
-      "away": "65.6% (99)",
+      "away": "65.6% (98)",
       "home": "59.5% (58)",
       "diff": -0.0616
      },
@@ -10762,7 +10762,7 @@
       "col": null,
       "group": "Context",
       "away": "1.6% (33)",
-      "home": "1.1% (16)",
+      "home": "1.1% (15)",
       "diff": -0.0047
      },
      {
@@ -11237,7 +11237,7 @@
       "label": "Finishing drives (points per trip inside the 40)",
       "col": "Finishing",
       "group": "Trenches",
-      "away": "4.94 (4)",
+      "away": "4.94 (5)",
       "home": "4.19 (40)",
       "diff": -0.756
      },
@@ -11269,8 +11269,8 @@
       "label": "Fumble rate",
       "col": null,
       "group": "Context",
-      "away": "0.8% (17)",
-      "home": "1.5% (99)",
+      "away": "0.8% (18)",
+      "home": "1.5% (98)",
       "diff": 0.0068
      },
      {
@@ -11713,7 +11713,7 @@
       "label": "Havoc rate (defense)",
       "col": "Havoc",
       "group": "Trenches",
-      "away": "10.4% (27)",
+      "away": "10.4% (28)",
       "home": "11.6% (14)",
       "diff": 0.0122
      },
@@ -11762,7 +11762,7 @@
       "col": null,
       "group": "Context",
       "away": "3.1% (112)",
-      "home": "2.0% (58)",
+      "home": "2.0% (59)",
       "diff": -0.0106
      },
      {
@@ -11770,7 +11770,7 @@
       "col": null,
       "group": "Context",
       "away": "0.9% (28)",
-      "home": "0.8% (16)",
+      "home": "0.8% (17)",
       "diff": -0.0017
      },
      {
@@ -12182,7 +12182,7 @@
       "col": null,
       "group": "Efficiency",
       "away": "9.5% (57)",
-      "home": "8.2% (23)",
+      "home": "8.2% (22)",
       "diff": -0.0136
      },
      {
@@ -12253,7 +12253,7 @@
       "label": "Third-down conversions allowed",
       "col": null,
       "group": "Context",
-      "away": "38.5% (55)",
+      "away": "38.5% (56)",
       "home": "31.6% (9)",
       "diff": -0.0687
      },
@@ -12269,7 +12269,7 @@
       "label": "Fumble rate",
       "col": null,
       "group": "Context",
-      "away": "1.2% (60)",
+      "away": "1.2% (61)",
       "home": "1.7% (109)",
       "diff": 0.0047
      },
@@ -12673,7 +12673,7 @@
       "label": "Explosive rush rate",
       "col": null,
       "group": "Efficiency",
-      "away": "9.5% (67)",
+      "away": "9.5% (65)",
       "home": "9.3% (74)",
       "diff": -0.0024
      },
@@ -12730,7 +12730,7 @@
       "col": null,
       "group": "Trenches",
       "away": "61.4% (68)",
-      "home": "53.3% (33)",
+      "home": "53.3% (32)",
       "diff": -0.0803
      },
      {
@@ -12761,7 +12761,7 @@
       "label": "Interception rate",
       "col": null,
       "group": "Context",
-      "away": "2.4% (77)",
+      "away": "2.4% (76)",
       "home": "2.4% (78)",
       "diff": 0.0001
      },
@@ -12770,7 +12770,7 @@
       "col": null,
       "group": "Context",
       "away": "1.2% (66)",
-      "home": "1.3% (77)",
+      "home": "1.3% (78)",
       "diff": 0.0009
      },
      {
@@ -13221,7 +13221,7 @@
       "label": "Red-zone TD rate",
       "col": "Red zone",
       "group": "Trenches",
-      "away": "53.8% (107)",
+      "away": "53.8% (106)",
       "home": "52.4% (111)",
       "diff": -0.0147
      },
@@ -13270,7 +13270,7 @@
       "col": null,
       "group": "Context",
       "away": "1.4% (87)",
-      "home": "1.0% (40)",
+      "home": "1.0% (39)",
       "diff": -0.0035
      },
      {
@@ -13730,7 +13730,7 @@
       "col": null,
       "group": "Trenches",
       "away": "42.4% (4)",
-      "home": "51.5% (26)",
+      "home": "51.5% (25)",
       "diff": 0.091
      },
      {
@@ -13738,7 +13738,7 @@
       "col": "Finishing",
       "group": "Trenches",
       "away": "3.78 (73)",
-      "home": "4.94 (5)",
+      "home": "4.94 (4)",
       "diff": 1.1618
      },
      {
@@ -13762,7 +13762,7 @@
       "col": null,
       "group": "Context",
       "away": "2.0% (60)",
-      "home": "1.1% (12)",
+      "home": "1.1% (11)",
       "diff": -0.0097
      },
      {
@@ -14221,7 +14221,7 @@
       "label": "Red-zone TD rate",
       "col": "Red zone",
       "group": "Trenches",
-      "away": "66.7% (34)",
+      "away": "66.7% (35)",
       "home": "76.7% (8)",
       "diff": 0.1
      },
@@ -14230,7 +14230,7 @@
       "col": null,
       "group": "Trenches",
       "away": "55.6% (47)",
-      "home": "66.7% (106)",
+      "home": "66.7% (111)",
       "diff": 0.1111
      },
      {
@@ -14665,8 +14665,8 @@
       "label": "Explosive pass rate",
       "col": null,
       "group": "Efficiency",
-      "away": "9.6% (75)",
-      "home": "14.3% (7)",
+      "away": "9.6% (74)",
+      "home": "14.3% (6)",
       "diff": 0.0472
      },
      {
@@ -14705,7 +14705,7 @@
       "label": "Sack rate allowed",
       "col": null,
       "group": "Trenches",
-      "away": "8.3% (114)",
+      "away": "8.3% (113)",
       "home": "5.0% (35)",
       "diff": -0.0334
      },
@@ -14721,7 +14721,7 @@
       "label": "Red-zone TD rate",
       "col": "Red zone",
       "group": "Trenches",
-      "away": "62.3% (59)",
+      "away": "62.3% (58)",
       "home": "75.4% (12)",
       "diff": 0.1318
      },
@@ -14730,7 +14730,7 @@
       "col": null,
       "group": "Trenches",
       "away": "46.3% (9)",
-      "home": "52.6% (29)",
+      "home": "52.6% (28)",
       "diff": 0.0629
      },
      {
@@ -14761,7 +14761,7 @@
       "label": "Interception rate",
       "col": null,
       "group": "Context",
-      "away": "2.5% (89)",
+      "away": "2.5% (88)",
       "home": "0.6% (3)",
       "diff": -0.0197
      },
@@ -14769,7 +14769,7 @@
       "label": "Fumble rate",
       "col": null,
       "group": "Context",
-      "away": "1.3% (79)",
+      "away": "1.3% (77)",
       "home": "1.1% (57)",
       "diff": -0.0015
      },
