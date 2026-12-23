@@ -62,7 +62,7 @@ Layers, back to front: `--bg`, landmark art at reduced strength, one stripe trac
 
 | Tab | Landmark art | Emblem | Title line |
 |---|---|---|---|
-| NFL | Stadium lights | Star-and-chrome crest | PRIME-TIME SPOTLIGHT |
+| NFL | Night game in a packed stadium: light banks, a flaming kick through the uprights, and a red helmet and a blue helmet colliding in a burst. Modern pro shells with a crown slot, a large ear vent, a jaw flap and an open-cage mask clipped at brow and jaw. No maker, league or team marks | A flaming football breaking out of a chrome hexagon | PRIME-TIME SPOTLIGHT |
 | Cincinnati Bengals | Roebling Suspension Bridge: two stone towers with arched portals and domed turrets, fanned cables and a deck truss over the river. Downtown Cincinnati behind it, with the Great American Tower's tiara | "CIN" block cut by tiger stripes | WELCOME TO THE JUNGLE |
 | Chicago Bears | Chicago skyline, not Soldier Field: Willis Tower and the Hancock Center in orange on the right, blue downtown towers behind | Varsity "CHI" block with four city-flag stars | MONSTERS OF THE MIDWAY |
 | CFB | Campus Saturday scene | Leather football over crossed pennants, with a "CFB" ribbon | SATURDAY ON CAMPUS |
@@ -70,6 +70,7 @@ Layers, back to front: `--bg`, landmark art at reduced strength, one stripe trac
 
 - The caption comes from the data and follows the game's own venue. With no game, it shows the off-week reason.
 - Height: 204 px on desktop, 148 px on phones.
+- The NFL scene is shown at full strength with no stripe track. At 900 px and below it sits in its own 128 px strip under the text.
 - "DEFEND THE 'SHOE" is for home games. Elsewhere, and with no game, the title is "BUCKEYE SATURDAY".
 
 ## 5a. CFB: 2000s college game menu on a football field
