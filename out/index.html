@@ -13,9 +13,11 @@
 /* team tabs take the club's colours: body[data-tab] is set when a tab opens */
 body[data-tab=bengals]{--bg:#efebe7;--ink:#17120f;--mute:#5b514a;--line:#d8cfc8;--soft:#f7f3f0;--turf:#c93c05;--head:#17120f}
 body[data-tab=bears]{--bg:#e5eaf1;--ink:#0b162a;--mute:#48556b;--line:#c8d1de;--soft:#f0f4f9;--turf:#c83803;--head:#0b162a}
-@media (prefers-color-scheme:dark){:root:where(:not([data-theme=light])) body[data-tab=bengals]{--bg:#0d0b0a;--card:#1b1613;--ink:#f6f0ec;--mute:#b8aba2;--line:#372d27;--soft:#261f1a;--turf:#fb5a22;--turf-ink:#17120f;--head:#c93c05}:root:where(:not([data-theme=light])) body[data-tab=bears]{--bg:#070d18;--card:#111c31;--ink:#edf1f8;--mute:#a7b3c7;--line:#283753;--soft:#18253f;--turf:#ff7a45;--turf-ink:#0b162a;--head:#c83803}}
+body[data-tab=osu]{--bg:#eaecee;--ink:#1a1a1a;--mute:#555b62;--line:#cdd2d7;--soft:#f3f4f6;--turf:#bb0000;--head:#bb0000}
+@media (prefers-color-scheme:dark){:root:where(:not([data-theme=light])) body[data-tab=bengals]{--bg:#0d0b0a;--card:#1b1613;--ink:#f6f0ec;--mute:#b8aba2;--line:#372d27;--soft:#261f1a;--turf:#fb5a22;--turf-ink:#17120f;--head:#c93c05}:root:where(:not([data-theme=light])) body[data-tab=bears]{--bg:#070d18;--card:#111c31;--ink:#edf1f8;--mute:#a7b3c7;--line:#283753;--soft:#18253f;--turf:#ff7a45;--turf-ink:#0b162a;--head:#c83803}:root:where(:not([data-theme=light])) body[data-tab=osu]{--bg:#0f1012;--card:#1b1d20;--ink:#f3f4f5;--mute:#b0b6bc;--line:#363a3f;--soft:#26292d;--turf:#ff6d6d;--turf-ink:#1b0506;--head:#bb0000}}
 :root[data-theme=dark] body[data-tab=bengals]{--bg:#0d0b0a;--card:#1b1613;--ink:#f6f0ec;--mute:#b8aba2;--line:#372d27;--soft:#261f1a;--turf:#fb5a22;--turf-ink:#17120f;--head:#c93c05}
 :root[data-theme=dark] body[data-tab=bears]{--bg:#070d18;--card:#111c31;--ink:#edf1f8;--mute:#a7b3c7;--line:#283753;--soft:#18253f;--turf:#ff7a45;--turf-ink:#0b162a;--head:#c83803}
+:root[data-theme=dark] body[data-tab=osu]{--bg:#0f1012;--card:#1b1d20;--ink:#f3f4f5;--mute:#b0b6bc;--line:#363a3f;--soft:#26292d;--turf:#ff6d6d;--turf-ink:#1b0506;--head:#bb0000}
 *{box-sizing:border-box}
 body{margin:0;background:var(--bg);color:var(--ink);font:400 16px/1.5 Barlow,system-ui,sans-serif;font-variant-numeric:tabular-nums}
 .wrap{max-width:1180px;margin:0 auto;padding:0 20px}
@@ -83,10 +85,15 @@ td.n{white-space:nowrap}td small{display:block;color:var(--mute);font-size:13px}
 .club{border-radius:8px;overflow:hidden;color:#fff}.club.bengals{background:#17120f}.club.bears{background:#0b162a}
 .club div{padding:24px 24px 0}.club p{margin:0;font-size:17px;color:#e4e7ec}.club .name{font-weight:600}.club.bengals .name{color:#ff7a45}.club.bears .name{color:#ff8a5c}
 .club h2{font-size:clamp(32px,5vw,50px);margin:4px 0 8px}.club svg{display:block;width:100%;height:clamp(140px,17vw,200px);margin-top:4px}
+.club.osu{position:relative;background:repeating-linear-gradient(#fff0 0 9px,#ffffff12 9px 11px),linear-gradient(#7a0019,#bb0000 70%)}.club.osu .name{color:#dfe3e7}.club.osu p{color:#f4f5f6}.club.osu div{position:relative;padding-right:120px}
+.club.osu .seal{position:absolute;top:20px;right:22px;width:88px;height:88px;margin:0}/* fixed shape: the full 1200x204 drawing, cropped evenly at the sides on narrower screens */
+.club.osu>svg:not(.seal,.corner){height:auto;aspect-ratio:1200/204}.club.osu .corner{position:absolute;bottom:0;left:0;width:10%;height:auto;aspect-ratio:120/204;margin:0}.club.osu .corner+.corner{left:auto;right:0;transform:scaleX(-1)}
+.sticker{width:17px;height:17px;vertical-align:-3px;margin-right:7px}.res .sticker{flex:none;margin:3px 0 0}.plain .sticker{width:15px;height:15px;margin:0 7px 0 -21px;vertical-align:-2px}#p-osu .plain{list-style:none;padding-left:21px}.kind .sticker{width:28px;height:28px;margin:-6px 9px -6px 0;vertical-align:middle}
+#p-osu .lead+.bar{margin-top:16px}#p-osu .cards .kind{border-bottom:5px double #b4bcc2;background:repeating-linear-gradient(#fff0 0 6px,#ffffff1f 6px 8px),var(--head)}
 .themed .bar{margin-top:0}.themed .cards .kind{margin:-20px -20px 4px;padding:11px 20px;background:var(--head);color:#fff;border-radius:8px 8px 0 0;min-height:48px}
 footer.wrap{border-top:1px solid var(--line);padding-top:18px;padding-bottom:40px;color:var(--mute);font-size:14px}footer p{margin:0 0 8px;max-width:85ch}
-@media (max-width:860px){.over,.cards,.cards.three,.two{grid-template-columns:minmax(0,1fr)}}
-@media (max-width:520px){.wrap{padding-left:14px;padding-right:14px}.facts{grid-template-columns:repeat(2,minmax(0,1fr))}.bar .wide{grid-column:auto}.slate>tbody>tr>td:first-child:not([colspan]){min-width:128px;max-width:140px}.slate>tbody>tr>td:first-child:not([colspan]) small{display:none}.slate{min-width:940px}.tabs button{padding:12px 9px 9px;font-size:17px}.scroll{margin:0 -20px}}
+@media (max-width:860px){.club.osu>svg:not(.seal,.corner){aspect-ratio:800/204}.club.osu .corner{width:15%}.over,.cards,.cards.three,.two{grid-template-columns:minmax(0,1fr)}}
+@media (max-width:520px){.wrap{padding-left:14px;padding-right:14px}.facts{grid-template-columns:repeat(2,minmax(0,1fr))}.bar .wide{grid-column:auto}.slate>tbody>tr>td:first-child:not([colspan]){min-width:128px;max-width:140px}.slate>tbody>tr>td:first-child:not([colspan]) small{display:none}.slate{min-width:940px}.tabs button{padding:12px 9px 9px;font-size:17px}.club.osu>svg:not(.seal,.corner){aspect-ratio:528/204}.club.osu .corner{width:22.7%}.club.osu div{padding-right:24px}.club.osu .seal{top:10px;right:12px;width:42px;height:42px}.scroll{margin:0 -20px}}
 </style>
 </head>
 <body>
@@ -191,10 +198,49 @@ function score(x,t){
 }
 const detail=r=>el("div",{},el("p",{},r.context),el("table",{class:"cmp"},el("thead",{},el("tr",{},el("th",{},"Metric (rank)"),el("th",{},r.away),el("th",{},r.home))),el("tbody",{},r.metrics.map(m=>el("tr",{},el("td",{},m.label),el("td",{class:"n"},m.away),el("td",{class:"n"},m.home))))));
 
-// Banner art, drawn from simple shapes: [tag, attributes]. No club logos.
+// Banner art, drawn from simple shapes: [tag, attributes, children]. No club logos.
+const shape=([t,a,k=[]])=>S(t,a,k.map(shape));
 const star=(x,y,r)=>["path",{d:"M"+[...Array(12)].map((_,i)=>{const a=Math.PI*i/6-Math.PI/2,q=i%2?r*.5:r;return(x+q*Math.cos(a)).toFixed(1)+" "+(y+q*Math.sin(a)).toFixed(1)}).join("L")+"Z",fill:"#d0103a"}];
 const blocks=(c,b,v)=>["path",{fill:c,d:v.map(([x,w,h])=>`M${x} ${b}v${-h}h${w}v${h}z`).join("")}];
+// A buckeye leaf (five leaflets on a tapered stem) and a buckeye nut, centred on x, y.
+const LEAFLETS=[[-112,.74],[-57,1],[0,1.12],[57,1],[112,.74]];
+const leaf=(x,y,s,turn=0,c="#009e4f",vein="#5fc98a",edge="#fff")=>["g",{transform:`translate(${x} ${y}) rotate(${turn}) scale(${s})`},[
+  ...(edge?[["path",{d:"M0 0C1 13 -3 25 -10.500 35",fill:"none",stroke:edge,"stroke-width":7,"stroke-linecap":"round"}],...LEAFLETS.map(([a,k])=>["path",{d:"M-1 0C-2 -9 -9.500 -16 -9 -25C-8.500 -32 -3 -35 0 -42C3 -35 8.500 -32 9 -25C9.500 -16 2 -9 1 0Z",transform:`rotate(${a}) scale(${k})`,fill:edge,stroke:edge,"stroke-width":5,"stroke-linejoin":"round"}])]:[]),
+  ["path",{d:"M-2 -2C-1 12 -4 24 -12 33L-13 38L-8 38.500L-8.500 34C-1 25 3 12 2 -2Z",fill:c}],
+  ...LEAFLETS.map(([a,k])=>["g",{transform:`rotate(${a}) scale(${k})`},[["path",{d:"M-1 0C-2 -9 -9.500 -16 -9 -25C-8.500 -32 -3 -35 0 -42C3 -35 8.500 -32 9 -25C9.500 -16 2 -9 1 0Z",fill:c}],...(vein?[["path",{d:"M0 -5V-36",fill:"none",stroke:vein,"stroke-width":1.3}]]:[])]])]];
+const nut=(x,y,r)=>["g",{transform:`translate(${x} ${y}) scale(${r/10})`},[["path",{d:"M-10 1C-10 -6 -5 -10 1 -9.500C7 -9 10.500 -4 10 2C9.500 7 5 10 -1 9.500C-6 9.200 -10 6 -10 1Z",fill:"#5c3317"}],["path",{d:"M-8 5C-4 9 5 9 9 3C8 7 4 9.500 -1 9.300C-4 9 -7 7.500 -8 5Z",fill:"#38200f"}],["ellipse",{cx:3,cy:2.500,rx:4.200,ry:3.200,transform:"rotate(-24 3 2.500)",fill:"#d8b485"}],["path",{d:"M-7 -1C-6.500 -5 -3.500 -7.300 0 -7.300",fill:"none",stroke:"#fff","stroke-width":1.800,"stroke-linecap":"round",opacity:.85}]]];
+const octagon=(r,o)=>["path",{d:"M"+[[-.42,-1],[.42,-1],[1,-.42],[1,.42],[.42,1],[-.42,1],[-1,.42],[-1,-.42]].map(([x,y])=>(x*r).toFixed(1)+" "+(y*r).toFixed(1)).join("L")+"Z",...o}];
+// The double-outlined octagon seal, and the helmet sticker that marks a win.
+const seal=c=>S("svg",{class:c,viewBox:"-50 -50 100 100","aria-hidden":"true"},[octagon(48,{fill:"#1e2226"}),octagon(44,{fill:"#fff"}),octagon(39,{fill:"#1e2226"}),octagon(35,{fill:"#fff"}),leaf(2,2,.72,0,"#009e4f",null,null)].map(shape));
+const sticker=()=>S("svg",{class:"sticker",viewBox:"-50 -50 100 100","aria-hidden":"true"},[["circle",{r:48,fill:"#e3e7ea",stroke:"#9aa4ac","stroke-width":4}],leaf(3,3,.95,0,"#009e4f",null,null)].map(shape));
+const bullet=()=>S("svg",{class:"sticker",viewBox:"-11 -11 22 22","aria-hidden":"true"},shape(nut(0,0,10)));
+// Ohio Stadium from the north: the wall curves away from the rotunda, so its bays narrow toward the ends.
+const wallX=d=>600+330*Math.sin(d*Math.PI/180),wallY=d=>74+30*(1-Math.cos(d*Math.PI/180));
+const BAYS=[-1,1].flatMap(s=>[...Array(12)].map((_,i)=>[s*(13+i*6),s*(19+i*6)].sort((a,b)=>a-b)));
+const WALL="M270 166V"+wallY(-88).toFixed(1)+[...Array(23)].map((_,i)=>{const d=-88+i*8;return`L${wallX(d).toFixed(1)} ${wallY(d).toFixed(1)}`}).join("")+"L930 166Z";
+const DECK="M262 112C264 62 292 40 352 34C452 36 540 48 600 62C660 48 748 36 848 34C908 40 936 62 938 112Z";
+const ROTUNDA="M524 166V44H530V38H550V44H556V52H644V44H650V38H670V44H676V166Z";
+const LIGHTS=[295,460,740,905];
+const lamp=x=>`M${x-2} 60V18H${x-19}V2H${x+19}V18H${x+2}V60Z`;
 const ART={
+ osu:[ // Ohio Stadium with an offset striped shadow, over a helmet stripe
+  ["defs",{},[["pattern",{id:"osu-stripe",width:8,height:6,patternUnits:"userSpaceOnUse"},[["path",{d:"M0 0H8V3.600H0Z",fill:"#b4bcc2"}]]]]],
+  ...[[0,1],[1200,-1]].map(([x,k])=>["g",{transform:`translate(${x} 0) scale(${k} 1)`},[["path",{d:"M0 74H176L268 166H0Z",transform:"translate(13 9)",fill:"url(#osu-stripe)"}],["path",{d:"M0 74H176L268 166H0Z",fill:"#ce1126"}],["path",{d:[...Array(7)].map((_,i)=>`M0 ${88+i*12}H268V${89.500+i*12.900}H0Z`).join(""),fill:"#fff"}]]]),
+  ["path",{d:DECK+"M772 40V14H874V40Z",transform:"translate(18 12)",fill:"url(#osu-stripe)"}],
+  ["path",{d:LIGHTS.map(lamp).join(""),fill:"#1e2226"}],
+  ["path",{d:LIGHTS.map(x=>[6,12].map(y=>[-15,-7.500,0,7.500,15].map(q=>`M${x+q-2.200} ${y}h4.400v3.400h-4.400z`).join("")).join("")).join(""),fill:"#fff"}],
+  ["path",{d:"M772 40V14H874V40Z",fill:"#1e2226"}],["path",{d:"M777 19H869V24H777ZM777 28H869V32H777Z",fill:"#dfe3e7"}],
+  ["path",{d:DECK,fill:"#1e2226"}],
+  ["path",{d:[0,11,22,33].map(q=>`M${268+q*.6} ${100+q*.2}C${272+q} ${68+q} ${300+q} ${46+q} ${354+q*.5} ${40+q}C452 ${42+q} 540 ${54+q} 600 ${68+q}C660 ${54+q} 748 ${42+q} ${846-q*.5} ${40+q}C${900-q} ${46+q} ${928-q} ${68+q} ${932-q*.6} ${100+q*.2}`).join(""),fill:"none",stroke:"#dfe3e7","stroke-width":3}],
+  ["path",{d:WALL,fill:"#f7f5f1"}],
+  ["path",{d:[7,11].map(q=>"M"+[...Array(23)].map((_,i)=>{const d=-88+i*8;return wallX(d).toFixed(1)+" "+(wallY(d)+q).toFixed(1)}).join("L")).join(""),fill:"none",stroke:"#b4bcc2","stroke-width":2}],
+  ["path",{fill:"#a80010",d:BAYS.map(([a,b])=>{const l=wallX(a),w=wallX(b)-l,x=l+w*.2,o=w*.6,y=wallY((a+b)/2)+18+o/2;return`M${x.toFixed(1)} 140V${y.toFixed(1)}a${(o/2).toFixed(1)} ${(o/2).toFixed(1)} 0 0 1 ${o.toFixed(1)} 0V140ZM${x.toFixed(1)} 166V148h${o.toFixed(1)}V166Z`}).join("")}],
+  ["path",{d:ROTUNDA,transform:"translate(13 9)",fill:"url(#osu-stripe)"}],["path",{d:ROTUNDA,fill:"#fff"}],["path",{d:"M530 58H550V62H530ZM650 58H670V62H650ZM530 142H550V146H530ZM650 142H670V146H650ZM536 74H544V130H536ZM656 74H664V130H656Z",fill:"#b4bcc2"}],
+  ["path",{d:"M558 166V104A42 42 0 0 1 642 104V166Z",fill:"#b4bcc2"}],["path",{d:"M563 166V104A37 37 0 0 1 637 104V166Z",fill:"#a80010"}],
+  ["path",{d:"M573 104A27 27 0 0 1 627 104M584 104A16 16 0 0 1 616 104"+[-60,-30,0,30,60].map(a=>{const t=a*Math.PI/180;return`M${(600+16*Math.sin(t)).toFixed(1)} ${(104-16*Math.cos(t)).toFixed(1)}L${(600+37*Math.sin(t)).toFixed(1)} ${(104-37*Math.cos(t)).toFixed(1)}`}).join(""),fill:"none",stroke:"#e58b91","stroke-width":1.800}],
+  ["path",{d:"M563 104H637V110H563ZM576 110H581V166H576ZM597.500 110H602.500V166H597.500ZM619 110H624V166H619Z",fill:"#fff"}],
+  ["path",{d:"M0 166H1200V204H0Z",fill:"#1e2226"}],["path",{d:"M0 173H1200V197H0Z",fill:"#fff"}],["path",{d:"M0 178H1200V192H0Z",fill:"#bb0000"}],
+  ["g",{transform:"translate(600 185)"},[octagon(19,{fill:"#1e2226"}),octagon(16.5,{fill:"#fff"}),leaf(.8,.6,.34,0,"#009e4f",null,null)]]],
  bears:[ // Chicago skyline over the city flag
   blocks("#20355c",166,[[0,46,52],[50,38,78],[94,52,60],[152,34,92],[250,44,70],[300,36,98],[420,40,84],[540,46,72],[664,34,96],[704,44,64],[812,38,86],[906,50,70],[962,36,94],[1004,52,58],[1062,40,80],[1108,92,48]]),
   blocks("#c83803",166,[[196,22,64],[222,20,86],[345,64,84],[345,44,112],[356,33,136],[362,3,164],[379,3,164],[470,40,118],[546,30,62],[716,42,82],[722,30,108],[732,8,130],[735,2,156],[850,44,58],[1030,24,70]]),
@@ -212,7 +258,8 @@ const ART={
   ...[200,1000].map(x=>["path",{"fill-rule":"evenodd",fill:"#ff6a33",d:`M${x-34} 166V36h8V24h12V14h28v10h12v12h8V166ZM${x-15} 138V74q15 -26 30 0V138Z`}]),
   ["path",{d:"M0 162H1200V204H0Z",fill:"#fb4f14"}],
   ["path",{fill:"#17120f",d:[...Array(20)].map((_,i)=>{const x=i*62+(i%3)*7;return i%2?`M${x} 204Q${x+12} 184 ${x+30} 172Q${x+24} 190 ${x+26} 204Z`:`M${x} 162Q${x+8} 182 ${x-10} 196Q${x+22} 186 ${x+24} 162Z`}).join("")}]]};
-const club=(k,name,title,line)=>el("div",{class:"club "+k},el("div",{},el("p",{class:"name"},name),el("h2",{},title),el("p",{},line)),S("svg",{viewBox:"0 0 1200 204",preserveAspectRatio:(k==="bengals"?"xMin":"xMid")+"YMax slice","aria-hidden":"true"},ART[k].map(([t,a])=>S(t,a))));
+const club=(k,name,title,line)=>el("div",{class:"club "+k},el("div",{},el("p",{class:"name"},name),el("h2",{},title),el("p",{},line)),S("svg",{viewBox:"0 0 1200 204",preserveAspectRatio:(k==="bengals"?"xMin":"xMid")+"YMax slice","aria-hidden":"true"},ART[k].map(shape)),k==="osu"?[seal("seal"),corner(),corner()]:null);
+const corner=()=>S("svg",{class:"corner",viewBox:"0 0 120 204",preserveAspectRatio:"xMinYMax meet","aria-hidden":"true"},[leaf(44,112,1,-10),leaf(92,136,.6,22),nut(16,154,10),nut(62,158,8)].map(shape));
 
 // k names a club with its own banner, or is empty for the plain layout.
 function team(t,name,k){
@@ -221,17 +268,18 @@ function team(t,name,k){
     el("div",{class:"panel"},k?null:el("p",{class:"big",style:"color:var(--ink)"},o.reason),o.reason_note?el("p",{class:"lead"},o.reason_note):null,o.box?el("p",{class:"lead"},o.box):null,
       el("dl",{class:"bar"},...[["Record",o.record],["Last game",o.last],["Next game",o.next],["Countdown",o.next_commence?countdown(o.next_commence):"N/A"]].map(([a,b])=>el("div",{},el("dt",{},a),el("dd",{},b))))),
     el("div",{class:"two"},o.stat_ranks?el("div",{class:"panel"},el("h2",{},"Season ranks"),el("table",{},el("tbody",{},o.stat_ranks.map(s=>el("tr",{},el("td",{},s.label),el("td",{class:"n"},s.value),el("td",{class:"n"},s.rank?s.rank+" of "+s.of:"N/A")))))):null,
-      o.results?el("div",{class:"panel"},el("h2",{},"Season results"),el("ul",{class:"res"},o.results.map(r=>el("li",{},el("b",{},r.won?"W":"L"),r.text)))):null),
-    o.portal?el("div",{class:"two"},el("div",{class:"panel"},el("h2",{},"Transfer portal"),el("ul",{class:"plain"},(o.portal.length?o.portal:["None noted"]).map(x=>el("li",{},x)))),el("div",{class:"panel"},el("h2",{},"NFL draft and returns"),el("ul",{class:"plain"},(o.draft.length?o.draft:["None noted"]).map(x=>el("li",{},x))))):null];
+      o.results?el("div",{class:"panel"},el("h2",{},"Season results"),el("ul",{class:"res"},o.results.map(r=>el("li",{},el("b",{},r.won?"W":"L"),r.won&&k==="osu"?sticker():null,r.text)))):null),
+    o.portal?el("div",{class:"two"},el("div",{class:"panel"},el("h2",{},"Transfer portal"),el("ul",{class:"plain"},(o.portal.length?o.portal:["None noted"]).map(x=>el("li",{},k==="osu"?bullet():null,x)))),el("div",{class:"panel"},el("h2",{},"NFL draft and returns"),el("ul",{class:"plain"},(o.draft.length?o.draft:["None noted"]).map(x=>el("li",{},k==="osu"?bullet():null,x))))):null];
   const h=t.header,[a,b,c]=t.bets;
   const leg=l=>el("li",{},el("b",{},l.pick),el("b",{},l.price==null?l.book:odds(l.price)),el("small",{},(l.price==null?"":l.book+" · ")+(l.my_line?l.my_line+" · ":"")+l.why));
-  const cfb=name==="Ohio State";
+  const cfb=k==="osu",lead=card(a,cfb?"cfb":"nfl");
+  if(cfb)lead.querySelector(".kind span").prepend(seal("sticker"));
   return[k?club(k,name,h.matchup,h.kickoff_et+", "+h.broadcast+". "+h.venue+"."):null,el("div",{class:"panel"},k?null:el("h2",{},h.matchup),h.flag?badge(h.flag,"bad"):null,
       el("dl",{class:"bar"},...[...(k?[]:[["Kickoff",h.kickoff_et+", "+h.broadcast],["Venue",h.venue]]),["Roof / weather",h.weather?h.weather.temp_f+"°F, wind "+h.weather.wind_mph+" mph":h.roof+(h.roof==="Outdoor"?", forecast N/A":"")],["Records",h.records],["Spread",h.spread],["Moneyline",h.ml],["Total",h.total],["Line movement",h.movement]].map(([x,y])=>el("div",{},el("dt",{},x),el("dd",{},y))),
         ...Object.entries(h.injuries).map(([k,v])=>el("div",{class:"wide"},el("dt",{},k+" availability"),el("dd",{},v.length?v.join(", "):"No key players listed"))))),
     el("div",{class:"panel"},el("h2",{},"Matchup preview"),el("p",{class:"lead",style:"color:var(--ink);margin-top:8px"},t.preview)),
     t.correlation_note?el("p",{class:"note"},t.correlation_note):null,
-    el("div",{class:"cards three"},card(a,cfb?"cfb":"nfl"),
+    el("div",{class:"cards three"},lead,
       el("article",{class:"card"},el("div",{class:"kind"},el("span",{},b.kind)),el("div",{class:"pick"},b.pick_label),el("ul",{class:"legs"},b.legs.map(leg)),el("p",{},b.logic),el("p",{},badge(b.sgp_label,"warn"))),
       el("article",{class:"card"},el("div",{class:"kind"},el("span",{},c.kind)),el("div",{class:"pick"},"3-leg same-game parlay"),el("ul",{class:"legs"},c.legs.map(leg)),el("p",{},c.target_note),el("p",{},badge(c.sgp_label,"warn"))))];
 }
@@ -241,14 +289,14 @@ const TABS=[["nfl","NFL",()=>[score(D.scorecard.nfl,"NFL"),overview(D.nfl.overvi
  ["bengals","Cincinnati Bengals",()=>team(D.bengals,"Cincinnati Bengals","bengals")],
  ["bears","Chicago Bears",()=>team(D.bears,"Chicago Bears","bears")],
  ["cfb","CFB",()=>[score(D.scorecard.cfb,"College"),overview(D.cfb.overview,D.meta.cfb_phase==="postseason_bowl_cfp"?"Bowl week":"College weekend"),el("div",{class:"cards"},D.cfb.cards.map(c=>card(c,"cfb"))),chart(D.cfb.rows,"cfb"),slate(D.cfb.rows,"cfb")]],
- ["osu","Ohio State Buckeyes",()=>team(D.ohio_state,"Ohio State")]];
+ ["osu","Ohio State Buckeyes",()=>team(D.ohio_state,"Ohio State Buckeyes","osu")]];
 document.getElementById("sub").textContent=D.meta.subtitle+" Updated: "+D.meta.updated_label;
 if(D.sample)document.getElementById("samplebar").append(el("div",{class:"samplebar"},el("div",{class:"wrap"},el("p",{},"SAMPLE DATA. Every line, pick, stat, result and player on this page is made up to show the layout."))));
 const age=(Date.now()-new Date(D.meta.odds_captured_utc))/36e5,last=Math.max(0,...[...D.nfl.rows,...D.cfb.rows].map(r=>+new Date(r.commence)));
 const stale=D.sample?null:last&&Date.now()>last?"This edition is over: every game on it has kicked off.":age>D.meta.freshness_hours.odds?"These lines are "+(age<48?Math.round(age)+" hours":Math.round(age/24)+" days")+" old. Check your book before relying on a price.":null;
 document.getElementById("notes").append(...[stale,...D.meta.notices].filter(Boolean).map(n=>el("p",{class:"note"},n)));
 const bar=document.getElementById("tabs"),main=document.getElementById("main");
-for(const[id,t,f]of TABS){bar.append(el("button",{type:"button",role:"tab",id:"t-"+id,"aria-controls":"p-"+id,on:{click:()=>go(id),keydown:e=>{const i=TABS.findIndex(x=>x[0]===id),n=e.key==="ArrowRight"?i+1:e.key==="ArrowLeft"?i-1:null;if(n!=null){const k=TABS[(n+TABS.length)%TABS.length][0];go(k);document.getElementById("t-"+k).focus()}}}},t));main.append(el("section",{role:"tabpanel",id:"p-"+id,"aria-labelledby":"t-"+id,hidden:"",class:["bengals","bears"].includes(id)?"themed":null},f().filter(Boolean)))}
+for(const[id,t,f]of TABS){bar.append(el("button",{type:"button",role:"tab",id:"t-"+id,"aria-controls":"p-"+id,on:{click:()=>go(id),keydown:e=>{const i=TABS.findIndex(x=>x[0]===id),n=e.key==="ArrowRight"?i+1:e.key==="ArrowLeft"?i-1:null;if(n!=null){const k=TABS[(n+TABS.length)%TABS.length][0];go(k);document.getElementById("t-"+k).focus()}}}},t));main.append(el("section",{role:"tabpanel",id:"p-"+id,"aria-labelledby":"t-"+id,hidden:"",class:["bengals","bears","osu"].includes(id)?"themed":null},f().filter(Boolean)))}
 function go(id){document.body.dataset.tab=id;for(const[k]of TABS){const on=k===id,b=document.getElementById("t-"+k);b.setAttribute("aria-selected",on);b.tabIndex=on?0:-1;document.getElementById("p-"+k).hidden=!on}try{history.replaceState(null,"","#"+id)}catch(e){}}
 go(TABS.some(t=>"#"+t[0]===location.hash)?location.hash.slice(1):"nfl");
 document.getElementById("foot").append(...D.meta.footer.map(x=>el("p",{},x)));
