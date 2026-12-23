@@ -5,10 +5,20 @@
   "CIN": {
    "id": "00-0036442",
    "name": "Joe Burrow",
-   "note": "Limited with soreness; Zac Taylor says he will play (NBC Sports)"
+   "note": "Limited Tuesday and Wednesday with a rib injury; Zac Taylor says he will play (Bengals.com, NBC Sports)"
+  },
+  "ARI": {
+   "id": "00-0041561",
+   "name": "Carson Beck",
+   "note": "Confirmed as the starter by Mike LaFleur (Cardinals' official site)"
+  },
+  "MIA": {
+   "id": "00-0038128",
+   "name": "Malik Willis",
+   "note": "Confirmed as the starter by Jeff Hafley on Wednesday (Dolphins' official site)"
   }
  },
- "roster_checked_on": "2026-12-22",
+ "roster_checked_on": "2026-12-23",
  "roster": {
   "Virginia": {
    "note": "RB Noah Vaughn and S Keke Adams in the portal; OL Noah Josey plans to play",
@@ -21,19 +31,22 @@
    "source": "Action Network"
   },
   "James Madison": {
-   "note": "WR Michael Scott in the portal; LT DJ Fox out for the season",
-   "source": "Action Network"
+   "note": "QB Camden Coleman plans to transfer after the bowl and his role is not settled (Unconfirmed); WR Michael Scott in the portal; LT DJ Fox out for the season",
+   "source": "RotoWire, Action Network, Sportsbook Review",
+   "unconfirmed": true
   },
   "Pittsburgh": {
    "qb_out": true,
    "coordinator_change": true,
-   "note": "QB Mason Heintschel out (torn ACL); new DC Joe Bowen; RG BJ Williams and DE Jaeden Moore in the portal",
-   "source": "Action Network, Sports Betting Dime"
+   "note": "QB Mason Heintschel out (torn ACL); new DC Joe Bowen; RG BJ Williams, EDGE Isaiah Neal, DE Jaeden Moore and S Cruce Brookins in the portal",
+   "source": "Action Network, Sportsbook Review",
+   "multiple_opt_outs": true
   },
   "Illinois": {
    "qb_out": true,
-   "note": "QB Katin Houser out (hand); WR Collin Dixon opted out; LT Christian Martin in the portal",
-   "source": "Action Network, Sports Betting Dime"
+   "note": "QB Katin Houser out (hand); WR Collin Dixon, S Matthew Bailey and CB Xavier Scott opted out; G Brandon Hansen and DE Will Holmes out over transfers",
+   "source": "Action Network, Sports Betting Dime",
+   "multiple_opt_outs": true
   },
   "North Carolina": {
    "coordinator_change": true,
@@ -47,9 +60,10 @@
   },
   "Central Michigan": {
    "qb_out": true,
-   "note": "QBs Jadyn Glasser and Daniel Gomez out over transfers; Marcus Beamon starts",
-   "source": "Sports Betting Dime",
-   "backup_qb_out": true
+   "note": "QBs Jadyn Glasser and Daniel Gomez out over transfers, as are LT Jacob Booth, WR Nasir Williams and RB Vaughn Blue; Marcus Beamon starts",
+   "source": "Action Network, Sports Betting Dime",
+   "backup_qb_out": true,
+   "multiple_opt_outs": true
   },
   "Minnesota": {
    "qb_out": true,
@@ -62,8 +76,9 @@
    "source": "Action Network, Sports Betting Dime"
   },
   "Army": {
-   "note": "LG Kyle Kloska out for the season",
-   "source": "Action Network"
+   "note": "OC Cody Worley left to be Furman's head coach, with Chandler Burks calling plays; LG Kyle Kloska out for the season and RG Paolo Gennarelli has missed recent games",
+   "source": "Action Network, FOX Carolina",
+   "coordinator_change": true
   },
   "Virginia Tech": {
    "coordinator_change": true,
@@ -97,13 +112,14 @@
   },
   "Clemson": {
    "qb_out": true,
-   "note": "QB Tait Reynolds out for the season; two defensive linemen suspended for the first half",
-   "source": "Action Network, Sports Betting Dime"
+   "note": "QB Tait Reynolds out for the season; CB Ashton Hampton and EDGE Will Heldt opted out; LT Brayden Jacobs out after surgery; two defensive linemen suspended for the first half",
+   "source": "Action Network, Sportsbook Review"
   },
   "Houston": {
    "unconfirmed": true,
-   "note": "QB Conner Weigman's shoulder is unresolved (Unconfirmed); Keisean Henderson started the last two",
-   "source": "Action Network, Sports Betting Dime"
+   "note": "OC Slade Nagle left for Florida State; QB Conner Weigman's shoulder is unresolved (Unconfirmed)",
+   "source": "Action Network, Sports Betting Dime",
+   "coordinator_change": true
   },
   "Oregon": {
    "qb_out": true,
@@ -122,8 +138,9 @@
    "source": "Action Network, Sports Betting Dime"
   },
   "Penn State": {
-   "note": "TE Andrew Rappleyea and LB Tony Rojas opted out; QB Rocco Becht plans to play",
-   "source": "Action Network, Sports Betting Dime"
+   "multiple_opt_outs": true,
+   "note": "LB Tony Rojas, TE Andrew Rappleyea, CB Audavion Collins and RT Anthony Donkoh are not expected to play; C Brock Riker is out and RG Cooper Cousins is unlikely; QB Rocco Becht plans to play",
+   "source": "Sportsbook Review, Action Network"
   },
   "Kentucky": {
    "note": "DE Mi'Quise Humphrey-Grace plans to play; no confirmed opt-outs",
@@ -144,13 +161,14 @@
   },
   "Nebraska": {
    "coordinator_change": true,
-   "note": "OC Dana Holgorsen fired Nov. 7; LT Elijah Pritchett says he will play",
-   "source": "Action Network"
+   "note": "OC Dana Holgorsen fired Nov. 7; CB Andrew Marshall and DT Jahsear Whittington out for the season; LT Elijah Pritchett says he will play",
+   "source": "Action Network, Sportsbook Review"
   },
   "SMU": {
    "unconfirmed": true,
-   "note": "QB Kevin Jennings's ankle is unresolved (Unconfirmed); TE Theo Melin Öhrström opted out",
-   "source": "Sports Betting Dime"
+   "note": "QB Kevin Jennings's ankle is unresolved (Unconfirmed); TE Theo Melin Öhrström opted out; C Josh Bates, RB Kendrick Raphael and DE Jahkai Lang in the portal",
+   "source": "Action Network, Sportsbook Review, Sports Betting Dime",
+   "multiple_opt_outs": true
   },
   "UCLA": {
    "qb_out": true,
@@ -177,7 +195,7 @@
   "Missouri": {
    "qb_out": true,
    "multiple_opt_outs": true,
-   "note": "Three opt-outs including QB Austin Simmons",
+   "note": "QB Austin Simmons, LT Cayden Green, CB Chris Graves Jr. and DE Darris Smith opted out; Matt Zollers starts",
    "source": "Sports Betting Dime"
   },
   "Iowa": {
@@ -210,9 +228,11 @@
   "status": "opted_out",
   "note": "Ohio State announced on Dec. 4 that it would skip a bowl, citing a lack of available players at several positions (Eleven Warriors, The Lantern).",
   "portal": [
+   "RB Legend Bey plans to enter the portal (On3)",
    "CB Jordyn Woods (Eleven Warriors)",
    "LB Eli Lee (Eleven Warriors)",
-   "QB Tavien St. Clair, John Walker and Garrett Stover (Eleven Warriors tracker headline)"
+   "QB Tavien St. Clair, John Walker and Garrett Stover (Eleven Warriors tracker headline)",
+   "Blake Baker is the new defensive coordinator (ohiostatebuckeyes.com)"
   ],
   "draft": [
    "CB Jermaine Mathews Jr. and S Jaylen McClain declared (Eleven Warriors)",
@@ -221,7 +241,9 @@
   ],
   "sources": [
    "Eleven Warriors",
-   "The Lantern"
+   "The Lantern",
+   "On3",
+   "ohiostatebuckeyes.com"
   ],
   "next_game": "Bowling Green at Ohio State, Sat, Sept 4, 2027, time and TV to be announced (Eleven Warriors)",
   "next_commence": "2027-09-04"
