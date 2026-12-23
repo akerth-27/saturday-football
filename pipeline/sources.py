@@ -65,7 +65,7 @@ class Cache:
 
 
 def need_key(name: str) -> str:
-    v = os.environ.get(name)
+    v = os.environ.get(name, "").strip()  # a pasted key often carries a stray space
     if not v:
         raise RuntimeError(f"{name} is not set")
     return v

@@ -221,3 +221,12 @@ def test_validator_catches_html_and_roster_breaks(tmp_path):
 
 def test_page_data_cannot_close_its_own_script():
     assert "<" not in build_dashboard.embed({"x": "</script><img onerror=1>"})
+
+
+def test_keys_are_trimmed_and_blank_counts_as_missing(monkeypatch):
+    monkeypatch.setenv("ODDS_API_KEY", " abc123\n")
+    assert S.need_key("ODDS_API_KEY") == "abc123"
+    for blank in ("", "  "):
+        monkeypatch.setenv("CFBD_API_KEY", blank)
+        with pytest.raises(RuntimeError, match="CFBD_API_KEY is not set"):
+            S.need_key("CFBD_API_KEY")
