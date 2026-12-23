@@ -404,7 +404,7 @@ def nfl_cards(s, notes, cfg, log):
 
 
 def cfb_cards(s, notes, cfg, log):
-    K = ("Lock of the Week", "Underdog of the Week", "4-Leg Parlay of the Week", "Prime Time Special")
+    K = ("Lock of the Week", "Underdog of the Week", "Parlay of the Week", "Prime Time Special")
     games, post = [g for g in s["cfb"] if g["bets"]], cfg["cfb_phase"] == "postseason_bowl_cfp"
     if not games:
         return [na_card(k, "No priced FBS games are in this window.", "cfb") for k in K]

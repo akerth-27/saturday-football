@@ -162,7 +162,7 @@ Two tabs with the same layout and rules, one per team. Every tab opens with the 
 ### CFB
 1. **Lock of the Week.** The backed team cannot be High Risk. A steady team facing a High Risk opponent is allowed, with a note on whether the spread already moved.
 2. **Underdog of the Week.** A betting underdog to win outright, chosen, ranked and graded on the moneyline. It gets at least half a point in the market's median spread, pays +100 or better, and has its starting quarterback available. The spread is shown for context.
-3. **4-Leg Parlay.** Spreads and moneylines only, four different games, no High Risk team backed.
+3. **Parlay of the Week.** Four legs from four different games, spreads and moneylines only, no High Risk team backed.
 4. **Prime Time Special.** The biggest game at 7:00 PM ET or later. If there is none, the latest kickoff, with a note.
 
 Thin bowl slates: the High Risk rule may relax with a "Caution — Thin Slate Fallback" tag. With fewer than four usable games, the parlay becomes "Thin Slate — X-Leg Parlay". Both are logged.
