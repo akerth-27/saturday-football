@@ -227,6 +227,8 @@ def build(root: Path, cfg: dict, now: datetime) -> dict:
                         met[t][k] = v
         rk = R.ranks(met, RANK_HIGH | {"adj_net": True})
         ext = {k: val(f"cfbd_{k}") or {} for k in ("sp", "fpi", "srs", "elo", "core", "resume", "teams", "cfp", "returning")} | {"fei": val("fei") or {}} if lg == "cfb" else {}
+        for k in ("sp", "fpi") if lg == "cfb" else ():
+            ext[k] = ext[k] or val(f"espn_{k}") or {}  # one source for the whole table, never a mix
         w = 1 - m["market_weight_postseason" if lg == "cfb" and cfg["cfb_phase"] == "postseason_bowl_cfp" else "market_weight"]
         end, us = parse_utc(cfg["slate_end_utc"][lg]), "CIN" if lg == "nfl" else "Ohio State"
         snap[f"{lg}_through_week"] = wk - 1

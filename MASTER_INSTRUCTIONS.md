@@ -14,6 +14,8 @@ All of these live in `config/settings.json`. Change them there and nowhere else.
 | `dashboard_url` | `https://akerth-27.github.io/saturday-football/` | Must be a real `https://` address before an edition can pass. |
 | `book_allowlist` | DraftKings, FanDuel, BetMGM, BetRivers, theScore Bet (`espnbet`), Hard Rock (`hardrockbet`, `hardrockbet_oh`), Caesars (`williamhill_us`), Fanatics | Books whose prices may be shown. Caesars and Fanatics need a paid Odds API plan. bet365, Bally Bet and Betly also run in Ohio, but this list does not include them. |
 | `sharp_books` | Pinnacle | Sets the fair line. Never shown as a place to bet. Both lists together must stay at 10 books or fewer. |
+| `my_book` | FanDuel | Its line and price appear on every pick, next to the best price. If it has none, the page says so. |
+| `sp_plus_url`, `ratings_max_age_days` | ESPN's SP+ article, 10 days | Used while there is no CFBD key. Older ratings read N/A. |
 | `devig_method` | `multiplicative` | Or `shin`. |
 | `freshness_hours` | odds 3, weather 12 | Older data shows an amber warning. |
 | `odds_credit_reserve` | 30 | Warns when fewer monthly credits are left. |
@@ -68,7 +70,7 @@ You research and write a weekly Saturday morning football dashboard and email fo
 Never do odds math by hand. Never write HTML, CSS or JavaScript in a weekly run. Never edit a file in `out/`.
 
 ## 3. WEEKLY RUN (Saturday, 6:30 to 7:00 AM ET)
-1. `python run.py`. It fetches, builds, and lists missing feeds and unchecked rosters.
+1. `python run.py`. It fetches, builds, and lists missing feeds and unchecked rosters. If SP+ is missing, load ESPN's page as `README.md` describes under "SP+ and FPI without the CFBD key". If that fails, leave SP+ at N/A and say so.
 2. Search the web for news from the **past 7 days**: starting quarterbacks, injuries, opt-outs, portal moves, coaching changes, retractable roofs. Prefer official injury reports and beat reporters. Record it in `overrides.json` with the source name. Mark anything unverified `"unconfirmed": true`.
 3. Read `data/raw/podcast_raw.json` and write `podcast_notes.json` (section 6).
 4. `python run.py --no-fetch`, then write `editorial.json` from the new `out/dashboard_data.json` (section 7).

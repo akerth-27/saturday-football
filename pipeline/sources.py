@@ -5,7 +5,7 @@ recorded as missing; nothing is ever filled in for it.
 Environment: ODDS_API_KEY, CFBD_API_KEY (both optional, both recommended).
 """
 from __future__ import annotations
-import json, os, re, urllib.parse, urllib.request
+import html, json, os, re, unicodedata, urllib.parse, urllib.request
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from .common import ET, iso, parse_utc
@@ -260,6 +260,87 @@ def cfbd_lines(season: int, phase: str) -> dict:
     return out
 
 
+# ---------- SP+ and FPI straight from ESPN, used when CFBD has not supplied them ----------
+def _fresh(published: str, now: datetime, max_days: int, what: str):
+    age = now - parse_utc(published)
+    if age > timedelta(days=max_days):
+        raise RuntimeError(f"{what} was last updated {age.days} days ago; the limit is {max_days}")
+
+
+def espn_fpi(season: int, now: datetime, max_days: int) -> dict:
+    """The feed behind espn.com/college-football/fpi. The value is found by its name, never by its position on the page."""
+    d = get_json(f"https://site.api.espn.com/apis/fitt/v3/sports/football/college-football/powerindex?region=us&lang=en&season={season}&limit=300")
+    if d["requestedSeason"]["year"] != season:
+        raise RuntimeError(f"ESPN returned {d['requestedSeason']['year']} FPI, not {season}")
+    _fresh(d["lastUpdated"], now, max_days, "ESPN FPI")
+    i, out = next(c for c in d["categories"] if c["name"] == "fpi")["names"].index("fpi"), {}
+    for r in d["teams"]:
+        v = next(c for c in r["categories"] if c["name"] == "fpi")["values"][i]
+        if v is not None:
+            out[r["team"]["displayName"].removesuffix(r["team"]["name"]).strip()] = round(float(v), 1)
+    if len(out) < 100:
+        raise RuntimeError(f"ESPN FPI: read only {len(out)} teams")
+    return out
+
+
+# ESPN's SP+ table shortens many school names. Anything not listed here must match a school name exactly.
+SP_NAMES = {"jmu": "James Madison", "n dakota state": "North Dakota State", "ga southern": "Georgia Southern", "s carolina": "South Carolina", "jax state": "Jacksonville State", "n carolina": "North Carolina", "wmu": "Western Michigan",
+            "miss state": "Mississippi State", "la tech": "Louisiana Tech", "fau": "Florida Atlantic", "va tech": "Virginia Tech", "ecu": "East Carolina", "w virginia": "West Virginia", "kennesaw": "Kennesaw State", "mtsu": "Middle Tennessee",
+            "fiu": "Florida International", "coastal caro": "Coastal Carolina", "s alabama": "South Alabama", "ga tech": "Georgia Tech", "boston coll": "Boston College", "cmu": "Central Michigan", "wash state": "Washington State",
+            "wku": "Western Kentucky", "so miss": "Southern Miss", "odu": "Old Dominion", "emu": "Eastern Michigan", "bgsu": "Bowling Green", "n mex state": "New Mexico State", "ulm": "UL Monroe", "sac state": "Sacramento State",
+            "n illinois": "Northern Illinois", "usf": "South Florida", "umass": "Massachusetts", "miami ohio": "Miami (OH)", "appalachian state": "App State", "niu": "Northern Illinois", "utsa": "UTSA"}
+
+
+def _school(s: str) -> str:
+    s = unicodedata.normalize("NFKD", s).encode("ascii", "ignore").decode().lower()
+    s = re.sub(r"[^a-z0-9& ]", "", s.replace("-", " ")).strip()
+    return re.sub(r" st$", " state", s)
+
+
+def parse_sp_plus(page: str, season: int, schools: set[str], now: datetime, max_days: int) -> tuple[dict, str, list[str]]:
+    """Ratings, publish date and unmatched names from the raw HTML of ESPN's SP+ article. Raises instead of guessing."""
+    title = re.search(r"<title[^>]*>(.*?)</title>", page, re.S)
+    if not title or "SP+" not in title[1] or str(season) not in title[1]:
+        raise RuntimeError(f"this is not ESPN's {season} SP+ page")
+    stamp = re.search(r'"dateModified"\s*:\s*"([^"]+)"', page) or re.search(r'name="DC\.date\.issued"\s+content="([^"]+)"', page)
+    if not stamp:
+        raise RuntimeError("the SP+ page shows no date")
+    _fresh(stamp[1], now, max_days, "ESPN SP+")
+    known, out, lost = {_school(x): x for x in schools}, {}, []
+    for t in re.findall(r"<table.*?</table>", page, re.S):
+        rows = [[html.unescape(re.sub(r"<[^>]+>", "", c)).strip() for c in re.findall(r"<t[dh][^>]*>(.*?)</t[dh]>", r, re.S)] for r in re.findall(r"<tr[^>]*>(.*?)</tr>", t, re.S)]
+        if not rows or rows[0][:2] != ["Team", "Rating"]:
+            continue
+        for r in rows[1:]:
+            m = re.fullmatch(r"\d+\.\s*(.+?)\s*\(\d+-\d+\)", r[0])
+            if not m or len(r) != len(rows[0]):
+                raise RuntimeError(f"unexpected SP+ row: {r[:2]}")
+            k = _school(m[1])
+            team = known.get(k) or known.get(_school(SP_NAMES.get(k, "")))
+            if not team:
+                lost.append(m[1])
+            elif team in out:
+                raise RuntimeError(f"two SP+ rows matched {team}")
+            else:
+                out[team] = float(r[1].replace("\u2212", "-"))
+    if len(out) < 100:
+        raise RuntimeError(f"ESPN SP+: read only {len(out)} teams")
+    return out, stamp[1], lost
+
+
+def fbs_schools(root: Path) -> set[str]:
+    import csv
+    with (root / "cfb_schedule.csv").open(encoding="utf-8") as f:
+        return {r[f"{s}_team"] for r in csv.DictReader(f) for s in ("home", "away") if r[f"{s}_division"] == "fbs"}
+
+
+def put_sp_plus(c: Cache, page: str, season: int, now: datetime, max_days: int) -> list[str]:
+    out, stamp, lost = parse_sp_plus(page, season, fbs_schools(c.root), now, max_days)
+    d = parse_utc(stamp).astimezone(ET)
+    c.put("espn_sp", f"ESPN SP+ ({d:%b} {d.day})", out)
+    return lost
+
+
 def _table(url: str) -> list[list[str]]:
     html = get(url).decode("utf-8", "replace")
     return [[re.sub(r"<[^>]+>", "", c).replace("&nbsp;", " ").replace("&amp;", "&").strip() for c in re.findall(r"<t[dh][^>]*>(.*?)</t[dh]>", r, re.S)] for r in re.findall(r"<tr[^>]*>(.*?)</tr>", html, re.S)]
@@ -380,6 +461,10 @@ def fetch_all(root: Path, cfg: dict, now: datetime, windows: dict) -> dict:
     for k, fn in (("resume", cfbd_resume), ("teams", cfbd_teams), ("cfp", cfbd_cfp_ranks), ("advanced", cfbd_advanced), ("havoc", cfbd_havoc), ("returning", cfbd_returning)):
         c.fetch(f"cfbd_{k}", "CollegeFootballData", lambda fn=fn: fn(s))
     c.fetch("cfbd_lines", "CollegeFootballData", lambda: cfbd_lines(s, cfg["cfb_phase"]))
+    c.fetch("espn_fpi", "ESPN FPI", lambda: espn_fpi(s, now, cfg["ratings_max_age_days"]))
+    # www.espn.com is not reachable from here, so the weekly run saves the page and loads it with tools/import_sp_plus.py.
+    (root / "espn_sp.json").unlink(missing_ok=True)
+    c.log["espn_sp"] = {"ok": False, "error": "not loaded yet: save the page, then run tools/import_sp_plus.py"}
     c.fetch("fei", "BCF Toys", lambda: bcf_all(s))
     c.fetch("podcast_raw", "Podcast RSS", lambda: podcast_descriptions(cfg["podcasts"]["nfl"] | cfg["podcasts"]["cfb"], now, cfg["podcast_max_age_days"]))
     # Single-game markets: Bengals and Ohio State only.

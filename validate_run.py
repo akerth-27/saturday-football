@@ -203,6 +203,21 @@ class Run:
             if b[x["side"]] != x["price"] or pt != x["point"]:
                 bad.append(f"{name}: shows {x['point']} at {x['price']}, snapshot has {pt} at {b[x['side']]}")
 
+        me = self.cfg["my_book"]
+
+        def mine(name, x, g):
+            """The house book's line must be that book's own number, or say it has none."""
+            b = next((b for b in g["books"].values() if b.get("key") == me["key"]), {}).get(x["market"])
+            if x["market"] not in ("spreads", "h2h", "totals"):
+                return
+            if b:
+                pt = "ML" if x["market"] == "h2h" else f"{x['side'][0].upper()} {b['point']:g}" if x["market"] == "totals" else f"{v:+g}" if (v := b["home_point"] * (1 if x["side"] == "home" else -1)) else "PK"
+                want = f"{me['name']}: {pt} ({b[x['side']]:+d})"
+            else:
+                want = f"{me['name']}: no line in today's feed"
+            if x.get("my_line", "").split(" | ")[0] != want:
+                bad.append(f"{name}: shows \"{x.get('my_line')}\", snapshot has \"{want}\"")
+
         def edge(name, e, p, price):
             if p is None:
                 return bad.append(f"{name}: an edge is shown without a model probability") if e != "N/A" else None
@@ -215,6 +230,7 @@ class Run:
                 continue
             for x in c.get("legs") or [c]:
                 look(name, x, self.G[x["game_id"]])
+                mine(name, x, self.G[x["game_id"]])
                 edge(name, x["edge"] if "legs" in c else x["model_edge_pct"], x["p"] if "legs" in c else x["win_prob"], x["price"])
                 if "legs" not in c and (x["market"] not in ("spreads", "h2h", "totals") or x["price"] < -200 and "Dog" not in name and "Underdog" not in name):
                     bad.append(f"{name}: alternate line or juice worse than -200")
@@ -223,6 +239,7 @@ class Run:
                 for x in t["bets"][1]["legs"]:
                     if x["price"] is not None:
                         look(f"{n} Bet 2", x, self.G[t["game_id"]])
+                        mine(f"{n} Bet 2", x, self.G[t["game_id"]])
         self.ok("prices_and_edges", bad)
 
     def fields(self):

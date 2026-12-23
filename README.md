@@ -19,7 +19,7 @@ Results land in `out/`. Exit code 0 means every check passed. Any other code mea
 | Key | Where to get it | Without it |
 |---|---|---|
 | `ODDS_API_KEY` | the-odds-api.com | No lines, so no priced picks |
-| `CFBD_API_KEY` | collegefootballdata.com/key | SP+, FPI, SRS, CORE and opening lines read N/A. The college model still runs on play-by-play, Elo and FEI |
+| `CFBD_API_KEY` | collegefootballdata.com/key | SRS, CORE and opening lines read N/A. SP+ and FPI come from ESPN instead |
 
 To check an edition on its own: `python validate_run.py`. Add `--check-url` to confirm the live page opens without a login.
 
@@ -36,6 +36,15 @@ Each change to `out/` on `main` starts `.github/workflows/saturday.yml`. It vali
 - `inputs/overrides.json`: college roster flags, confirmed quarterbacks, roofs, Ohio State's status
 - `inputs/podcast_notes.json`: notes from this week's episode descriptions
 - `inputs/editorial.json`: overviews, previews and alerts. Ignored unless `for_slate` matches the slate date
+
+## SP+ and FPI without the CFBD key
+
+FPI loads by itself from ESPN's ratings feed. ESPN's SP+ article is on a site this environment cannot reach, so load it after `python run.py`:
+
+1. Read the page at `sp_plus_url` in `config/settings.json` with a page reader that returns raw HTML, such as Firecrawl with `formats: ["rawHtml"]` and `maxAge: 0`. Save the result to a file.
+2. `python tools/import_sp_plus.py data/raw page.html`, then `python run.py --no-fetch`.
+
+If the page is more than `ratings_max_age_days` old, or its table has changed, nothing is loaded and SP+ reads N/A. If ESPN moves the article, search for its new address and update `sp_plus_url`. Never type ratings in by hand.
 
 ## Without the odds key
 

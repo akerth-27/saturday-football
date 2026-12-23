@@ -52,6 +52,27 @@ def book_line(b, x, g):
     return f"{b['point']:g}" if x["market"] == "totals" else fmt_odds(b[x["side"]])
 
 
+def my_line(g, b, cfg, rows=()):
+    """The same pick at the book Adam's group uses. Never another book's number: when that book has none, say so."""
+    me = cfg["my_book"]
+    if b["market"] in ("spreads", "h2h", "totals"):
+        x = my_bet(g, b, cfg)
+        return f"{me['name']}: " + (line(x) if x else "no line in today's feed")
+    ours = [x for x in rows if x["book"] == me["name"] and (x["market"], x["side"], x["who"]) == (b["market"], b["side"], b["who"])]
+    x = min(ours, key=lambda x: abs((x["point"] or 0) - (b["point"] or 0)), default=None)
+    if not x or (b["market"].startswith("alternate_") and x["point"] != b["point"]):
+        return f"{me['name']}: no line in today's feed"
+    return f"{me['name']}: " + ("" if x["point"] is None else f"{x['point']:+g} " if "spreads" in x["market"] else f"{x['side']} {x['point']:g} ") + f"({fmt_odds(x['price'])})"
+
+
+def my_bet(g, b, cfg):
+    k = next((k for k in g["books"].values() if k.get("key") == cfg["my_book"]["key"]), {}).get(b["market"])
+    if not k or b["side"] not in k:
+        return None
+    pt = None if b["market"] == "h2h" else k["point"] if b["market"] == "totals" else k["home_point"] * (1 if b["side"] == "home" else -1)
+    return {"market": b["market"], "side": b["side"], "point": pt, "price": k[b["side"]]}
+
+
 def sharp_line(g, x):
     s = g.get("sharp")
     return f"{book_line(s[x['market']], x, g)} ({s['book']})" if s and x["market"] in s else None
@@ -228,7 +249,7 @@ def venue_type(g, b):
 def card(kind, g, b, notes, cfg, extra=None):
     lg, sh, co = g["league"], sharp_line(g, b), consensus_line(g, b)
     c = {"kind": kind, "game_id": g["id"], "commence": g["commence"], "pick_label": label(g, b), "matchup": matchup(g), "kickoff_et": et_label(g["commence"]), "broadcast": g["broadcast"] or "N/A",
-         "best_line": line(b), "best_book": b["book"], "sharp_line": sh, "consensus_line": co, "model_edge_pct": "N/A" if b["edge"] is None else b["edge"], "win_prob": b["p"], "supporting_metrics": supporting(g, b),
+         "best_line": line(b), "best_book": b["book"], "my_line": my_line(g, b, cfg), "sharp_line": sh, "consensus_line": co, "model_edge_pct": "N/A" if b["edge"] is None else b["edge"], "win_prob": b["p"], "supporting_metrics": supporting(g, b),
          "analyst_pulse": pulse(notes, g, cfg), "biggest_risk": risk(g, b), "market": b["market"], "side": b["side"], "point": b["point"], "price": b["price"], "confidence": confidence(g, b), "tags": tag_edge(b["edge"])}
     if lg == "nfl":
         c["sharp_or_consensus_line"] = sh or co
@@ -284,7 +305,8 @@ def dog_card(kind, dog, notes, cfg, lg, why):
     _, g, bs = dog
     ml = fmt_odds(bs["h2h"]["price"]) if "h2h" in bs else "N/A"
     ml_at = f" at {bs['h2h']['book']}" if "h2h" in bs and bs["h2h"]["book"] != bs["spreads"]["book"] else ""
-    return card(kind, g, bs["spreads"], notes, cfg, {"pick_label": f"{label(g, bs['spreads'])} / {ml} ML", "best_line": f"{line(bs['spreads'])} | ML {ml}{ml_at}", "ml_price": bs["h2h"]["price"] if "h2h" in bs else None})
+    return card(kind, g, bs["spreads"], notes, cfg, {"pick_label": f"{label(g, bs['spreads'])} / {ml} ML", "best_line": f"{line(bs['spreads'])} | ML {ml}{ml_at}", "ml_price": bs["h2h"]["price"] if "h2h" in bs else None,
+                 "my_line": my_line(g, bs["spreads"], cfg) + (f" | ML {fmt_odds(x['price'])}" if "h2h" in bs and (x := my_bet(g, bs["h2h"], cfg)) else "")})
 
 
 def best_parlay(pool, sizes, lo, hi, used):
@@ -308,7 +330,7 @@ def parlay_card(kind, cb, used, cfg, lg, tags=()):
     px, ps = parlay([b["price"] for _, b in cb]), [b["p"] for _, b in cb]
     joint = math.prod(ps) if None not in ps else None
     edge = None if joint is None else round(100 * (joint - px["implied"]), 2)
-    legs = [{"game_id": g["id"], "commence": g["commence"], "matchup": matchup(g), "kickoff_et": et_label(g["commence"]), "broadcast": g["broadcast"] or "N/A", "pick": label(g, b), "market": b["market"], "side": b["side"], "point": b["point"], "price": b["price"], "book": b["book"],
+    legs = [{"game_id": g["id"], "commence": g["commence"], "matchup": matchup(g), "kickoff_et": et_label(g["commence"]), "broadcast": g["broadcast"] or "N/A", "pick": label(g, b), "market": b["market"], "side": b["side"], "point": b["point"], "price": b["price"], "book": b["book"], "my_line": my_line(g, b, cfg),
              "edge": "N/A" if b["edge"] is None else b["edge"], "p": b["p"], "why": supporting(g, b)[0], "badge": rosters(g, b)[0]["badge"] if lg == "cfb" else None, "also_featured": g["id"] in used} for g, b in cb]
     weak = min(cb, key=lambda x: x[1]["p"] or 0)
     c = {"kind": kind, "pick_label": f"{len(cb)}-leg parlay, {fmt_odds(px['american'])}", "matchup": ", ".join(x["pick"] for x in legs), "kickoff_et": f"{legs[0]['kickoff_et']} to {legs[-1]['kickoff_et']}", "commence": legs[0]["commence"],
@@ -316,6 +338,9 @@ def parlay_card(kind, cb, used, cfg, lg, tags=()):
          "model_edge_pct": "N/A" if edge is None else edge, "win_prob": None if joint is None else round(joint, 4), "legs": legs, "supporting_metrics": [f"{x['pick']}: {x['why']}" for x in legs[:3]], "analyst_pulse": "See single-game cards", "confidence": "Low", "tags": list(tags) + tag_edge(edge),
          "combined": {"decimal": px["decimal"], "american": px["american"], "book_implied_prob": px["implied"], "model_joint_prob": None if joint is None else round(joint, 4)},
          "biggest_risk": f"All {len(legs)} legs must hit" + (f"; {label(*weak)} is the least likely at {100 * weak[1]['p']:.0f}% in the model." if weak[1]["p"] else ".")}
+    mine = [my_bet(g, b, cfg) for g, b in cb]
+    mpx = parlay([x["price"] for x in mine]) if all(mine) else None
+    c["my_line"] = f"{cfg['my_book']['name']}: " + (f"{mpx['decimal']:.2f} decimal / {fmt_odds(mpx['american'])} at its own lines" if mpx else "not every leg has a line in today's feed")
     if len({x["book"] for x in legs}) > 1:
         c["window_note"] = "The legs show their best prices at different books, so one book's parlay will pay a little less."
     if lg == "nfl":
@@ -471,16 +496,16 @@ def bet3(s, g, us, b1, tot, cfg, key):
     lg, rows, me = g["league"], (s["cin_props"] if key == "CIN" else s["osu_props"]) or [], g[us]
     espn = {"full": me["name"], "location": me["name"]}
     ours = [b for b in g["bets"] if b["side"] == us and b["market"] in ("spreads", "h2h") and b["price"] >= -400]
-    first = [{"pick": label(g, b), "price": b["price"], "book": b["book"], "market": b["market"], "edge": b["edge"], "why": supporting(g, b)[0]} for b in ours if b1["side"] == us or b["market"] == "h2h"]
+    first = [{"pick": label(g, b), "price": b["price"], "book": b["book"], "my_line": my_line(g, b, cfg), "market": b["market"], "edge": b["edge"], "why": supporting(g, b)[0]} for b in ours if b1["side"] == us or b["market"] == "h2h"]
     if b1["side"] == us:
-        first += [{"pick": f"{short(me, lg)} {fmt_pt(x['point'])} (alt)", "price": x["price"], "book": x["book"], "market": "alternate_spreads", "edge": None, "why": "An alternate spread, chosen for its price."} for x in rows if x["market"] == "alternate_spreads" and same_team(x["who"] or x["side"], espn, lg) and -200 <= x["price"] <= 160]
+        first += [{"pick": f"{short(me, lg)} {fmt_pt(x['point'])} (alt)", "price": x["price"], "book": x["book"], "my_line": my_line(g, x, cfg, rows), "market": "alternate_spreads", "edge": None, "why": "An alternate spread, chosen for its price."} for x in rows if x["market"] == "alternate_spreads" and same_team(x["who"] or x["side"], espn, lg) and -200 <= x["price"] <= 160]
     first = first or [{"pick": f"{short(me, lg)} ML", "price": None, "book": "Pending Book Release", "market": "h2h", "edge": None, "why": "No moneyline is posted yet."}]
     lean = tot["side"] if tot else "over"
     if key == "CIN":
-        more = [{"pick": x["label"], "price": x["price"], "book": x["book"], "market": x["market"], "edge": x["edge"], "why": x["why"], "name": x["name"]} for x in prop_edges(s, g, lean, [x for x in rows if x["market"].startswith("player_")])][:10]
+        more = [{"pick": x["label"], "price": x["price"], "book": x["book"], "my_line": my_line(g, x, cfg, rows), "market": x["market"], "edge": x["edge"], "why": x["why"], "name": x["name"]} for x in prop_edges(s, g, lean, [x for x in rows if x["market"].startswith("player_")])][:10]
         spare = [{"pick": f"{t['name']} {t['stat']}", "market": t["market"], "why": t["why"], "name": t["name"]} for t in target_players(s, g, key)]
     elif cfg["prop_mode"] == "national_fun":
-        more = [{"pick": f"{x['who']} {x['side'].lower()}{'' if x['point'] is None else format(x['point'], ' g')} {x['market'].removeprefix('player_').replace('_', ' ')}", "price": x["price"], "book": x["book"], "market": x["market"], "edge": None, "why": "Listed as a player to watch this week.", "name": x["who"]}
+        more = [{"pick": f"{x['who']} {x['side'].lower()}{'' if x['point'] is None else format(x['point'], ' g')} {x['market'].removeprefix('player_').replace('_', ' ')}", "price": x["price"], "book": x["book"], "my_line": my_line(g, x, cfg, rows), "market": x["market"], "edge": None, "why": "Listed as a player to watch this week.", "name": x["who"]}
                 for x in rows if x["market"].startswith("player_") and x["who"] in s["osu_status"].get("prop_targets", []) and x["side"] in ("Over", "Yes")][:10]
         spare = [{"pick": "Ohio State quarterback passing yards", "market": "player_pass_yds", "why": "No line is posted yet.", "name": "qb"}, {"pick": "Ohio State lead receiver receiving yards", "market": "player_reception_yds", "why": "No line is posted yet.", "name": "wr"}]
     else:  # ohio_legal: points only, for full game, halves and quarters
@@ -488,7 +513,7 @@ def bet3(s, g, us, b1, tot, cfg, key):
             if x["market"] in ("spreads_h1", "spreads_q1"):
                 return same_team(x["side"], espn, lg)
             return x["market"] in POINT_NAMES and x["side"].lower() == lean and (x["market"] != "team_totals" or same_team(x["who"] or "", espn, lg))
-        more = [{"pick": f"{short(me, lg) + ' ' if x['market'] in ('team_totals', 'spreads_h1', 'spreads_q1') else ''}{POINT_NAMES[x['market']]} {fmt_pt(x['point']) if 'spreads' in x['market'] else lean + ' ' + format(x['point'], 'g') + ' points'}", "price": x["price"], "book": x["book"], "market": x["market"], "edge": None, "why": "A points market that fits the expected game script."}
+        more = [{"pick": f"{short(me, lg) + ' ' if x['market'] in ('team_totals', 'spreads_h1', 'spreads_q1') else ''}{POINT_NAMES[x['market']]} {fmt_pt(x['point']) if 'spreads' in x['market'] else lean + ' ' + format(x['point'], 'g') + ' points'}", "price": x["price"], "book": x["book"], "my_line": my_line(g, x, cfg, rows), "market": x["market"], "edge": None, "why": "A points market that fits the expected game script."}
                 for x in sorted((x for x in rows if fits(x) and -200 <= x["price"] <= 160), key=lambda x: abs(implied(x["price"]) - 0.5))][:14]
         spare = [{"pick": f"First-half total {lean}", "market": "totals_h1", "why": "A points market that fits the expected game script."}, {"pick": f"{short(me, lg)} team total points {lean}", "market": "team_totals", "why": "A points market that fits the expected game script."}]
     need, best = cfg["sgp_min_independent_decimal"], None
@@ -528,7 +553,7 @@ def team_bets(s, g, key, notes, cfg):
     lean = tot["side"] if tot else "over"
     script = {(True, "under"): "A favorite that leads can run clock, which helps the under.", (True, "over"): "A favorite covering usually means its offense scored freely.",
               (False, "under"): "Fewer points make it easier for an underdog to stay inside the number.", (False, "over"): "The underdog needs its offense to keep pace, which lifts the total."}[(fav, lean)]
-    mk = lambda b: {"pick": label(g, b), "price": b["price"], "book": b["book"], "market": b["market"], "side": b["side"], "point": b["point"], "why": supporting(g, b)[0]}
+    mk = lambda b: {"pick": label(g, b), "price": b["price"], "book": b["book"], "my_line": my_line(g, b, cfg), "market": b["market"], "side": b["side"], "point": b["point"], "why": supporting(g, b)[0]}
     second = mk(tot) if tot else {"pick": f"Total {lean}", "price": None, "book": "Pending Book Release", "market": "totals", "side": lean, "point": None, "why": "No total is posted yet."}
     c2 = {"kind": "Bet 2: Pick + O/U", "pick_label": f"{label(g, b1)} + {second['pick']}", "legs": [mk(b1), second], "sgp_label": SGP, "logic": script}
     note = (f"Bets 1, 2 and 3 all lean on {team}, so they will tend to win or lose together. Treat them as one opinion, not three." if b1["side"] == us

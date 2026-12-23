@@ -230,3 +230,39 @@ def test_keys_are_trimmed_and_blank_counts_as_missing(monkeypatch):
         monkeypatch.setenv("CFBD_API_KEY", blank)
         with pytest.raises(RuntimeError, match="CFBD_API_KEY is not set"):
             S.need_key("CFBD_API_KEY")
+
+
+# ---------- SP+ and FPI from ESPN ----------
+SCHOOLS = [f"School {i}" for i in range(118)] + ["Ohio State", "Miami", "Miami (OH)", "San José State"]
+
+
+def sp_page(rows, stamp="2026-12-20T17:25:00Z", head="Rating"):
+    body = "".join(f"<tr><td>{i}. {n} (8-4)</td><td>{r}</td></tr>" for i, (n, r) in enumerate(rows, 1))
+    return f'<title>2026 college football SP+ rankings</title><script>"dateModified":"{stamp}"</script><table><tr><th>Team</th><th>{head}</th></tr>{body}</table>'
+
+
+def test_sp_plus_page_is_matched_by_name():
+    rows = [(f"School {i}", i / 10) for i in range(118)] + [("Ohio St.", 25.1), ("Miami", 23.6), ("Miami-OH", -3.2), ("San Jose St.", -9.0), ("Nowhere Tech", 1.0)]
+    now = at("2026-12-26T11:00:00")
+    out, _, lost = S.parse_sp_plus(sp_page(rows), 2026, set(SCHOOLS), now, 10)
+    assert (out["Ohio State"], out["Miami"], out["Miami (OH)"], out["San José State"]) == (25.1, 23.6, -3.2, -9.0) and lost == ["Nowhere Tech"]
+    for bad in (sp_page(rows, stamp="2026-12-10T17:25:00Z"), sp_page(rows, head="Points"), sp_page(rows[:50]), sp_page(rows + [("Ohio St.", 1)]), "<title>Not found</title>"):
+        with pytest.raises(RuntimeError):
+            S.parse_sp_plus(bad, 2026, set(SCHOOLS), now, 10)
+
+
+def test_fpi_is_read_by_name_and_refused_when_old(monkeypatch):
+    team = lambda n, v: {"team": {"displayName": f"{n} Mascots", "name": "Mascots"}, "categories": [{"name": "resume", "values": [9]}, {"name": "fpi", "values": [1, v]}]}
+    feed = {"requestedSeason": {"year": 2026}, "lastUpdated": "2026-12-23T09:00Z", "categories": [{"name": "fpi", "names": ["fpirank", "fpi"]}], "teams": [team(n, 24.549) for n in SCHOOLS]}
+    monkeypatch.setattr(S, "get_json", lambda *a: feed)
+    assert S.espn_fpi(2026, at("2026-12-26T11:00:00"), 10)["Ohio State"] == 24.5
+    for season, day in ((2026, "2027-01-20T11:00:00"), (2025, "2026-12-26T11:00:00")):
+        with pytest.raises(RuntimeError):
+            S.espn_fpi(season, at(day), 10)
+
+
+def test_house_book_shows_its_own_line_or_none():
+    b = {"market": "spreads", "side": "away", "point": 2.5, "price": 100, "book": "BetRivers"}
+    fd = {"key": "fanduel", "spreads": {"home_point": -3.5, "home": -102, "away": -120}}
+    assert P.my_line({"books": {"FanDuel": fd}}, b, CFG) == "FanDuel: +3.5 (-120)"
+    assert P.my_line({"books": {"BetRivers": {"key": "betrivers"}}}, b, CFG) == "FanDuel: no line in today's feed"

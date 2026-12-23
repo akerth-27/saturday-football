@@ -29,7 +29,7 @@ def email(d: dict) -> str:
         price = e(c["best_line"]) + ("" if legs else f" at {e(c['best_book'])}")
         rb = f'. Roster: {e(c["roster_stability_badge"])}' if c.get("roster_stability_badge") else ""
         return (f'{cell}<span style="color:{MUTE};">{e(c["kind"])}</span>{tag}<br><b style="font-size:19px;line-height:26px;">{e(c["pick_label"])}</b>{where}<br>'
-                f'<span style="color:{MUTE};">{price}. Model edge {e(pct(c["model_edge_pct"]))}{rb}</span></td></tr>')
+                f'<span style="color:{MUTE};">{price}. {e(c["my_line"]) + ". " if c.get("my_line") else ""}Model edge {e(pct(c["model_edge_pct"]))}{rb}</span></td></tr>')
 
     def sec(t, inner):
         return f'<tr><td style="padding:22px 24px 6px;"><h2 style="{F}margin:0 0 8px;font-size:20px;line-height:26px;color:{TURF};">{e(t)}</h2><table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0">{inner}</table></td></tr>'
@@ -40,7 +40,7 @@ def email(d: dict) -> str:
     def call(t):
         if t["playing"]:
             h, b = t["header"], t["bets"][0]
-            return f"{e(h['matchup'])}, {e(h['kickoff_et'])}, {e(h['broadcast'])}. {e(t['preview'])} Our pick is <b>{e(b['pick_label'])}</b> ({e(pct(b['model_edge_pct']))} edge)."
+            return f"{e(h['matchup'])}, {e(h['kickoff_et'])}, {e(h['broadcast'])}. {e(t['preview'])} Our pick is <b>{e(b['pick_label'])}</b> ({e(pct(b['model_edge_pct']))} edge). {e(b['my_line']) + '.' if b.get('my_line') else ''}"
         o = t["off"]
         return f"{e(o['reason'])}. Record {e(o['record'])}. {e(o['last'])}. Next: {e(o['next'])}."
 

@@ -155,9 +155,9 @@ Fallback is `N/A` unless the table says otherwise. "PBP" means computed here fro
 | Pressure rate, both ways | PBP proxy: sacks plus quarterback hits | Not recorded | N/A |
 | Turnover-worthy plays, all PFF grades | PFF only | PFF only | N/A, never scraped |
 | FTN DVOA | FTN only | Does not apply | N/A, never scraped |
-| SP+ | Does not apply | CFBD `/ratings/sp` | N/A |
+| SP+ | Does not apply | CFBD `/ratings/sp` | ESPN's SP+ article, loaded with `tools/import_sp_plus.py`, then N/A |
 | Elo | Does not apply | CFBD `/ratings/elo` | Pregame Elo in the cfbfastR schedule |
-| ESPN FPI | Not connected | CFBD `/ratings/fpi` | N/A |
+| ESPN FPI | Not connected | CFBD `/ratings/fpi` | ESPN's own FPI feed, then N/A |
 | SRS, CORE | Does not apply | CFBD `/ratings/srs`, `/ratings/core` | N/A |
 | FEI, OFEI, DFEI, SFEI | Does not apply | `bcftoys.com/{year}-fei` | `{year}-pfei`, only before `fei` exists |
 | Strength of schedule | PBP: average opponent EPA | PBP, plus `ELS`, `GLS`, `ALS` on `{year}-fei` | N/A |
