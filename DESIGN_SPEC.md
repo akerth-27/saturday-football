@@ -184,7 +184,7 @@ Order:
 9. Ohio State Buckeyes: scarlet, white and gray bar with a green tip
 10. Late-week alerts
 11. Second dashboard button
-12. "For entertainment with friends."
+12. "For entertainment purposes only."
 
 - League sections show four picks. Team sections show the game line and Bet 1, or the off-week note.
 - On game days, the teams playing move above NFL and show all three bets.
