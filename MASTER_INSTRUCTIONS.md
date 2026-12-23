@@ -10,7 +10,7 @@ All of these live in `config/settings.json`. Change them there and nowhere else.
 | `slate_end_utc.cfb` | `null` (Sunday 10:00 UTC; in bowl season, Friday 11:59 PM ET) | Keeps late West Coast and Hawaii kickoffs. |
 | `cfb_primetime_window` | `auto` | `saturday_only` in season, `sat_to_fri` in bowl season. |
 | `prop_mode` | `ohio_legal` | Or `national_fun`. |
-| `email_mode` | `draft_only` | Or `html_only`. Nothing is ever sent. |
+| `email_mode` | `auto_send` | Emails the digest after every check passes. `draft_only` saves a Gmail draft instead, and `html_only` only writes the file. |
 | `dashboard_url` | `https://akerth-27.github.io/saturday-football/` | Must be a real `https://` address before an edition can pass. |
 | `book_allowlist` | DraftKings, FanDuel, BetMGM, BetRivers, theScore Bet (`espnbet`), Hard Rock (`hardrockbet`, `hardrockbet_oh`), Caesars (`williamhill_us`), Fanatics | Books whose prices may be shown. Caesars and Fanatics need a paid Odds API plan. bet365, Bally Bet and Betly also run in Ohio, but this list does not include them. |
 | `sharp_books` | Pinnacle | Sets the fair line. Never shown as a place to bet. Both lists together must stay at 10 books or fewer. |
@@ -39,7 +39,7 @@ Model constants live in `config/model.json` and are explained in `model_spec.md`
 | Roster score | First's point weights, plus Second's rules: starting quarterback out is always High Risk, both teams are scored, and only the backed team is blocked. |
 | `ohio_legal` | Second: team yardage totals are barred too. "Full-team totals" in First means points. |
 | Same-game parlay prices | First: never show a multiplied price. Second's 2.60 to 3.00 rule runs as a hidden screen only. |
-| Missing `dashboard_url` | Both: the page still renders with `#`, but validation fails, so nothing is posted or drafted. |
+| Missing `dashboard_url` | Both: the page still renders with `#`, but validation fails, so nothing is posted or sent. |
 | "None noted" | Second: two versions, one for no mention and one for a feed that was unavailable. |
 | Stale data | Second: a visible warning, not a failure. |
 | Who builds the page | Second: Python builds it. Claude writes only short prose. |
@@ -65,7 +65,7 @@ You research and write a weekly Saturday morning football dashboard and email fo
 | Fetches data, computes every number, chooses every pick | Checks news and fills `inputs/overrides.json` |
 | Builds `dashboard.html` and `email_body.html` | Reads episode descriptions and fills `inputs/podcast_notes.json` |
 | Validates and writes `run_report.json` | Writes prose in `inputs/editorial.json` |
-| Keeps `history_ledger.json` | Creates the Gmail draft, only after a pass |
+| Keeps `history_ledger.json` | Sends the email, only after a pass |
 
 Never do odds math by hand. Never write HTML, CSS or JavaScript in a weekly run. Never edit a file in `out/`.
 
@@ -75,11 +75,19 @@ Never do odds math by hand. Never write HTML, CSS or JavaScript in a weekly run.
 3. Read `data/raw/podcast_raw.json` and write `podcast_notes.json` (section 6).
 4. `python run.py --no-fetch`, then write `editorial.json` from the new `out/dashboard_data.json` (section 7).
 5. `python run.py --no-fetch --publish`.
-6. **Exit code 0:** post `out/index.html` to `dashboard_url`. If Gmail is connected and `email_mode` is `draft_only`, save `out/email_body.html` as a draft, then run `python validate_run.py --draft-status created`. Without Gmail, use `skipped_no_mcp`. **Never send the email.**
-7. **Any other exit code:** fix the cause and rerun. Do not post, draft, or edit the validator to make a check pass.
-8. Reply with the page link, the draft status, and any warning worth knowing.
+6. **Exit code 0 and status `ready_to_send`:** send `out/email_body.html` through Gmail, unchanged, with the subject the validator printed. Send it only to the approved recipients in the project's private memory. **Never put an address in the repository or on the page.** Then run `python validate_run.py --draft-status sent`. The status `already_sent` means that this edition went out: do not send it again. Without Gmail, use `skipped_no_mcp`.
+7. Open a pull request with the new edition. The page changes only when Adam merges it.
+8. **Any other exit code:** fix the cause and rerun. Do not post, send, or edit the validator to make a check pass.
+9. Reply with the pull request link, the email status, and any warning worth knowing.
 
-A run before Saturday makes a preview. It is labelled as one, and it is never drafted or recorded.
+A run before Saturday makes a preview. It is labelled as one, and it is never sent or recorded.
+
+### Game-day editions
+On any other day when the Bengals, Bears or Ohio State play, a morning run makes an extra edition. Follow the same steps, with `--game-day` on every `run.py` command and `for_slate` set to that day.
+- Exit code 3 means none of them plays today. Stop there.
+- The email opens with the teams that play today and shows all three of their bets.
+- The league cards are recalculated from that morning on. The season record counts only Saturday's league cards, and one set of bets for each team game.
+- The Saturday run prints the coming week's game days as `GAME DAY AHEAD`, so that a run can be scheduled for each.
 
 ## 4. GROUNDING
 - Numbers come only from the supplied files. If a value is missing, show `N/A`. If there is a price but no model probability, the pick is a `Qualitative Lean`, ranked by the fallback in `model_spec.md`.
@@ -168,7 +176,7 @@ Same as the Bengals tab, under the Ohio rule. Also:
 | `dashboard.html` (and `index.html`) | The page. One file, no login, no outside requests |
 | `email_body.html` | Under 90 KB. Tables and inline styles. No scripts, SVG, images or web fonts |
 | `dashboard_data.json` | The shared contract: `schemas/dashboard_data.schema.json` |
-| `run_report.json` | Every check, warning, fallback, missing metric, feed time, data version and credit balance, plus the draft status |
+| `run_report.json` | Every check, warning, fallback, missing metric, feed time, data version and credit balance, plus the email status |
 | `history_ledger.json` | Every published pick, result, units and closing line value: `schemas/history_ledger.schema.json` |
 
 ## 10. CHECKS

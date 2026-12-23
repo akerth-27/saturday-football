@@ -48,6 +48,14 @@ def playing_today(nfl: list[dict], cfb: list[dict], now: datetime) -> list[str]:
     return [t["short"] for t in TEAMS if any(t["key"] in (h, a) and k > now and k.astimezone(ET).date() == day for k, h, a in games[t["league"]])]
 
 
+def game_days(root: Path, now: datetime, days: int = 6) -> list[tuple[str, list[str]]]:
+    """Days after today, Saturdays left out, on which one of our teams plays. From the cached schedules."""
+    nfl, cfb = [r for r in _rows(root / "data/raw/nfl_games.csv") if r["gameday"]], [r for r in _rows(root / "data/raw/cfb_schedule.csv") if r["start_date"]]
+    day = now.astimezone(ET).replace(hour=0, minute=0, second=0, microsecond=0)
+    ds = [day + timedelta(days=i) for i in range(1, days + 1)]
+    return [(f"{d:%Y-%m-%d}", t) for d in ds if d.weekday() != 5 and (t := playing_today(nfl, cfb, d))]
+
+
 def resolve(root: Path, now: datetime, game_day: bool = False) -> dict:
     """game_day: on a day other than Saturday, make a full edition from now on if one of our teams plays today."""
     cfg = json.loads((root / "config/settings.json").read_text(encoding="utf-8"))

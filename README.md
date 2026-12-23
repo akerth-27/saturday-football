@@ -14,7 +14,7 @@ Builds a four-tab NFL and college dashboard, an email digest and an audit report
     python run.py --no-fetch             # rebuild after editing inputs/
     python run.py --no-fetch --publish   # final build; records the picks if it passes
 
-Results land in `out/`. Exit code 0 means every check passed. Any other code means do not post the page or create the email draft.
+Results land in `out/`. Exit code 0 means every check passed. Any other code means do not post the page or send the email. On a day other than Saturday, add `--game-day` to each command. It builds an edition only if the Bengals, Bears or Ohio State play that day, and stops with exit code 3 if none do.
 
 | Key | Where to get it | Without it |
 |---|---|---|

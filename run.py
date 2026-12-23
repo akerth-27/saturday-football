@@ -57,6 +57,8 @@ def main() -> int:
     todo = sorted({g[x]["name"] for g in s["cfb"] for x in ("home", "away") if not g[x]["roster"]["checked"]})
     if todo:
         print(f"ROSTERS NOT CHECKED ({len(todo)}): {', '.join(todo)}")
+    for day, teams in config.game_days(ROOT, now):
+        print(f"GAME DAY AHEAD {day}: {', '.join(teams)}")
     code = subprocess.run([sys.executable, str(ROOT / "validate_run.py"), "--dir", str(out), "--root", str(ROOT)] + (["--draft-status", a.draft_status] if a.draft_status else [])).returncode
     ledger.save(led, book)  # results of earlier weeks are kept whatever happens to this edition
     if a.publish and code == 0 and not s["preview"]:

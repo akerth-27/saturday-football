@@ -74,6 +74,7 @@ def test_game_day_window():
     assert day("2026-12-26T11:08:00")["game_day"] == []  # Saturday is the normal edition
     assert day("2026-12-29T11:08:00")["game_day"] == [] and day("2026-12-29T11:08:00")["preview"]
     assert G.resolve(ROOT, at("2026-12-31T11:08:00"))["preview"]  # only on request
+    assert ("2026-12-31", ["Bengals"]) in G.game_days(ROOT, at("2026-12-26T11:08:00"))
 
 
 def test_a_game_counts_once_in_the_ledger():
