@@ -1,0 +1,41 @@
+name: Post the Saturday edition
+on:
+  push:
+    branches: [main]
+    paths: ["out/**"]
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with: {python-version: "3.12", cache: pip}
+      - run: pip install -r requirements.txt
+      # Exits non-zero if any check fails, so a bad edition is never posted.
+      - run: python validate_run.py
+      - run: mkdir site && cp out/index.html out/dashboard.html site/
+      - uses: actions/upload-pages-artifact@v5
+        with: {path: site}
+  post:
+    needs: check
+    if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    concurrency: saturday
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.pages.outputs.page_url }}
+    steps:
+      - id: pages
+        uses: actions/deploy-pages@v5
+      # Proves the public address opens without a login.
+      - run: curl -fsSL --retry 6 --retry-all-errors --retry-delay 10 "$PAGE_URL" | grep -q 'id="weekly-data"'
+        shell: bash
+        env:
+          PAGE_URL: ${{ steps.pages.outputs.page_url }}

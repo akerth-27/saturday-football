@@ -1,0 +1,38 @@
+{
+  "_help": "Every tweakable default lives here. 'auto' is worked out from the schedule; type a value to override it.",
+  "season_year": "auto",
+  "nfl_phase": "auto",
+  "cfb_phase": "auto",
+  "cfb_primetime_window": "auto",
+  "slate_end_utc": {"nfl": null, "cfb": null},
+  "prop_mode": "ohio_legal",
+  "email_mode": "draft_only",
+  "dashboard_url": "https://akerth-27.github.io/saturday-football/",
+  "book_allowlist": ["draftkings", "fanduel", "betmgm", "betrivers", "espnbet", "hardrockbet", "hardrockbet_oh", "williamhill_us", "fanatics"],
+  "sharp_books": ["pinnacle"],
+  "my_book": {"key": "fanduel", "name": "FanDuel"},
+  "devig_method": "multiplicative",
+  "freshness_hours": {"odds": 3, "weather": 12},
+  "odds_credit_reserve": 30,
+  "email_max_bytes": 92160,
+  "parlay_nfl": {"min_decimal": 6.0, "max_decimal": 26.0, "leg_edge_floor_pct": -1.0},
+  "parlay_cfb": {"max_decimal": 26.0, "leg_edge_floor_pct": -1.0, "worst_price": -300},
+  "sgp_min_independent_decimal": {"default": 2.0, "mild": 2.6, "strong": 3.0},
+  "ratings_max_age_days": 10,
+  "sp_plus_url": "https://www.espn.com/college-football/story/_/id/49868647/2026-college-football-sp+-rankings-all-138-fbs-teams",
+  "search_max_age_days": 7,
+  "podcast_max_age_days": 6,
+  "podcasts": {
+    "nfl": {
+      "The Athletic Football Show": {"hosts": ["Robert Mays", "Derrik Klassen", "Dave Helman"], "feed": null},
+      "Check the Mic": {"hosts": ["Steve Palazzolo", "Sam Monson"], "feed": null}
+    },
+    "cfb": {
+      "Josh Pate's College Football Show": {"hosts": ["Josh Pate"], "feed": null},
+      "The Audible": {"hosts": ["Bruce Feldman"], "feed": null},
+      "Andy & Ari On3": {"hosts": ["Andy Staples", "Ari Wasserman"], "feed": null},
+      "The Solid Verbal": {"hosts": ["Ty Hildenbrandt", "Dan Rubenstein"], "feed": "https://www.omnycontent.com/d/playlist/e73c998e-6e60-432f-8610-ae210140c5b1/21437ee1-47d9-4b16-8696-b30d011a2c26/51c7e0eb-425c-4d93-b5a8-b30d011a2c46/podcast.rss"}
+    }
+  },
+  "reporters": {"nfl": ["Aaron Schatz"], "cfb": ["Pete Thamel"]}
+}

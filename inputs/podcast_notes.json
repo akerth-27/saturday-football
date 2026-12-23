@@ -1,0 +1,6 @@
+{
+ "_help": "Written by a reader from data/raw/podcast_raw.json, never guessed. notes: show, published_at_utc, episode_title, source_url, game, note_type (reported_fact|betting_lean), lean, key_stat_or_injury. Only key_stat_or_injury is ever shown.",
+ "checked_at": "2026-12-23T01:30:00Z",
+ "feeds": {},
+ "notes": []
+}
