@@ -372,7 +372,7 @@ def primetime_card(kind, g, notes, cfg, note=None):
 
 
 def nfl_cards(s, notes, cfg, log):
-    K = ("Lock of the Week", "Home Dog of the Week", "+500 Parlay of the Week")
+    K = ("Lock of the Week", "Home Dog of the Week", "Parlay of the Week")
     games = [g for g in s["nfl"] if g["bets"]]
     if not s["nfl"]:
         return [na_card(k, "No NFL games are in this window.", "nfl") for k in K + ("Sunday Night Football",)]

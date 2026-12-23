@@ -142,7 +142,7 @@ class Run:
             end, start = utc(self.m["slate_end_utc"][lg]), utc(self.m["slate_start_utc"])
             seen = [("row " + r["game"], r["commence"], r["id"]) for r in self.d[lg]["rows"]]
             for c in self.cards(lg):
-                seen += [(c["kind"], x["commence"], x["game_id"]) for x in (c.get("legs") or [c]) if not c.get("empty")]
+                seen += [(f"{lg.upper()} {c['kind']}", x["commence"], x["game_id"]) for x in (c.get("legs") or [c]) if not c.get("empty")]
             for name, t, i in seen:
                 if not self.run < utc(t) <= end or utc(t) < min(start, end) and self.m["preview"]:
                     bad.append(f"{name} kicks off at {t}, outside {self.m['run_timestamp_utc']} to {self.m['slate_end_utc'][lg]}")

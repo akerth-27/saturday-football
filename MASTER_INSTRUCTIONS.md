@@ -149,7 +149,7 @@ The NFL and CFB tabs share a layout: Season Scorecard, Weekend Overview, four ca
 ### NFL
 1. **Lock of the Week.** Best edge after penalties for bad weather, division games, hurt lines and unsettled quarterbacks.
 2. **Home Dog of the Week.** True home team getting at least half a point, with its regular quarterback. Shows spread and moneyline.
-3. **+500 Parlay.** 3 or 4 legs from different games. Fewer than three games left: "Thin Slate — Insufficient Independent Games".
+3. **Parlay of the Week.** 3 or 4 legs from different games, chosen to pay more than +500. Fewer than three games left: "Thin Slate — Insufficient Independent Games".
 4. **Sunday Night Football.** Pick, second lean, confidence, weather and injuries.
 
 ### Cincinnati Bengals and Chicago Bears

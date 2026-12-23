@@ -77,7 +77,7 @@ def scorecard(cards, w, l, p, units, clv):
 
 def sample() -> dict:
     n, c = "nfl", "cfb"
-    nk, ck = ["Lock of the Week", "Home Dog of the Week", "+500 Parlay of the Week", "Sunday Night Football"], ["Lock of the Week", "Underdog of the Week", "Parlay of the Week", "Prime Time Special"]
+    nk, ck = ["Lock of the Week", "Home Dog of the Week", "Parlay of the Week", "Sunday Night Football"], ["Lock of the Week", "Underdog of the Week", "Parlay of the Week", "Prime Time Special"]
     sup = ["Success rate: sample offense 48.0% (5th) vs. sample defense 46.0% (27th)", "Line yards per carry: sample offense 3.02 (4th) vs. sample defense 3.05 (29th)", "Third-down conversions: sample offense 44.0% (6th) vs. sample defense 43.0% (25th)"]
     run = at(0, 6, 41)
     nfl_cards = [card(nk[0], "Colts -4.5", "Titans at Colts", at(1, 13), "FOX", "-4.5 (-108)", "FanDuel", "-5 (Pinnacle)", 2.6, sup, "Division games run closer than the numbers.", confidence="High", pulse="Sample analyst note would appear here."),

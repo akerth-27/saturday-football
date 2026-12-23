@@ -433,3 +433,13 @@ def test_a_prop_moves_to_fanduels_number():
     assert (x["pick"], x["price"], x["book"], x["edge"]) == ("A Back over 44.5 rushing yards", -114, "FanDuel", None)
     assert P.quote({}, b | {"who": "Someone Else"}, CFG, rows) is None
     assert P.quote({}, b | {"market": "alternate_spreads"}, CFG, [rows[0] | {"market": "alternate_spreads"}]) is None  # never a different alternate line
+
+
+@pytest.mark.parametrize("lg", ["nfl", "cfb"])
+def test_only_the_nfl_parlay_says_when_fanduel_pays_500_or_less(lg):
+    """Both cards are titled "Parlay of the Week", so the note goes by league, not by title."""
+    legs = [{"pick": f"T{i} ML", "market": "h2h", "side": "home", "point": None, "price": -110, "book": "B", "edge": 0.0, "p": 0.5, "mine": {"pick": f"T{i} ML", "price": -130, "point": None, "p": 0.5, "edge": 0.0}} for i in range(3)]
+    card = {"kind": "Parlay of the Week", "pick_label": "", "matchup": "", "line": "", "book": "B", "model_edge_pct": 0.0, "win_prob": 0.125, "tags": [], "legs": legs, "supporting_metrics": [], "biggest_risk": "", "combined": {"decimal": 6.96, "american": 596, "book_implied_prob": 0.144, "model_joint_prob": 0.125}}
+    c = H.multi(card, CFG, lg)
+    assert c["combined"]["decimal"] < 6
+    assert ("window_note" in c) == (lg == "nfl")
