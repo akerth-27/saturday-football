@@ -24,13 +24,13 @@
   "podcast_max_age_days": 6,
   "podcasts": {
     "nfl": {
-      "The Athletic Football Show": {"hosts": ["Robert Mays", "Derrik Klassen", "Dave Helman"], "feed": null},
-      "Check the Mic": {"hosts": ["Steve Palazzolo", "Sam Monson"], "feed": null}
+      "The Athletic Football Show": {"hosts": ["Robert Mays", "Derrik Klassen", "Dave Helman"], "feed": "https://feeds.acast.com/public/shows/681cc905bdc60241406b737f"},
+      "Check the Mic": {"hosts": ["Steve Palazzolo", "Sam Monson"], "feed": "https://feeds.megaphone.fm/checkthemic"}
     },
     "cfb": {
-      "Josh Pate's College Football Show": {"hosts": ["Josh Pate"], "feed": null},
-      "The Audible": {"hosts": ["Bruce Feldman"], "feed": null},
-      "Andy & Ari On3": {"hosts": ["Andy Staples", "Ari Wasserman"], "feed": null},
+      "Josh Pate's College Football Show": {"hosts": ["Josh Pate"], "feed": "https://www.omnycontent.com/d/playlist/e73c998e-6e60-432f-8610-ae210140c5b1/daca7931-e14b-4914-b693-b33100f0b4dc/b0c69b90-3aca-495e-b4ef-b33100f0b4e5/podcast.rss"},
+      "The Audible": {"hosts": ["Bruce Feldman"], "feed": "https://feeds.acast.com/public/shows/681ccd385acb8b715f1f94f4"},
+      "Andy & Ari On3": {"hosts": ["Andy Staples", "Ari Wasserman"], "feed": "https://feeds.simplecast.com/6Vtat3Ig"},
       "The Solid Verbal": {"hosts": ["Ty Hildenbrandt", "Dan Rubenstein"], "feed": "https://www.omnycontent.com/d/playlist/e73c998e-6e60-432f-8610-ae210140c5b1/21437ee1-47d9-4b16-8696-b30d011a2c26/51c7e0eb-425c-4d93-b5a8-b30d011a2c46/podcast.rss"}
     }
   },

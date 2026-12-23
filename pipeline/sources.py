@@ -435,6 +435,7 @@ def podcast_descriptions(shows: dict, now: datetime, days: int) -> dict:
                 feed = next(h["feedUrl"] for h in hits if h.get("feedUrl") and h.get("collectionName", "").lower().startswith(show.lower()[:18]))
             for it in X.fromstring(get(feed)).iter("item"):
                 d = parsedate_to_datetime(it.findtext("pubDate"))
+                d = d if d.tzinfo else d.replace(tzinfo=timezone.utc)  # "-0000" is parsed without a zone
                 if now - timedelta(days=days) <= d <= now:
                     out["episodes"].append({"show": show, "episode_title": it.findtext("title"), "published_at_utc": iso(d), "source_url": it.findtext("link") or feed, "description": re.sub(r"<[^>]+>", " ", it.findtext("description") or "")[:4000]})
             out["feeds"][show] = "ok"
