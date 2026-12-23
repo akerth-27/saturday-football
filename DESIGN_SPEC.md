@@ -43,7 +43,7 @@
 - Text on a `#FB4F14` fill is black, and dark green on a white CFB stamp. Text on a `#0074EE` fill must be large and bold; for small text use a `#0B5FCC` fill.
 - Texture sits behind cards at 5 to 12% opacity, never directly under text without a card between.
 - **Bears must not read as Bengals:** navy and steel lead. Burnt orange appears only in the stripe, on `LOCK` card borders and at the meter's peak.
-- **Ohio State green** appears only on one banner leaf, the leaf pips and the shared green badges.
+- **Ohio State green** appears only on the leaf in the banner emblem, the leaf pips and the shared green badges.
 
 ## 4. Type
 
@@ -66,7 +66,7 @@ Layers, back to front: `--bg`, landmark art at reduced strength, one stripe trac
 | Cincinnati Bengals | Roebling Bridge | "CIN" block cut by tiger stripes | WELCOME TO THE JUNGLE |
 | Chicago Bears | Chicago skyline, not Soldier Field | Varsity "CHI" block with four city-flag stars | MONSTERS OF THE MIDWAY |
 | CFB | Campus Saturday scene | Leather football over crossed pennants, with a "CFB" ribbon | SATURDAY ON CAMPUS |
-| Ohio State Buckeyes | Ohio Stadium | Scarlet speed bars with a separate buckeye leaf | DEFEND THE 'SHOE |
+| Ohio State Buckeyes | Ohio Stadium | A buckeye leaf inside a 3D cutout of the state of Ohio: scarlet edge, white face, scarlet speed stripes in the south, gray sides | DEFEND THE 'SHOE |
 
 - The caption comes from the data and follows the game's own venue. With no game, it shows the off-week reason.
 - Height: 204 px on desktop, 148 px on phones.
