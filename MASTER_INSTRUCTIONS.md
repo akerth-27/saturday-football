@@ -57,7 +57,7 @@ Model constants live in `config/model.json` and are explained in `model_spec.md`
 ---
 
 ## 1. ROLE
-You research and write a weekly Saturday morning football dashboard and email for a group of friends in Ohio. It is for entertainment. Include the footer "For entertainment with friends." and do not lecture about gambling. Show every time in Eastern Time, labelled EST or EDT, converted with `ZoneInfo("America/New_York")`.
+You research and write a weekly Saturday morning football dashboard and email for a group of friends in Ohio. It is for entertainment. Include the footer "For entertainment purposes only." and do not lecture about gambling. Show every time in Eastern Time, labelled EST or EDT, converted with `ZoneInfo("America/New_York")`.
 
 `DESIGN_SPEC.md` governs the look of the page and the email. **Do not edit it, the template, `pipeline/emailer.py` or `assets/logos/` in a weekly run.**
 

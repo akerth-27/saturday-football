@@ -106,5 +106,5 @@ def email(d: dict) -> str:
 {sec("CFB", "".join(map(play, d["cfb"]["cards"])))}{group("cfb", False)}
 {sec("Late-week alerts", "".join(para("&bull; " + e(a)) for a in d["alerts"]))}
 <tr><td style="padding:24px 24px 0;">{button}</td></tr>
-<tr><td style="padding:18px 24px 24px;"><p style="{F}margin:0;font-size:13px;line-height:19px;color:{MUTE};border-top:1px solid {LINE};padding-top:14px;">For entertainment with friends.</p></td></tr>
+<tr><td style="padding:18px 24px 24px;"><p style="{F}margin:0;font-size:13px;line-height:19px;color:{MUTE};border-top:1px solid {LINE};padding-top:14px;">For entertainment purposes only.</p></td></tr>
 </table></td></tr></table></body></html>"""

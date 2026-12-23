@@ -514,7 +514,7 @@ class Run:
         if "display:none" not in self.mail: bad.append("no hidden preheader")
         if self.m["dashboard_url"] not in e.links: bad.append("the button does not link to dashboard_url")
         t = " ".join(e.text)
-        bad += [f"\"{x}\" is missing from the email" for x in ["For entertainment with friends", self.m["updated_label"]] + [c["pick_label"] for lg in ("nfl", "cfb") for c in self.cards(lg) if not c.get("empty")] if x not in t]
+        bad += [f"\"{x}\" is missing from the email" for x in ["For entertainment purposes only", self.m["updated_label"]] + [c["pick_label"] for lg in ("nfl", "cfb") for c in self.cards(lg) if not c.get("empty")] if x not in t]
         self.ok("email_safe", bad)
         self.email_bytes = n
 
