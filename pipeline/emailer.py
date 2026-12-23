@@ -53,7 +53,8 @@ def email(d: dict) -> str:
                 body = "".join(f"<br>{e(x['pick'])}" + (f" ({e(fmt_odds(x['price']))} at {e(x['book'])}{', ' + e(x['my_line']) if x.get('my_line') else ''})" if x.get("price") is not None else " (Pending Book Release)") for x in b["legs"]) + f'<br><span style="color:{WARN};">{e(b["sgp_label"])}</span>'
             else:
                 body = f"<br><b>{e(b['pick_label'])}</b><br>{e(b['best_line'])} at {e(b['best_book'])}. {e(b['my_line']) + '. ' if b.get('my_line') else ''}Model edge {e(pct(b['model_edge_pct']))}"
-            out.append(f'<span style="color:{MUTE};">{e(b["kind"])}</span>{body}')
+            tag = f' <span style="color:{WARN};">({e(", ".join(b["tags"]))})</span>' if b.get("tags") else ""
+            out.append(f'<span style="color:{MUTE};">{e(b["kind"])}</span>{tag}{body}')
         return "".join(map(para, out + [f"<b>Watch out:</b> {e(t['correlation_note'])}"] if t.get("correlation_note") else out))
 
     today = m.get("game_day", [])

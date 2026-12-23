@@ -375,11 +375,11 @@ class Run:
         # Only betting text is scanned: season stats and injury news in prose are allowed.
         bets = [t for c in self.cards("cfb") + (osu.get("bets") or []) for t in texts({k: v for k, v in c.items() if k not in ("supporting_metrics",)})]
         words = bets + list(texts([d["cfb"]["overview"], osu.get("preview") or "", osu.get("header") or {}, [r["best_bet"] for r in d["cfb"]["rows"]]]))
-        mail = " ".join(self.email.text)
-        at = mail.find("Top college plays")
-        ben = mail.find("Bengals", at)
-        osu_at = mail.find("Ohio State", ben)
-        words += [mail[at:ben], mail[osu_at:]] + d["alerts"]
+        heads, now = {"Top NFL plays", "Top college plays", "Late-week alerts"} | {n for n, _, _ in self.teams()}, None
+        for t in self.email.text:  # section order differs between Saturday and game-day emails
+            now = t.strip() if t.strip() in heads else now
+            words += [t] if now in ("Top college plays", "Ohio State") else []
+        words += d["alerts"]
         for t in words:
             bad += [f"college prop language: \"{m.group(0)}\"" for r in COLLEGE_PROPS for m in [r.search(t)] if m]
         self.ok("ohio_legal", sorted(set(bad)))

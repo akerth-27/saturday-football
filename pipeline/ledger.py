@@ -120,7 +120,7 @@ def scorecard(led: dict, season: int) -> dict:
     out = {}
     for k in ("nfl", "cfb", "total"):
         v = [e for e in done if k in ("total", e["league"])]
-        note = "" if v else f"{waiting} picks are waiting on results." if waiting else "Season tracking starts with the first published Saturday edition."
+        note = "" if v else f"{waiting} picks are waiting on results." if waiting else "Season tracking starts with the first published edition."
         out[k] = {"graded": len(v), "note": note} | _sum(v)
         if k != "total":
             out[k] |= {"by_card": [{"card": c} | _sum([e for e in v if e["card"] == c]) for c in dict.fromkeys(e["card"] for e in v)],
