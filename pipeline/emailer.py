@@ -10,10 +10,10 @@ INK, MUTE, LINE, DARK, PAPER, WARN, WARNBG = "#14181d", "#4a5560", "#d3d8dd", "#
 STRIPES = {"NFL": ("#d50a0a", (("#d50a0a", 40), ("#0074ee", 35), ("#a5acaf", 25))),
            "Cincinnati Bengals": ("#fb4f14", (("#000000", 30), ("#fb4f14", 50), ("#000000", 20))),
            "Chicago Bears": ("#0b162a", (("#0b162a", 45), ("#5a6573", 30), ("#c83803", 25))),
-           "CFB": ("#7a2e1d", (("#7a2e1d", 40), ("#f2b632", 40), ("#3f7d3a", 20))),
+           "CFB": ("#2b7a2f", (("#2b7a2f", 22), ("#ffffff", 3)) * 4),
            "Ohio State Buckeyes": ("#ba0c2f", (("#ba0c2f", 50), ("#ffffff", 8), ("#a7b1b7", 32), ("#10a352", 10))),
            "Late-week alerts": (MUTE, ((MUTE, 100),))}
-FIVE = (("#0074ee", 20), ("#fb4f14", 20), ("#c83803", 20), ("#f2b632", 20), ("#ba0c2f", 20))
+FIVE = (("#0074ee", 20), ("#fb4f14", 20), ("#c83803", 20), ("#2b7a2f", 20), ("#ba0c2f", 20))
 
 
 def pct(v) -> str:

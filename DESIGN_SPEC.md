@@ -25,22 +25,22 @@
 
 | Token | NFL | Bengals | Bears | CFB | Ohio State |
 |---|---|---|---|---|---|
-| `--bg` | `#001D3C` | `#0B0B0C` | `#0B162A` | `#1B0F0C` | `#141618` |
-| `--surface` | `#0A192F` | `#141416` | `#111E36` | `#2B1812` | `#212325` |
-| `--surface-2` | `#102442` | `#1A1715` | `#182946` | `#3C231A` | `#212325` |
-| `--ink` | `#FFFFFF` | `#FFFFFF` | `#FFFFFF` | `#FFF6E3` | `#FFFFFF` |
-| `--mute` | `#C5CCD3` | `#C5CCD3` | `#C5CCD3` | `#DCCDB8` | `#C5CCD3` |
-| `--accent` | `#0074EE` | `#FB4F14` | `#B8BDC2` | `#F2B632` | `#BA0C2F` |
-| `--accent-text` | `#4DA3FF` | `#FB4F14` | `#B8BDC2` | `#F2B632` | `#FF6B7F` |
-| `--secondary` | `#003369` | `#FFFFFF` | `#FFFFFF` | `#3F7D3A` | `#A7B1B7` |
-| `--shadow-retro` | `#A5ACAF` | `#8A2B0A` | `#5A6573` | `#7A2E1D` | `#4A4F54` |
-| `--leaf-or-pop` | `#D50A0A` | `#D97724` | `#C83803` | `#C8452B` | `#10A352` |
-| `--pop-text` | `#FF6B63` | `#D97724` | `#FF7A45` | `#FF8A5C` | `#2FBF6B` |
-| `--stripe` | red, white, `#003369` | orange, black, white | navy, orange, white, orange, navy | gold, cream, brick, green | scarlet, white, black, white, scarlet |
+| `--bg` | `#001D3C` | `#0B0B0C` | `#0B162A` | `#1B6134` | `#141618` |
+| `--surface` | `#0A192F` | `#141416` | `#111E36` | `#14502A` | `#212325` |
+| `--surface-2` | `#102442` | `#1A1715` | `#182946` | `#1B6134` | `#212325` |
+| `--ink` | `#FFFFFF` | `#FFFFFF` | `#FFFFFF` | `#FFFFFF` | `#FFFFFF` |
+| `--mute` | `#C5CCD3` | `#C5CCD3` | `#C5CCD3` | `#ECF6E6` | `#C5CCD3` |
+| `--accent` | `#0074EE` | `#FB4F14` | `#B8BDC2` | `#FFFFFF` | `#BA0C2F` |
+| `--accent-text` | `#4DA3FF` | `#FB4F14` | `#B8BDC2` | `#FFFFFF` | `#FF6B7F` |
+| `--secondary` | `#003369` | `#FFFFFF` | `#FFFFFF` | `#2E8B34` | `#A7B1B7` |
+| `--shadow-retro` | `#A5ACAF` | `#8A2B0A` | `#5A6573` | `#0B3318` | `#4A4F54` |
+| `--leaf-or-pop` | `#D50A0A` | `#D97724` | `#C83803` | `#FF7A1A` | `#10A352` |
+| `--pop-text` | `#FF6B63` | `#D97724` | `#FF7A45` | `#FFAB66` | `#2FBF6B` |
+| `--stripe` | red, white, `#003369` | orange, black, white | navy, orange, white, orange, navy | white, first-down yellow, white | scarlet, white, black, white, scarlet |
 
-- **Fills and borders use `--accent` and `--leaf-or-pop`. Text uses `--accent-text` and `--pop-text`.** The brand shades of NFL blue and red, Bears orange, CFB green and brick red, and Ohio State scarlet are too dark for small text on their panels.
+- **Fills and borders use `--accent` and `--leaf-or-pop`. Text uses `--accent-text` and `--pop-text`.** The brand shades of NFL blue and red, Bears orange, and Ohio State scarlet are too dark for small text on their panels.
 - Small text needs at least 4.5:1 contrast. Meter bars and icons that carry meaning need at least 3:1.
-- Text on a `#FB4F14` or `#F2B632` fill is black. Text on a `#0074EE` fill must be large and bold; for small text use a `#0B5FCC` fill.
+- Text on a `#FB4F14` fill is black, and dark green on a white CFB stamp. Text on a `#0074EE` fill must be large and bold; for small text use a `#0B5FCC` fill.
 - Texture sits behind cards at 5 to 12% opacity, never directly under text without a card between.
 - **Bears must not read as Bengals:** navy and steel lead. Burnt orange appears only in the stripe, on `LOCK` card borders and at the meter's peak.
 - **Ohio State green** appears only on one banner leaf, the leaf pips and the shared green badges.
@@ -72,12 +72,14 @@ Layers, back to front: `--bg`, landmark art at reduced strength, one stripe trac
 - Height: 204 px on desktop, 148 px on phones.
 - "DEFEND THE 'SHOE" is for home games. Elsewhere, and with no game, the title is "BUCKEYE SATURDAY".
 
-## 5a. CFB: 2000s college game menu, Saturday on campus
-The mood is the menu screens of early and mid 2000s college football video games, and a campus on a Saturday. No game logos, covers, screens or school marks, and no real school's stadium.
-- **Scene:** a brick stadium at golden hour with a full crowd, pennants, light towers, autumn trees and tailgate tents. It is shown at full strength, not dimmed. A fade keeps it from sitting behind text.
-- **Gold metal frame:** a 2 px gradient border on every card and panel. Corners stay square.
-- **Gloss:** stamps, lit meter bars and the active table button have a glossy gold face. The banner title has a gold gradient.
-- **No stripe track** in this banner. The scene takes its place.
+## 5a. CFB: 2000s college game menu on a football field
+The mood is the menu screens of early and mid 2000s college football video games, and a campus on a Saturday, in the colors of the field itself. No game logos, covers, screens or school marks, and no real school's stadium.
+- **Field:** the page behind the cards is bright mown turf in two bands, `#36933B` and `#2E8534`, with white yard lines across it and hash marks down both edges. No text sits directly on it. The header, tabs and cards use deeper greens so that white text stays readable.
+- **Yellow, `#FFDD33`,** is the first-down line: lit meter bars and small touches only. **Orange, `#FF7A1A`,** is the pylon: the `LOCK` card edge and the meter's peak. No gold and no brown panels.
+- **Scene:** a brick stadium on a clear day with a full crowd, pennants, light towers, autumn trees, tents and a marked field. It is shown at full strength, not dimmed. A fade keeps it from sitting behind text.
+- **White frame:** a 2 px chalk-and-silver border on every card and panel. Corners stay square.
+- **Gloss:** stamps and the active table button are glossy white with dark green text. Lit meter bars are glossy too.
+- **Divider:** a sideline ruler, white with a tick every few yards. No stripe track in this banner.
 - **Height:** 230 px on desktop. On phones the scene sits in its own 112 px strip under the text.
 
 ## 6. Artwork
@@ -114,10 +116,10 @@ Five slanted bars driven by model edge. The number is always printed beside them
 | NFL | `#4DA3FF` | `#FF6B63` |
 | Cincinnati Bengals | `#D97724` | `#FB4F14` |
 | Chicago Bears | `#B8BDC2` | `#FF7A45` |
-| CFB | `#F2B632` | `#FF8A5C` |
+| CFB | `#FFDD33` | `#FFAB66` |
 | Ohio State Buckeyes | `#FF6B7F` | `#FFFFFF` |
 
-- Unlit bars are `#8594A8` outlines.
+- Unlit bars are `#8594A8` outlines, and `#B9D3B9` on CFB.
 - Caption in the first drawer: "Shows model edge, not the chance of winning."
 - Ohio State adds one leaf pip per lit bar, up to five, in `#2FBF6B`.
 
@@ -176,7 +178,7 @@ Order:
 5. NFL: red, blue and silver bar
 6. Cincinnati Bengals: black and orange bar
 7. Chicago Bears: navy, gray and burnt orange bar
-8. CFB: brick, gold and green bar
+8. CFB: turf green bar, with white breaks like yard lines
 9. Ohio State Buckeyes: scarlet, white and gray bar with a green tip
 10. Late-week alerts
 11. Second dashboard button

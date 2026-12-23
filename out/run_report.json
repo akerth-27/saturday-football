@@ -1,7 +1,7 @@
 {
  "all_passed": true,
  "gmail_draft_status": "skipped_preview",
- "validated_at_utc": "2026-12-23T13:12:41Z",
+ "validated_at_utc": "2026-12-23T13:16:26Z",
  "run_timestamp_utc": "2026-12-23T12:11:01Z",
  "slate_start_utc": "2026-12-26T05:00:00Z",
  "slate_end_utc": {
@@ -18,7 +18,7 @@
  "odds_captured_utc": "2026-12-23T12:07:00Z",
  "weather_captured_utc": "2026-12-23T12:07:15Z",
  "email_mode": "auto_send",
- "email_bytes": 18848,
+ "email_bytes": 19434,
  "odds_credits": {
   "remaining": 470,
   "used": 30,
