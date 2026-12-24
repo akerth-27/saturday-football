@@ -31,6 +31,8 @@ To check an edition on its own: `python validate_run.py`. Add `--check-url` to c
 
 Each change to `out/` on `main` starts `.github/workflows/saturday.yml`. It validates the edition again, deploys only a pass, and confirms the public page shows the new edition. `tools/post_edition.py <pull request>` posts a scheduled edition: it merges a pull request that holds only edition files once its check passes, and waits until the page is live. The email goes out after that. Pull requests get the same validation without a deploy. Keep `out/weekly_snapshot.json` in the commit, because the validator reads it. The keys are not needed on GitHub, because the weekly run fetches the data before it pushes.
 
+`xavier/index.html` is a one-off Xavier basketball test page, posted beside the dashboard at `/xavier/`. It is one hand-made file. No run builds, checks or updates it, and nothing links to it.
+
 ## Update each week
 
 - `inputs/overrides.json`: college roster flags, confirmed quarterbacks, roofs, Ohio State's status

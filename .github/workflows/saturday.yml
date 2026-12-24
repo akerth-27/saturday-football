@@ -2,7 +2,7 @@ name: Post the Saturday edition
 on:
   push:
     branches: [main]
-    paths: ["out/**"]
+    paths: ["out/**", "xavier/**"]
   pull_request:
   workflow_dispatch:
 permissions:
@@ -19,7 +19,8 @@ jobs:
       - run: pip install -r requirements.txt
       # Exits non-zero if any check fails, so a bad edition is never posted.
       - run: python validate_run.py
-      - run: mkdir site && cp out/index.html out/dashboard.html site/
+      # xavier/ is a one-off basketball test page at its own address. The football page does not link to it.
+      - run: mkdir site && cp out/index.html out/dashboard.html site/ && cp -r xavier site/
       - id: page
         run: echo "sha=$(sha256sum < site/index.html | cut -d' ' -f1)" >> "$GITHUB_OUTPUT"
       - uses: actions/upload-pages-artifact@v5
