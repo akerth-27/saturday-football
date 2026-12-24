@@ -33,6 +33,8 @@ Each change to `out/` on `main` starts `.github/workflows/saturday.yml`. It vali
 
 `xavier/index.html` is a one-off Xavier basketball test page, posted beside the dashboard at `/xavier/`. It is one hand-made file. No run builds, checks or updates it, and nothing links to it.
 
+`christmas-eve/index.html` is another one-off page, for the three games on December 24, 2026, posted at `/christmas-eve/`. It uses the same lines and model as the dashboard. No run builds, checks or updates it, and its bets are not in the season record.
+
 ## Update each week
 
 - `inputs/overrides.json`: college roster flags, confirmed quarterbacks, roofs, Ohio State's status
