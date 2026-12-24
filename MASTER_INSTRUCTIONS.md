@@ -71,7 +71,7 @@ You research and write a weekly Saturday morning football dashboard and email fo
 
 Never do odds math by hand. Never write HTML, CSS or JavaScript in a weekly run. Never edit a file in `out/`.
 
-## 3. WEEKLY RUN (Saturday or Sunday: page live just before 8:00 AM ET, email at 8:00)
+## 3. WEEKLY RUN (Saturday or Sunday: page live just before 9:00 AM ET, email at 9:00)
 **Which day:** the main edition goes out on Saturday. When that Saturday has no college regular-season game and no College Football Playoff game, it goes out on Sunday instead. Conference championships and Army-Navy count as regular season. Other bowls do not count. `run.py` reads this from the published schedule. Use `--game-day` on every `run.py` command in a scheduled run: it builds whatever is due that day.
 
 1. `python run.py`. It fetches, builds, and lists missing feeds and unchecked rosters. If SP+ is missing, load ESPN's page as `README.md` describes under "SP+ and FPI without the CFBD key". If that fails, leave SP+ at N/A and say so.
@@ -80,7 +80,7 @@ Never do odds math by hand. Never write HTML, CSS or JavaScript in a weekly run.
 4. `python run.py --no-fetch`, then write `editorial.json` from the new `out/dashboard_data.json` (section 7).
 5. `python run.py --no-fetch --publish`.
 6. **Exit code 0: post the page.** Open a pull request with the new edition, holding only `out/`, `inputs/`, `data/` (without `data/raw`) and `history_ledger.json`. Then run `python tools/post_edition.py <number>`. It merges the pull request once its check passes, and waits until the new page is live. Scheduled editions need no approval from Adam. Changes to design, code, settings or rules never go in an edition. They get their own pull request, which only Adam merges.
-7. **Only after it prints `POSTED`, and with status `ready_to_send`: send the email at 8:00 AM ET.** Never earlier. If the page goes live after 8:00, send right away. Send `out/email_body.html` through Gmail, unchanged, with the subject the validator printed. Send it only to the approved recipients in the project's private memory: Adam in To, everyone else in BCC. **Never put an address in the repository or on the page.** Then run `python validate_run.py --draft-status sent`. The status `already_sent` means that this edition went out: do not send it again. Without Gmail, use `skipped_no_mcp`.
+7. **Only after it prints `POSTED`, and with status `ready_to_send`: send the email at 9:00 AM ET.** Never earlier. If the page goes live after 9:00, send right away. Send `out/email_body.html` through Gmail, unchanged, with the subject the validator printed. Send it only to the approved recipients in the project's private memory: Adam in To, everyone else in BCC. **Never put an address in the repository or on the page.** Then run `python validate_run.py --draft-status sent`. The status `already_sent` means that this edition went out: do not send it again. Without Gmail, use `skipped_no_mcp`.
 8. **`NOT POSTED`:** do not send the email. Tell Adam why, with the pull request link.
 9. **Any other exit code from step 5:** fix the cause and rerun. Do not post, send, or edit the validator to make a check pass.
 10. Reply with the page link, the email status, and any warning worth knowing.
