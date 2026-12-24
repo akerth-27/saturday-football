@@ -57,13 +57,26 @@ def test_sharp_book_sets_the_baseline_but_is_never_offered():
 
 # ---------- windows ----------
 def test_slate_window(tmp_path):
-    sat = G.resolve(ROOT, at("2026-12-26T11:45:00"))
-    assert sat["slate_end_utc"] == {"nfl": "2026-12-29T05:00:00Z", "cfb": "2027-01-02T04:59:00Z"} and not sat["preview"] and sat["season_year"] == 2026
+    sun = G.resolve(ROOT, at("2026-12-27T12:27:00"))  # only ordinary bowls on Saturday, December 26
+    assert sun["slate_end_utc"] == {"nfl": "2026-12-29T05:00:00Z", "cfb": "2027-01-02T04:59:00Z"} and not sun["preview"] and sun["season_year"] == 2026
     tue = G.resolve(ROOT, at("2026-12-23T01:00:00"))
-    assert tue["slate_start_utc"] == "2026-12-26T05:00:00Z" and tue["preview"]
+    assert tue["slate_start_utc"] == "2026-12-27T05:00:00Z" and tue["preview"]
     fall = G.resolve(ROOT, at("2026-10-10T10:40:00"))
     assert fall["slate_end_utc"]["cfb"] == "2026-10-11T10:00:00Z" and fall["cfb_phase"] == "regular_season" and fall["cfb_primetime_window"] == "saturday_only"
     assert G.resolve(ROOT, at("2026-12-05T11:45:00"))["cfb_phase"] == "conf_championships"
+
+
+def test_the_main_edition_moves_to_sunday_without_saturday_college_games():
+    game = lambda d, kind, notes="": {"season_type": kind, "notes": notes, "start_date": d}
+    cfb = [game("2026-12-13T01:00:00Z", "regular"), game("2026-12-20T00:30:00Z", "postseason", "College Football Playoff First Round Game"), game("2026-12-26T17:00:00Z", "postseason", "Fenway Bowl"),
+           game("2026-12-27T00:30:00Z", "postseason", "Cactus Bowl"), game("2027-01-02T01:00:00Z", "postseason", "College Football Playoff Quarterfinal at the Rose Bowl")]  # the last is Friday night, Eastern Time
+    day = lambda t: f"{G.main_day(cfb, at(t)):%Y-%m-%d}"
+    assert day("2026-12-12T12:27:00") == day("2026-12-09T12:00:00") == "2026-12-12"
+    assert day("2026-12-13T12:27:00") == day("2026-12-19T12:27:00") == "2026-12-19"
+    assert day("2026-12-20T12:27:00") == day("2026-12-26T12:27:00") == day("2026-12-27T12:27:00") == "2026-12-27"
+    assert day("2026-12-28T12:27:00") == day("2027-01-02T12:27:00") == "2027-01-03"  # only bowls on January 2
+    assert f"{G.main_day([], at('2026-12-26T12:27:00')):%Y-%m-%d}" == "2026-12-26"  # no schedule: stay on Saturday
+    assert G.slate_start(cfb, at("2026-12-27T12:27:00")) == at("2026-12-27T12:27:00") and G.slate_start(cfb, at("2026-12-23T12:27:00")) == at("2026-12-27T05:00:00")
 
 
 def test_game_day_window():
@@ -72,7 +85,9 @@ def test_game_day_window():
     assert thu["game_day"] == ["Bengals"] and not thu["preview"] and thu["slate_start_utc"] == "2026-12-31T11:08:00Z"
     assert thu["slate_end_utc"] == {"nfl": "2027-01-05T05:00:00Z", "cfb": "2027-01-02T04:59:00Z"}
     assert day("2027-01-01T03:00:00")["game_day"] == []  # already kicked off
-    assert day("2026-12-26T11:08:00")["game_day"] == []  # Saturday is the normal edition
+    assert day("2026-12-05T11:08:00")["game_day"] == [] and not day("2026-12-05T11:08:00")["preview"]  # Saturday is the normal edition
+    assert day("2026-12-26T12:27:00")["game_day"] == ["Bengals"]  # the main edition moved to Sunday, so this is an extra one
+    assert day("2026-12-27T12:27:00")["game_day"] == [] and not day("2026-12-27T12:27:00")["preview"]
     assert day("2026-12-29T11:08:00")["game_day"] == [] and day("2026-12-29T11:08:00")["preview"]
     assert G.resolve(ROOT, at("2026-12-31T11:08:00"))["preview"]  # only on request
     assert ("2026-12-31", ["Bengals"]) in G.game_days(ROOT, at("2026-12-26T11:08:00"))
@@ -358,8 +373,9 @@ def test_the_email_is_a_snapshot_and_one_button():
     assert sat.links == [d["meta"]["dashboard_url"]] and d["meta"]["email_snapshot"] in text and "Open the dashboard" in text
     picks = [c["pick_label"] for lg in ("nfl", "cfb") for c in d[lg]["cards"] if not c.get("empty")]
     assert picks and not any(p in text for p in picks)
-    d["meta"]["game_day"] = ["Bengals"]
-    assert (d["bengals"]["header"]["matchup"] in " ".join(V.Page(build_dashboard.email(d)).text)) == d["bengals"]["playing"]
+    for us in (t for t in G.TEAMS if d[t["tab"]]["playing"]):
+        d["meta"]["game_day"] = [us["short"]]
+        assert d[us["tab"]]["header"]["matchup"] in " ".join(V.Page(build_dashboard.email(d)).text)
 
 
 @built

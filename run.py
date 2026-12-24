@@ -1,7 +1,7 @@
 """Weekly run.
   python run.py                fetch everything, build, validate
   python run.py --no-fetch     rebuild from the data/raw cache after editing inputs/
-  python run.py --game-day     on a day other than Saturday: a full edition if the Bengals, Bears or Ohio State play today, otherwise stop with exit code 3
+  python run.py --game-day     the main edition if it is due today (Saturday, or Sunday when that Saturday has no regular-season or playoff college game); otherwise a full edition if the Bengals, Bears or Ohio State play today; otherwise stop with exit code 3
   python run.py --publish      after a pass, also record this edition's picks in history_ledger.json
 Outputs in out/: dashboard_data.json, dashboard.html, index.html (same page), email_body.html, weekly_snapshot.json, run_report.json
 Exit code 0 means every check passed. Anything else means do not post the page and do not send the email.
@@ -32,7 +32,7 @@ def main() -> int:
         log = sources.download_files(raw, season)  # schedules first: phases and windows come from them
         cfg = config.resolve(ROOT, now, a.game_day)
         if a.game_day and not cfg["game_day"] and cfg["preview"]:
-            print("NO GAME TODAY for our teams. Nothing was built.")
+            print("NOTHING DUE TODAY: no main edition and no game for our teams. Nothing was built.")
             return 3
         log |= sources.fetch_all(raw, cfg, now, config.odds_windows(cfg, now))
         snapshot.fetch_weather(ROOT, cfg, now, log)
@@ -42,7 +42,7 @@ def main() -> int:
                 print(f"MISSING {k}: {v['error']}")
     cfg = config.resolve(ROOT, now, a.game_day)
     if a.game_day and not cfg["game_day"] and cfg["preview"]:
-        print("NO GAME TODAY for our teams. Nothing was built.")
+        print("NOTHING DUE TODAY: no main edition and no game for our teams. Nothing was built.")
         return 3
     s = snapshot.build(ROOT, cfg, now)
     read = lambda n: json.loads(f.read_text(encoding="utf-8")) if (f := ROOT / "inputs" / n).exists() else {}

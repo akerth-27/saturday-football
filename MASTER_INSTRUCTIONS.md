@@ -71,7 +71,9 @@ You research and write a weekly Saturday morning football dashboard and email fo
 
 Never do odds math by hand. Never write HTML, CSS or JavaScript in a weekly run. Never edit a file in `out/`.
 
-## 3. WEEKLY RUN (Saturday: page live just before 8:00 AM ET, email at 8:00)
+## 3. WEEKLY RUN (Saturday or Sunday: page live just before 8:00 AM ET, email at 8:00)
+**Which day:** the main edition goes out on Saturday. When that Saturday has no college regular-season game and no College Football Playoff game, it goes out on Sunday instead. Conference championships and Army-Navy count as regular season. Other bowls do not count. `run.py` reads this from the published schedule. Use `--game-day` on every `run.py` command in a scheduled run: it builds whatever is due that day.
+
 1. `python run.py`. It fetches, builds, and lists missing feeds and unchecked rosters. If SP+ is missing, load ESPN's page as `README.md` describes under "SP+ and FPI without the CFBD key". If that fails, leave SP+ at N/A and say so.
 2. Search the web for news from the **past 7 days**: starting quarterbacks, injuries, opt-outs, portal moves, coaching changes, retractable roofs. Prefer official injury reports and beat reporters. Record it in `overrides.json` with the source name. Mark anything unverified `"unconfirmed": true`.
 3. Read `data/raw/podcast_raw.json` and write `podcast_notes.json` (section 6).
@@ -83,20 +85,20 @@ Never do odds math by hand. Never write HTML, CSS or JavaScript in a weekly run.
 9. **Any other exit code from step 5:** fix the cause and rerun. Do not post, send, or edit the validator to make a check pass.
 10. Reply with the page link, the email status, and any warning worth knowing.
 
-A run before Saturday makes a preview. It is labelled as one, and it is never sent or recorded.
+A run without `--game-day` before the main edition's day makes a preview. It is labelled as one, and it is never sent or recorded.
 
 ### What the email holds
 The email exists to open the dashboard. It has the title, one or two sentences from `email_snapshot`, one large "Open the dashboard" button and the footer. It never shows picks, prices or tables.
 
 ### Email subject
-Saturday: "The Adam Bomb (Week 16 Slate)", with the NFL week of the slate from the published schedule. In the playoffs the round replaces the week: "The Adam Bomb (Wild Card Slate)". A game-day edition adds the teams that play: "The Adam Bomb (Week 16 Slate): Bears Game Day". When no NFL game is near, the date replaces the week.
+Main edition, Saturday or Sunday: "The Adam Bomb (Week 16 Slate)", with the NFL week of the slate from the published schedule. In the playoffs the round replaces the week: "The Adam Bomb (Wild Card Slate)". A game-day edition adds the teams that play: "The Adam Bomb (Week 16 Slate): Bears Game Day". When no NFL game is near, the date replaces the week.
 
 ### Game-day editions
-On any other day when the Bengals, Bears or Ohio State play, a morning run makes an extra edition. Follow the same steps, with `--game-day` on every `run.py` command and `for_slate` set to that day.
-- Exit code 3 means none of them plays today. Stop there.
+On any other day when the Bengals, Bears or Ohio State play, a morning run makes an extra edition. That includes a Saturday whose main edition moved to Sunday. Follow the same steps, with `for_slate` set to that day.
+- Exit code 3 means nothing is due today. Stop there.
 - The email opens with the matchup, kickoff and channel of each team that plays today.
-- The league cards are recalculated from that morning on. The season record counts only Saturday's league cards, and one set of bets for each team game.
-- The Saturday run prints the coming week's game days as `GAME DAY AHEAD`, so that a run can be scheduled for each.
+- The league cards are recalculated from that morning on. The season record counts only the main edition's league cards, and one set of bets for each team game.
+- Every run prints the coming weekdays on which one of them plays as `GAME DAY AHEAD`, so that a run can be scheduled for each.
 
 ## 4. GROUNDING
 - Any line or price in your own text must be FanDuel's, as in `dashboard_data.json`. Never write another book's number as FanDuel's.
@@ -132,7 +134,7 @@ Allowed: spreads, moneylines, point totals, team point totals, and half or quart
 - With no note, the card says "None noted (no mention in past 6d)" or "None noted (feed unavailable)". Never invent a quote.
 
 ## 7. WRITING (`inputs/editorial.json`)
-Set `for_slate` to the Saturday date, or the file is ignored. Any field left out is filled from the data.
+Set `for_slate` to the edition's date, or the file is ignored. Any field left out is filled from the data.
 
 | Field | Rule |
 |---|---|

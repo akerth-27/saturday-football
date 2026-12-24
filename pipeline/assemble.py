@@ -108,11 +108,11 @@ def meta(s, cfg, p):
     now, lim, notes, miss = parse_utc(s["run_timestamp_utc"]), cfg["freshness_hours"], [], missing(s, cfg["my_book"]["name"])
     old = lambda t, h: t and (now - parse_utc(t)).total_seconds() > h * 3600
     if s["preview"]:
-        notes.append(f"Preview edition for Saturday, {st:%B} {st.day}. Every pick will be recalculated on game day" + (f". Lines were pulled {et_label(odds)}." if odds else "."))
+        notes.append(f"Preview edition for {st:%A, %B} {st.day}. Every pick will be recalculated on game day" + (f". Lines were pulled {et_label(odds)}." if odds else "."))
     elif old(odds, lim["odds"]):
         notes.append(f"Stale lines: these odds were pulled {et_label(odds)}. Check your book before relying on a price.")
     if s["game_day"]:
-        notes.append(f"{' and '.join(s['game_day'])} game-day edition. The league cards are recalculated with today's lines. The season record counts Saturday's league cards, and one set of bets for each team game.")
+        notes.append(f"{' and '.join(s['game_day'])} game-day edition. The league cards are recalculated with today's lines. The season record counts the league cards of the main weekend edition, and one set of bets for each team game.")
     if old(wx, lim["weather"]):
         notes.append(f"Stale forecast: weather was pulled {et_label(wx)}.")
     if not odds:
@@ -125,7 +125,7 @@ def meta(s, cfg, p):
     me = cfg["my_book"]["name"]
     yrs = lambda x: f"{x['seasons'][0]} to {x['seasons'][-1]}"
     lead = lambda k: p[k]["overview"]["lead"].split(". ")[0].rstrip(".") + "."
-    return {"edition_date": f"{st:%Y-%m-%d}", "subtitle": f"{'Game day' if s['game_day'] else 'Week of'}{':' if s['game_day'] else ''} {st:%A, %B} {st.day}, {st.year}.", "game_day": s["game_day"],
+    return {"edition_date": f"{st:%Y-%m-%d}", "subtitle": f"{'Game day' if s['game_day'] else 'Week of'}{':' if s['game_day'] else ''} {st:%A, %B} {st.day}, {st.year}.", "game_day": s["game_day"], "title": "Sunday Football" if st.weekday() == 6 and not s["game_day"] else "Saturday Football",
             "email_subject": f"The Adam Bomb ({s['slate_label']} Slate)" + (f": {' and '.join(s['game_day'])} Game Day" if s["game_day"] else ""), "updated_label": updated_label(s["run_timestamp_utc"]), "run_timestamp_utc": s["run_timestamp_utc"], "slate_start_utc": s["slate_start_utc"], "slate_end_utc": s["slate_end_utc"],
             "season_year": s["season_year"], "nfl_phase": s["nfl_phase"], "cfb_phase": s["cfb_phase"], "cfb_primetime_window": s["cfb_primetime_window"], "prop_mode": s["prop_mode"], "preview": s["preview"], "my_book": me, "dashboard_url": cfg["dashboard_url"] or "#",
             "odds_captured_utc": odds, "weather_captured_utc": wx, "freshness_hours": lim, "notices": notes, "preheader": p["preheader"] or "This week's NFL and college picks, the Bengals, the Bears and Ohio State.", "email_snapshot": p["email_snapshot"] or f"{lead('nfl')} {lead('cfb')}",
