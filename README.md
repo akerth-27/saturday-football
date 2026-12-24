@@ -35,6 +35,8 @@ Each change to `out/` on `main` starts `.github/workflows/saturday.yml`. It vali
 
 `christmas-eve/index.html` is another one-off page, for the three games on December 24, 2026, posted at `/christmas-eve/`. It uses the same lines and model as the dashboard. No run builds, checks or updates it, and its bets are not in the season record.
 
+`christmas-day/index.html` is the third one-off page, for the three NFL games on December 25, 2026, posted at `/christmas-day/`. It uses the same lines and model as the dashboard. The weekly runs do not build, check or update it, and its bets are not in the season record.
+
 ## Update each week
 
 - `inputs/overrides.json`: college roster flags, confirmed quarterbacks, roofs, Ohio State's status
