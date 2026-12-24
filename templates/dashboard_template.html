@@ -134,7 +134,7 @@ footer.wrap{border-top:1px solid var(--line);padding-top:18px;padding-bottom:40p
 </head>
 <body>
 <div id="samplebar"></div>
-<header class="wrap"><h1>Saturday Football</h1><p class="sub" id="sub"></p></header>
+<header class="wrap"><h1 id="title">Saturday Football</h1><p class="sub" id="sub"></p></header>
 <nav class="tabs"><div class="wrap" role="tablist" aria-label="Sections" id="tabs"></div></nav>
 <div class="wrap" id="notes"></div>
 <main class="wrap" id="main"></main>
@@ -395,6 +395,7 @@ const TABS=[["nfl","NFL",()=>[...banner("nfl",games(D.nfl),prime(D.nfl)),score(D
  ["bears","Chicago Bears",()=>team(D.bears,"Chicago Bears","bears")],
  ["cfb","CFB",()=>[...banner("cfb",games(D.cfb),prime(D.cfb)),score(D.scorecard.cfb,"College"),overview(D.cfb.overview,D.meta.cfb_phase==="postseason_bowl_cfp"?"Bowl week":"College weekend",true),el("div",{class:"cards"},D.cfb.cards.map((c,i)=>card(c,"cfb",{top:!i}))),chart(D.cfb.rows,"cfb"),slate(D.cfb.rows,"cfb")]],
  ["osu","Ohio State Buckeyes",()=>team(D.ohio_state,"Ohio State Buckeyes","osu")]];
+document.getElementById("title").textContent=document.title=D.meta.title||"Saturday Football";
 document.getElementById("sub").textContent=D.meta.subtitle+" Updated: "+D.meta.updated_label;
 if(D.sample)document.getElementById("samplebar").append(el("div",{class:"samplebar"},el("div",{class:"wrap"},el("p",{},"SAMPLE DATA. Every line, pick, stat, result and player on this page is made up to show the layout."))));
 const age=(Date.now()-new Date(D.meta.odds_captured_utc))/36e5,last=Math.max(0,...[...D.nfl.rows,...D.cfb.rows].map(r=>+new Date(r.commence)));

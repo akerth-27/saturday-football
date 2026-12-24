@@ -169,6 +169,13 @@
      },
      "description": "Our teams that play today, on a non-Saturday edition. Empty on Saturdays."
     },
+    "title": {
+     "enum": [
+      "Saturday Football",
+      "Sunday Football"
+     ],
+     "description": "Name of the main edition at the top of the page and the email."
+    },
     "email_subject": {
      "type": "string",
      "minLength": 1

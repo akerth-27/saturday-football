@@ -13,7 +13,7 @@ def email(d: dict) -> str:
     e = lambda x: html.escape(str(x))
     m, url = d["meta"], d["meta"]["dashboard_url"] or "#"
     today = m.get("game_day", [])
-    title = ("SAMPLE: " if d["sample"] else "") + (f"{' and '.join(today)} game day" if today else "Saturday Football")
+    title = ("SAMPLE: " if d["sample"] else "") + (f"{' and '.join(today)} game day" if today else m.get("title", "Saturday Football"))
     sample = f'<p style="{F}margin:0 0 14px;padding:10px 14px;background-color:{WARNBG};border:1px solid {WARN};font-size:14px;line-height:20px;color:{WARN};">SAMPLE DATA. Everything on this dashboard is made up to show the layout.</p>' if d["sample"] else ""
     games = [d[t["tab"]]["header"] for t in TEAMS if t["short"] in today and d[t["tab"]]["playing"]]
     lead = "".join(f'<p style="{F}margin:0 0 12px;font-size:17px;line-height:25px;color:{INK};"><b>{e(h["matchup"])}</b><br>{e(h["kickoff_et"])}, {e(h["broadcast"])}</p>' for h in games)

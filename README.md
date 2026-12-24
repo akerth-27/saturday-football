@@ -1,6 +1,6 @@
 # Saturday Football
 
-Builds a five-tab NFL and college dashboard, a short email that links to it, and an audit report every Saturday. For entertainment purposes only.
+Builds a five-tab NFL and college dashboard, a short email that links to it, and an audit report every weekend. For entertainment purposes only.
 
 - `MASTER_INSTRUCTIONS.md`: the project prompt, with every default at the top
 - `model_spec.md`: every formula, constant and data source
@@ -14,7 +14,7 @@ Builds a five-tab NFL and college dashboard, a short email that links to it, and
     python run.py --no-fetch             # rebuild after editing inputs/
     python run.py --no-fetch --publish   # final build; records the picks if it passes
 
-Results land in `out/`. Exit code 0 means every check passed. Any other code means do not post the page or send the email. On a day other than Saturday, add `--game-day` to each command. It builds an edition only if the Bengals, Bears or Ohio State play that day, and stops with exit code 3 if none do.
+Results land in `out/`. Exit code 0 means every check passed. Any other code means do not post the page or send the email. Scheduled runs add `--game-day` to each command. It builds the main edition on its day: Saturday, or Sunday when that Saturday has no regular-season or playoff college game. On other days it builds an edition only if the Bengals, Bears or Ohio State play, and otherwise stops with exit code 3.
 
 | Key | Where to get it | Without it |
 |---|---|---|
