@@ -2,7 +2,7 @@ name: Post the Saturday edition
 on:
   push:
     branches: [main]
-    paths: ["out/**", "xavier/**", "christmas-eve/**"]
+    paths: ["out/**", "xavier/**", "christmas-eve/**", "christmas-day/**"]
   pull_request:
   workflow_dispatch:
 permissions:
@@ -19,8 +19,8 @@ jobs:
       - run: pip install -r requirements.txt
       # Exits non-zero if any check fails, so a bad edition is never posted.
       - run: python validate_run.py
-      # xavier/ and christmas-eve/ are one-off pages at their own addresses. The football page does not link to them.
-      - run: mkdir site && cp out/index.html out/dashboard.html site/ && cp -r xavier christmas-eve site/
+      # xavier/, christmas-eve/ and christmas-day/ are one-off pages at their own addresses. The football page does not link to them.
+      - run: mkdir site && cp out/index.html out/dashboard.html site/ && cp -r xavier christmas-eve christmas-day site/
       - id: page
         run: echo "sha=$(sha256sum < site/index.html | cut -d' ' -f1)" >> "$GITHUB_OUTPUT"
       - uses: actions/upload-pages-artifact@v5
