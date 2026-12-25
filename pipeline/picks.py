@@ -443,6 +443,9 @@ def cfb_cards(s, notes, cfg, log):
 
 
 # ---------- team tabs ----------
+MIN_PROP_YARDS = 10  # below this recent average most games end near zero, so the bell curve in prop_edges badly overrates the over
+
+
 def prop_edges(s, g, total_side, book_props):
     P, opp = s["players"], {g["home"]["key"]: g["away"]["key"], g["away"]["key"]: g["home"]["key"]}
     kinds = {"player_pass_yds": ("pass", "passing yards", 0.24, 25), "player_rush_yds": ("rush", "rushing yards", 0.45, 12), "player_reception_yds": ("rec", "receiving yards", 0.5, 14)}
@@ -459,6 +462,8 @@ def prop_edges(s, g, total_side, book_props):
             if (total_side == "under" and x["side"] == "Over" and k != "rush") or (total_side == "over" and x["side"] == "Under" and k != "rush"):
                 continue
             mean = sum(v[k] or 0 for v in gs) / len(gs)
+            if mean < MIN_PROP_YARDS:
+                continue
             proj = mean * P["def_factor"][opp[pl["team"]]][k] ** 0.5
             p = cdf((proj - x["point"]) / (a * mean + b))
             p = 0.5 + 0.5 * ((p if x["side"] == "Over" else 1 - p) - 0.5)  # shrink halfway to a coin flip
