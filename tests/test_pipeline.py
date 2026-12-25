@@ -512,6 +512,18 @@ def test_a_prop_moves_to_fanduels_number():
     assert P.quote({}, b | {"market": "alternate_spreads"}, CFG, [rows[0] | {"market": "alternate_spreads"}]) is None  # never a different alternate line
 
 
+@pytest.mark.parametrize("market,stat", [("player_rush_yds", "rush"), ("player_reception_yds", "rec")])
+def test_a_player_who_barely_gains_yards_gets_no_yardage_leg(market, stat):
+    """Dec 25, 2026: a receiver averaging 1 rushing yard was backed to go over 2.5."""
+    def legs(yards):
+        games = [{"pass": 0, "rush": 0, "rec": 0, "att": 0, "tgt_share": None, "td": 0} | {stat: yards} for _ in range(8)]
+        s = {"players": {"players": {"a player": {"name": "A Player", "team": "CHI", "games": games}}, "def_factor": {"GB": {"rush": 1.0, "rec": 1.0}}}}
+        g = {"home": {"key": "CHI"}, "away": {"key": "GB"}, "injuries": {"home": [], "away": []}}
+        return P.prop_edges(s, g, "over", [{"who": "A Player", "market": market, "side": "Over", "point": 2.5, "price": 144, "book": "FanDuel"}])
+    assert legs(1) == [] and legs(9) == []
+    assert len(legs(10)) == 1
+
+
 @pytest.mark.parametrize("lg", ["nfl", "cfb"])
 def test_only_the_nfl_parlay_says_when_fanduel_pays_500_or_less(lg):
     """Both cards are titled "Parlay of the Week", so the note goes by league, not by title."""

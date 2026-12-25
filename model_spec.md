@@ -121,6 +121,8 @@ Legs in one game move together, so a book pays less than the separate prices mul
 
 If no combination reaches the target, the card says to skip it when the quote is +100 or worse.
 
+**NFL player yardage legs.** The chance of an over comes from a bell curve around the player's average over the last 8 games, adjusted for the defense, then moved halfway to 50%. A player averaging under 10 yards is skipped, because most of those games end at or near zero. In 2026 games through Week 15, players averaging under 3 rushing yards beat a line equal to their average, rounded down to a half yard, 20% of the time, while the curve said 51%.
+
 ## 9. College roster score
 | Event | Points |
 |---|---|
