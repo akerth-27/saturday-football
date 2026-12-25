@@ -1,6 +1,6 @@
 {
- "run_timestamp_utc": "2026-12-25T13:43:50Z",
- "slate_start_utc": "2026-12-25T13:43:50Z",
+ "run_timestamp_utc": "2026-12-25T14:09:18Z",
+ "slate_start_utc": "2026-12-25T14:09:18Z",
  "slate_end_utc": {
   "nfl": "2026-12-29T05:00:00Z",
   "cfb": "2027-01-02T04:59:00Z"
@@ -18,31 +18,31 @@
  "freshness": {
   "espn_cfb": {
    "source": "ESPN scoreboard",
-   "fetched_at": "2026-12-25T13:43:11Z"
+   "fetched_at": "2026-12-25T14:08:08Z"
   },
   "espn_fpi": {
    "source": "ESPN FPI",
-   "fetched_at": "2026-12-25T13:43:13Z"
+   "fetched_at": "2026-12-25T14:08:09Z"
   },
   "espn_nfl": {
    "source": "ESPN scoreboard",
-   "fetched_at": "2026-12-25T13:43:07Z"
+   "fetched_at": "2026-12-25T14:08:04Z"
   },
   "espn_osu": {
    "source": "ESPN team schedule",
-   "fetched_at": "2026-12-25T13:43:11Z"
+   "fetched_at": "2026-12-25T14:08:08Z"
   },
   "espn_sp": {
    "source": "ESPN SP+ (Dec 20)",
-   "fetched_at": "2026-12-25T13:43:36Z"
+   "fetched_at": "2026-12-25T14:08:57Z"
   },
   "fei": {
    "source": "BCF Toys",
-   "fetched_at": "2026-12-25T13:43:13Z"
+   "fetched_at": "2026-12-25T14:08:10Z"
   },
   "injuries_nfl": {
    "source": "ESPN injury report",
-   "fetched_at": "2026-12-25T13:43:12Z"
+   "fetched_at": "2026-12-25T14:08:09Z"
   },
   "loc_401874299": {
    "source": "Open-Meteo geocoding",
@@ -126,116 +126,116 @@
   },
   "odds_cfb": {
    "source": "The Odds API",
-   "fetched_at": "2026-12-25T13:43:03Z"
+   "fetched_at": "2026-12-25T14:08:00Z"
   },
   "odds_credits": {
    "source": "The Odds API",
-   "fetched_at": "2026-12-25T13:43:17Z"
+   "fetched_at": "2026-12-25T14:08:13Z"
   },
   "odds_nfl": {
    "source": "The Odds API",
-   "fetched_at": "2026-12-25T13:43:02Z"
+   "fetched_at": "2026-12-25T14:07:59Z"
   },
   "podcast_raw": {
    "source": "Podcast RSS",
-   "fetched_at": "2026-12-25T13:43:17Z"
+   "fetched_at": "2026-12-25T14:08:13Z"
   },
   "props_chi": {
    "source": "The Odds API",
-   "fetched_at": "2026-12-25T13:43:17Z"
+   "fetched_at": "2026-12-25T14:08:13Z"
   },
   "props_cin": {
    "source": "The Odds API",
-   "fetched_at": "2026-12-25T13:43:17Z"
+   "fetched_at": "2026-12-25T14:08:13Z"
   },
   "wx_401873141": {
    "source": "National Weather Service",
-   "fetched_at": "2026-12-25T13:43:18Z"
+   "fetched_at": "2026-12-25T14:08:14Z"
   },
   "wx_401873142": {
    "source": "National Weather Service",
-   "fetched_at": "2026-12-25T13:43:18Z"
+   "fetched_at": "2026-12-25T14:08:15Z"
   },
   "wx_401873143": {
    "source": "National Weather Service",
-   "fetched_at": "2026-12-25T13:43:19Z"
+   "fetched_at": "2026-12-25T14:08:15Z"
   },
   "wx_401873144": {
    "source": "National Weather Service",
-   "fetched_at": "2026-12-25T13:43:21Z"
+   "fetched_at": "2026-12-25T14:08:17Z"
   },
   "wx_401873149": {
    "source": "National Weather Service",
-   "fetched_at": "2026-12-25T13:43:22Z"
+   "fetched_at": "2026-12-25T14:08:18Z"
   },
   "wx_401873150": {
    "source": "National Weather Service",
-   "fetched_at": "2026-12-25T13:43:20Z"
+   "fetched_at": "2026-12-25T14:08:16Z"
   },
   "wx_401873151": {
    "source": "National Weather Service",
-   "fetched_at": "2026-12-25T13:43:20Z"
+   "fetched_at": "2026-12-25T14:08:16Z"
   },
   "wx_401873153": {
    "source": "National Weather Service",
-   "fetched_at": "2026-12-25T13:43:22Z"
+   "fetched_at": "2026-12-25T14:08:18Z"
   },
   "wx_401874396": {
    "source": "National Weather Service",
-   "fetched_at": "2026-12-25T13:43:32Z"
+   "fetched_at": "2026-12-25T14:08:27Z"
   },
   "wx_401874417": {
    "source": "National Weather Service",
-   "fetched_at": "2026-12-25T13:43:24Z"
+   "fetched_at": "2026-12-25T14:08:19Z"
   },
   "wx_401874418": {
    "source": "National Weather Service",
-   "fetched_at": "2026-12-25T13:43:24Z"
+   "fetched_at": "2026-12-25T14:08:20Z"
   },
   "wx_401874419": {
    "source": "National Weather Service",
-   "fetched_at": "2026-12-25T13:43:25Z"
+   "fetched_at": "2026-12-25T14:08:21Z"
   },
   "wx_401874420": {
    "source": "National Weather Service",
-   "fetched_at": "2026-12-25T13:43:26Z"
+   "fetched_at": "2026-12-25T14:08:22Z"
   },
   "wx_401874422": {
    "source": "National Weather Service",
-   "fetched_at": "2026-12-25T13:43:26Z"
+   "fetched_at": "2026-12-25T14:08:22Z"
   },
   "wx_401874423": {
    "source": "National Weather Service",
-   "fetched_at": "2026-12-25T13:43:27Z"
+   "fetched_at": "2026-12-25T14:08:23Z"
   },
   "wx_401874424": {
    "source": "National Weather Service",
-   "fetched_at": "2026-12-25T13:43:28Z"
+   "fetched_at": "2026-12-25T14:08:24Z"
   },
   "wx_401874425": {
    "source": "National Weather Service",
-   "fetched_at": "2026-12-25T13:43:29Z"
+   "fetched_at": "2026-12-25T14:08:25Z"
   },
   "wx_401874427": {
    "source": "National Weather Service",
-   "fetched_at": "2026-12-25T13:43:30Z"
+   "fetched_at": "2026-12-25T14:08:25Z"
   },
   "wx_401874428": {
    "source": "National Weather Service",
-   "fetched_at": "2026-12-25T13:43:30Z"
+   "fetched_at": "2026-12-25T14:08:26Z"
   },
   "wx_401874429": {
    "source": "National Weather Service",
-   "fetched_at": "2026-12-25T13:43:31Z"
+   "fetched_at": "2026-12-25T14:08:26Z"
   },
   "wx_401915453": {
    "source": "National Weather Service",
-   "fetched_at": "2026-12-25T13:43:28Z"
+   "fetched_at": "2026-12-25T14:08:23Z"
   }
  },
  "odds_credits": {
-  "remaining": 258,
-  "used": 242,
+  "remaining": 219,
+  "used": 281,
   "last": 6
  },
  "backtest": {
@@ -310,660 +310,6 @@
  },
  "unmatched": [],
  "team_games": {
-  "CHI": {
-   "id": "401873141",
-   "league": "nfl",
-   "commence": "2026-12-25T18:00:00Z",
-   "tbd": false,
-   "in_slate": true,
-   "broadcast": "Netflix",
-   "venue": "Soldier Field",
-   "city": "Chicago, IL",
-   "neutral": false,
-   "home_is_fbs": true,
-   "away_is_fbs": true,
-   "books": {
-    "DraftKings": {
-     "h2h": {
-      "home": -181,
-      "away": 152
-     },
-     "spreads": {
-      "home_point": -3.5,
-      "home": -103,
-      "away": -117
-     },
-     "totals": {
-      "point": 47.5,
-      "over": -114,
-      "under": -105
-     },
-     "key": "draftkings"
-    },
-    "FanDuel": {
-     "h2h": {
-      "home": -174,
-      "away": 146
-     },
-     "spreads": {
-      "home_point": -3.5,
-      "home": 100,
-      "away": -120
-     },
-     "totals": {
-      "point": 47.5,
-      "over": -116,
-      "under": -104
-     },
-     "key": "fanduel"
-    },
-    "theScore Bet": {
-     "h2h": {
-      "home": -185,
-      "away": 155
-     },
-     "spreads": {
-      "home_point": -3.5,
-      "home": 100,
-      "away": -120
-     },
-     "totals": {
-      "point": 48.5,
-      "over": -105,
-      "under": -115
-     },
-     "key": "espnbet"
-    },
-    "BetMGM": {
-     "h2h": {
-      "home": -185,
-      "away": 155
-     },
-     "spreads": {
-      "home_point": -3.5,
-      "home": 100,
-      "away": -120
-     },
-     "totals": {
-      "point": 48.0,
-      "over": -110,
-      "under": -108
-     },
-     "key": "betmgm"
-    },
-    "BetRivers": {
-     "h2h": {
-      "home": -190,
-      "away": 155
-     },
-     "spreads": {
-      "home_point": -3.5,
-      "home": -107,
-      "away": -114
-     },
-     "totals": {
-      "point": 48.0,
-      "over": -113,
-      "under": -108
-     },
-     "key": "betrivers"
-    },
-    "Hard Rock Bet (OH)": {
-     "h2h": {
-      "home": -190,
-      "away": 160
-     },
-     "spreads": {
-      "home_point": -3.5,
-      "home": -105,
-      "away": -115
-     },
-     "totals": {
-      "point": 48.0,
-      "over": -110,
-      "under": -110
-     },
-     "key": "hardrockbet_oh"
-    },
-    "Hard Rock Bet": {
-     "h2h": {
-      "home": -190,
-      "away": 160
-     },
-     "spreads": {
-      "home_point": -3.5,
-      "home": -105,
-      "away": -115
-     },
-     "totals": {
-      "point": 48.0,
-      "over": -110,
-      "under": -110
-     },
-     "key": "hardrockbet"
-    },
-    "Pinnacle": {
-     "h2h": {
-      "home": -182,
-      "away": 163
-     },
-     "spreads": {
-      "home_point": -3.5,
-      "home": 106,
-      "away": -117
-     },
-     "totals": {
-      "point": 48.5,
-      "over": 101,
-      "under": -113
-     },
-     "key": "pinnacle"
-    }
-   },
-   "roof_type": "outdoor",
-   "roof": "Outdoor",
-   "weather": {
-    "temp_f": 30,
-    "wind_mph": 20,
-    "gust_mph": null,
-    "precip_pct": 0,
-    "precip_in": null,
-    "source": "National Weather Service"
-   },
-   "weather_risk": "High",
-   "home": {
-    "key": "CHI",
-    "name": "Chicago Bears",
-    "abbr": "CHI",
-    "rank": null,
-    "record": "11-3",
-    "metrics": {
-     "off_epa": 0.0573,
-     "off_pass_epa": 0.1087,
-     "off_rush_epa": -0.0156,
-     "off_success": 0.4615,
-     "off_pass_success": 0.5009,
-     "off_rush_success": 0.4055,
-     "off_expl_pass": 0.0965,
-     "off_expl_rush": 0.0821,
-     "off_expl": 0.0905,
-     "off_line_yards": 2.8789,
-     "off_third": 0.4585,
-     "off_havoc": 0.1337,
-     "off_int_rate": 0.0193,
-     "off_fumble_rate": 0.0154,
-     "off_sack_rate": 0.0579,
-     "off_pressure": 0.1246,
-     "off_st_epa": 0.0252,
-     "off_rz_td": 0.5962,
-     "off_finish": 3.8605,
-     "off_start_ytg": 67.9874,
-     "def_epa": -0.0127,
-     "def_pass_epa": -0.0132,
-     "def_rush_epa": -0.0119,
-     "def_success": 0.4237,
-     "def_pass_success": 0.4262,
-     "def_rush_success": 0.4191,
-     "def_expl_pass": 0.085,
-     "def_expl_rush": 0.099,
-     "def_expl": 0.09,
-     "def_line_yards": 2.8264,
-     "def_third": 0.3041,
-     "def_havoc": 0.16,
-     "def_int_rate": 0.024,
-     "def_fumble_rate": 0.0166,
-     "def_sack_rate": 0.0739,
-     "def_pressure": 0.1516,
-     "def_st_epa": -0.1928,
-     "def_rz_td": 0.575,
-     "def_finish": 3.5072,
-     "def_start_ytg": 70.3701,
-     "adj_net": 0.048712465688389925
-    },
-    "ranks": {
-     "off_epa": 9,
-     "off_pass_epa": 10,
-     "off_rush_epa": 11,
-     "off_success": 9,
-     "off_pass_success": 6,
-     "off_rush_success": 21,
-     "off_expl": 8,
-     "off_expl_pass": 4,
-     "off_expl_rush": 19,
-     "off_line_yards": 9,
-     "off_third": 6,
-     "off_rz_td": 16,
-     "off_finish": 19,
-     "off_st_epa": 1,
-     "off_havoc": 11,
-     "off_int_rate": 19,
-     "off_fumble_rate": 18,
-     "off_sack_rate": 14,
-     "off_pressure": 6,
-     "off_start_ytg": 6,
-     "def_epa": 10,
-     "def_pass_epa": 7,
-     "def_rush_epa": 27,
-     "def_success": 10,
-     "def_pass_success": 7,
-     "def_rush_success": 18,
-     "def_expl": 22,
-     "def_expl_pass": 22,
-     "def_expl_rush": 23,
-     "def_line_yards": 23,
-     "def_third": 1,
-     "def_rz_td": 11,
-     "def_finish": 7,
-     "def_havoc": 8,
-     "def_int_rate": 8,
-     "def_sack_rate": 5,
-     "def_pressure": 12,
-     "adj_net": 9
-    },
-    "sos": {
-     "value": 0.005,
-     "rank": 12
-    },
-    "ol_out": [],
-    "dl_out": []
-   },
-   "away": {
-    "key": "GB",
-    "name": "Green Bay Packers",
-    "abbr": "GB",
-    "rank": null,
-    "record": "8-6",
-    "metrics": {
-     "off_epa": 0.0516,
-     "off_pass_epa": 0.1477,
-     "off_rush_epa": -0.12,
-     "off_success": 0.4356,
-     "off_pass_success": 0.4626,
-     "off_rush_success": 0.3873,
-     "off_expl_pass": 0.1036,
-     "off_expl_rush": 0.0794,
-     "off_expl": 0.0949,
-     "off_line_yards": 2.4289,
-     "off_third": 0.4111,
-     "off_havoc": 0.1691,
-     "off_int_rate": 0.0179,
-     "off_fumble_rate": 0.0183,
-     "off_sack_rate": 0.0536,
-     "off_pressure": 0.15,
-     "off_st_epa": -0.1355,
-     "off_rz_td": 0.6,
-     "off_finish": 3.961,
-     "off_start_ytg": 69.24,
-     "def_epa": 0.0012,
-     "def_pass_epa": 0.0344,
-     "def_rush_epa": -0.0469,
-     "def_success": 0.461,
-     "def_pass_success": 0.4738,
-     "def_rush_success": 0.4424,
-     "def_expl_pass": 0.058,
-     "def_expl_rush": 0.0969,
-     "def_expl": 0.0739,
-     "def_line_yards": 2.7702,
-     "def_third": 0.4774,
-     "def_havoc": 0.1574,
-     "def_int_rate": 0.0308,
-     "def_fumble_rate": 0.0161,
-     "def_sack_rate": 0.0688,
-     "def_pressure": 0.1377,
-     "def_st_epa": -0.0951,
-     "def_rz_td": 0.6275,
-     "def_finish": 4.6618,
-     "def_start_ytg": 69.7857,
-     "adj_net": 0.05110926135282997
-    },
-    "ranks": {
-     "off_epa": 10,
-     "off_pass_epa": 6,
-     "off_rush_epa": 28,
-     "off_success": 18,
-     "off_pass_success": 16,
-     "off_rush_success": 27,
-     "off_expl": 5,
-     "off_expl_pass": 1,
-     "off_expl_rush": 21,
-     "off_line_yards": 30,
-     "off_third": 16,
-     "off_rz_td": 15,
-     "off_finish": 16,
-     "off_st_epa": 27,
-     "off_havoc": 28,
-     "off_int_rate": 16,
-     "off_fumble_rate": 25,
-     "off_sack_rate": 12,
-     "off_pressure": 16,
-     "off_start_ytg": 13,
-     "def_epa": 13,
-     "def_pass_epa": 13,
-     "def_rush_epa": 15,
-     "def_success": 23,
-     "def_pass_success": 19,
-     "def_rush_success": 26,
-     "def_expl": 8,
-     "def_expl_pass": 3,
-     "def_expl_rush": 19,
-     "def_line_yards": 15,
-     "def_third": 28,
-     "def_rz_td": 20,
-     "def_finish": 29,
-     "def_havoc": 11,
-     "def_int_rate": 3,
-     "def_sack_rate": 11,
-     "def_pressure": 18,
-     "adj_net": 8
-    },
-    "sos": {
-     "value": 0.0072,
-     "rank": 9
-    },
-    "ol_out": [],
-    "dl_out": [
-     "Karl Brooks"
-    ]
-   },
-   "label": "Week 16",
-   "divisional": true,
-   "rest": {
-    "home": 6,
-    "away": 5
-   },
-   "travel_miles": {
-    "home": 0,
-    "away": 184
-   },
-   "zones_east": 0,
-   "body_clock": false,
-   "injuries": {
-    "home": [
-     {
-      "player": "Kyler Gordon",
-      "pos": "CB",
-      "status": "Out",
-      "out": true,
-      "snap_share": 0.52,
-      "games": 5,
-      "note": "Gordon (hamstring) has been ruled out for Friday's game against the Packers.",
-      "date": "2026-12-24T19:44Z"
-     }
-    ],
-    "away": [
-     {
-      "player": "Tucker Kraft",
-      "pos": "TE",
-      "status": "Injured Reserve",
-      "out": true,
-      "snap_share": 0.81,
-      "games": 13,
-      "note": "Head coach Matt LaFleur said Thursday that Kraft (knee) is expected to return to the field at some point during the Packers' offseason program and should be fully cleared ahead of training camp, Matt Schneidman of The Athletic reports.",
-      "date": "2026-12-17T16:58Z"
-     },
-     {
-      "player": "Brandon Cisse",
-      "pos": "CB",
-      "status": "Out",
-      "out": true,
-      "snap_share": 0.79,
-      "games": 13,
-      "note": "Cisse (ankle) has been ruled out for Friday's game against the Bears, Wes Hodkiewicz of the Packers' official site reports.",
-      "date": "2026-12-24T19:53Z"
-     },
-     {
-      "player": "Karl Brooks",
-      "pos": "DT",
-      "status": "Injured Reserve",
-      "out": true,
-      "snap_share": 0.57,
-      "games": 13,
-      "note": "The Packers placed Brooks (knee) on injured reserve Saturday.",
-      "date": "2026-12-20T00:50Z"
-     }
-    ]
-   },
-   "qb": {
-    "home": {
-     "name": "Caleb Williams",
-     "season_starter": "C.Williams",
-     "is_season_starter": true,
-     "dropback_share": 0.76,
-     "adjustment_pts": 0.9,
-     "status": null,
-     "confirmed": false,
-     "note": null
-    },
-    "away": {
-     "name": "Jordan Love",
-     "season_starter": "J.Love",
-     "is_season_starter": true,
-     "dropback_share": 0.99,
-     "adjustment_pts": 0.0,
-     "status": null,
-     "confirmed": false,
-     "note": null
-    }
-   },
-   "consensus": {
-    "n_books": 7,
-    "home_spread": -3.5,
-    "total": 48.0
-   },
-   "sharp": {
-    "book": "Pinnacle",
-    "h2h": {
-     "home": -182,
-     "away": 163
-    },
-    "spreads": {
-     "home_point": -3.5,
-     "home": 106,
-     "away": -117
-    },
-    "totals": {
-     "point": 48.5,
-     "over": 101,
-     "under": -113
-    }
-   },
-   "movement": {
-    "since": "2026-12-23T12:06:50Z",
-    "spread": 0.0,
-    "total": -0.5,
-    "open_spread": -3.5,
-    "open_total": 48.5
-   },
-   "fair": {
-    "market_margin": 2.615,
-    "center": 3.786,
-    "market_total": 47.969,
-    "p_home_ml": 0.629,
-    "source": "sharp",
-    "raw_margin": 2.982,
-    "raw_total": 47.253,
-    "weight": 0.25,
-    "margin": 2.707,
-    "total": 47.79
-   },
-   "bets": [
-    {
-     "market": "h2h",
-     "side": "home",
-     "point": null,
-     "price": -174,
-     "book": "FanDuel",
-     "p": 0.6316,
-     "edge": -0.35
-    },
-    {
-     "market": "spreads",
-     "side": "away",
-     "point": 3.5,
-     "price": -114,
-     "book": "BetRivers",
-     "p": 0.5236,
-     "edge": -0.91
-    },
-    {
-     "market": "totals",
-     "side": "under",
-     "point": 48.0,
-     "price": -108,
-     "book": "BetMGM",
-     "p": 0.5065,
-     "edge": -1.27
-    },
-    {
-     "market": "h2h",
-     "side": "away",
-     "point": null,
-     "price": 160,
-     "book": "Hard Rock Bet (OH)",
-     "p": 0.3684,
-     "edge": -1.62
-    },
-    {
-     "market": "spreads",
-     "side": "home",
-     "point": -3.5,
-     "price": 100,
-     "book": "FanDuel",
-     "p": 0.4764,
-     "edge": -2.36
-    },
-    {
-     "market": "totals",
-     "side": "over",
-     "point": 47.5,
-     "price": -114,
-     "book": "DraftKings",
-     "p": 0.5088,
-     "edge": -2.39
-    }
-   ],
-   "house_bets": [
-    {
-     "market": "h2h",
-     "side": "home",
-     "point": null,
-     "price": -174,
-     "book": "FanDuel",
-     "p": 0.6316,
-     "edge": -0.35
-    },
-    {
-     "market": "totals",
-     "side": "under",
-     "point": 47.5,
-     "price": -104,
-     "book": "FanDuel",
-     "p": 0.4912,
-     "edge": -1.86
-    },
-    {
-     "market": "spreads",
-     "side": "away",
-     "point": 3.5,
-     "price": -120,
-     "book": "FanDuel",
-     "p": 0.5236,
-     "edge": -2.18
-    },
-    {
-     "market": "spreads",
-     "side": "home",
-     "point": -3.5,
-     "price": 100,
-     "book": "FanDuel",
-     "p": 0.4764,
-     "edge": -2.36
-    },
-    {
-     "market": "totals",
-     "side": "over",
-     "point": 47.5,
-     "price": -116,
-     "book": "FanDuel",
-     "p": 0.5088,
-     "edge": -2.83
-    },
-    {
-     "market": "h2h",
-     "side": "away",
-     "point": null,
-     "price": 146,
-     "book": "FanDuel",
-     "p": 0.3684,
-     "edge": -3.81
-    }
-   ],
-   "by_book": {
-    "DraftKings": {
-     "market": "h2h",
-     "side": "home",
-     "point": null,
-     "price": -181,
-     "book": "DraftKings",
-     "p": 0.6316,
-     "edge": -1.25
-    },
-    "FanDuel": {
-     "market": "h2h",
-     "side": "home",
-     "point": null,
-     "price": -174,
-     "book": "FanDuel",
-     "p": 0.6316,
-     "edge": -0.35
-    },
-    "theScore Bet": {
-     "market": "totals",
-     "side": "under",
-     "point": 48.5,
-     "price": -115,
-     "book": "theScore Bet",
-     "p": 0.5214,
-     "edge": -1.34
-    },
-    "BetMGM": {
-     "market": "totals",
-     "side": "under",
-     "point": 48.0,
-     "price": -108,
-     "book": "BetMGM",
-     "p": 0.5065,
-     "edge": -1.27
-    },
-    "BetRivers": {
-     "market": "spreads",
-     "side": "away",
-     "point": 3.5,
-     "price": -114,
-     "book": "BetRivers",
-     "p": 0.5236,
-     "edge": -0.91
-    },
-    "Hard Rock Bet (OH)": {
-     "market": "spreads",
-     "side": "away",
-     "point": 3.5,
-     "price": -115,
-     "book": "Hard Rock Bet (OH)",
-     "p": 0.5236,
-     "edge": -1.13
-    },
-    "Hard Rock Bet": {
-     "market": "spreads",
-     "side": "away",
-     "point": 3.5,
-     "price": -115,
-     "book": "Hard Rock Bet",
-     "p": 0.5236,
-     "edge": -1.13
-    }
-   }
-  },
   "CIN": {
    "id": "401873145",
    "league": "nfl",
@@ -1631,12 +977,7 @@
     }
    }
   },
-  "Ohio State": null
- },
- "nfl_through_week": 16,
- "nfl_total_drift": -0.69,
- "nfl": [
-  {
+  "CHI": {
    "id": "401873141",
    "league": "nfl",
    "commence": "2026-12-25T18:00:00Z",
@@ -1657,7 +998,7 @@
      "spreads": {
       "home_point": -3.5,
       "home": -103,
-      "away": -117
+      "away": -116
      },
      "totals": {
       "point": 47.5,
@@ -1668,8 +1009,8 @@
     },
     "FanDuel": {
      "h2h": {
-      "home": -174,
-      "away": 146
+      "home": -172,
+      "away": 144
      },
      "spreads": {
       "home_point": -3.5,
@@ -1678,20 +1019,20 @@
      },
      "totals": {
       "point": 47.5,
-      "over": -116,
-      "under": -104
+      "over": -115,
+      "under": -105
      },
      "key": "fanduel"
     },
     "theScore Bet": {
      "h2h": {
-      "home": -185,
-      "away": 155
+      "home": -175,
+      "away": 150
      },
      "spreads": {
-      "home_point": -3.5,
-      "home": 100,
-      "away": -120
+      "home_point": -3.0,
+      "home": -120,
+      "away": 100
      },
      "totals": {
       "point": 48.5,
@@ -1703,7 +1044,7 @@
     "BetMGM": {
      "h2h": {
       "home": -185,
-      "away": 155
+      "away": 150
      },
      "spreads": {
       "home_point": -3.5,
@@ -1724,13 +1065,13 @@
      },
      "spreads": {
       "home_point": -3.5,
-      "home": -107,
-      "away": -114
+      "home": -104,
+      "away": -118
      },
      "totals": {
       "point": 48.0,
       "over": -113,
-      "under": -108
+      "under": -107
      },
      "key": "betrivers"
     },
@@ -1770,18 +1111,18 @@
     },
     "Pinnacle": {
      "h2h": {
-      "home": -182,
-      "away": 163
+      "home": -185,
+      "away": 165
      },
      "spreads": {
       "home_point": -3.5,
-      "home": 106,
-      "away": -117
+      "home": 105,
+      "away": -116
      },
      "totals": {
       "point": 48.5,
-      "over": 101,
-      "under": -113
+      "over": -104,
+      "under": -108
      },
      "key": "pinnacle"
     }
@@ -1862,7 +1203,7 @@
      "off_finish": 19,
      "off_st_epa": 1,
      "off_havoc": 11,
-     "off_int_rate": 19,
+     "off_int_rate": 18,
      "off_fumble_rate": 18,
      "off_sack_rate": 14,
      "off_pressure": 6,
@@ -1951,7 +1292,7 @@
      "off_rush_success": 27,
      "off_expl": 5,
      "off_expl_pass": 1,
-     "off_expl_rush": 21,
+     "off_expl_rush": 20,
      "off_line_yards": 30,
      "off_third": 16,
      "off_rz_td": 15,
@@ -2079,18 +1420,18 @@
    "sharp": {
     "book": "Pinnacle",
     "h2h": {
-     "home": -182,
-     "away": 163
+     "home": -185,
+     "away": 165
     },
     "spreads": {
      "home_point": -3.5,
-     "home": 106,
-     "away": -117
+     "home": 105,
+     "away": -116
     },
     "totals": {
      "point": 48.5,
-     "over": 101,
-     "under": -113
+     "over": -104,
+     "under": -108
     }
    },
    "movement": {
@@ -2101,62 +1442,35 @@
     "open_total": 48.5
    },
    "fair": {
-    "market_margin": 2.615,
-    "center": 3.786,
-    "market_total": 47.969,
-    "p_home_ml": 0.629,
+    "market_margin": 2.69,
+    "center": 3.846,
+    "market_total": 48.349,
+    "p_home_ml": 0.632,
     "source": "sharp",
     "raw_margin": 2.982,
     "raw_total": 47.253,
     "weight": 0.25,
-    "margin": 2.707,
-    "total": 47.79
+    "margin": 2.763,
+    "total": 48.075
    },
    "bets": [
     {
      "market": "h2h",
      "side": "home",
      "point": null,
-     "price": -174,
+     "price": -172,
      "book": "FanDuel",
-     "p": 0.6316,
-     "edge": -0.35
+     "p": 0.634,
+     "edge": 0.17
     },
     {
      "market": "spreads",
      "side": "away",
      "point": 3.5,
-     "price": -114,
-     "book": "BetRivers",
-     "p": 0.5236,
-     "edge": -0.91
-    },
-    {
-     "market": "totals",
-     "side": "under",
-     "point": 48.0,
-     "price": -108,
-     "book": "BetMGM",
-     "p": 0.5065,
-     "edge": -1.27
-    },
-    {
-     "market": "h2h",
-     "side": "away",
-     "point": null,
-     "price": 160,
+     "price": -115,
      "book": "Hard Rock Bet (OH)",
-     "p": 0.3684,
-     "edge": -1.62
-    },
-    {
-     "market": "spreads",
-     "side": "home",
-     "point": -3.5,
-     "price": 100,
-     "book": "FanDuel",
-     "p": 0.4764,
-     "edge": -2.36
+     "p": 0.5219,
+     "edge": -1.29
     },
     {
      "market": "totals",
@@ -2164,37 +1478,26 @@
      "point": 47.5,
      "price": -114,
      "book": "DraftKings",
-     "p": 0.5088,
-     "edge": -2.39
-    }
-   ],
-   "house_bets": [
+     "p": 0.5174,
+     "edge": -1.53
+    },
     {
      "market": "h2h",
-     "side": "home",
+     "side": "away",
      "point": null,
-     "price": -174,
-     "book": "FanDuel",
-     "p": 0.6316,
-     "edge": -0.35
+     "price": 160,
+     "book": "Hard Rock Bet (OH)",
+     "p": 0.366,
+     "edge": -1.87
     },
     {
      "market": "totals",
      "side": "under",
-     "point": 47.5,
-     "price": -104,
-     "book": "FanDuel",
-     "p": 0.4912,
-     "edge": -1.86
-    },
-    {
-     "market": "spreads",
-     "side": "away",
-     "point": 3.5,
-     "price": -120,
-     "book": "FanDuel",
-     "p": 0.5236,
-     "edge": -2.18
+     "point": 48.0,
+     "price": -107,
+     "book": "BetRivers",
+     "p": 0.4977,
+     "edge": -1.92
     },
     {
      "market": "spreads",
@@ -2202,26 +1505,64 @@
      "point": -3.5,
      "price": 100,
      "book": "FanDuel",
-     "p": 0.4764,
-     "edge": -2.36
+     "p": 0.4781,
+     "edge": -2.19
+    }
+   ],
+   "house_bets": [
+    {
+     "market": "h2h",
+     "side": "home",
+     "point": null,
+     "price": -172,
+     "book": "FanDuel",
+     "p": 0.634,
+     "edge": 0.17
     },
     {
      "market": "totals",
      "side": "over",
      "point": 47.5,
-     "price": -116,
+     "price": -115,
      "book": "FanDuel",
-     "p": 0.5088,
-     "edge": -2.83
+     "p": 0.5174,
+     "edge": -1.75
+    },
+    {
+     "market": "spreads",
+     "side": "home",
+     "point": -3.5,
+     "price": 100,
+     "book": "FanDuel",
+     "p": 0.4781,
+     "edge": -2.19
+    },
+    {
+     "market": "spreads",
+     "side": "away",
+     "point": 3.5,
+     "price": -120,
+     "book": "FanDuel",
+     "p": 0.5219,
+     "edge": -2.35
+    },
+    {
+     "market": "totals",
+     "side": "under",
+     "point": 47.5,
+     "price": -105,
+     "book": "FanDuel",
+     "p": 0.4826,
+     "edge": -2.96
     },
     {
      "market": "h2h",
      "side": "away",
      "point": null,
-     "price": 146,
+     "price": 144,
      "book": "FanDuel",
-     "p": 0.3684,
-     "edge": -3.81
+     "p": 0.366,
+     "edge": -4.39
     }
    ],
    "by_book": {
@@ -2231,44 +1572,44 @@
      "point": null,
      "price": -181,
      "book": "DraftKings",
-     "p": 0.6316,
-     "edge": -1.25
+     "p": 0.634,
+     "edge": -1.01
     },
     "FanDuel": {
      "market": "h2h",
      "side": "home",
      "point": null,
-     "price": -174,
+     "price": -172,
      "book": "FanDuel",
-     "p": 0.6316,
-     "edge": -0.35
+     "p": 0.634,
+     "edge": 0.17
     },
     "theScore Bet": {
-     "market": "totals",
-     "side": "under",
-     "point": 48.5,
-     "price": -115,
+     "market": "h2h",
+     "side": "home",
+     "point": null,
+     "price": -175,
      "book": "theScore Bet",
-     "p": 0.5214,
-     "edge": -1.34
+     "p": 0.634,
+     "edge": -0.23
     },
     "BetMGM": {
+     "market": "h2h",
+     "side": "home",
+     "point": null,
+     "price": -185,
+     "book": "BetMGM",
+     "p": 0.634,
+     "edge": -1.51
+    },
+    "BetRivers": {
      "market": "totals",
      "side": "under",
      "point": 48.0,
-     "price": -108,
-     "book": "BetMGM",
-     "p": 0.5065,
-     "edge": -1.27
-    },
-    "BetRivers": {
-     "market": "spreads",
-     "side": "away",
-     "point": 3.5,
-     "price": -114,
+     "price": -107,
      "book": "BetRivers",
-     "p": 0.5236,
-     "edge": -0.91
+     "p": 0.4977,
+     "edge": -1.92
     },
     "Hard Rock Bet (OH)": {
      "market": "spreads",
@@ -2276,8 +1617,8 @@
      "point": 3.5,
      "price": -115,
      "book": "Hard Rock Bet (OH)",
-     "p": 0.5236,
-     "edge": -1.13
+     "p": 0.5219,
+     "edge": -1.29
     },
     "Hard Rock Bet": {
      "market": "spreads",
@@ -2285,8 +1626,667 @@
      "point": 3.5,
      "price": -115,
      "book": "Hard Rock Bet",
-     "p": 0.5236,
-     "edge": -1.13
+     "p": 0.5219,
+     "edge": -1.29
+    }
+   }
+  },
+  "Ohio State": null
+ },
+ "nfl_through_week": 16,
+ "nfl_total_drift": -0.69,
+ "nfl": [
+  {
+   "id": "401873141",
+   "league": "nfl",
+   "commence": "2026-12-25T18:00:00Z",
+   "tbd": false,
+   "in_slate": true,
+   "broadcast": "Netflix",
+   "venue": "Soldier Field",
+   "city": "Chicago, IL",
+   "neutral": false,
+   "home_is_fbs": true,
+   "away_is_fbs": true,
+   "books": {
+    "DraftKings": {
+     "h2h": {
+      "home": -181,
+      "away": 152
+     },
+     "spreads": {
+      "home_point": -3.5,
+      "home": -103,
+      "away": -116
+     },
+     "totals": {
+      "point": 47.5,
+      "over": -114,
+      "under": -105
+     },
+     "key": "draftkings"
+    },
+    "FanDuel": {
+     "h2h": {
+      "home": -172,
+      "away": 144
+     },
+     "spreads": {
+      "home_point": -3.5,
+      "home": 100,
+      "away": -120
+     },
+     "totals": {
+      "point": 47.5,
+      "over": -115,
+      "under": -105
+     },
+     "key": "fanduel"
+    },
+    "theScore Bet": {
+     "h2h": {
+      "home": -175,
+      "away": 150
+     },
+     "spreads": {
+      "home_point": -3.0,
+      "home": -120,
+      "away": 100
+     },
+     "totals": {
+      "point": 48.5,
+      "over": -105,
+      "under": -115
+     },
+     "key": "espnbet"
+    },
+    "BetMGM": {
+     "h2h": {
+      "home": -185,
+      "away": 150
+     },
+     "spreads": {
+      "home_point": -3.5,
+      "home": 100,
+      "away": -120
+     },
+     "totals": {
+      "point": 48.0,
+      "over": -110,
+      "under": -108
+     },
+     "key": "betmgm"
+    },
+    "BetRivers": {
+     "h2h": {
+      "home": -190,
+      "away": 155
+     },
+     "spreads": {
+      "home_point": -3.5,
+      "home": -104,
+      "away": -118
+     },
+     "totals": {
+      "point": 48.0,
+      "over": -113,
+      "under": -107
+     },
+     "key": "betrivers"
+    },
+    "Hard Rock Bet (OH)": {
+     "h2h": {
+      "home": -190,
+      "away": 160
+     },
+     "spreads": {
+      "home_point": -3.5,
+      "home": -105,
+      "away": -115
+     },
+     "totals": {
+      "point": 48.0,
+      "over": -110,
+      "under": -110
+     },
+     "key": "hardrockbet_oh"
+    },
+    "Hard Rock Bet": {
+     "h2h": {
+      "home": -190,
+      "away": 160
+     },
+     "spreads": {
+      "home_point": -3.5,
+      "home": -105,
+      "away": -115
+     },
+     "totals": {
+      "point": 48.0,
+      "over": -110,
+      "under": -110
+     },
+     "key": "hardrockbet"
+    },
+    "Pinnacle": {
+     "h2h": {
+      "home": -185,
+      "away": 165
+     },
+     "spreads": {
+      "home_point": -3.5,
+      "home": 105,
+      "away": -116
+     },
+     "totals": {
+      "point": 48.5,
+      "over": -104,
+      "under": -108
+     },
+     "key": "pinnacle"
+    }
+   },
+   "roof_type": "outdoor",
+   "roof": "Outdoor",
+   "weather": {
+    "temp_f": 30,
+    "wind_mph": 20,
+    "gust_mph": null,
+    "precip_pct": 0,
+    "precip_in": null,
+    "source": "National Weather Service"
+   },
+   "weather_risk": "High",
+   "home": {
+    "key": "CHI",
+    "name": "Chicago Bears",
+    "abbr": "CHI",
+    "rank": null,
+    "record": "11-3",
+    "metrics": {
+     "off_epa": 0.0573,
+     "off_pass_epa": 0.1087,
+     "off_rush_epa": -0.0156,
+     "off_success": 0.4615,
+     "off_pass_success": 0.5009,
+     "off_rush_success": 0.4055,
+     "off_expl_pass": 0.0965,
+     "off_expl_rush": 0.0821,
+     "off_expl": 0.0905,
+     "off_line_yards": 2.8789,
+     "off_third": 0.4585,
+     "off_havoc": 0.1337,
+     "off_int_rate": 0.0193,
+     "off_fumble_rate": 0.0154,
+     "off_sack_rate": 0.0579,
+     "off_pressure": 0.1246,
+     "off_st_epa": 0.0252,
+     "off_rz_td": 0.5962,
+     "off_finish": 3.8605,
+     "off_start_ytg": 67.9874,
+     "def_epa": -0.0127,
+     "def_pass_epa": -0.0132,
+     "def_rush_epa": -0.0119,
+     "def_success": 0.4237,
+     "def_pass_success": 0.4262,
+     "def_rush_success": 0.4191,
+     "def_expl_pass": 0.085,
+     "def_expl_rush": 0.099,
+     "def_expl": 0.09,
+     "def_line_yards": 2.8264,
+     "def_third": 0.3041,
+     "def_havoc": 0.16,
+     "def_int_rate": 0.024,
+     "def_fumble_rate": 0.0166,
+     "def_sack_rate": 0.0739,
+     "def_pressure": 0.1516,
+     "def_st_epa": -0.1928,
+     "def_rz_td": 0.575,
+     "def_finish": 3.5072,
+     "def_start_ytg": 70.3701,
+     "adj_net": 0.048712465688389925
+    },
+    "ranks": {
+     "off_epa": 9,
+     "off_pass_epa": 10,
+     "off_rush_epa": 11,
+     "off_success": 9,
+     "off_pass_success": 6,
+     "off_rush_success": 21,
+     "off_expl": 8,
+     "off_expl_pass": 4,
+     "off_expl_rush": 19,
+     "off_line_yards": 9,
+     "off_third": 6,
+     "off_rz_td": 16,
+     "off_finish": 19,
+     "off_st_epa": 1,
+     "off_havoc": 11,
+     "off_int_rate": 18,
+     "off_fumble_rate": 18,
+     "off_sack_rate": 14,
+     "off_pressure": 6,
+     "off_start_ytg": 6,
+     "def_epa": 10,
+     "def_pass_epa": 7,
+     "def_rush_epa": 27,
+     "def_success": 10,
+     "def_pass_success": 7,
+     "def_rush_success": 18,
+     "def_expl": 22,
+     "def_expl_pass": 22,
+     "def_expl_rush": 23,
+     "def_line_yards": 23,
+     "def_third": 1,
+     "def_rz_td": 11,
+     "def_finish": 7,
+     "def_havoc": 8,
+     "def_int_rate": 8,
+     "def_sack_rate": 5,
+     "def_pressure": 12,
+     "adj_net": 9
+    },
+    "sos": {
+     "value": 0.005,
+     "rank": 12
+    },
+    "ol_out": [],
+    "dl_out": []
+   },
+   "away": {
+    "key": "GB",
+    "name": "Green Bay Packers",
+    "abbr": "GB",
+    "rank": null,
+    "record": "8-6",
+    "metrics": {
+     "off_epa": 0.0516,
+     "off_pass_epa": 0.1477,
+     "off_rush_epa": -0.12,
+     "off_success": 0.4356,
+     "off_pass_success": 0.4626,
+     "off_rush_success": 0.3873,
+     "off_expl_pass": 0.1036,
+     "off_expl_rush": 0.0794,
+     "off_expl": 0.0949,
+     "off_line_yards": 2.4289,
+     "off_third": 0.4111,
+     "off_havoc": 0.1691,
+     "off_int_rate": 0.0179,
+     "off_fumble_rate": 0.0183,
+     "off_sack_rate": 0.0536,
+     "off_pressure": 0.15,
+     "off_st_epa": -0.1355,
+     "off_rz_td": 0.6,
+     "off_finish": 3.961,
+     "off_start_ytg": 69.24,
+     "def_epa": 0.0012,
+     "def_pass_epa": 0.0344,
+     "def_rush_epa": -0.0469,
+     "def_success": 0.461,
+     "def_pass_success": 0.4738,
+     "def_rush_success": 0.4424,
+     "def_expl_pass": 0.058,
+     "def_expl_rush": 0.0969,
+     "def_expl": 0.0739,
+     "def_line_yards": 2.7702,
+     "def_third": 0.4774,
+     "def_havoc": 0.1574,
+     "def_int_rate": 0.0308,
+     "def_fumble_rate": 0.0161,
+     "def_sack_rate": 0.0688,
+     "def_pressure": 0.1377,
+     "def_st_epa": -0.0951,
+     "def_rz_td": 0.6275,
+     "def_finish": 4.6618,
+     "def_start_ytg": 69.7857,
+     "adj_net": 0.05110926135282997
+    },
+    "ranks": {
+     "off_epa": 10,
+     "off_pass_epa": 6,
+     "off_rush_epa": 28,
+     "off_success": 18,
+     "off_pass_success": 16,
+     "off_rush_success": 27,
+     "off_expl": 5,
+     "off_expl_pass": 1,
+     "off_expl_rush": 20,
+     "off_line_yards": 30,
+     "off_third": 16,
+     "off_rz_td": 15,
+     "off_finish": 16,
+     "off_st_epa": 27,
+     "off_havoc": 28,
+     "off_int_rate": 16,
+     "off_fumble_rate": 25,
+     "off_sack_rate": 12,
+     "off_pressure": 16,
+     "off_start_ytg": 13,
+     "def_epa": 13,
+     "def_pass_epa": 13,
+     "def_rush_epa": 15,
+     "def_success": 23,
+     "def_pass_success": 19,
+     "def_rush_success": 26,
+     "def_expl": 8,
+     "def_expl_pass": 3,
+     "def_expl_rush": 19,
+     "def_line_yards": 15,
+     "def_third": 28,
+     "def_rz_td": 20,
+     "def_finish": 29,
+     "def_havoc": 11,
+     "def_int_rate": 3,
+     "def_sack_rate": 11,
+     "def_pressure": 18,
+     "adj_net": 8
+    },
+    "sos": {
+     "value": 0.0072,
+     "rank": 9
+    },
+    "ol_out": [],
+    "dl_out": [
+     "Karl Brooks"
+    ]
+   },
+   "label": "Week 16",
+   "divisional": true,
+   "rest": {
+    "home": 6,
+    "away": 5
+   },
+   "travel_miles": {
+    "home": 0,
+    "away": 184
+   },
+   "zones_east": 0,
+   "body_clock": false,
+   "injuries": {
+    "home": [
+     {
+      "player": "Kyler Gordon",
+      "pos": "CB",
+      "status": "Out",
+      "out": true,
+      "snap_share": 0.52,
+      "games": 5,
+      "note": "Gordon (hamstring) has been ruled out for Friday's game against the Packers.",
+      "date": "2026-12-24T19:44Z"
+     }
+    ],
+    "away": [
+     {
+      "player": "Tucker Kraft",
+      "pos": "TE",
+      "status": "Injured Reserve",
+      "out": true,
+      "snap_share": 0.81,
+      "games": 13,
+      "note": "Head coach Matt LaFleur said Thursday that Kraft (knee) is expected to return to the field at some point during the Packers' offseason program and should be fully cleared ahead of training camp, Matt Schneidman of The Athletic reports.",
+      "date": "2026-12-17T16:58Z"
+     },
+     {
+      "player": "Brandon Cisse",
+      "pos": "CB",
+      "status": "Out",
+      "out": true,
+      "snap_share": 0.79,
+      "games": 13,
+      "note": "Cisse (ankle) has been ruled out for Friday's game against the Bears, Wes Hodkiewicz of the Packers' official site reports.",
+      "date": "2026-12-24T19:53Z"
+     },
+     {
+      "player": "Karl Brooks",
+      "pos": "DT",
+      "status": "Injured Reserve",
+      "out": true,
+      "snap_share": 0.57,
+      "games": 13,
+      "note": "The Packers placed Brooks (knee) on injured reserve Saturday.",
+      "date": "2026-12-20T00:50Z"
+     }
+    ]
+   },
+   "qb": {
+    "home": {
+     "name": "Caleb Williams",
+     "season_starter": "C.Williams",
+     "is_season_starter": true,
+     "dropback_share": 0.76,
+     "adjustment_pts": 0.9,
+     "status": null,
+     "confirmed": false,
+     "note": null
+    },
+    "away": {
+     "name": "Jordan Love",
+     "season_starter": "J.Love",
+     "is_season_starter": true,
+     "dropback_share": 0.99,
+     "adjustment_pts": 0.0,
+     "status": null,
+     "confirmed": false,
+     "note": null
+    }
+   },
+   "consensus": {
+    "n_books": 7,
+    "home_spread": -3.5,
+    "total": 48.0
+   },
+   "sharp": {
+    "book": "Pinnacle",
+    "h2h": {
+     "home": -185,
+     "away": 165
+    },
+    "spreads": {
+     "home_point": -3.5,
+     "home": 105,
+     "away": -116
+    },
+    "totals": {
+     "point": 48.5,
+     "over": -104,
+     "under": -108
+    }
+   },
+   "movement": {
+    "since": "2026-12-23T12:06:50Z",
+    "spread": 0.0,
+    "total": -0.5,
+    "open_spread": -3.5,
+    "open_total": 48.5
+   },
+   "fair": {
+    "market_margin": 2.69,
+    "center": 3.846,
+    "market_total": 48.349,
+    "p_home_ml": 0.632,
+    "source": "sharp",
+    "raw_margin": 2.982,
+    "raw_total": 47.253,
+    "weight": 0.25,
+    "margin": 2.763,
+    "total": 48.075
+   },
+   "bets": [
+    {
+     "market": "h2h",
+     "side": "home",
+     "point": null,
+     "price": -172,
+     "book": "FanDuel",
+     "p": 0.634,
+     "edge": 0.17
+    },
+    {
+     "market": "spreads",
+     "side": "away",
+     "point": 3.5,
+     "price": -115,
+     "book": "Hard Rock Bet (OH)",
+     "p": 0.5219,
+     "edge": -1.29
+    },
+    {
+     "market": "totals",
+     "side": "over",
+     "point": 47.5,
+     "price": -114,
+     "book": "DraftKings",
+     "p": 0.5174,
+     "edge": -1.53
+    },
+    {
+     "market": "h2h",
+     "side": "away",
+     "point": null,
+     "price": 160,
+     "book": "Hard Rock Bet (OH)",
+     "p": 0.366,
+     "edge": -1.87
+    },
+    {
+     "market": "totals",
+     "side": "under",
+     "point": 48.0,
+     "price": -107,
+     "book": "BetRivers",
+     "p": 0.4977,
+     "edge": -1.92
+    },
+    {
+     "market": "spreads",
+     "side": "home",
+     "point": -3.5,
+     "price": 100,
+     "book": "FanDuel",
+     "p": 0.4781,
+     "edge": -2.19
+    }
+   ],
+   "house_bets": [
+    {
+     "market": "h2h",
+     "side": "home",
+     "point": null,
+     "price": -172,
+     "book": "FanDuel",
+     "p": 0.634,
+     "edge": 0.17
+    },
+    {
+     "market": "totals",
+     "side": "over",
+     "point": 47.5,
+     "price": -115,
+     "book": "FanDuel",
+     "p": 0.5174,
+     "edge": -1.75
+    },
+    {
+     "market": "spreads",
+     "side": "home",
+     "point": -3.5,
+     "price": 100,
+     "book": "FanDuel",
+     "p": 0.4781,
+     "edge": -2.19
+    },
+    {
+     "market": "spreads",
+     "side": "away",
+     "point": 3.5,
+     "price": -120,
+     "book": "FanDuel",
+     "p": 0.5219,
+     "edge": -2.35
+    },
+    {
+     "market": "totals",
+     "side": "under",
+     "point": 47.5,
+     "price": -105,
+     "book": "FanDuel",
+     "p": 0.4826,
+     "edge": -2.96
+    },
+    {
+     "market": "h2h",
+     "side": "away",
+     "point": null,
+     "price": 144,
+     "book": "FanDuel",
+     "p": 0.366,
+     "edge": -4.39
+    }
+   ],
+   "by_book": {
+    "DraftKings": {
+     "market": "h2h",
+     "side": "home",
+     "point": null,
+     "price": -181,
+     "book": "DraftKings",
+     "p": 0.634,
+     "edge": -1.01
+    },
+    "FanDuel": {
+     "market": "h2h",
+     "side": "home",
+     "point": null,
+     "price": -172,
+     "book": "FanDuel",
+     "p": 0.634,
+     "edge": 0.17
+    },
+    "theScore Bet": {
+     "market": "h2h",
+     "side": "home",
+     "point": null,
+     "price": -175,
+     "book": "theScore Bet",
+     "p": 0.634,
+     "edge": -0.23
+    },
+    "BetMGM": {
+     "market": "h2h",
+     "side": "home",
+     "point": null,
+     "price": -185,
+     "book": "BetMGM",
+     "p": 0.634,
+     "edge": -1.51
+    },
+    "BetRivers": {
+     "market": "totals",
+     "side": "under",
+     "point": 48.0,
+     "price": -107,
+     "book": "BetRivers",
+     "p": 0.4977,
+     "edge": -1.92
+    },
+    "Hard Rock Bet (OH)": {
+     "market": "spreads",
+     "side": "away",
+     "point": 3.5,
+     "price": -115,
+     "book": "Hard Rock Bet (OH)",
+     "p": 0.5219,
+     "edge": -1.29
+    },
+    "Hard Rock Bet": {
+     "market": "spreads",
+     "side": "away",
+     "point": 3.5,
+     "price": -115,
+     "book": "Hard Rock Bet",
+     "p": 0.5219,
+     "edge": -1.29
     }
    }
   },
@@ -2399,9 +2399,9 @@
       "away": -120
      },
      "totals": {
-      "point": 52.5,
-      "over": -115,
-      "under": -105
+      "point": 53.0,
+      "over": -110,
+      "under": -110
      },
      "key": "hardrockbet_oh"
     },
@@ -2416,9 +2416,9 @@
       "away": -120
      },
      "totals": {
-      "point": 52.5,
-      "over": -115,
-      "under": -105
+      "point": 53.0,
+      "over": -110,
+      "under": -110
      },
      "key": "hardrockbet"
     },
@@ -2434,8 +2434,8 @@
      },
      "totals": {
       "point": 52.5,
-      "over": -109,
-      "under": -103
+      "over": -114,
+      "under": 101
      },
      "key": "pinnacle"
     }
@@ -2517,7 +2517,7 @@
      "off_st_epa": 15,
      "off_havoc": 3,
      "off_int_rate": 17,
-     "off_fumble_rate": 14,
+     "off_fumble_rate": 13,
      "off_sack_rate": 2,
      "off_pressure": 2,
      "off_start_ytg": 22,
@@ -2725,7 +2725,7 @@
    "consensus": {
     "n_books": 7,
     "home_spread": 3.0,
-    "total": 52.5
+    "total": 53.0
    },
    "sharp": {
     "book": "Pinnacle",
@@ -2740,28 +2740,28 @@
     },
     "totals": {
      "point": 52.5,
-     "over": -109,
-     "under": -103
+     "over": -114,
+     "under": 101
     }
    },
    "movement": {
     "since": "2026-12-25T13:27:53Z",
     "spread": 0.0,
-    "total": 0.0,
+    "total": 0.5,
     "open_spread": 3.0,
     "open_total": 52.5
    },
    "fair": {
     "market_margin": -3.392,
     "center": -2.771,
-    "market_total": 52.728,
+    "market_total": 53.065,
     "p_home_ml": 0.385,
     "source": "sharp",
     "raw_margin": -0.159,
     "raw_total": 47.463,
     "weight": 0.25,
     "margin": -2.584,
-    "total": 51.412
+    "total": 51.664
    },
    "bets": [
     {
@@ -2770,8 +2770,8 @@
      "point": 53.5,
      "price": -115,
      "book": "theScore Bet",
-     "p": 0.5628,
-     "edge": 2.8
+     "p": 0.5553,
+     "edge": 2.04
     },
     {
      "market": "spreads",
@@ -2815,8 +2815,8 @@
      "point": 52.5,
      "price": -108,
      "book": "BetRivers",
-     "p": 0.4672,
-     "edge": -5.21
+     "p": 0.4748,
+     "edge": -4.45
     }
    ],
    "house_bets": [
@@ -2826,8 +2826,8 @@
      "point": 52.5,
      "price": -105,
      "book": "FanDuel",
-     "p": 0.5328,
-     "edge": 2.07
+     "p": 0.5252,
+     "edge": 1.31
     },
     {
      "market": "spreads",
@@ -2871,8 +2871,8 @@
      "point": 52.5,
      "price": -115,
      "book": "FanDuel",
-     "p": 0.4672,
-     "edge": -6.77
+     "p": 0.4748,
+     "edge": -6.01
     }
    ],
    "by_book": {
@@ -2882,8 +2882,8 @@
      "point": 52.5,
      "price": -105,
      "book": "DraftKings",
-     "p": 0.5328,
-     "edge": 2.07
+     "p": 0.5252,
+     "edge": 1.31
     },
     "FanDuel": {
      "market": "totals",
@@ -2891,8 +2891,8 @@
      "point": 52.5,
      "price": -105,
      "book": "FanDuel",
-     "p": 0.5328,
-     "edge": 2.07
+     "p": 0.5252,
+     "edge": 1.31
     },
     "BetMGM": {
      "market": "totals",
@@ -2900,8 +2900,8 @@
      "point": 53.0,
      "price": -110,
      "book": "BetMGM",
-     "p": 0.5493,
-     "edge": 2.55
+     "p": 0.5415,
+     "edge": 1.77
     },
     "theScore Bet": {
      "market": "totals",
@@ -2909,35 +2909,35 @@
      "point": 53.5,
      "price": -115,
      "book": "theScore Bet",
-     "p": 0.5628,
-     "edge": 2.8
+     "p": 0.5553,
+     "edge": 2.04
     },
     "BetRivers": {
-     "market": "totals",
-     "side": "under",
-     "point": 52.5,
-     "price": -113,
+     "market": "h2h",
+     "side": "home",
+     "point": null,
+     "price": 145,
      "book": "BetRivers",
-     "p": 0.5328,
-     "edge": 0.23
+     "p": 0.4082,
+     "edge": -0.0
     },
     "Hard Rock Bet (OH)": {
      "market": "totals",
      "side": "under",
-     "point": 52.5,
-     "price": -105,
+     "point": 53.0,
+     "price": -110,
      "book": "Hard Rock Bet (OH)",
-     "p": 0.5328,
-     "edge": 2.07
+     "p": 0.5415,
+     "edge": 1.77
     },
     "Hard Rock Bet": {
      "market": "totals",
      "side": "under",
-     "point": 52.5,
-     "price": -105,
+     "point": 53.0,
+     "price": -110,
      "book": "Hard Rock Bet",
-     "p": 0.5328,
-     "edge": 2.07
+     "p": 0.5415,
+     "edge": 1.77
     }
    }
   },
@@ -2956,8 +2956,8 @@
    "books": {
     "DraftKings": {
      "h2h": {
-      "home": -199,
-      "away": 167
+      "home": -200,
+      "away": 168
      },
      "spreads": {
       "home_point": -3.5,
@@ -3160,7 +3160,7 @@
      "off_rush_success": 18,
      "off_expl": 20,
      "off_expl_pass": 18,
-     "off_expl_rush": 20,
+     "off_expl_rush": 21,
      "off_line_yards": 14,
      "off_third": 9,
      "off_rz_td": 20,
@@ -4493,8 +4493,8 @@
      "off_pass_success": 22,
      "off_rush_success": 19,
      "off_expl": 14,
-     "off_expl_pass": 22,
-     "off_expl_rush": 12,
+     "off_expl_pass": 21,
+     "off_expl_rush": 11,
      "off_line_yards": 12,
      "off_third": 20,
      "off_rz_td": 27,
@@ -4514,7 +4514,7 @@
      "def_rush_success": 2,
      "def_expl": 12,
      "def_expl_pass": 4,
-     "def_expl_rush": 25,
+     "def_expl_rush": 24,
      "def_line_yards": 16,
      "def_third": 3,
      "def_rz_td": 4,
@@ -4606,7 +4606,7 @@
      "def_pass_epa": 19,
      "def_rush_epa": 7,
      "def_success": 20,
-     "def_pass_success": 22,
+     "def_pass_success": 21,
      "def_rush_success": 16,
      "def_expl": 4,
      "def_expl_pass": 14,
@@ -4988,8 +4988,8 @@
     },
     "BetRivers": {
      "h2h": {
-      "home": 135,
-      "away": -167
+      "home": 133,
+      "away": -165
      },
      "spreads": {
       "home_point": 3.0,
@@ -4998,8 +4998,8 @@
      },
      "totals": {
       "point": 42.5,
-      "over": -118,
-      "under": -105
+      "over": -122,
+      "under": -108
      },
      "key": "betrivers"
     },
@@ -5263,7 +5263,7 @@
      "off_third": 19,
      "off_rz_td": 3,
      "off_finish": 3,
-     "off_st_epa": 20,
+     "off_st_epa": 21,
      "off_havoc": 12,
      "off_int_rate": 6,
      "off_fumble_rate": 3,
@@ -5501,7 +5501,7 @@
      "side": "home",
      "point": null,
      "price": 135,
-     "book": "BetRivers",
+     "book": "theScore Bet",
      "p": 0.4209,
      "edge": -0.46
     },
@@ -5867,7 +5867,7 @@
      "off_rush_success": 10,
      "off_expl": 11,
      "off_expl_pass": 16,
-     "off_expl_rush": 11,
+     "off_expl_rush": 12,
      "off_line_yards": 8,
      "off_third": 32,
      "off_rz_td": 17,
@@ -5883,7 +5883,7 @@
      "def_pass_epa": 22,
      "def_rush_epa": 16,
      "def_success": 21,
-     "def_pass_success": 21,
+     "def_pass_success": 22,
      "def_rush_success": 19,
      "def_expl": 27,
      "def_expl_pass": 20,
@@ -7280,7 +7280,7 @@
      "off_pass_success": 20,
      "off_rush_success": 12,
      "off_expl": 10,
-     "off_expl_pass": 21,
+     "off_expl_pass": 22,
      "off_expl_rush": 7,
      "off_line_yards": 22,
      "off_third": 30,
@@ -8164,7 +8164,7 @@
      "off_third": 17,
      "off_rz_td": 21,
      "off_finish": 29,
-     "off_st_epa": 21,
+     "off_st_epa": 20,
      "off_havoc": 31,
      "off_int_rate": 29,
      "off_fumble_rate": 32,
@@ -8733,7 +8733,7 @@
      "off_st_epa": 5,
      "off_havoc": 19,
      "off_int_rate": 2,
-     "off_fumble_rate": 20,
+     "off_fumble_rate": 19,
      "off_sack_rate": 25,
      "off_pressure": 26,
      "off_start_ytg": 2,
@@ -8841,7 +8841,7 @@
      "def_rush_success": 10,
      "def_expl": 23,
      "def_expl_pass": 21,
-     "def_expl_rush": 24,
+     "def_expl_rush": 25,
      "def_line_yards": 26,
      "def_third": 9,
      "def_rz_td": 19,
@@ -9494,7 +9494,7 @@
      "off_st_epa": 29,
      "off_havoc": 10,
      "off_int_rate": 5,
-     "off_fumble_rate": 19,
+     "off_fumble_rate": 20,
      "off_sack_rate": 13,
      "off_pressure": 7,
      "off_start_ytg": 29,
@@ -24705,16 +24705,16 @@
     "market": "player_reception_yds",
     "side": "Over",
     "who": "Tee Higgins",
-    "point": 75.5,
-    "price": -110,
+    "point": 74.5,
+    "price": -115,
     "book": "Hard Rock Bet"
    },
    {
     "market": "player_reception_yds",
     "side": "Under",
     "who": "Tee Higgins",
-    "point": 75.5,
-    "price": -120,
+    "point": 74.5,
+    "price": -115,
     "book": "Hard Rock Bet"
    },
    {
@@ -25036,7 +25036,7 @@
     "side": "Chicago Bears",
     "who": null,
     "point": 17.5,
-    "price": -8200,
+    "price": -8100,
     "book": "DraftKings"
    },
    {
@@ -25044,7 +25044,7 @@
     "side": "Chicago Bears",
     "who": null,
     "point": 16.5,
-    "price": -4600,
+    "price": -4700,
     "book": "DraftKings"
    },
    {
@@ -25052,7 +25052,7 @@
     "side": "Chicago Bears",
     "who": null,
     "point": 15.5,
-    "price": -3600,
+    "price": -3700,
     "book": "DraftKings"
    },
    {
@@ -25068,7 +25068,7 @@
     "side": "Chicago Bears",
     "who": null,
     "point": 13.5,
-    "price": -1880,
+    "price": -1900,
     "book": "DraftKings"
    },
    {
@@ -25076,7 +25076,7 @@
     "side": "Chicago Bears",
     "who": null,
     "point": 12.5,
-    "price": -1540,
+    "price": -1560,
     "book": "DraftKings"
    },
    {
@@ -25124,7 +25124,7 @@
     "side": "Chicago Bears",
     "who": null,
     "point": 6.5,
-    "price": -513,
+    "price": -515,
     "book": "DraftKings"
    },
    {
@@ -25132,7 +25132,7 @@
     "side": "Chicago Bears",
     "who": null,
     "point": 5.5,
-    "price": -441,
+    "price": -440,
     "book": "DraftKings"
    },
    {
@@ -25140,7 +25140,7 @@
     "side": "Chicago Bears",
     "who": null,
     "point": 4.5,
-    "price": -388,
+    "price": -387,
     "book": "DraftKings"
    },
    {
@@ -25148,7 +25148,7 @@
     "side": "Chicago Bears",
     "who": null,
     "point": 3.5,
-    "price": -332,
+    "price": -331,
     "book": "DraftKings"
    },
    {
@@ -25156,7 +25156,7 @@
     "side": "Chicago Bears",
     "who": null,
     "point": 2.5,
-    "price": -242,
+    "price": -241,
     "book": "DraftKings"
    },
    {
@@ -25172,7 +25172,7 @@
     "side": "Chicago Bears",
     "who": null,
     "point": -1.5,
-    "price": -168,
+    "price": -167,
     "book": "DraftKings"
    },
    {
@@ -25204,7 +25204,7 @@
     "side": "Chicago Bears",
     "who": null,
     "point": -6.5,
-    "price": 132,
+    "price": 133,
     "book": "DraftKings"
    },
    {
@@ -25212,7 +25212,7 @@
     "side": "Chicago Bears",
     "who": null,
     "point": -7.5,
-    "price": 162,
+    "price": 163,
     "book": "DraftKings"
    },
    {
@@ -25220,7 +25220,7 @@
     "side": "Chicago Bears",
     "who": null,
     "point": -8.5,
-    "price": 179,
+    "price": 181,
     "book": "DraftKings"
    },
    {
@@ -25228,7 +25228,7 @@
     "side": "Chicago Bears",
     "who": null,
     "point": -9.5,
-    "price": 192,
+    "price": 194,
     "book": "DraftKings"
    },
    {
@@ -25236,7 +25236,7 @@
     "side": "Chicago Bears",
     "who": null,
     "point": -10.5,
-    "price": 229,
+    "price": 231,
     "book": "DraftKings"
    },
    {
@@ -25244,7 +25244,7 @@
     "side": "Chicago Bears",
     "who": null,
     "point": -11.5,
-    "price": 253,
+    "price": 256,
     "book": "DraftKings"
    },
    {
@@ -25252,7 +25252,7 @@
     "side": "Chicago Bears",
     "who": null,
     "point": -12.5,
-    "price": 277,
+    "price": 279,
     "book": "DraftKings"
    },
    {
@@ -25260,7 +25260,7 @@
     "side": "Chicago Bears",
     "who": null,
     "point": -13.5,
-    "price": 309,
+    "price": 311,
     "book": "DraftKings"
    },
    {
@@ -25268,7 +25268,7 @@
     "side": "Chicago Bears",
     "who": null,
     "point": -14.5,
-    "price": 370,
+    "price": 372,
     "book": "DraftKings"
    },
    {
@@ -25276,7 +25276,7 @@
     "side": "Chicago Bears",
     "who": null,
     "point": -15.5,
-    "price": 402,
+    "price": 405,
     "book": "DraftKings"
    },
    {
@@ -25284,7 +25284,7 @@
     "side": "Chicago Bears",
     "who": null,
     "point": -16.5,
-    "price": 441,
+    "price": 445,
     "book": "DraftKings"
    },
    {
@@ -25292,7 +25292,7 @@
     "side": "Chicago Bears",
     "who": null,
     "point": -17.5,
-    "price": 513,
+    "price": 519,
     "book": "DraftKings"
    },
    {
@@ -25300,7 +25300,7 @@
     "side": "Chicago Bears",
     "who": null,
     "point": -18.5,
-    "price": 579,
+    "price": 584,
     "book": "DraftKings"
    },
    {
@@ -25332,7 +25332,7 @@
     "side": "Chicago Bears",
     "who": null,
     "point": -22.5,
-    "price": 890,
+    "price": 900,
     "book": "DraftKings"
    },
    {
@@ -25340,7 +25340,7 @@
     "side": "Chicago Bears",
     "who": null,
     "point": -23.5,
-    "price": 980,
+    "price": 990,
     "book": "DraftKings"
    },
    {
@@ -25348,7 +25348,7 @@
     "side": "Chicago Bears",
     "who": null,
     "point": -24.5,
-    "price": 1120,
+    "price": 1140,
     "book": "DraftKings"
    },
    {
@@ -25356,15 +25356,7 @@
     "side": "Chicago Bears",
     "who": null,
     "point": -25.5,
-    "price": 1240,
-    "book": "DraftKings"
-   },
-   {
-    "market": "alternate_spreads",
-    "side": "Chicago Bears",
-    "who": null,
-    "point": -26.5,
-    "price": 1300,
+    "price": 1260,
     "book": "DraftKings"
    },
    {
@@ -25396,7 +25388,7 @@
     "side": "Green Bay Packers",
     "who": null,
     "point": -15.5,
-    "price": 930,
+    "price": 940,
     "book": "DraftKings"
    },
    {
@@ -25404,7 +25396,7 @@
     "side": "Green Bay Packers",
     "who": null,
     "point": -14.5,
-    "price": 860,
+    "price": 870,
     "book": "DraftKings"
    },
    {
@@ -25436,7 +25428,7 @@
     "side": "Green Bay Packers",
     "who": null,
     "point": -10.5,
-    "price": 562,
+    "price": 563,
     "book": "DraftKings"
    },
    {
@@ -25444,7 +25436,7 @@
     "side": "Green Bay Packers",
     "who": null,
     "point": -9.5,
-    "price": 483,
+    "price": 485,
     "book": "DraftKings"
    },
    {
@@ -25452,7 +25444,7 @@
     "side": "Green Bay Packers",
     "who": null,
     "point": -8.5,
-    "price": 455,
+    "price": 456,
     "book": "DraftKings"
    },
    {
@@ -25468,7 +25460,7 @@
     "side": "Green Bay Packers",
     "who": null,
     "point": -6.5,
-    "price": 329,
+    "price": 330,
     "book": "DraftKings"
    },
    {
@@ -25476,7 +25468,7 @@
     "side": "Green Bay Packers",
     "who": null,
     "point": -5.5,
-    "price": 293,
+    "price": 292,
     "book": "DraftKings"
    },
    {
@@ -25484,7 +25476,7 @@
     "side": "Green Bay Packers",
     "who": null,
     "point": -4.5,
-    "price": 264,
+    "price": 263,
     "book": "DraftKings"
    },
    {
@@ -25492,7 +25484,7 @@
     "side": "Green Bay Packers",
     "who": null,
     "point": -3.5,
-    "price": 232,
+    "price": 231,
     "book": "DraftKings"
    },
    {
@@ -25500,7 +25492,7 @@
     "side": "Green Bay Packers",
     "who": null,
     "point": -2.5,
-    "price": 176,
+    "price": 175,
     "book": "DraftKings"
    },
    {
@@ -25556,7 +25548,7 @@
     "side": "Green Bay Packers",
     "who": null,
     "point": 7.5,
-    "price": -221,
+    "price": -222,
     "book": "DraftKings"
    },
    {
@@ -25564,7 +25556,7 @@
     "side": "Green Bay Packers",
     "who": null,
     "point": 8.5,
-    "price": -248,
+    "price": -250,
     "book": "DraftKings"
    },
    {
@@ -25572,7 +25564,7 @@
     "side": "Green Bay Packers",
     "who": null,
     "point": 9.5,
-    "price": -268,
+    "price": -271,
     "book": "DraftKings"
    },
    {
@@ -25580,7 +25572,7 @@
     "side": "Green Bay Packers",
     "who": null,
     "point": 10.5,
-    "price": -327,
+    "price": -331,
     "book": "DraftKings"
    },
    {
@@ -25588,7 +25580,7 @@
     "side": "Green Bay Packers",
     "who": null,
     "point": 11.5,
-    "price": -369,
+    "price": -373,
     "book": "DraftKings"
    },
    {
@@ -25596,7 +25588,7 @@
     "side": "Green Bay Packers",
     "who": null,
     "point": 12.5,
-    "price": -413,
+    "price": -416,
     "book": "DraftKings"
    },
    {
@@ -25604,7 +25596,7 @@
     "side": "Green Bay Packers",
     "who": null,
     "point": 13.5,
-    "price": -473,
+    "price": -475,
     "book": "DraftKings"
    },
    {
@@ -25612,7 +25604,7 @@
     "side": "Green Bay Packers",
     "who": null,
     "point": 14.5,
-    "price": -598,
+    "price": -610,
     "book": "DraftKings"
    },
    {
@@ -25628,7 +25620,7 @@
     "side": "Green Bay Packers",
     "who": null,
     "point": 16.5,
-    "price": -770,
+    "price": -780,
     "book": "DraftKings"
    },
    {
@@ -25636,7 +25628,7 @@
     "side": "Green Bay Packers",
     "who": null,
     "point": 17.5,
-    "price": -970,
+    "price": -990,
     "book": "DraftKings"
    },
    {
@@ -25652,7 +25644,7 @@
     "side": "Green Bay Packers",
     "who": null,
     "point": 19.5,
-    "price": -1380,
+    "price": -1400,
     "book": "DraftKings"
    },
    {
@@ -25660,7 +25652,7 @@
     "side": "Green Bay Packers",
     "who": null,
     "point": 20.5,
-    "price": -1760,
+    "price": -1780,
     "book": "DraftKings"
    },
    {
@@ -25668,7 +25660,7 @@
     "side": "Green Bay Packers",
     "who": null,
     "point": 21.5,
-    "price": -2500,
+    "price": -2600,
     "book": "DraftKings"
    },
    {
@@ -25676,7 +25668,7 @@
     "side": "Green Bay Packers",
     "who": null,
     "point": 22.5,
-    "price": -3200,
+    "price": -3300,
     "book": "DraftKings"
    },
    {
@@ -25684,7 +25676,7 @@
     "side": "Green Bay Packers",
     "who": null,
     "point": 23.5,
-    "price": -4300,
+    "price": -4500,
     "book": "DraftKings"
    },
    {
@@ -25692,7 +25684,7 @@
     "side": "Green Bay Packers",
     "who": null,
     "point": 24.5,
-    "price": -8200,
+    "price": -9300,
     "book": "DraftKings"
    },
    {
@@ -25704,10 +25696,10 @@
     "book": "DraftKings"
    },
    {
-    "market": "alternate_spreads",
-    "side": "Green Bay Packers",
+    "market": "alternate_totals",
+    "side": "Over",
     "who": null,
-    "point": 26.5,
+    "point": 25.5,
     "price": -10000,
     "book": "DraftKings"
    },
@@ -25724,7 +25716,7 @@
     "side": "Over",
     "who": null,
     "point": 27.5,
-    "price": -6200,
+    "price": -5300,
     "book": "DraftKings"
    },
    {
@@ -25732,7 +25724,7 @@
     "side": "Over",
     "who": null,
     "point": 28.5,
-    "price": -4500,
+    "price": -4100,
     "book": "DraftKings"
    },
    {
@@ -25740,7 +25732,7 @@
     "side": "Over",
     "who": null,
     "point": 29.5,
-    "price": -2700,
+    "price": -2600,
     "book": "DraftKings"
    },
    {
@@ -25748,7 +25740,7 @@
     "side": "Over",
     "who": null,
     "point": 30.5,
-    "price": -1900,
+    "price": -1800,
     "book": "DraftKings"
    },
    {
@@ -25756,7 +25748,7 @@
     "side": "Over",
     "who": null,
     "point": 31.5,
-    "price": -1600,
+    "price": -1500,
     "book": "DraftKings"
    },
    {
@@ -25764,7 +25756,7 @@
     "side": "Over",
     "who": null,
     "point": 32.5,
-    "price": -1300,
+    "price": -1240,
     "book": "DraftKings"
    },
    {
@@ -25772,7 +25764,7 @@
     "side": "Over",
     "who": null,
     "point": 33.5,
-    "price": -960,
+    "price": -930,
     "book": "DraftKings"
    },
    {
@@ -25780,7 +25772,7 @@
     "side": "Over",
     "who": null,
     "point": 34.5,
-    "price": -820,
+    "price": -790,
     "book": "DraftKings"
    },
    {
@@ -25788,7 +25780,7 @@
     "side": "Over",
     "who": null,
     "point": 35.5,
-    "price": -700,
+    "price": -680,
     "book": "DraftKings"
    },
    {
@@ -25796,7 +25788,7 @@
     "side": "Over",
     "who": null,
     "point": 36.5,
-    "price": -568,
+    "price": -564,
     "book": "DraftKings"
    },
    {
@@ -25804,7 +25796,7 @@
     "side": "Over",
     "who": null,
     "point": 37.5,
-    "price": -454,
+    "price": -453,
     "book": "DraftKings"
    },
    {
@@ -25812,7 +25804,7 @@
     "side": "Over",
     "who": null,
     "point": 38.5,
-    "price": -403,
+    "price": -405,
     "book": "DraftKings"
    },
    {
@@ -25820,7 +25812,7 @@
     "side": "Over",
     "who": null,
     "point": 39.5,
-    "price": -346,
+    "price": -347,
     "book": "DraftKings"
    },
    {
@@ -25828,7 +25820,7 @@
     "side": "Over",
     "who": null,
     "point": 40.5,
-    "price": -299,
+    "price": -302,
     "book": "DraftKings"
    },
    {
@@ -25836,7 +25828,7 @@
     "side": "Over",
     "who": null,
     "point": 41.5,
-    "price": -258,
+    "price": -262,
     "book": "DraftKings"
    },
    {
@@ -25844,7 +25836,7 @@
     "side": "Over",
     "who": null,
     "point": 42.5,
-    "price": -233,
+    "price": -235,
     "book": "DraftKings"
    },
    {
@@ -25852,7 +25844,7 @@
     "side": "Over",
     "who": null,
     "point": 43.5,
-    "price": -197,
+    "price": -196,
     "book": "DraftKings"
    },
    {
@@ -25860,7 +25852,7 @@
     "side": "Over",
     "who": null,
     "point": 44.5,
-    "price": -172,
+    "price": -173,
     "book": "DraftKings"
    },
    {
@@ -25932,7 +25924,7 @@
     "side": "Over",
     "who": null,
     "point": 54.5,
-    "price": 188,
+    "price": 189,
     "book": "DraftKings"
    },
    {
@@ -25940,7 +25932,7 @@
     "side": "Over",
     "who": null,
     "point": 55.5,
-    "price": 213,
+    "price": 214,
     "book": "DraftKings"
    },
    {
@@ -25956,7 +25948,7 @@
     "side": "Over",
     "who": null,
     "point": 57.5,
-    "price": 269,
+    "price": 270,
     "book": "DraftKings"
    },
    {
@@ -25964,7 +25956,7 @@
     "side": "Over",
     "who": null,
     "point": 58.5,
-    "price": 302,
+    "price": 303,
     "book": "DraftKings"
    },
    {
@@ -25972,7 +25964,7 @@
     "side": "Over",
     "who": null,
     "point": 59.5,
-    "price": 335,
+    "price": 339,
     "book": "DraftKings"
    },
    {
@@ -25980,7 +25972,7 @@
     "side": "Over",
     "who": null,
     "point": 60.5,
-    "price": 365,
+    "price": 370,
     "book": "DraftKings"
    },
    {
@@ -25988,7 +25980,7 @@
     "side": "Over",
     "who": null,
     "point": 61.5,
-    "price": 415,
+    "price": 424,
     "book": "DraftKings"
    },
    {
@@ -25996,7 +25988,7 @@
     "side": "Over",
     "who": null,
     "point": 62.5,
-    "price": 456,
+    "price": 466,
     "book": "DraftKings"
    },
    {
@@ -26004,7 +25996,7 @@
     "side": "Over",
     "who": null,
     "point": 63.5,
-    "price": 511,
+    "price": 519,
     "book": "DraftKings"
    },
    {
@@ -26012,7 +26004,7 @@
     "side": "Over",
     "who": null,
     "point": 64.5,
-    "price": 564,
+    "price": 576,
     "book": "DraftKings"
    },
    {
@@ -26028,7 +26020,7 @@
     "side": "Over",
     "who": null,
     "point": 66.5,
-    "price": 700,
+    "price": 710,
     "book": "DraftKings"
    },
    {
@@ -26036,7 +26028,7 @@
     "side": "Over",
     "who": null,
     "point": 67.5,
-    "price": 770,
+    "price": 780,
     "book": "DraftKings"
    },
    {
@@ -26044,7 +26036,7 @@
     "side": "Over",
     "who": null,
     "point": 68.5,
-    "price": 840,
+    "price": 850,
     "book": "DraftKings"
    },
    {
@@ -26052,7 +26044,7 @@
     "side": "Over",
     "who": null,
     "point": 69.5,
-    "price": 930,
+    "price": 960,
     "book": "DraftKings"
    },
    {
@@ -26060,7 +26052,7 @@
     "side": "Over",
     "who": null,
     "point": 70.5,
-    "price": 1000,
+    "price": 1020,
     "book": "DraftKings"
    },
    {
@@ -26068,7 +26060,7 @@
     "side": "Over",
     "who": null,
     "point": 71.5,
-    "price": 1100,
+    "price": 1140,
     "book": "DraftKings"
    },
    {
@@ -26076,15 +26068,15 @@
     "side": "Over",
     "who": null,
     "point": 72.5,
-    "price": 1180,
+    "price": 1220,
     "book": "DraftKings"
    },
    {
     "market": "alternate_totals",
-    "side": "Over",
+    "side": "Under",
     "who": null,
-    "point": 73.5,
-    "price": 1300,
+    "point": 25.5,
+    "price": 1320,
     "book": "DraftKings"
    },
    {
@@ -26092,7 +26084,7 @@
     "side": "Under",
     "who": null,
     "point": 26.5,
-    "price": 1200,
+    "price": 1160,
     "book": "DraftKings"
    },
    {
@@ -26100,7 +26092,7 @@
     "side": "Under",
     "who": null,
     "point": 27.5,
-    "price": 1060,
+    "price": 1020,
     "book": "DraftKings"
    },
    {
@@ -26108,7 +26100,7 @@
     "side": "Under",
     "who": null,
     "point": 28.5,
-    "price": 990,
+    "price": 970,
     "book": "DraftKings"
    },
    {
@@ -26116,7 +26108,7 @@
     "side": "Under",
     "who": null,
     "point": 29.5,
-    "price": 850,
+    "price": 830,
     "book": "DraftKings"
    },
    {
@@ -26124,7 +26116,7 @@
     "side": "Under",
     "who": null,
     "point": 30.5,
-    "price": 730,
+    "price": 710,
     "book": "DraftKings"
    },
    {
@@ -26132,7 +26124,7 @@
     "side": "Under",
     "who": null,
     "point": 31.5,
-    "price": 670,
+    "price": 650,
     "book": "DraftKings"
    },
    {
@@ -26140,7 +26132,7 @@
     "side": "Under",
     "who": null,
     "point": 32.5,
-    "price": 610,
+    "price": 594,
     "book": "DraftKings"
    },
    {
@@ -26148,7 +26140,7 @@
     "side": "Under",
     "who": null,
     "point": 33.5,
-    "price": 510,
+    "price": 498,
     "book": "DraftKings"
    },
    {
@@ -26156,7 +26148,7 @@
     "side": "Under",
     "who": null,
     "point": 34.5,
-    "price": 458,
+    "price": 450,
     "book": "DraftKings"
    },
    {
@@ -26164,7 +26156,7 @@
     "side": "Under",
     "who": null,
     "point": 35.5,
-    "price": 412,
+    "price": 405,
     "book": "DraftKings"
    },
    {
@@ -26172,7 +26164,7 @@
     "side": "Under",
     "who": null,
     "point": 36.5,
-    "price": 356,
+    "price": 354,
     "book": "DraftKings"
    },
    {
@@ -26188,7 +26180,7 @@
     "side": "Under",
     "who": null,
     "point": 38.5,
-    "price": 272,
+    "price": 273,
     "book": "DraftKings"
    },
    {
@@ -26204,7 +26196,7 @@
     "side": "Under",
     "who": null,
     "point": 40.5,
-    "price": 212,
+    "price": 213,
     "book": "DraftKings"
    },
    {
@@ -26212,7 +26204,7 @@
     "side": "Under",
     "who": null,
     "point": 41.5,
-    "price": 186,
+    "price": 189,
     "book": "DraftKings"
    },
    {
@@ -26220,7 +26212,7 @@
     "side": "Under",
     "who": null,
     "point": 42.5,
-    "price": 170,
+    "price": 172,
     "book": "DraftKings"
    },
    {
@@ -26236,7 +26228,7 @@
     "side": "Under",
     "who": null,
     "point": 44.5,
-    "price": 128,
+    "price": 129,
     "book": "DraftKings"
    },
    {
@@ -26268,7 +26260,7 @@
     "side": "Under",
     "who": null,
     "point": 49.5,
-    "price": -139,
+    "price": -138,
     "book": "DraftKings"
    },
    {
@@ -26276,7 +26268,7 @@
     "side": "Under",
     "who": null,
     "point": 50.5,
-    "price": -157,
+    "price": -156,
     "book": "DraftKings"
    },
    {
@@ -26308,7 +26300,7 @@
     "side": "Under",
     "who": null,
     "point": 54.5,
-    "price": -261,
+    "price": -262,
     "book": "DraftKings"
    },
    {
@@ -26316,7 +26308,7 @@
     "side": "Under",
     "who": null,
     "point": 55.5,
-    "price": -301,
+    "price": -302,
     "book": "DraftKings"
    },
    {
@@ -26332,7 +26324,7 @@
     "side": "Under",
     "who": null,
     "point": 57.5,
-    "price": -398,
+    "price": -399,
     "book": "DraftKings"
    },
    {
@@ -26340,7 +26332,7 @@
     "side": "Under",
     "who": null,
     "point": 58.5,
-    "price": -459,
+    "price": -461,
     "book": "DraftKings"
    },
    {
@@ -26348,7 +26340,7 @@
     "side": "Under",
     "who": null,
     "point": 59.5,
-    "price": -525,
+    "price": -533,
     "book": "DraftKings"
    },
    {
@@ -26356,7 +26348,7 @@
     "side": "Under",
     "who": null,
     "point": 60.5,
-    "price": -588,
+    "price": -599,
     "book": "DraftKings"
    },
    {
@@ -26364,7 +26356,7 @@
     "side": "Under",
     "who": null,
     "point": 61.5,
-    "price": -710,
+    "price": -730,
     "book": "DraftKings"
    },
    {
@@ -26372,7 +26364,7 @@
     "side": "Under",
     "who": null,
     "point": 62.5,
-    "price": -810,
+    "price": -840,
     "book": "DraftKings"
    },
    {
@@ -26380,7 +26372,7 @@
     "side": "Under",
     "who": null,
     "point": 63.5,
-    "price": -970,
+    "price": -990,
     "book": "DraftKings"
    },
    {
@@ -26388,7 +26380,7 @@
     "side": "Under",
     "who": null,
     "point": 64.5,
-    "price": -1140,
+    "price": -1180,
     "book": "DraftKings"
    },
    {
@@ -26396,7 +26388,7 @@
     "side": "Under",
     "who": null,
     "point": 65.5,
-    "price": -1460,
+    "price": -1500,
     "book": "DraftKings"
    },
    {
@@ -26404,7 +26396,7 @@
     "side": "Under",
     "who": null,
     "point": 66.5,
-    "price": -1720,
+    "price": -1780,
     "book": "DraftKings"
    },
    {
@@ -26420,7 +26412,7 @@
     "side": "Under",
     "who": null,
     "point": 68.5,
-    "price": -2700,
+    "price": -2800,
     "book": "DraftKings"
    },
    {
@@ -26428,7 +26420,7 @@
     "side": "Under",
     "who": null,
     "point": 69.5,
-    "price": -3600,
+    "price": -4000,
     "book": "DraftKings"
    },
    {
@@ -26436,7 +26428,7 @@
     "side": "Under",
     "who": null,
     "point": 70.5,
-    "price": -4600,
+    "price": -5100,
     "book": "DraftKings"
    },
    {
@@ -26444,7 +26436,7 @@
     "side": "Under",
     "who": null,
     "point": 71.5,
-    "price": -7200,
+    "price": -8800,
     "book": "DraftKings"
    },
    {
@@ -26452,14 +26444,6 @@
     "side": "Under",
     "who": null,
     "point": 72.5,
-    "price": -10000,
-    "book": "DraftKings"
-   },
-   {
-    "market": "alternate_totals",
-    "side": "Under",
-    "who": null,
-    "point": 73.5,
     "price": -10000,
     "book": "DraftKings"
    },
@@ -26538,15 +26522,15 @@
    {
     "market": "player_anytime_td",
     "side": "Yes",
-    "who": "Chicago Bears D/ST",
+    "who": "Caleb Williams",
     "point": null,
-    "price": 400,
+    "price": 425,
     "book": "DraftKings"
    },
    {
     "market": "player_anytime_td",
     "side": "Yes",
-    "who": "Caleb Williams",
+    "who": "Chicago Bears D/ST",
     "point": null,
     "price": 425,
     "book": "DraftKings"
@@ -26586,9 +26570,9 @@
    {
     "market": "player_anytime_td",
     "side": "Yes",
-    "who": "Chris Brooks",
+    "who": "Jordan Love",
     "point": null,
-    "price": 750,
+    "price": 800,
     "book": "DraftKings"
    },
    {
@@ -26602,7 +26586,7 @@
    {
     "market": "player_anytime_td",
     "side": "Yes",
-    "who": "Jordan Love",
+    "who": "Chris Brooks",
     "point": null,
     "price": 900,
     "book": "DraftKings"
@@ -26612,13 +26596,21 @@
     "side": "Yes",
     "who": "Mark Redman",
     "point": null,
-    "price": 1400,
+    "price": 1500,
     "book": "DraftKings"
    },
    {
     "market": "player_anytime_td",
     "side": "Yes",
     "who": "Hayden Large",
+    "point": null,
+    "price": 1800,
+    "book": "DraftKings"
+   },
+   {
+    "market": "player_anytime_td",
+    "side": "Yes",
+    "who": "Kaleb Johnson",
     "point": null,
     "price": 1800,
     "book": "DraftKings"
@@ -26650,23 +26642,15 @@
    {
     "market": "player_anytime_td",
     "side": "Yes",
-    "who": "Kaleb Johnson",
+    "who": "MarShawn Lloyd",
     "point": null,
-    "price": 1900,
+    "price": 2000,
     "book": "DraftKings"
    },
    {
     "market": "player_anytime_td",
     "side": "Yes",
     "who": "Skyy Moore",
-    "point": null,
-    "price": 2200,
-    "book": "DraftKings"
-   },
-   {
-    "market": "player_anytime_td",
-    "side": "Yes",
-    "who": "MarShawn Lloyd",
     "point": null,
     "price": 2200,
     "book": "DraftKings"
@@ -26684,7 +26668,7 @@
     "side": "Yes",
     "who": "Roschon Johnson",
     "point": null,
-    "price": 2800,
+    "price": 3000,
     "book": "DraftKings"
    },
    {
@@ -26723,7 +26707,7 @@
     "market": "player_pass_yds",
     "side": "Over",
     "who": "Caleb Williams",
-    "point": 237.5,
+    "point": 236.5,
     "price": -112,
     "book": "DraftKings"
    },
@@ -26731,7 +26715,7 @@
     "market": "player_pass_yds",
     "side": "Under",
     "who": "Caleb Williams",
-    "point": 237.5,
+    "point": 236.5,
     "price": -112,
     "book": "DraftKings"
    },
@@ -26755,16 +26739,16 @@
     "market": "player_reception_yds",
     "side": "Over",
     "who": "Christian Watson",
-    "point": 74.5,
-    "price": -110,
+    "point": 73.5,
+    "price": -114,
     "book": "DraftKings"
    },
    {
     "market": "player_reception_yds",
     "side": "Under",
     "who": "Christian Watson",
-    "point": 74.5,
-    "price": -114,
+    "point": 73.5,
+    "price": -110,
     "book": "DraftKings"
    },
    {
@@ -26900,7 +26884,7 @@
     "side": "Over",
     "who": "Chris Brooks",
     "point": 11.5,
-    "price": -117,
+    "price": -116,
     "book": "DraftKings"
    },
    {
@@ -27132,7 +27116,7 @@
     "side": "Chicago Bears",
     "who": null,
     "point": -27.5,
-    "price": 1500,
+    "price": 1700,
     "book": "FanDuel"
    },
    {
@@ -27196,7 +27180,7 @@
     "side": "Chicago Bears",
     "who": null,
     "point": -19.5,
-    "price": 700,
+    "price": 750,
     "book": "FanDuel"
    },
    {
@@ -27228,7 +27212,7 @@
     "side": "Chicago Bears",
     "who": null,
     "point": -15.5,
-    "price": 450,
+    "price": 440,
     "book": "FanDuel"
    },
    {
@@ -27236,7 +27220,7 @@
     "side": "Chicago Bears",
     "who": null,
     "point": -14.5,
-    "price": 420,
+    "price": 400,
     "book": "FanDuel"
    },
    {
@@ -27244,7 +27228,7 @@
     "side": "Chicago Bears",
     "who": null,
     "point": -13.5,
-    "price": 350,
+    "price": 340,
     "book": "FanDuel"
    },
    {
@@ -27284,7 +27268,7 @@
     "side": "Chicago Bears",
     "who": null,
     "point": -8.5,
-    "price": 220,
+    "price": 215,
     "book": "FanDuel"
    },
    {
@@ -27300,7 +27284,7 @@
     "side": "Chicago Bears",
     "who": null,
     "point": -6.5,
-    "price": 144,
+    "price": 142,
     "book": "FanDuel"
    },
    {
@@ -27316,7 +27300,7 @@
     "side": "Chicago Bears",
     "who": null,
     "point": -4.5,
-    "price": 110,
+    "price": 112,
     "book": "FanDuel"
    },
    {
@@ -27332,7 +27316,7 @@
     "side": "Chicago Bears",
     "who": null,
     "point": -2.5,
-    "price": -146,
+    "price": -142,
     "book": "FanDuel"
    },
    {
@@ -27340,7 +27324,7 @@
     "side": "Chicago Bears",
     "who": null,
     "point": -1.5,
-    "price": -164,
+    "price": -162,
     "book": "FanDuel"
    },
    {
@@ -27356,7 +27340,7 @@
     "side": "Chicago Bears",
     "who": null,
     "point": 2.5,
-    "price": -235,
+    "price": -230,
     "book": "FanDuel"
    },
    {
@@ -27372,7 +27356,7 @@
     "side": "Chicago Bears",
     "who": null,
     "point": 4.5,
-    "price": -390,
+    "price": -370,
     "book": "FanDuel"
    },
    {
@@ -27380,7 +27364,7 @@
     "side": "Chicago Bears",
     "who": null,
     "point": 5.5,
-    "price": -430,
+    "price": -410,
     "book": "FanDuel"
    },
    {
@@ -27388,7 +27372,7 @@
     "side": "Chicago Bears",
     "who": null,
     "point": 6.5,
-    "price": -520,
+    "price": -500,
     "book": "FanDuel"
    },
    {
@@ -27396,7 +27380,7 @@
     "side": "Chicago Bears",
     "who": null,
     "point": 7.5,
-    "price": -720,
+    "price": -700,
     "book": "FanDuel"
    },
    {
@@ -27404,7 +27388,7 @@
     "side": "Chicago Bears",
     "who": null,
     "point": 8.5,
-    "price": -900,
+    "price": -850,
     "book": "FanDuel"
    },
    {
@@ -27412,7 +27396,7 @@
     "side": "Chicago Bears",
     "who": null,
     "point": 9.5,
-    "price": -1000,
+    "price": -950,
     "book": "FanDuel"
    },
    {
@@ -27420,7 +27404,7 @@
     "side": "Chicago Bears",
     "who": null,
     "point": 10.5,
-    "price": -1200,
+    "price": -1100,
     "book": "FanDuel"
    },
    {
@@ -27468,7 +27452,7 @@
     "side": "Chicago Bears",
     "who": null,
     "point": 16.5,
-    "price": -4000,
+    "price": -3500,
     "book": "FanDuel"
    },
    {
@@ -27476,7 +27460,7 @@
     "side": "Chicago Bears",
     "who": null,
     "point": 17.5,
-    "price": -5000,
+    "price": -4500,
     "book": "FanDuel"
    },
    {
@@ -27484,7 +27468,7 @@
     "side": "Chicago Bears",
     "who": null,
     "point": 18.5,
-    "price": -6000,
+    "price": -5000,
     "book": "FanDuel"
    },
    {
@@ -27532,7 +27516,7 @@
     "side": "Green Bay Packers",
     "who": null,
     "point": 28.5,
-    "price": -10000,
+    "price": -20000,
     "book": "FanDuel"
    },
    {
@@ -27540,7 +27524,7 @@
     "side": "Green Bay Packers",
     "who": null,
     "point": 27.5,
-    "price": -7000,
+    "price": -10000,
     "book": "FanDuel"
    },
    {
@@ -27604,7 +27588,7 @@
     "side": "Green Bay Packers",
     "who": null,
     "point": 19.5,
-    "price": -1450,
+    "price": -1600,
     "book": "FanDuel"
    },
    {
@@ -27636,7 +27620,7 @@
     "side": "Green Bay Packers",
     "who": null,
     "point": 15.5,
-    "price": -720,
+    "price": -700,
     "book": "FanDuel"
    },
    {
@@ -27644,7 +27628,7 @@
     "side": "Green Bay Packers",
     "who": null,
     "point": 14.5,
-    "price": -650,
+    "price": -620,
     "book": "FanDuel"
    },
    {
@@ -27652,7 +27636,7 @@
     "side": "Green Bay Packers",
     "who": null,
     "point": 13.5,
-    "price": -520,
+    "price": -500,
     "book": "FanDuel"
    },
    {
@@ -27692,7 +27676,7 @@
     "side": "Green Bay Packers",
     "who": null,
     "point": 8.5,
-    "price": -295,
+    "price": -290,
     "book": "FanDuel"
    },
    {
@@ -27708,7 +27692,7 @@
     "side": "Green Bay Packers",
     "who": null,
     "point": 6.5,
-    "price": -186,
+    "price": -184,
     "book": "FanDuel"
    },
    {
@@ -27724,7 +27708,7 @@
     "side": "Green Bay Packers",
     "who": null,
     "point": 4.5,
-    "price": -140,
+    "price": -142,
     "book": "FanDuel"
    },
    {
@@ -27740,7 +27724,7 @@
     "side": "Green Bay Packers",
     "who": null,
     "point": 2.5,
-    "price": 114,
+    "price": 112,
     "book": "FanDuel"
    },
    {
@@ -27748,7 +27732,7 @@
     "side": "Green Bay Packers",
     "who": null,
     "point": 1.5,
-    "price": 128,
+    "price": 126,
     "book": "FanDuel"
    },
    {
@@ -27764,7 +27748,7 @@
     "side": "Green Bay Packers",
     "who": null,
     "point": -2.5,
-    "price": 180,
+    "price": 176,
     "book": "FanDuel"
    },
    {
@@ -27788,7 +27772,7 @@
     "side": "Green Bay Packers",
     "who": null,
     "point": -5.5,
-    "price": 300,
+    "price": 290,
     "book": "FanDuel"
    },
    {
@@ -27796,7 +27780,7 @@
     "side": "Green Bay Packers",
     "who": null,
     "point": -6.5,
-    "price": 350,
+    "price": 340,
     "book": "FanDuel"
    },
    {
@@ -27804,7 +27788,7 @@
     "side": "Green Bay Packers",
     "who": null,
     "point": -7.5,
-    "price": 450,
+    "price": 440,
     "book": "FanDuel"
    },
    {
@@ -27812,7 +27796,7 @@
     "side": "Green Bay Packers",
     "who": null,
     "point": -8.5,
-    "price": 520,
+    "price": 500,
     "book": "FanDuel"
    },
    {
@@ -27820,7 +27804,7 @@
     "side": "Green Bay Packers",
     "who": null,
     "point": -9.5,
-    "price": 560,
+    "price": 540,
     "book": "FanDuel"
    },
    {
@@ -27828,7 +27812,7 @@
     "side": "Green Bay Packers",
     "who": null,
     "point": -10.5,
-    "price": 630,
+    "price": 600,
     "book": "FanDuel"
    },
    {
@@ -27876,7 +27860,7 @@
     "side": "Green Bay Packers",
     "who": null,
     "point": -16.5,
-    "price": 1100,
+    "price": 1060,
     "book": "FanDuel"
    },
    {
@@ -27884,7 +27868,7 @@
     "side": "Green Bay Packers",
     "who": null,
     "point": -17.5,
-    "price": 1300,
+    "price": 1200,
     "book": "FanDuel"
    },
    {
@@ -27900,7 +27884,7 @@
     "side": "Green Bay Packers",
     "who": null,
     "point": -19.5,
-    "price": 1500,
+    "price": 1400,
     "book": "FanDuel"
    },
    {
@@ -28020,7 +28004,7 @@
     "side": "Over",
     "who": null,
     "point": 32.5,
-    "price": -1400,
+    "price": -1200,
     "book": "FanDuel"
    },
    {
@@ -28028,7 +28012,7 @@
     "side": "Over",
     "who": null,
     "point": 33.5,
-    "price": -1000,
+    "price": -950,
     "book": "FanDuel"
    },
    {
@@ -28036,7 +28020,7 @@
     "side": "Over",
     "who": null,
     "point": 34.5,
-    "price": -800,
+    "price": -770,
     "book": "FanDuel"
    },
    {
@@ -28044,7 +28028,7 @@
     "side": "Over",
     "who": null,
     "point": 35.5,
-    "price": -700,
+    "price": -670,
     "book": "FanDuel"
    },
    {
@@ -28052,7 +28036,7 @@
     "side": "Over",
     "who": null,
     "point": 36.5,
-    "price": -590,
+    "price": -560,
     "book": "FanDuel"
    },
    {
@@ -28068,7 +28052,7 @@
     "side": "Over",
     "who": null,
     "point": 38.5,
-    "price": -410,
+    "price": -400,
     "book": "FanDuel"
    },
    {
@@ -28100,7 +28084,7 @@
     "side": "Over",
     "who": null,
     "point": 42.5,
-    "price": -240,
+    "price": -235,
     "book": "FanDuel"
    },
    {
@@ -28108,7 +28092,7 @@
     "side": "Over",
     "who": null,
     "point": 43.5,
-    "price": -205,
+    "price": -200,
     "book": "FanDuel"
    },
    {
@@ -28116,7 +28100,7 @@
     "side": "Over",
     "who": null,
     "point": 44.5,
-    "price": -178,
+    "price": -174,
     "book": "FanDuel"
    },
    {
@@ -28124,7 +28108,7 @@
     "side": "Over",
     "who": null,
     "point": 45.5,
-    "price": -158,
+    "price": -156,
     "book": "FanDuel"
    },
    {
@@ -28140,7 +28124,7 @@
     "side": "Over",
     "who": null,
     "point": 47.5,
-    "price": -120,
+    "price": -118,
     "book": "FanDuel"
    },
    {
@@ -28148,7 +28132,7 @@
     "side": "Over",
     "who": null,
     "point": 48.5,
-    "price": -108,
+    "price": -106,
     "book": "FanDuel"
    },
    {
@@ -28156,7 +28140,7 @@
     "side": "Over",
     "who": null,
     "point": 49.5,
-    "price": 104,
+    "price": 108,
     "book": "FanDuel"
    },
    {
@@ -28164,7 +28148,7 @@
     "side": "Over",
     "who": null,
     "point": 50.5,
-    "price": 118,
+    "price": 122,
     "book": "FanDuel"
    },
    {
@@ -28172,7 +28156,7 @@
     "side": "Over",
     "who": null,
     "point": 51.5,
-    "price": 136,
+    "price": 140,
     "book": "FanDuel"
    },
    {
@@ -28180,7 +28164,7 @@
     "side": "Over",
     "who": null,
     "point": 52.5,
-    "price": 152,
+    "price": 154,
     "book": "FanDuel"
    },
    {
@@ -28188,7 +28172,7 @@
     "side": "Over",
     "who": null,
     "point": 53.5,
-    "price": 168,
+    "price": 172,
     "book": "FanDuel"
    },
    {
@@ -28196,7 +28180,7 @@
     "side": "Over",
     "who": null,
     "point": 54.5,
-    "price": 190,
+    "price": 196,
     "book": "FanDuel"
    },
    {
@@ -28220,7 +28204,7 @@
     "side": "Over",
     "who": null,
     "point": 57.5,
-    "price": 265,
+    "price": 280,
     "book": "FanDuel"
    },
    {
@@ -28236,7 +28220,7 @@
     "side": "Over",
     "who": null,
     "point": 59.5,
-    "price": 330,
+    "price": 340,
     "book": "FanDuel"
    },
    {
@@ -28252,7 +28236,7 @@
     "side": "Over",
     "who": null,
     "point": 61.5,
-    "price": 420,
+    "price": 430,
     "book": "FanDuel"
    },
    {
@@ -28300,7 +28284,7 @@
     "side": "Over",
     "who": null,
     "point": 67.5,
-    "price": 870,
+    "price": 830,
     "book": "FanDuel"
    },
    {
@@ -28388,7 +28372,7 @@
     "side": "Over",
     "who": null,
     "point": 78.5,
-    "price": 2200,
+    "price": 2500,
     "book": "FanDuel"
    },
    {
@@ -28420,7 +28404,7 @@
     "side": "Under",
     "who": null,
     "point": 23.5,
-    "price": 1800,
+    "price": 1700,
     "book": "FanDuel"
    },
    {
@@ -28492,7 +28476,7 @@
     "side": "Under",
     "who": null,
     "point": 32.5,
-    "price": 680,
+    "price": 630,
     "book": "FanDuel"
    },
    {
@@ -28500,7 +28484,7 @@
     "side": "Under",
     "who": null,
     "point": 33.5,
-    "price": 560,
+    "price": 540,
     "book": "FanDuel"
    },
    {
@@ -28508,7 +28492,7 @@
     "side": "Under",
     "who": null,
     "point": 34.5,
-    "price": 480,
+    "price": 470,
     "book": "FanDuel"
    },
    {
@@ -28516,7 +28500,7 @@
     "side": "Under",
     "who": null,
     "point": 35.5,
-    "price": 440,
+    "price": 430,
     "book": "FanDuel"
    },
    {
@@ -28540,7 +28524,7 @@
     "side": "Under",
     "who": null,
     "point": 38.5,
-    "price": 290,
+    "price": 285,
     "book": "FanDuel"
    },
    {
@@ -28572,7 +28556,7 @@
     "side": "Under",
     "who": null,
     "point": 42.5,
-    "price": 182,
+    "price": 180,
     "book": "FanDuel"
    },
    {
@@ -28580,7 +28564,7 @@
     "side": "Under",
     "who": null,
     "point": 43.5,
-    "price": 158,
+    "price": 154,
     "book": "FanDuel"
    },
    {
@@ -28588,7 +28572,7 @@
     "side": "Under",
     "who": null,
     "point": 44.5,
-    "price": 138,
+    "price": 136,
     "book": "FanDuel"
    },
    {
@@ -28596,7 +28580,7 @@
     "side": "Under",
     "who": null,
     "point": 45.5,
-    "price": 124,
+    "price": 122,
     "book": "FanDuel"
    },
    {
@@ -28612,7 +28596,7 @@
     "side": "Under",
     "who": null,
     "point": 47.5,
-    "price": -106,
+    "price": -108,
     "book": "FanDuel"
    },
    {
@@ -28620,7 +28604,7 @@
     "side": "Under",
     "who": null,
     "point": 48.5,
-    "price": -118,
+    "price": -120,
     "book": "FanDuel"
    },
    {
@@ -28628,7 +28612,7 @@
     "side": "Under",
     "who": null,
     "point": 49.5,
-    "price": -132,
+    "price": -138,
     "book": "FanDuel"
    },
    {
@@ -28636,7 +28620,7 @@
     "side": "Under",
     "who": null,
     "point": 50.5,
-    "price": -150,
+    "price": -156,
     "book": "FanDuel"
    },
    {
@@ -28644,7 +28628,7 @@
     "side": "Under",
     "who": null,
     "point": 51.5,
-    "price": -178,
+    "price": -180,
     "book": "FanDuel"
    },
    {
@@ -28652,7 +28636,7 @@
     "side": "Under",
     "who": null,
     "point": 52.5,
-    "price": -196,
+    "price": -200,
     "book": "FanDuel"
    },
    {
@@ -28660,7 +28644,7 @@
     "side": "Under",
     "who": null,
     "point": 53.5,
-    "price": -220,
+    "price": -225,
     "book": "FanDuel"
    },
    {
@@ -28668,7 +28652,7 @@
     "side": "Under",
     "who": null,
     "point": 54.5,
-    "price": -250,
+    "price": -260,
     "book": "FanDuel"
    },
    {
@@ -28692,7 +28676,7 @@
     "side": "Under",
     "who": null,
     "point": 57.5,
-    "price": -370,
+    "price": -390,
     "book": "FanDuel"
    },
    {
@@ -28708,7 +28692,7 @@
     "side": "Under",
     "who": null,
     "point": 59.5,
-    "price": -480,
+    "price": -500,
     "book": "FanDuel"
    },
    {
@@ -28724,7 +28708,7 @@
     "side": "Under",
     "who": null,
     "point": 61.5,
-    "price": -650,
+    "price": -670,
     "book": "FanDuel"
    },
    {
@@ -28868,7 +28852,7 @@
     "side": "Yes",
     "who": "Josh Jacobs",
     "point": null,
-    "price": -135,
+    "price": -130,
     "book": "FanDuel"
    },
    {
@@ -28948,7 +28932,7 @@
     "side": "Yes",
     "who": "Kalif Raymond",
     "point": null,
-    "price": 480,
+    "price": 490,
     "book": "FanDuel"
    },
    {
@@ -28970,7 +28954,15 @@
    {
     "market": "player_anytime_td",
     "side": "Yes",
-    "who": "Green Bay Packers Defense",
+    "who": "Chicago Bears Defense",
+    "point": null,
+    "price": 750,
+    "book": "FanDuel"
+   },
+   {
+    "market": "player_anytime_td",
+    "side": "Yes",
+    "who": "Chris Brooks",
     "point": null,
     "price": 800,
     "book": "FanDuel"
@@ -28978,7 +28970,7 @@
    {
     "market": "player_anytime_td",
     "side": "Yes",
-    "who": "Chicago Bears Defense",
+    "who": "Green Bay Packers Defense",
     "point": null,
     "price": 800,
     "book": "FanDuel"
@@ -28988,15 +28980,7 @@
     "side": "Yes",
     "who": "Jordan Love",
     "point": null,
-    "price": 850,
-    "book": "FanDuel"
-   },
-   {
-    "market": "player_anytime_td",
-    "side": "Yes",
-    "who": "Chris Brooks",
-    "point": null,
-    "price": 950,
+    "price": 800,
     "book": "FanDuel"
    },
    {
@@ -29018,25 +29002,9 @@
    {
     "market": "player_anytime_td",
     "side": "Yes",
-    "who": "Hayden Large",
-    "point": null,
-    "price": 1600,
-    "book": "FanDuel"
-   },
-   {
-    "market": "player_anytime_td",
-    "side": "Yes",
-    "who": "Qadir Ismail",
-    "point": null,
-    "price": 1600,
-    "book": "FanDuel"
-   },
-   {
-    "market": "player_anytime_td",
-    "side": "Yes",
     "who": "Bo Melton",
     "point": null,
-    "price": 1700,
+    "price": 1500,
     "book": "FanDuel"
    },
    {
@@ -29044,31 +29012,23 @@
     "side": "Yes",
     "who": "Tanner Arkin",
     "point": null,
+    "price": 1500,
+    "book": "FanDuel"
+   },
+   {
+    "market": "player_anytime_td",
+    "side": "Yes",
+    "who": "Hayden Large",
+    "point": null,
     "price": 1700,
     "book": "FanDuel"
    },
    {
     "market": "player_anytime_td",
     "side": "Yes",
-    "who": "Skyy Moore",
+    "who": "Qadir Ismail",
     "point": null,
-    "price": 2000,
-    "book": "FanDuel"
-   },
-   {
-    "market": "player_anytime_td",
-    "side": "Yes",
-    "who": "Kaleb Johnson",
-    "point": null,
-    "price": 2500,
-    "book": "FanDuel"
-   },
-   {
-    "market": "player_anytime_td",
-    "side": "Yes",
-    "who": "MarShawn Lloyd",
-    "point": null,
-    "price": 2500,
+    "price": 1700,
     "book": "FanDuel"
    },
    {
@@ -29076,13 +29036,37 @@
     "side": "Yes",
     "who": "Jahdae Walker",
     "point": null,
-    "price": 2700,
+    "price": 2500,
+    "book": "FanDuel"
+   },
+   {
+    "market": "player_anytime_td",
+    "side": "Yes",
+    "who": "Skyy Moore",
+    "point": null,
+    "price": 2500,
+    "book": "FanDuel"
+   },
+   {
+    "market": "player_anytime_td",
+    "side": "Yes",
+    "who": "Kaleb Johnson",
+    "point": null,
+    "price": 3000,
     "book": "FanDuel"
    },
    {
     "market": "player_anytime_td",
     "side": "Yes",
     "who": "J. Michael Sturdivant",
+    "point": null,
+    "price": 3000,
+    "book": "FanDuel"
+   },
+   {
+    "market": "player_anytime_td",
+    "side": "Yes",
+    "who": "MarShawn Lloyd",
     "point": null,
     "price": 3000,
     "book": "FanDuel"
@@ -29106,32 +29090,32 @@
    {
     "market": "player_pass_yds",
     "side": "Over",
-    "who": "Caleb Williams",
-    "point": 231.5,
+    "who": "Jordan Love",
+    "point": 261.5,
     "price": -113,
     "book": "FanDuel"
    },
    {
     "market": "player_pass_yds",
     "side": "Under",
-    "who": "Caleb Williams",
-    "point": 231.5,
+    "who": "Jordan Love",
+    "point": 261.5,
     "price": -113,
     "book": "FanDuel"
    },
    {
     "market": "player_pass_yds",
     "side": "Over",
-    "who": "Jordan Love",
-    "point": 261.5,
+    "who": "Caleb Williams",
+    "point": 231.5,
     "price": -113,
     "book": "FanDuel"
    },
    {
     "market": "player_pass_yds",
     "side": "Under",
-    "who": "Jordan Love",
-    "point": 261.5,
+    "who": "Caleb Williams",
+    "point": 231.5,
     "price": -113,
     "book": "FanDuel"
    },
@@ -29491,16 +29475,16 @@
     "market": "player_rush_yds",
     "side": "Over",
     "who": "Jordan Love",
-    "point": 4.5,
-    "price": -128,
+    "point": 6.5,
+    "price": -113,
     "book": "FanDuel"
    },
    {
     "market": "player_rush_yds",
     "side": "Under",
     "who": "Jordan Love",
-    "point": 4.5,
-    "price": 100,
+    "point": 6.5,
+    "price": -113,
     "book": "FanDuel"
    },
    {
@@ -29518,14 +29502,6 @@
     "point": 55.5,
     "price": -113,
     "book": "FanDuel"
-   },
-   {
-    "market": "alternate_spreads",
-    "side": "Chicago Bears",
-    "who": null,
-    "point": -13.0,
-    "price": 300,
-    "book": "theScore Bet"
    },
    {
     "market": "alternate_spreads",
@@ -29588,7 +29564,7 @@
     "side": "Chicago Bears",
     "who": null,
     "point": -7.5,
-    "price": 180,
+    "price": 185,
     "book": "theScore Bet"
    },
    {
@@ -29596,7 +29572,7 @@
     "side": "Chicago Bears",
     "who": null,
     "point": -7.0,
-    "price": 165,
+    "price": 170,
     "book": "theScore Bet"
    },
    {
@@ -29612,7 +29588,7 @@
     "side": "Chicago Bears",
     "who": null,
     "point": -6.0,
-    "price": 130,
+    "price": 135,
     "book": "theScore Bet"
    },
    {
@@ -29620,7 +29596,7 @@
     "side": "Chicago Bears",
     "who": null,
     "point": -5.5,
-    "price": 120,
+    "price": 125,
     "book": "theScore Bet"
    },
    {
@@ -29628,7 +29604,7 @@
     "side": "Chicago Bears",
     "who": null,
     "point": -4.5,
-    "price": 110,
+    "price": 115,
     "book": "theScore Bet"
    },
    {
@@ -29643,8 +29619,8 @@
     "market": "alternate_spreads",
     "side": "Chicago Bears",
     "who": null,
-    "point": -3.0,
-    "price": -120,
+    "point": -3.5,
+    "price": 100,
     "book": "theScore Bet"
    },
    {
@@ -29676,7 +29652,7 @@
     "side": "Chicago Bears",
     "who": null,
     "point": 2.5,
-    "price": -265,
+    "price": -250,
     "book": "theScore Bet"
    },
    {
@@ -29708,7 +29684,7 @@
     "side": "Chicago Bears",
     "who": null,
     "point": 4.5,
-    "price": -475,
+    "price": -450,
     "book": "theScore Bet"
    },
    {
@@ -29724,7 +29700,7 @@
     "side": "Chicago Bears",
     "who": null,
     "point": 6.0,
-    "price": -625,
+    "price": -575,
     "book": "theScore Bet"
    },
    {
@@ -29780,7 +29756,7 @@
     "side": "Chicago Bears",
     "who": null,
     "point": 10.0,
-    "price": -2000,
+    "price": -1600,
     "book": "theScore Bet"
    },
    {
@@ -29805,22 +29781,6 @@
     "who": null,
     "point": 12.5,
     "price": -4000,
-    "book": "theScore Bet"
-   },
-   {
-    "market": "alternate_spreads",
-    "side": "Chicago Bears",
-    "who": null,
-    "point": 13.0,
-    "price": -5000,
-    "book": "theScore Bet"
-   },
-   {
-    "market": "alternate_spreads",
-    "side": "Green Bay Packers",
-    "who": null,
-    "point": 13.0,
-    "price": -450,
     "book": "theScore Bet"
    },
    {
@@ -29884,7 +29844,7 @@
     "side": "Green Bay Packers",
     "who": null,
     "point": 7.5,
-    "price": -225,
+    "price": -240,
     "book": "theScore Bet"
    },
    {
@@ -29892,7 +29852,7 @@
     "side": "Green Bay Packers",
     "who": null,
     "point": 7.0,
-    "price": -210,
+    "price": -215,
     "book": "theScore Bet"
    },
    {
@@ -29916,7 +29876,7 @@
     "side": "Green Bay Packers",
     "who": null,
     "point": 5.5,
-    "price": -150,
+    "price": -155,
     "book": "theScore Bet"
    },
    {
@@ -29924,7 +29884,7 @@
     "side": "Green Bay Packers",
     "who": null,
     "point": 4.5,
-    "price": -135,
+    "price": -140,
     "book": "theScore Bet"
    },
    {
@@ -29939,8 +29899,8 @@
     "market": "alternate_spreads",
     "side": "Green Bay Packers",
     "who": null,
-    "point": 3.0,
-    "price": 100,
+    "point": 3.5,
+    "price": -120,
     "book": "theScore Bet"
    },
    {
@@ -29972,7 +29932,7 @@
     "side": "Green Bay Packers",
     "who": null,
     "point": -2.5,
-    "price": 200,
+    "price": 195,
     "book": "theScore Bet"
    },
    {
@@ -30004,7 +29964,7 @@
     "side": "Green Bay Packers",
     "who": null,
     "point": -4.5,
-    "price": 320,
+    "price": 300,
     "book": "theScore Bet"
    },
    {
@@ -30020,7 +29980,7 @@
     "side": "Green Bay Packers",
     "who": null,
     "point": -6.0,
-    "price": 385,
+    "price": 365,
     "book": "theScore Bet"
    },
    {
@@ -30076,7 +30036,7 @@
     "side": "Green Bay Packers",
     "who": null,
     "point": -10.0,
-    "price": 700,
+    "price": 650,
     "book": "theScore Bet"
    },
    {
@@ -30104,19 +30064,11 @@
     "book": "theScore Bet"
    },
    {
-    "market": "alternate_spreads",
-    "side": "Green Bay Packers",
-    "who": null,
-    "point": -13.0,
-    "price": 1000,
-    "book": "theScore Bet"
-   },
-   {
     "market": "alternate_totals",
     "side": "Over",
     "who": null,
     "point": 58.5,
-    "price": 300,
+    "price": 290,
     "book": "theScore Bet"
    },
    {
@@ -30124,7 +30076,7 @@
     "side": "Over",
     "who": null,
     "point": 57.5,
-    "price": 260,
+    "price": 270,
     "book": "theScore Bet"
    },
    {
@@ -30140,7 +30092,7 @@
     "side": "Over",
     "who": null,
     "point": 55.5,
-    "price": 220,
+    "price": 215,
     "book": "theScore Bet"
    },
    {
@@ -30164,7 +30116,7 @@
     "side": "Over",
     "who": null,
     "point": 52.5,
-    "price": 150,
+    "price": 145,
     "book": "theScore Bet"
    },
    {
@@ -30196,7 +30148,7 @@
     "side": "Over",
     "who": null,
     "point": 47.5,
-    "price": -120,
+    "price": -125,
     "book": "theScore Bet"
    },
    {
@@ -30204,7 +30156,7 @@
     "side": "Over",
     "who": null,
     "point": 46.5,
-    "price": -145,
+    "price": -150,
     "book": "theScore Bet"
    },
    {
@@ -30252,7 +30204,7 @@
     "side": "Over",
     "who": null,
     "point": 40.5,
-    "price": -340,
+    "price": -360,
     "book": "theScore Bet"
    },
    {
@@ -30260,7 +30212,7 @@
     "side": "Over",
     "who": null,
     "point": 39.5,
-    "price": -390,
+    "price": -400,
     "book": "theScore Bet"
    },
    {
@@ -30276,7 +30228,7 @@
     "side": "Under",
     "who": null,
     "point": 58.5,
-    "price": -450,
+    "price": -420,
     "book": "theScore Bet"
    },
    {
@@ -30284,7 +30236,7 @@
     "side": "Under",
     "who": null,
     "point": 57.5,
-    "price": -375,
+    "price": -390,
     "book": "theScore Bet"
    },
    {
@@ -30300,7 +30252,7 @@
     "side": "Under",
     "who": null,
     "point": 55.5,
-    "price": -300,
+    "price": -290,
     "book": "theScore Bet"
    },
    {
@@ -30324,7 +30276,7 @@
     "side": "Under",
     "who": null,
     "point": 52.5,
-    "price": -195,
+    "price": -190,
     "book": "theScore Bet"
    },
    {
@@ -30356,7 +30308,7 @@
     "side": "Under",
     "who": null,
     "point": 47.5,
-    "price": 100,
+    "price": 105,
     "book": "theScore Bet"
    },
    {
@@ -30364,7 +30316,7 @@
     "side": "Under",
     "who": null,
     "point": 46.5,
-    "price": 115,
+    "price": 120,
     "book": "theScore Bet"
    },
    {
@@ -30412,7 +30364,7 @@
     "side": "Under",
     "who": null,
     "point": 40.5,
-    "price": 240,
+    "price": 250,
     "book": "theScore Bet"
    },
    {
@@ -30420,7 +30372,7 @@
     "side": "Under",
     "who": null,
     "point": 39.5,
-    "price": 270,
+    "price": 280,
     "book": "theScore Bet"
    },
    {
@@ -30483,16 +30435,16 @@
     "market": "player_reception_yds",
     "side": "Over",
     "who": "Christian Watson",
-    "point": 74.5,
-    "price": -120,
+    "point": 69.5,
+    "price": -125,
     "book": "theScore Bet"
    },
    {
     "market": "player_reception_yds",
     "side": "Under",
     "who": "Christian Watson",
-    "point": 74.5,
-    "price": -110,
+    "point": 69.5,
+    "price": -105,
     "book": "theScore Bet"
    },
    {
@@ -30660,7 +30612,7 @@
     "side": "Over",
     "who": "Kyle Monangai",
     "point": 6.5,
-    "price": -105,
+    "price": 100,
     "book": "theScore Bet"
    },
    {
@@ -30668,7 +30620,7 @@
     "side": "Under",
     "who": "Kyle Monangai",
     "point": 6.5,
-    "price": -125,
+    "price": -130,
     "book": "theScore Bet"
    },
    {
@@ -30771,16 +30723,16 @@
     "market": "player_rush_yds",
     "side": "Over",
     "who": "Jordan Love",
-    "point": 3.5,
-    "price": -160,
+    "point": 8.5,
+    "price": 130,
     "book": "theScore Bet"
    },
    {
     "market": "player_rush_yds",
     "side": "Under",
     "who": "Jordan Love",
-    "point": 3.5,
-    "price": 125,
+    "point": 8.5,
+    "price": -170,
     "book": "theScore Bet"
    },
    {
@@ -30804,7 +30756,7 @@
     "side": "Over",
     "who": "Luther Burden III",
     "point": 2.5,
-    "price": 125,
+    "price": 120,
     "book": "theScore Bet"
    },
    {
@@ -30812,7 +30764,7 @@
     "side": "Under",
     "who": "Luther Burden III",
     "point": 2.5,
-    "price": -160,
+    "price": -155,
     "book": "theScore Bet"
    },
    {
@@ -30860,7 +30812,7 @@
     "side": "Chicago Bears",
     "who": null,
     "point": -2.5,
-    "price": -150,
+    "price": -145,
     "book": "BetMGM"
    },
    {
@@ -30892,7 +30844,7 @@
     "side": "Chicago Bears",
     "who": null,
     "point": -6.5,
-    "price": 138,
+    "price": 135,
     "book": "BetMGM"
    },
    {
@@ -30940,7 +30892,7 @@
     "side": "Chicago Bears",
     "who": null,
     "point": 1.0,
-    "price": -220,
+    "price": -210,
     "book": "BetMGM"
    },
    {
@@ -30948,7 +30900,7 @@
     "side": "Chicago Bears",
     "who": null,
     "point": -8.5,
-    "price": 210,
+    "price": 200,
     "book": "BetMGM"
    },
    {
@@ -30980,7 +30932,7 @@
     "side": "Chicago Bears",
     "who": null,
     "point": -9.5,
-    "price": 220,
+    "price": 210,
     "book": "BetMGM"
    },
    {
@@ -31004,7 +30956,7 @@
     "side": "Chicago Bears",
     "who": null,
     "point": 3.0,
-    "price": -325,
+    "price": -300,
     "book": "BetMGM"
    },
    {
@@ -31052,7 +31004,7 @@
     "side": "Chicago Bears",
     "who": null,
     "point": 4.5,
-    "price": -425,
+    "price": -400,
     "book": "BetMGM"
    },
    {
@@ -31108,7 +31060,7 @@
     "side": "Chicago Bears",
     "who": null,
     "point": 6.5,
-    "price": -550,
+    "price": -525,
     "book": "BetMGM"
    },
    {
@@ -31124,7 +31076,7 @@
     "side": "Chicago Bears",
     "who": null,
     "point": -13.5,
-    "price": 340,
+    "price": 350,
     "book": "BetMGM"
    },
    {
@@ -31140,7 +31092,7 @@
     "side": "Chicago Bears",
     "who": null,
     "point": 7.5,
-    "price": -750,
+    "price": -700,
     "book": "BetMGM"
    },
    {
@@ -31188,7 +31140,7 @@
     "side": "Green Bay Packers",
     "who": null,
     "point": 2.5,
-    "price": 115,
+    "price": 110,
     "book": "BetMGM"
    },
    {
@@ -31212,7 +31164,7 @@
     "side": "Green Bay Packers",
     "who": null,
     "point": 5.5,
-    "price": -160,
+    "price": -155,
     "book": "BetMGM"
    },
    {
@@ -31276,7 +31228,7 @@
     "side": "Green Bay Packers",
     "who": null,
     "point": 8.5,
-    "price": -285,
+    "price": -275,
     "book": "BetMGM"
    },
    {
@@ -31284,7 +31236,7 @@
     "side": "Green Bay Packers",
     "who": null,
     "point": -1.5,
-    "price": 170,
+    "price": 165,
     "book": "BetMGM"
    },
    {
@@ -31316,7 +31268,7 @@
     "side": "Green Bay Packers",
     "who": null,
     "point": -2.5,
-    "price": 188,
+    "price": 185,
     "book": "BetMGM"
    },
    {
@@ -31372,7 +31324,7 @@
     "side": "Green Bay Packers",
     "who": null,
     "point": -4.0,
-    "price": 280,
+    "price": 275,
     "book": "BetMGM"
    },
    {
@@ -31412,7 +31364,7 @@
     "side": "Green Bay Packers",
     "who": null,
     "point": -5.5,
-    "price": 320,
+    "price": 310,
     "book": "BetMGM"
    },
    {
@@ -31428,7 +31380,7 @@
     "side": "Green Bay Packers",
     "who": null,
     "point": -6.0,
-    "price": 360,
+    "price": 350,
     "book": "BetMGM"
    },
    {
@@ -31476,7 +31428,7 @@
     "side": "Over",
     "who": null,
     "point": 48.5,
-    "price": -110,
+    "price": -108,
     "book": "BetMGM"
    },
    {
@@ -31628,7 +31580,7 @@
     "side": "Over",
     "who": null,
     "point": 54.0,
-    "price": 165,
+    "price": 170,
     "book": "BetMGM"
    },
    {
@@ -31636,7 +31588,7 @@
     "side": "Over",
     "who": null,
     "point": 44.0,
-    "price": -200,
+    "price": -190,
     "book": "BetMGM"
    },
    {
@@ -31652,7 +31604,7 @@
     "side": "Over",
     "who": null,
     "point": 55.0,
-    "price": 190,
+    "price": 195,
     "book": "BetMGM"
    },
    {
@@ -31716,7 +31668,7 @@
     "side": "Over",
     "who": null,
     "point": 56.5,
-    "price": 210,
+    "price": 220,
     "book": "BetMGM"
    },
    {
@@ -31724,7 +31676,7 @@
     "side": "Over",
     "who": null,
     "point": 57.0,
-    "price": 230,
+    "price": 240,
     "book": "BetMGM"
    },
    {
@@ -31788,7 +31740,7 @@
     "side": "Over",
     "who": null,
     "point": 38.5,
-    "price": -400,
+    "price": -375,
     "book": "BetMGM"
    },
    {
@@ -31796,7 +31748,7 @@
     "side": "Over",
     "who": null,
     "point": 38.0,
-    "price": -450,
+    "price": -425,
     "book": "BetMGM"
    },
    {
@@ -31820,7 +31772,7 @@
     "side": "Under",
     "who": null,
     "point": 49.5,
-    "price": -130,
+    "price": -135,
     "book": "BetMGM"
    },
    {
@@ -31844,7 +31796,7 @@
     "side": "Under",
     "who": null,
     "point": 47.5,
-    "price": -105,
+    "price": -108,
     "book": "BetMGM"
    },
    {
@@ -32020,7 +31972,7 @@
     "side": "Under",
     "who": null,
     "point": 56.0,
-    "price": -285,
+    "price": -295,
     "book": "BetMGM"
    },
    {
@@ -32036,7 +31988,7 @@
     "side": "Under",
     "who": null,
     "point": 41.5,
-    "price": 190,
+    "price": 188,
     "book": "BetMGM"
    },
    {
@@ -32068,7 +32020,7 @@
     "side": "Under",
     "who": null,
     "point": 57.5,
-    "price": -325,
+    "price": -350,
     "book": "BetMGM"
    },
    {
@@ -32124,7 +32076,7 @@
     "side": "Under",
     "who": null,
     "point": 38.0,
-    "price": 300,
+    "price": 290,
     "book": "BetMGM"
    },
    {
@@ -32332,7 +32284,7 @@
     "side": "Yes",
     "who": "Kaleb Johnson",
     "point": null,
-    "price": 2800,
+    "price": 2200,
     "book": "BetMGM"
    },
    {
@@ -32708,7 +32660,7 @@
     "side": "Over",
     "who": "Jordan Love",
     "point": 5.5,
-    "price": -110,
+    "price": -115,
     "book": "BetMGM"
    },
    {
@@ -32716,7 +32668,7 @@
     "side": "Under",
     "who": "Jordan Love",
     "point": 5.5,
-    "price": -120,
+    "price": -115,
     "book": "BetMGM"
    },
    {
@@ -32724,7 +32676,7 @@
     "side": "Chicago Bears",
     "who": null,
     "point": -5.0,
-    "price": 112,
+    "price": 116,
     "book": "BetRivers"
    },
    {
@@ -32732,7 +32684,7 @@
     "side": "Chicago Bears",
     "who": null,
     "point": -13.5,
-    "price": 335,
+    "price": 350,
     "book": "BetRivers"
    },
    {
@@ -32740,70 +32692,6 @@
     "side": "Chicago Bears",
     "who": null,
     "point": -11.0,
-    "price": 270,
-    "book": "BetRivers"
-   },
-   {
-    "market": "alternate_spreads",
-    "side": "Chicago Bears",
-    "who": null,
-    "point": -2.0,
-    "price": -167,
-    "book": "BetRivers"
-   },
-   {
-    "market": "alternate_spreads",
-    "side": "Chicago Bears",
-    "who": null,
-    "point": 4.5,
-    "price": -375,
-    "book": "BetRivers"
-   },
-   {
-    "market": "alternate_spreads",
-    "side": "Chicago Bears",
-    "who": null,
-    "point": -3.0,
-    "price": -125,
-    "book": "BetRivers"
-   },
-   {
-    "market": "alternate_spreads",
-    "side": "Chicago Bears",
-    "who": null,
-    "point": -4.0,
-    "price": 100,
-    "book": "BetRivers"
-   },
-   {
-    "market": "alternate_spreads",
-    "side": "Chicago Bears",
-    "who": null,
-    "point": -15.0,
-    "price": 440,
-    "book": "BetRivers"
-   },
-   {
-    "market": "alternate_spreads",
-    "side": "Chicago Bears",
-    "who": null,
-    "point": 4.0,
-    "price": -345,
-    "book": "BetRivers"
-   },
-   {
-    "market": "alternate_spreads",
-    "side": "Chicago Bears",
-    "who": null,
-    "point": -4.5,
-    "price": 106,
-    "book": "BetRivers"
-   },
-   {
-    "market": "alternate_spreads",
-    "side": "Chicago Bears",
-    "who": null,
-    "point": -11.5,
     "price": 280,
     "book": "BetRivers"
    },
@@ -32811,47 +32699,63 @@
     "market": "alternate_spreads",
     "side": "Chicago Bears",
     "who": null,
+    "point": -2.0,
+    "price": -159,
+    "book": "BetRivers"
+   },
+   {
+    "market": "alternate_spreads",
+    "side": "Chicago Bears",
+    "who": null,
+    "point": 4.5,
+    "price": -360,
+    "book": "BetRivers"
+   },
+   {
+    "market": "alternate_spreads",
+    "side": "Chicago Bears",
+    "who": null,
+    "point": -3.0,
+    "price": -121,
+    "book": "BetRivers"
+   },
+   {
+    "market": "alternate_spreads",
+    "side": "Chicago Bears",
+    "who": null,
+    "point": -4.0,
+    "price": 104,
+    "book": "BetRivers"
+   },
+   {
+    "market": "alternate_spreads",
+    "side": "Chicago Bears",
+    "who": null,
+    "point": 4.0,
+    "price": -335,
+    "book": "BetRivers"
+   },
+   {
+    "market": "alternate_spreads",
+    "side": "Chicago Bears",
+    "who": null,
+    "point": -4.5,
+    "price": 110,
+    "book": "BetRivers"
+   },
+   {
+    "market": "alternate_spreads",
+    "side": "Chicago Bears",
+    "who": null,
+    "point": -11.5,
+    "price": 290,
+    "book": "BetRivers"
+   },
+   {
+    "market": "alternate_spreads",
+    "side": "Chicago Bears",
+    "who": null,
     "point": -9.0,
-    "price": 210,
-    "book": "BetRivers"
-   },
-   {
-    "market": "alternate_spreads",
-    "side": "Chicago Bears",
-    "who": null,
-    "point": -5.5,
-    "price": 117,
-    "book": "BetRivers"
-   },
-   {
-    "market": "alternate_spreads",
-    "side": "Chicago Bears",
-    "who": null,
-    "point": -7.5,
-    "price": 175,
-    "book": "BetRivers"
-   },
-   {
-    "market": "alternate_spreads",
-    "side": "Chicago Bears",
-    "who": null,
-    "point": -8.5,
-    "price": 200,
-    "book": "BetRivers"
-   },
-   {
-    "market": "alternate_spreads",
-    "side": "Chicago Bears",
-    "who": null,
-    "point": 0.0,
-    "price": -200,
-    "book": "BetRivers"
-   },
-   {
-    "market": "alternate_spreads",
-    "side": "Chicago Bears",
-    "who": null,
-    "point": -9.5,
     "price": 215,
     "book": "BetRivers"
    },
@@ -32859,8 +32763,48 @@
     "market": "alternate_spreads",
     "side": "Chicago Bears",
     "who": null,
+    "point": -5.5,
+    "price": 120,
+    "book": "BetRivers"
+   },
+   {
+    "market": "alternate_spreads",
+    "side": "Chicago Bears",
+    "who": null,
+    "point": -7.5,
+    "price": 185,
+    "book": "BetRivers"
+   },
+   {
+    "market": "alternate_spreads",
+    "side": "Chicago Bears",
+    "who": null,
+    "point": -8.5,
+    "price": 205,
+    "book": "BetRivers"
+   },
+   {
+    "market": "alternate_spreads",
+    "side": "Chicago Bears",
+    "who": null,
+    "point": 0.0,
+    "price": -190,
+    "book": "BetRivers"
+   },
+   {
+    "market": "alternate_spreads",
+    "side": "Chicago Bears",
+    "who": null,
+    "point": -9.5,
+    "price": 220,
+    "book": "BetRivers"
+   },
+   {
+    "market": "alternate_spreads",
+    "side": "Chicago Bears",
+    "who": null,
     "point": -1.0,
-    "price": -186,
+    "price": -180,
     "book": "BetRivers"
    },
    {
@@ -32868,7 +32812,7 @@
     "side": "Chicago Bears",
     "who": null,
     "point": -2.5,
-    "price": -159,
+    "price": -152,
     "book": "BetRivers"
    },
    {
@@ -32876,7 +32820,7 @@
     "side": "Chicago Bears",
     "who": null,
     "point": 5.5,
-    "price": -420,
+    "price": -400,
     "book": "BetRivers"
    },
    {
@@ -32884,7 +32828,7 @@
     "side": "Chicago Bears",
     "who": null,
     "point": -13.0,
-    "price": 330,
+    "price": 340,
     "book": "BetRivers"
    },
    {
@@ -32892,7 +32836,7 @@
     "side": "Chicago Bears",
     "who": null,
     "point": 2.5,
-    "price": -230,
+    "price": -220,
     "book": "BetRivers"
    },
    {
@@ -32900,7 +32844,7 @@
     "side": "Chicago Bears",
     "who": null,
     "point": -6.0,
-    "price": 128,
+    "price": 133,
     "book": "BetRivers"
    },
    {
@@ -32908,7 +32852,7 @@
     "side": "Chicago Bears",
     "who": null,
     "point": 0.5,
-    "price": -200,
+    "price": -195,
     "book": "BetRivers"
    },
    {
@@ -32916,7 +32860,7 @@
     "side": "Chicago Bears",
     "who": null,
     "point": 1.0,
-    "price": -210,
+    "price": -200,
     "book": "BetRivers"
    },
    {
@@ -32932,7 +32876,7 @@
     "side": "Chicago Bears",
     "who": null,
     "point": -3.5,
-    "price": -107,
+    "price": -104,
     "book": "BetRivers"
    },
    {
@@ -32940,7 +32884,7 @@
     "side": "Chicago Bears",
     "who": null,
     "point": -12.0,
-    "price": 295,
+    "price": 310,
     "book": "BetRivers"
    },
    {
@@ -32948,7 +32892,7 @@
     "side": "Chicago Bears",
     "who": null,
     "point": -10.5,
-    "price": 250,
+    "price": 260,
     "book": "BetRivers"
    },
    {
@@ -32956,7 +32900,7 @@
     "side": "Chicago Bears",
     "who": null,
     "point": 3.5,
-    "price": -335,
+    "price": -315,
     "book": "BetRivers"
    },
    {
@@ -32964,7 +32908,7 @@
     "side": "Chicago Bears",
     "who": null,
     "point": -8.0,
-    "price": 190,
+    "price": 200,
     "book": "BetRivers"
    },
    {
@@ -32972,7 +32916,7 @@
     "side": "Chicago Bears",
     "who": null,
     "point": 1.5,
-    "price": -220,
+    "price": -210,
     "book": "BetRivers"
    },
    {
@@ -32980,7 +32924,7 @@
     "side": "Chicago Bears",
     "who": null,
     "point": -10.0,
-    "price": 240,
+    "price": 250,
     "book": "BetRivers"
    },
    {
@@ -32988,86 +32932,6 @@
     "side": "Chicago Bears",
     "who": null,
     "point": -14.0,
-    "price": 390,
-    "book": "BetRivers"
-   },
-   {
-    "market": "alternate_spreads",
-    "side": "Chicago Bears",
-    "who": null,
-    "point": -7.0,
-    "price": 160,
-    "book": "BetRivers"
-   },
-   {
-    "market": "alternate_spreads",
-    "side": "Chicago Bears",
-    "who": null,
-    "point": -1.5,
-    "price": -175,
-    "book": "BetRivers"
-   },
-   {
-    "market": "alternate_spreads",
-    "side": "Chicago Bears",
-    "who": null,
-    "point": 6.5,
-    "price": -530,
-    "book": "BetRivers"
-   },
-   {
-    "market": "alternate_spreads",
-    "side": "Chicago Bears",
-    "who": null,
-    "point": -0.5,
-    "price": -200,
-    "book": "BetRivers"
-   },
-   {
-    "market": "alternate_spreads",
-    "side": "Chicago Bears",
-    "who": null,
-    "point": 3.0,
-    "price": -278,
-    "book": "BetRivers"
-   },
-   {
-    "market": "alternate_spreads",
-    "side": "Chicago Bears",
-    "who": null,
-    "point": -12.5,
-    "price": 300,
-    "book": "BetRivers"
-   },
-   {
-    "market": "alternate_spreads",
-    "side": "Chicago Bears",
-    "who": null,
-    "point": -6.5,
-    "price": 138,
-    "book": "BetRivers"
-   },
-   {
-    "market": "alternate_spreads",
-    "side": "Chicago Bears",
-    "who": null,
-    "point": 2.0,
-    "price": -220,
-    "book": "BetRivers"
-   },
-   {
-    "market": "alternate_spreads",
-    "side": "Chicago Bears",
-    "who": null,
-    "point": 5.0,
-    "price": -400,
-    "book": "BetRivers"
-   },
-   {
-    "market": "alternate_spreads",
-    "side": "Chicago Bears",
-    "who": null,
-    "point": -14.5,
     "price": 410,
     "book": "BetRivers"
    },
@@ -33075,15 +32939,23 @@
     "market": "alternate_spreads",
     "side": "Chicago Bears",
     "who": null,
-    "point": 7.5,
-    "price": -835,
+    "point": -7.0,
+    "price": 165,
     "book": "BetRivers"
    },
    {
     "market": "alternate_spreads",
     "side": "Chicago Bears",
     "who": null,
-    "point": 6.0,
+    "point": -1.5,
+    "price": -167,
+    "book": "BetRivers"
+   },
+   {
+    "market": "alternate_spreads",
+    "side": "Chicago Bears",
+    "who": null,
+    "point": 6.5,
     "price": -500,
     "book": "BetRivers"
    },
@@ -33091,8 +32963,72 @@
     "market": "alternate_spreads",
     "side": "Chicago Bears",
     "who": null,
-    "point": -15.5,
-    "price": 450,
+    "point": -0.5,
+    "price": -190,
+    "book": "BetRivers"
+   },
+   {
+    "market": "alternate_spreads",
+    "side": "Chicago Bears",
+    "who": null,
+    "point": 3.0,
+    "price": -275,
+    "book": "BetRivers"
+   },
+   {
+    "market": "alternate_spreads",
+    "side": "Chicago Bears",
+    "who": null,
+    "point": -12.5,
+    "price": 310,
+    "book": "BetRivers"
+   },
+   {
+    "market": "alternate_spreads",
+    "side": "Chicago Bears",
+    "who": null,
+    "point": -6.5,
+    "price": 143,
+    "book": "BetRivers"
+   },
+   {
+    "market": "alternate_spreads",
+    "side": "Chicago Bears",
+    "who": null,
+    "point": 2.0,
+    "price": -215,
+    "book": "BetRivers"
+   },
+   {
+    "market": "alternate_spreads",
+    "side": "Chicago Bears",
+    "who": null,
+    "point": 5.0,
+    "price": -385,
+    "book": "BetRivers"
+   },
+   {
+    "market": "alternate_spreads",
+    "side": "Chicago Bears",
+    "who": null,
+    "point": -14.5,
+    "price": 420,
+    "book": "BetRivers"
+   },
+   {
+    "market": "alternate_spreads",
+    "side": "Chicago Bears",
+    "who": null,
+    "point": 7.5,
+    "price": -770,
+    "book": "BetRivers"
+   },
+   {
+    "market": "alternate_spreads",
+    "side": "Chicago Bears",
+    "who": null,
+    "point": 6.0,
+    "price": -480,
     "book": "BetRivers"
    },
    {
@@ -33100,102 +33036,6 @@
     "side": "Green Bay Packers",
     "who": null,
     "point": 5.0,
-    "price": -137,
-    "book": "BetRivers"
-   },
-   {
-    "market": "alternate_spreads",
-    "side": "Green Bay Packers",
-    "who": null,
-    "point": 13.5,
-    "price": -530,
-    "book": "BetRivers"
-   },
-   {
-    "market": "alternate_spreads",
-    "side": "Green Bay Packers",
-    "who": null,
-    "point": 11.0,
-    "price": -400,
-    "book": "BetRivers"
-   },
-   {
-    "market": "alternate_spreads",
-    "side": "Green Bay Packers",
-    "who": null,
-    "point": 2.0,
-    "price": 135,
-    "book": "BetRivers"
-   },
-   {
-    "market": "alternate_spreads",
-    "side": "Green Bay Packers",
-    "who": null,
-    "point": -4.5,
-    "price": 255,
-    "book": "BetRivers"
-   },
-   {
-    "market": "alternate_spreads",
-    "side": "Green Bay Packers",
-    "who": null,
-    "point": 3.0,
-    "price": 102,
-    "book": "BetRivers"
-   },
-   {
-    "market": "alternate_spreads",
-    "side": "Green Bay Packers",
-    "who": null,
-    "point": 4.0,
-    "price": -122,
-    "book": "BetRivers"
-   },
-   {
-    "market": "alternate_spreads",
-    "side": "Green Bay Packers",
-    "who": null,
-    "point": 15.0,
-    "price": -835,
-    "book": "BetRivers"
-   },
-   {
-    "market": "alternate_spreads",
-    "side": "Green Bay Packers",
-    "who": null,
-    "point": -4.0,
-    "price": 245,
-    "book": "BetRivers"
-   },
-   {
-    "market": "alternate_spreads",
-    "side": "Green Bay Packers",
-    "who": null,
-    "point": 4.5,
-    "price": -129,
-    "book": "BetRivers"
-   },
-   {
-    "market": "alternate_spreads",
-    "side": "Green Bay Packers",
-    "who": null,
-    "point": 11.5,
-    "price": -420,
-    "book": "BetRivers"
-   },
-   {
-    "market": "alternate_spreads",
-    "side": "Green Bay Packers",
-    "who": null,
-    "point": 9.0,
-    "price": -286,
-    "book": "BetRivers"
-   },
-   {
-    "market": "alternate_spreads",
-    "side": "Green Bay Packers",
-    "who": null,
-    "point": 5.5,
     "price": -143,
     "book": "BetRivers"
    },
@@ -33203,31 +33043,79 @@
     "market": "alternate_spreads",
     "side": "Green Bay Packers",
     "who": null,
-    "point": 7.5,
-    "price": -230,
+    "point": 13.5,
+    "price": -560,
     "book": "BetRivers"
    },
    {
     "market": "alternate_spreads",
     "side": "Green Bay Packers",
     "who": null,
-    "point": 8.5,
-    "price": -275,
+    "point": 11.0,
+    "price": -420,
     "book": "BetRivers"
    },
    {
     "market": "alternate_spreads",
     "side": "Green Bay Packers",
     "who": null,
-    "point": 0.0,
-    "price": 155,
+    "point": 2.0,
+    "price": 130,
     "book": "BetRivers"
    },
    {
     "market": "alternate_spreads",
     "side": "Green Bay Packers",
     "who": null,
-    "point": 9.5,
+    "point": -4.5,
+    "price": 250,
+    "book": "BetRivers"
+   },
+   {
+    "market": "alternate_spreads",
+    "side": "Green Bay Packers",
+    "who": null,
+    "point": 3.0,
+    "price": -103,
+    "book": "BetRivers"
+   },
+   {
+    "market": "alternate_spreads",
+    "side": "Green Bay Packers",
+    "who": null,
+    "point": 4.0,
+    "price": -125,
+    "book": "BetRivers"
+   },
+   {
+    "market": "alternate_spreads",
+    "side": "Green Bay Packers",
+    "who": null,
+    "point": -4.0,
+    "price": 240,
+    "book": "BetRivers"
+   },
+   {
+    "market": "alternate_spreads",
+    "side": "Green Bay Packers",
+    "who": null,
+    "point": 4.5,
+    "price": -134,
+    "book": "BetRivers"
+   },
+   {
+    "market": "alternate_spreads",
+    "side": "Green Bay Packers",
+    "who": null,
+    "point": 11.5,
+    "price": -435,
+    "book": "BetRivers"
+   },
+   {
+    "market": "alternate_spreads",
+    "side": "Green Bay Packers",
+    "who": null,
+    "point": 9.0,
     "price": -295,
     "book": "BetRivers"
    },
@@ -33235,8 +33123,48 @@
     "market": "alternate_spreads",
     "side": "Green Bay Packers",
     "who": null,
+    "point": 5.5,
+    "price": -150,
+    "book": "BetRivers"
+   },
+   {
+    "market": "alternate_spreads",
+    "side": "Green Bay Packers",
+    "who": null,
+    "point": 7.5,
+    "price": -240,
+    "book": "BetRivers"
+   },
+   {
+    "market": "alternate_spreads",
+    "side": "Green Bay Packers",
+    "who": null,
+    "point": 8.5,
+    "price": -278,
+    "book": "BetRivers"
+   },
+   {
+    "market": "alternate_spreads",
+    "side": "Green Bay Packers",
+    "who": null,
+    "point": 0.0,
+    "price": 150,
+    "book": "BetRivers"
+   },
+   {
+    "market": "alternate_spreads",
+    "side": "Green Bay Packers",
+    "who": null,
+    "point": 9.5,
+    "price": -305,
+    "book": "BetRivers"
+   },
+   {
+    "market": "alternate_spreads",
+    "side": "Green Bay Packers",
+    "who": null,
     "point": 1.0,
-    "price": 148,
+    "price": 143,
     "book": "BetRivers"
    },
    {
@@ -33244,7 +33172,7 @@
     "side": "Green Bay Packers",
     "who": null,
     "point": 2.5,
-    "price": 128,
+    "price": 123,
     "book": "BetRivers"
    },
    {
@@ -33252,190 +33180,6 @@
     "side": "Green Bay Packers",
     "who": null,
     "point": -5.5,
-    "price": 285,
-    "book": "BetRivers"
-   },
-   {
-    "market": "alternate_spreads",
-    "side": "Green Bay Packers",
-    "who": null,
-    "point": 13.0,
-    "price": -530,
-    "book": "BetRivers"
-   },
-   {
-    "market": "alternate_spreads",
-    "side": "Green Bay Packers",
-    "who": null,
-    "point": -2.5,
-    "price": 175,
-    "book": "BetRivers"
-   },
-   {
-    "market": "alternate_spreads",
-    "side": "Green Bay Packers",
-    "who": null,
-    "point": 6.0,
-    "price": -159,
-    "book": "BetRivers"
-   },
-   {
-    "market": "alternate_spreads",
-    "side": "Green Bay Packers",
-    "who": null,
-    "point": -0.5,
-    "price": 155,
-    "book": "BetRivers"
-   },
-   {
-    "market": "alternate_spreads",
-    "side": "Green Bay Packers",
-    "who": null,
-    "point": -1.0,
-    "price": 163,
-    "book": "BetRivers"
-   },
-   {
-    "market": "alternate_spreads",
-    "side": "Green Bay Packers",
-    "who": null,
-    "point": -7.0,
-    "price": 410,
-    "book": "BetRivers"
-   },
-   {
-    "market": "alternate_spreads",
-    "side": "Green Bay Packers",
-    "who": null,
-    "point": 3.5,
-    "price": -114,
-    "book": "BetRivers"
-   },
-   {
-    "market": "alternate_spreads",
-    "side": "Green Bay Packers",
-    "who": null,
-    "point": 12.0,
-    "price": -455,
-    "book": "BetRivers"
-   },
-   {
-    "market": "alternate_spreads",
-    "side": "Green Bay Packers",
-    "who": null,
-    "point": 10.5,
-    "price": -360,
-    "book": "BetRivers"
-   },
-   {
-    "market": "alternate_spreads",
-    "side": "Green Bay Packers",
-    "who": null,
-    "point": -3.5,
-    "price": 235,
-    "book": "BetRivers"
-   },
-   {
-    "market": "alternate_spreads",
-    "side": "Green Bay Packers",
-    "who": null,
-    "point": 8.0,
-    "price": -250,
-    "book": "BetRivers"
-   },
-   {
-    "market": "alternate_spreads",
-    "side": "Green Bay Packers",
-    "who": null,
-    "point": -1.5,
-    "price": 165,
-    "book": "BetRivers"
-   },
-   {
-    "market": "alternate_spreads",
-    "side": "Green Bay Packers",
-    "who": null,
-    "point": 10.0,
-    "price": -335,
-    "book": "BetRivers"
-   },
-   {
-    "market": "alternate_spreads",
-    "side": "Green Bay Packers",
-    "who": null,
-    "point": 14.0,
-    "price": -670,
-    "book": "BetRivers"
-   },
-   {
-    "market": "alternate_spreads",
-    "side": "Green Bay Packers",
-    "who": null,
-    "point": 7.0,
-    "price": -205,
-    "book": "BetRivers"
-   },
-   {
-    "market": "alternate_spreads",
-    "side": "Green Bay Packers",
-    "who": null,
-    "point": 1.5,
-    "price": 138,
-    "book": "BetRivers"
-   },
-   {
-    "market": "alternate_spreads",
-    "side": "Green Bay Packers",
-    "who": null,
-    "point": -6.5,
-    "price": 330,
-    "book": "BetRivers"
-   },
-   {
-    "market": "alternate_spreads",
-    "side": "Green Bay Packers",
-    "who": null,
-    "point": 0.5,
-    "price": 155,
-    "book": "BetRivers"
-   },
-   {
-    "market": "alternate_spreads",
-    "side": "Green Bay Packers",
-    "who": null,
-    "point": -3.0,
-    "price": 205,
-    "book": "BetRivers"
-   },
-   {
-    "market": "alternate_spreads",
-    "side": "Green Bay Packers",
-    "who": null,
-    "point": 12.5,
-    "price": -455,
-    "book": "BetRivers"
-   },
-   {
-    "market": "alternate_spreads",
-    "side": "Green Bay Packers",
-    "who": null,
-    "point": 6.5,
-    "price": -175,
-    "book": "BetRivers"
-   },
-   {
-    "market": "alternate_spreads",
-    "side": "Green Bay Packers",
-    "who": null,
-    "point": -2.0,
-    "price": 170,
-    "book": "BetRivers"
-   },
-   {
-    "market": "alternate_spreads",
-    "side": "Green Bay Packers",
-    "who": null,
-    "point": -5.0,
     "price": 275,
     "book": "BetRivers"
    },
@@ -33443,7 +33187,111 @@
     "market": "alternate_spreads",
     "side": "Green Bay Packers",
     "who": null,
-    "point": 14.5,
+    "point": 13.0,
+    "price": -560,
+    "book": "BetRivers"
+   },
+   {
+    "market": "alternate_spreads",
+    "side": "Green Bay Packers",
+    "who": null,
+    "point": -2.5,
+    "price": 170,
+    "book": "BetRivers"
+   },
+   {
+    "market": "alternate_spreads",
+    "side": "Green Bay Packers",
+    "who": null,
+    "point": 6.0,
+    "price": -167,
+    "book": "BetRivers"
+   },
+   {
+    "market": "alternate_spreads",
+    "side": "Green Bay Packers",
+    "who": null,
+    "point": -0.5,
+    "price": 148,
+    "book": "BetRivers"
+   },
+   {
+    "market": "alternate_spreads",
+    "side": "Green Bay Packers",
+    "who": null,
+    "point": -1.0,
+    "price": 155,
+    "book": "BetRivers"
+   },
+   {
+    "market": "alternate_spreads",
+    "side": "Green Bay Packers",
+    "who": null,
+    "point": -7.0,
+    "price": 400,
+    "book": "BetRivers"
+   },
+   {
+    "market": "alternate_spreads",
+    "side": "Green Bay Packers",
+    "who": null,
+    "point": 3.5,
+    "price": -118,
+    "book": "BetRivers"
+   },
+   {
+    "market": "alternate_spreads",
+    "side": "Green Bay Packers",
+    "who": null,
+    "point": 12.0,
+    "price": -480,
+    "book": "BetRivers"
+   },
+   {
+    "market": "alternate_spreads",
+    "side": "Green Bay Packers",
+    "who": null,
+    "point": 10.5,
+    "price": -385,
+    "book": "BetRivers"
+   },
+   {
+    "market": "alternate_spreads",
+    "side": "Green Bay Packers",
+    "who": null,
+    "point": -3.5,
+    "price": 225,
+    "book": "BetRivers"
+   },
+   {
+    "market": "alternate_spreads",
+    "side": "Green Bay Packers",
+    "who": null,
+    "point": 8.0,
+    "price": -265,
+    "book": "BetRivers"
+   },
+   {
+    "market": "alternate_spreads",
+    "side": "Green Bay Packers",
+    "who": null,
+    "point": -1.5,
+    "price": 160,
+    "book": "BetRivers"
+   },
+   {
+    "market": "alternate_spreads",
+    "side": "Green Bay Packers",
+    "who": null,
+    "point": 10.0,
+    "price": -360,
+    "book": "BetRivers"
+   },
+   {
+    "market": "alternate_spreads",
+    "side": "Green Bay Packers",
+    "who": null,
+    "point": 14.0,
     "price": -715,
     "book": "BetRivers"
    },
@@ -33451,15 +33299,23 @@
     "market": "alternate_spreads",
     "side": "Green Bay Packers",
     "who": null,
-    "point": -7.5,
-    "price": 430,
+    "point": 7.0,
+    "price": -220,
     "book": "BetRivers"
    },
    {
     "market": "alternate_spreads",
     "side": "Green Bay Packers",
     "who": null,
-    "point": -6.0,
+    "point": 1.5,
+    "price": 133,
+    "book": "BetRivers"
+   },
+   {
+    "market": "alternate_spreads",
+    "side": "Green Bay Packers",
+    "who": null,
+    "point": -6.5,
     "price": 320,
     "book": "BetRivers"
    },
@@ -33467,8 +33323,72 @@
     "market": "alternate_spreads",
     "side": "Green Bay Packers",
     "who": null,
-    "point": 15.5,
-    "price": -835,
+    "point": 0.5,
+    "price": 148,
+    "book": "BetRivers"
+   },
+   {
+    "market": "alternate_spreads",
+    "side": "Green Bay Packers",
+    "who": null,
+    "point": -3.0,
+    "price": 200,
+    "book": "BetRivers"
+   },
+   {
+    "market": "alternate_spreads",
+    "side": "Green Bay Packers",
+    "who": null,
+    "point": 12.5,
+    "price": -480,
+    "book": "BetRivers"
+   },
+   {
+    "market": "alternate_spreads",
+    "side": "Green Bay Packers",
+    "who": null,
+    "point": 6.5,
+    "price": -180,
+    "book": "BetRivers"
+   },
+   {
+    "market": "alternate_spreads",
+    "side": "Green Bay Packers",
+    "who": null,
+    "point": -2.0,
+    "price": 163,
+    "book": "BetRivers"
+   },
+   {
+    "market": "alternate_spreads",
+    "side": "Green Bay Packers",
+    "who": null,
+    "point": -5.0,
+    "price": 265,
+    "book": "BetRivers"
+   },
+   {
+    "market": "alternate_spreads",
+    "side": "Green Bay Packers",
+    "who": null,
+    "point": 14.5,
+    "price": -770,
+    "book": "BetRivers"
+   },
+   {
+    "market": "alternate_spreads",
+    "side": "Green Bay Packers",
+    "who": null,
+    "point": -7.5,
+    "price": 420,
+    "book": "BetRivers"
+   },
+   {
+    "market": "alternate_spreads",
+    "side": "Green Bay Packers",
+    "who": null,
+    "point": -6.0,
+    "price": 310,
     "book": "BetRivers"
    },
    {
@@ -33476,7 +33396,7 @@
     "side": "Over",
     "who": null,
     "point": 62.5,
-    "price": 450,
+    "price": 440,
     "book": "BetRivers"
    },
    {
@@ -33508,7 +33428,7 @@
     "side": "Over",
     "who": null,
     "point": 62.0,
-    "price": 440,
+    "price": 430,
     "book": "BetRivers"
    },
    {
@@ -33524,7 +33444,7 @@
     "side": "Over",
     "who": null,
     "point": 44.0,
-    "price": -190,
+    "price": -195,
     "book": "BetRivers"
    },
    {
@@ -33580,7 +33500,7 @@
     "side": "Over",
     "who": null,
     "point": 58.0,
-    "price": 280,
+    "price": 275,
     "book": "BetRivers"
    },
    {
@@ -33716,7 +33636,7 @@
     "side": "Over",
     "who": null,
     "point": 60.5,
-    "price": 350,
+    "price": 340,
     "book": "BetRivers"
    },
    {
@@ -33764,7 +33684,7 @@
     "side": "Over",
     "who": null,
     "point": 59.5,
-    "price": 320,
+    "price": 310,
     "book": "BetRivers"
    },
    {
@@ -33804,7 +33724,7 @@
     "side": "Over",
     "who": null,
     "point": 43.5,
-    "price": -200,
+    "price": -205,
     "book": "BetRivers"
    },
    {
@@ -33828,7 +33748,7 @@
     "side": "Over",
     "who": null,
     "point": 49.0,
-    "price": 100,
+    "price": -103,
     "book": "BetRivers"
    },
    {
@@ -33876,7 +33796,7 @@
     "side": "Over",
     "who": null,
     "point": 46.5,
-    "price": -139,
+    "price": -141,
     "book": "BetRivers"
    },
    {
@@ -33956,7 +33876,7 @@
     "side": "Under",
     "who": null,
     "point": 49.5,
-    "price": -127,
+    "price": -125,
     "book": "BetRivers"
    },
    {
@@ -33988,7 +33908,7 @@
     "side": "Under",
     "who": null,
     "point": 48.0,
-    "price": -108,
+    "price": -107,
     "book": "BetRivers"
    },
    {
@@ -34012,7 +33932,7 @@
     "side": "Under",
     "who": null,
     "point": 36.0,
-    "price": 410,
+    "price": 420,
     "book": "BetRivers"
    },
    {
@@ -34204,7 +34124,7 @@
     "side": "Under",
     "who": null,
     "point": 59.5,
-    "price": -480,
+    "price": -455,
     "book": "BetRivers"
    },
    {
@@ -34220,7 +34140,7 @@
     "side": "Under",
     "who": null,
     "point": 60.0,
-    "price": -530,
+    "price": -500,
     "book": "BetRivers"
    },
    {
@@ -34308,7 +34228,7 @@
     "side": "Under",
     "who": null,
     "point": 47.0,
-    "price": 107,
+    "price": 108,
     "book": "BetRivers"
    },
    {
@@ -34380,7 +34300,7 @@
     "side": "Yes",
     "who": "Jonnu Smith",
     "point": null,
-    "price": 525,
+    "price": 510,
     "book": "BetRivers"
    },
    {
@@ -34460,7 +34380,7 @@
     "side": "Yes",
     "who": "Caleb Williams",
     "point": null,
-    "price": 420,
+    "price": 430,
     "book": "BetRivers"
    },
    {
@@ -34476,7 +34396,7 @@
     "side": "Yes",
     "who": "Josh Jacobs",
     "point": null,
-    "price": -150,
+    "price": -155,
     "book": "BetRivers"
    },
    {
@@ -34484,7 +34404,7 @@
     "side": "Yes",
     "who": "Kyle Monangai",
     "point": null,
-    "price": 150,
+    "price": 155,
     "book": "BetRivers"
    },
    {
@@ -34492,7 +34412,7 @@
     "side": "Yes",
     "who": "Jahdae Walker",
     "point": null,
-    "price": 4000,
+    "price": 1800,
     "book": "BetRivers"
    },
    {
@@ -34500,7 +34420,7 @@
     "side": "Yes",
     "who": "Savion Williams",
     "point": null,
-    "price": 320,
+    "price": 310,
     "book": "BetRivers"
    },
    {
@@ -34516,7 +34436,7 @@
     "side": "Yes",
     "who": "Rome Odunze",
     "point": null,
-    "price": 150,
+    "price": 155,
     "book": "BetRivers"
    },
    {
@@ -34532,7 +34452,7 @@
     "side": "Yes",
     "who": "Roschon Johnson",
     "point": null,
-    "price": 2900,
+    "price": 3000,
     "book": "BetRivers"
    },
    {
@@ -34540,7 +34460,7 @@
     "side": "Yes",
     "who": "Hayden Large",
     "point": null,
-    "price": 1300,
+    "price": 1400,
     "book": "BetRivers"
    },
    {
@@ -34556,7 +34476,7 @@
     "side": "Yes",
     "who": "Luther Burden III",
     "point": null,
-    "price": 175,
+    "price": 185,
     "book": "BetRivers"
    },
    {
@@ -34564,39 +34484,39 @@
     "side": "Yes",
     "who": "Zavion Thomas",
     "point": null,
-    "price": 750,
+    "price": 650,
     "book": "BetRivers"
    },
    {
     "market": "player_pass_yds",
     "side": "Over",
     "who": "Jordan Love",
-    "point": 264.5,
+    "point": 265.5,
+    "price": -115,
+    "book": "BetRivers"
+   },
+   {
+    "market": "player_pass_yds",
+    "side": "Under",
+    "who": "Jordan Love",
+    "point": 265.5,
+    "price": -115,
+    "book": "BetRivers"
+   },
+   {
+    "market": "player_pass_yds",
+    "side": "Over",
+    "who": "Caleb Williams",
+    "point": 236.5,
     "price": -114,
     "book": "BetRivers"
    },
    {
     "market": "player_pass_yds",
     "side": "Under",
-    "who": "Jordan Love",
-    "point": 264.5,
+    "who": "Caleb Williams",
+    "point": 236.5,
     "price": -117,
-    "book": "BetRivers"
-   },
-   {
-    "market": "player_pass_yds",
-    "side": "Over",
-    "who": "Caleb Williams",
-    "point": 237.5,
-    "price": -115,
-    "book": "BetRivers"
-   },
-   {
-    "market": "player_pass_yds",
-    "side": "Under",
-    "who": "Caleb Williams",
-    "point": 237.5,
-    "price": -115,
     "book": "BetRivers"
    },
    {
@@ -34613,22 +34533,6 @@
     "who": "Savion Williams",
     "point": 34.5,
     "price": -113,
-    "book": "BetRivers"
-   },
-   {
-    "market": "player_reception_yds",
-    "side": "Over",
-    "who": "Colston Loveland",
-    "point": 28.5,
-    "price": -112,
-    "book": "BetRivers"
-   },
-   {
-    "market": "player_reception_yds",
-    "side": "Under",
-    "who": "Colston Loveland",
-    "point": 28.5,
-    "price": -120,
     "book": "BetRivers"
    },
    {
@@ -34652,7 +34556,7 @@
     "side": "Over",
     "who": "Josh Jacobs",
     "point": 20.5,
-    "price": -115,
+    "price": -114,
     "book": "BetRivers"
    },
    {
@@ -34660,7 +34564,7 @@
     "side": "Under",
     "who": "Josh Jacobs",
     "point": 20.5,
-    "price": -115,
+    "price": -117,
     "book": "BetRivers"
    },
    {
@@ -34668,7 +34572,7 @@
     "side": "Over",
     "who": "Kyle Monangai",
     "point": 7.5,
-    "price": -110,
+    "price": -108,
     "book": "BetRivers"
    },
    {
@@ -34676,7 +34580,7 @@
     "side": "Under",
     "who": "Kyle Monangai",
     "point": 7.5,
-    "price": -121,
+    "price": -124,
     "book": "BetRivers"
    },
    {
@@ -34692,7 +34596,7 @@
     "side": "Under",
     "who": "Matthew Golden",
     "point": 74.5,
-    "price": -115,
+    "price": -114,
     "book": "BetRivers"
    },
    {
@@ -34700,7 +34604,7 @@
     "side": "Over",
     "who": "D'Andre Swift",
     "point": 17.5,
-    "price": -115,
+    "price": -114,
     "book": "BetRivers"
    },
    {
@@ -34708,7 +34612,7 @@
     "side": "Under",
     "who": "D'Andre Swift",
     "point": 17.5,
-    "price": -115,
+    "price": -117,
     "book": "BetRivers"
    },
    {
@@ -34731,16 +34635,16 @@
     "market": "player_reception_yds",
     "side": "Over",
     "who": "Rome Odunze",
-    "point": 58.5,
-    "price": -114,
+    "point": 57.5,
+    "price": -117,
     "book": "BetRivers"
    },
    {
     "market": "player_reception_yds",
     "side": "Under",
     "who": "Rome Odunze",
-    "point": 58.5,
-    "price": -117,
+    "point": 57.5,
+    "price": -114,
     "book": "BetRivers"
    },
    {
@@ -34748,7 +34652,7 @@
     "side": "Over",
     "who": "Christian Watson",
     "point": 77.5,
-    "price": -114,
+    "price": -115,
     "book": "BetRivers"
    },
    {
@@ -34756,7 +34660,7 @@
     "side": "Under",
     "who": "Christian Watson",
     "point": 77.5,
-    "price": -117,
+    "price": -115,
     "book": "BetRivers"
    },
    {
@@ -34780,7 +34684,7 @@
     "side": "Over",
     "who": "Luther Burden III",
     "point": 52.5,
-    "price": -118,
+    "price": -115,
     "book": "BetRivers"
    },
    {
@@ -34788,7 +34692,7 @@
     "side": "Under",
     "who": "Luther Burden III",
     "point": 52.5,
-    "price": -113,
+    "price": -115,
     "book": "BetRivers"
    },
    {
@@ -34804,119 +34708,135 @@
     "side": "Under",
     "who": "Sam Roush",
     "point": 7.5,
-    "price": -113,
+    "price": -114,
     "book": "BetRivers"
    },
    {
     "market": "player_reception_yds",
     "side": "Over",
-    "who": "Jonnu Smith",
-    "point": 15.5,
+    "who": "Colston Loveland",
+    "point": 27.5,
+    "price": -120,
+    "book": "BetRivers"
+   },
+   {
+    "market": "player_reception_yds",
+    "side": "Under",
+    "who": "Colston Loveland",
+    "point": 27.5,
     "price": -112,
     "book": "BetRivers"
    },
    {
     "market": "player_reception_yds",
-    "side": "Under",
+    "side": "Over",
     "who": "Jonnu Smith",
     "point": 15.5,
-    "price": -120,
-    "book": "BetRivers"
-   },
-   {
-    "market": "player_rush_yds",
-    "side": "Over",
-    "who": "Chris Brooks",
-    "point": 6.5,
-    "price": -107,
-    "book": "BetRivers"
-   },
-   {
-    "market": "player_rush_yds",
-    "side": "Under",
-    "who": "Chris Brooks",
-    "point": 6.5,
-    "price": -125,
-    "book": "BetRivers"
-   },
-   {
-    "market": "player_rush_yds",
-    "side": "Over",
-    "who": "Caleb Williams",
-    "point": 19.5,
-    "price": -113,
-    "book": "BetRivers"
-   },
-   {
-    "market": "player_rush_yds",
-    "side": "Under",
-    "who": "Caleb Williams",
-    "point": 19.5,
-    "price": -118,
-    "book": "BetRivers"
-   },
-   {
-    "market": "player_rush_yds",
-    "side": "Over",
-    "who": "Jordan Love",
-    "point": 4.5,
-    "price": -114,
-    "book": "BetRivers"
-   },
-   {
-    "market": "player_rush_yds",
-    "side": "Under",
-    "who": "Jordan Love",
-    "point": 4.5,
-    "price": -117,
-    "book": "BetRivers"
-   },
-   {
-    "market": "player_rush_yds",
-    "side": "Over",
-    "who": "D'Andre Swift",
-    "point": 46.5,
-    "price": -118,
-    "book": "BetRivers"
-   },
-   {
-    "market": "player_rush_yds",
-    "side": "Under",
-    "who": "D'Andre Swift",
-    "point": 46.5,
-    "price": -113,
-    "book": "BetRivers"
-   },
-   {
-    "market": "player_rush_yds",
-    "side": "Over",
-    "who": "Savion Williams",
-    "point": 5.5,
     "price": -110,
     "book": "BetRivers"
    },
    {
-    "market": "player_rush_yds",
+    "market": "player_reception_yds",
     "side": "Under",
-    "who": "Savion Williams",
-    "point": 5.5,
+    "who": "Jonnu Smith",
+    "point": 15.5,
     "price": -121,
     "book": "BetRivers"
    },
    {
     "market": "player_rush_yds",
     "side": "Over",
+    "who": "Chris Brooks",
+    "point": 6.5,
+    "price": -108,
+    "book": "BetRivers"
+   },
+   {
+    "market": "player_rush_yds",
+    "side": "Under",
+    "who": "Chris Brooks",
+    "point": 6.5,
+    "price": -124,
+    "book": "BetRivers"
+   },
+   {
+    "market": "player_rush_yds",
+    "side": "Over",
     "who": "Josh Jacobs",
-    "point": 53.5,
-    "price": -118,
+    "point": 54.5,
+    "price": -113,
     "book": "BetRivers"
    },
    {
     "market": "player_rush_yds",
     "side": "Under",
     "who": "Josh Jacobs",
-    "point": 53.5,
+    "point": 54.5,
+    "price": -118,
+    "book": "BetRivers"
+   },
+   {
+    "market": "player_rush_yds",
+    "side": "Over",
+    "who": "Caleb Williams",
+    "point": 18.5,
+    "price": -121,
+    "book": "BetRivers"
+   },
+   {
+    "market": "player_rush_yds",
+    "side": "Under",
+    "who": "Caleb Williams",
+    "point": 18.5,
+    "price": -110,
+    "book": "BetRivers"
+   },
+   {
+    "market": "player_rush_yds",
+    "side": "Over",
+    "who": "Jordan Love",
+    "point": 4.5,
     "price": -113,
+    "book": "BetRivers"
+   },
+   {
+    "market": "player_rush_yds",
+    "side": "Under",
+    "who": "Jordan Love",
+    "point": 4.5,
+    "price": -117,
+    "book": "BetRivers"
+   },
+   {
+    "market": "player_rush_yds",
+    "side": "Over",
+    "who": "D'Andre Swift",
+    "point": 46.5,
+    "price": -115,
+    "book": "BetRivers"
+   },
+   {
+    "market": "player_rush_yds",
+    "side": "Under",
+    "who": "D'Andre Swift",
+    "point": 46.5,
+    "price": -115,
+    "book": "BetRivers"
+   },
+   {
+    "market": "player_rush_yds",
+    "side": "Over",
+    "who": "Savion Williams",
+    "point": 5.5,
+    "price": -112,
+    "book": "BetRivers"
+   },
+   {
+    "market": "player_rush_yds",
+    "side": "Under",
+    "who": "Savion Williams",
+    "point": 5.5,
+    "price": -120,
     "book": "BetRivers"
    },
    {
@@ -34924,7 +34844,7 @@
     "side": "Over",
     "who": "Kyle Monangai",
     "point": 44.5,
-    "price": -120,
+    "price": -118,
     "book": "BetRivers"
    },
    {
@@ -34932,7 +34852,7 @@
     "side": "Under",
     "who": "Kyle Monangai",
     "point": 44.5,
-    "price": -112,
+    "price": -113,
     "book": "BetRivers"
    },
    {
@@ -37964,7 +37884,7 @@
     "side": "Yes",
     "who": "Luther Burden III",
     "point": null,
-    "price": 180,
+    "price": 175,
     "book": "Hard Rock Bet"
    },
    {
@@ -38060,7 +37980,7 @@
     "side": "Yes",
     "who": "Bo Melton",
     "point": null,
-    "price": 2000,
+    "price": 1750,
     "book": "Hard Rock Bet"
    },
    {
@@ -38076,7 +37996,7 @@
     "side": "Yes",
     "who": "Jordan Love",
     "point": null,
-    "price": 750,
+    "price": 650,
     "book": "Hard Rock Bet"
    },
    {
@@ -38155,7 +38075,7 @@
     "market": "player_pass_yds",
     "side": "Over",
     "who": "Jordan Love",
-    "point": 262.5,
+    "point": 263.5,
     "price": -115,
     "book": "Hard Rock Bet"
    },
@@ -38163,7 +38083,7 @@
     "market": "player_pass_yds",
     "side": "Under",
     "who": "Jordan Love",
-    "point": 262.5,
+    "point": 263.5,
     "price": -115,
     "book": "Hard Rock Bet"
    },
@@ -38267,7 +38187,7 @@
     "market": "player_reception_yds",
     "side": "Over",
     "who": "Christian Watson",
-    "point": 76.5,
+    "point": 75.5,
     "price": -115,
     "book": "Hard Rock Bet"
    },
@@ -38275,7 +38195,7 @@
     "market": "player_reception_yds",
     "side": "Under",
     "who": "Christian Watson",
-    "point": 76.5,
+    "point": 75.5,
     "price": -115,
     "book": "Hard Rock Bet"
    },
@@ -38444,7 +38364,7 @@
     "side": "Over",
     "who": "Jordan Love",
     "point": 5.5,
-    "price": -115,
+    "price": -125,
     "book": "Hard Rock Bet"
    },
    {
@@ -38452,39 +38372,39 @@
     "side": "Under",
     "who": "Jordan Love",
     "point": 5.5,
-    "price": -115,
+    "price": -105,
     "book": "Hard Rock Bet"
    },
    {
     "market": "player_rush_yds",
     "side": "Over",
     "who": "Josh Jacobs",
-    "point": 55.5,
+    "point": 56.5,
+    "price": -115,
+    "book": "Hard Rock Bet"
+   },
+   {
+    "market": "player_rush_yds",
+    "side": "Under",
+    "who": "Josh Jacobs",
+    "point": 56.5,
+    "price": -115,
+    "book": "Hard Rock Bet"
+   },
+   {
+    "market": "player_rush_yds",
+    "side": "Over",
+    "who": "D'Andre Swift",
+    "point": 48.5,
     "price": -120,
     "book": "Hard Rock Bet"
    },
    {
     "market": "player_rush_yds",
     "side": "Under",
-    "who": "Josh Jacobs",
-    "point": 55.5,
+    "who": "D'Andre Swift",
+    "point": 48.5,
     "price": -110,
-    "book": "Hard Rock Bet"
-   },
-   {
-    "market": "player_rush_yds",
-    "side": "Over",
-    "who": "D'Andre Swift",
-    "point": 48.5,
-    "price": -115,
-    "book": "Hard Rock Bet"
-   },
-   {
-    "market": "player_rush_yds",
-    "side": "Under",
-    "who": "D'Andre Swift",
-    "point": 48.5,
-    "price": -115,
     "book": "Hard Rock Bet"
    },
    {
@@ -82398,120 +82318,40 @@
    }
   },
   "def_factor": {
-   "WAS": {
-    "pass": 1.119,
-    "rush": 0.89,
-    "rec": 1.119
-   },
-   "CHI": {
-    "pass": 1.044,
-    "rush": 0.985,
-    "rec": 1.044
-   },
-   "MIN": {
-    "pass": 0.837,
-    "rush": 0.967,
-    "rec": 0.837
-   },
-   "NYJ": {
-    "pass": 0.935,
-    "rush": 1.084,
-    "rec": 0.935
-   },
-   "PHI": {
-    "pass": 1.006,
-    "rush": 1.17,
-    "rec": 1.006
-   },
-   "CAR": {
-    "pass": 1.081,
-    "rush": 1.087,
-    "rec": 1.081
-   },
-   "DEN": {
-    "pass": 0.983,
-    "rush": 1.093,
-    "rec": 0.983
-   },
-   "SEA": {
-    "pass": 0.77,
-    "rush": 0.803,
-    "rec": 0.77
-   },
-   "SF": {
-    "pass": 1.029,
-    "rush": 0.733,
-    "rec": 1.029
-   },
-   "TEN": {
-    "pass": 1.161,
-    "rush": 1.068,
-    "rec": 1.161
-   },
-   "PIT": {
-    "pass": 0.993,
-    "rush": 0.737,
-    "rec": 0.993
-   },
-   "LA": {
-    "pass": 0.887,
-    "rush": 0.865,
-    "rec": 0.887
-   },
    "KC": {
     "pass": 0.881,
     "rush": 0.946,
     "rec": 0.881
-   },
-   "BAL": {
-    "pass": 1.045,
-    "rush": 0.9,
-    "rec": 1.045
-   },
-   "IND": {
-    "pass": 0.983,
-    "rush": 1.158,
-    "rec": 0.983
-   },
-   "LV": {
-    "pass": 1.091,
-    "rush": 1.196,
-    "rec": 1.091
    },
    "BUF": {
     "pass": 1.076,
     "rush": 0.885,
     "rec": 1.076
    },
-   "ARI": {
-    "pass": 0.998,
-    "rush": 1.101,
-    "rec": 0.998
+   "WAS": {
+    "pass": 1.119,
+    "rush": 0.89,
+    "rec": 1.119
    },
-   "ATL": {
-    "pass": 1.043,
-    "rush": 1.033,
-    "rec": 1.043
-   },
-   "CIN": {
-    "pass": 1.06,
-    "rush": 1.107,
-    "rec": 1.06
+   "SF": {
+    "pass": 1.029,
+    "rush": 0.733,
+    "rec": 1.029
    },
    "LAC": {
     "pass": 1.045,
     "rush": 1.043,
     "rec": 1.045
    },
-   "GB": {
-    "pass": 0.891,
-    "rush": 1.143,
-    "rec": 0.891
+   "TB": {
+    "pass": 1.026,
+    "rush": 0.826,
+    "rec": 1.026
    },
-   "DET": {
-    "pass": 1.13,
-    "rush": 0.806,
-    "rec": 1.13
+   "PHI": {
+    "pass": 1.006,
+    "rush": 1.17,
+    "rec": 1.006
    },
    "MIA": {
     "pass": 0.979,
@@ -82523,40 +82363,120 @@
     "rush": 0.75,
     "rec": 0.997
    },
-   "HOU": {
-    "pass": 0.949,
-    "rush": 0.987,
-    "rec": 0.949
+   "SEA": {
+    "pass": 0.77,
+    "rush": 0.803,
+    "rec": 0.77
    },
-   "TB": {
-    "pass": 1.026,
-    "rush": 0.826,
-    "rec": 1.026
+   "DEN": {
+    "pass": 0.983,
+    "rush": 1.093,
+    "rec": 0.983
    },
-   "CLE": {
-    "pass": 0.941,
-    "rush": 1.001,
-    "rec": 0.941
+   "PIT": {
+    "pass": 0.993,
+    "rush": 0.737,
+    "rec": 0.993
    },
    "NYG": {
     "pass": 0.92,
     "rush": 1.089,
     "rec": 0.92
    },
-   "NE": {
-    "pass": 1.02,
-    "rush": 0.987,
-    "rec": 1.02
-   },
-   "NO": {
-    "pass": 1.036,
-    "rush": 1.179,
-    "rec": 1.036
+   "LV": {
+    "pass": 1.091,
+    "rush": 1.196,
+    "rec": 1.091
    },
    "DAL": {
     "pass": 1.045,
     "rush": 1.342,
     "rec": 1.045
+   },
+   "CAR": {
+    "pass": 1.081,
+    "rush": 1.087,
+    "rec": 1.081
+   },
+   "BAL": {
+    "pass": 1.045,
+    "rush": 0.9,
+    "rec": 1.045
+   },
+   "ARI": {
+    "pass": 0.998,
+    "rush": 1.101,
+    "rec": 0.998
+   },
+   "GB": {
+    "pass": 0.891,
+    "rush": 1.143,
+    "rec": 0.891
+   },
+   "LA": {
+    "pass": 0.887,
+    "rush": 0.865,
+    "rec": 0.887
+   },
+   "NYJ": {
+    "pass": 0.935,
+    "rush": 1.084,
+    "rec": 0.935
+   },
+   "CIN": {
+    "pass": 1.06,
+    "rush": 1.107,
+    "rec": 1.06
+   },
+   "HOU": {
+    "pass": 0.949,
+    "rush": 0.987,
+    "rec": 0.949
+   },
+   "TEN": {
+    "pass": 1.161,
+    "rush": 1.068,
+    "rec": 1.161
+   },
+   "NE": {
+    "pass": 1.02,
+    "rush": 0.987,
+    "rec": 1.02
+   },
+   "CLE": {
+    "pass": 0.941,
+    "rush": 1.001,
+    "rec": 0.941
+   },
+   "ATL": {
+    "pass": 1.043,
+    "rush": 1.033,
+    "rec": 1.043
+   },
+   "DET": {
+    "pass": 1.13,
+    "rush": 0.806,
+    "rec": 1.13
+   },
+   "IND": {
+    "pass": 0.983,
+    "rush": 1.158,
+    "rec": 0.983
+   },
+   "CHI": {
+    "pass": 1.044,
+    "rush": 0.985,
+    "rec": 1.044
+   },
+   "MIN": {
+    "pass": 0.837,
+    "rush": 0.967,
+    "rec": 0.837
+   },
+   "NO": {
+    "pass": 1.036,
+    "rush": 1.179,
+    "rec": 1.036
    }
   }
  },
@@ -82771,7 +82691,7 @@
      "def_expl_rush": 122,
      "def_line_yards": 89,
      "def_third": 85,
-     "def_rz_td": 94,
+     "def_rz_td": 93,
      "def_finish": 15,
      "def_havoc": 68,
      "def_int_rate": 16,
@@ -82901,12 +82821,12 @@
      "def_expl_rush": 99,
      "def_line_yards": 84,
      "def_third": 54,
-     "def_rz_td": 89,
+     "def_rz_td": 88,
      "def_finish": 77,
      "def_havoc": 61,
      "def_int_rate": 15,
-     "def_sack_rate": 76,
-     "def_pressure": 76,
+     "def_sack_rate": 75,
+     "def_pressure": 75,
      "adj_net": 59
     },
     "sos": {
@@ -83243,13 +83163,13 @@
     },
     "BetRivers": {
      "h2h": {
-      "home": 170,
-      "away": -215
+      "home": 180,
+      "away": -230
      },
      "spreads": {
-      "home_point": 4.5,
+      "home_point": 5.5,
       "home": -110,
-      "away": -113
+      "away": -112
      },
      "totals": {
       "point": 51.5,
@@ -83260,18 +83180,18 @@
     },
     "Hard Rock Bet": {
      "h2h": {
-      "home": 170,
-      "away": -210
+      "home": 180,
+      "away": -225
      },
      "spreads": {
-      "home_point": 4.5,
+      "home_point": 5.5,
       "home": -110,
       "away": -110
      },
      "totals": {
       "point": 51.5,
       "over": -105,
-      "under": -115
+      "under": -110
      },
      "key": "hardrockbet"
     },
@@ -83366,7 +83286,7 @@
      "off_line_yards": 55,
      "off_third": 108,
      "off_rz_td": 101,
-     "off_finish": 94,
+     "off_finish": 93,
      "off_st_epa": 106,
      "off_havoc": 43,
      "off_int_rate": 119,
@@ -83381,16 +83301,16 @@
      "def_pass_success": 52,
      "def_rush_success": 3,
      "def_expl": 41,
-     "def_expl_pass": 100,
+     "def_expl_pass": 99,
      "def_expl_rush": 6,
      "def_line_yards": 1,
      "def_third": 67,
      "def_rz_td": 59,
      "def_finish": 54,
      "def_havoc": 9,
-     "def_int_rate": 28,
-     "def_sack_rate": 60,
-     "def_pressure": 60,
+     "def_int_rate": 30,
+     "def_sack_rate": 61,
+     "def_pressure": 61,
      "adj_net": 103
     },
     "sos": {
@@ -83428,8 +83348,8 @@
       "coordinator_change",
       "multiple_opt_outs"
      ],
-     "note": "QB Mason Heintschel out (torn ACL); new DC Joe Bowen; RG BJ Williams, EDGE Isaiah Neal, DE Jaeden Moore and S Cruce Brookins in the portal",
-     "source": "Action Network, Sportsbook Review",
+     "note": "QB Mason Heintschel out (torn ACL), with Holden Geriner or Corey Dailey to start; new DC Joe Bowen; RG BJ Williams, EDGE Isaiah Neal, DE Jaeden Moore and S Cruce Brookins in the portal",
+     "source": "Action Network, Sportsbook Review, Lexington Herald-Leader",
      "unconfirmed": false,
      "checked": true,
      "qb_out": true
@@ -83519,7 +83439,7 @@
      "def_rz_td": 57,
      "def_finish": 39,
      "def_havoc": 65,
-     "def_int_rate": 71,
+     "def_int_rate": 70,
      "def_sack_rate": 25,
      "def_pressure": 25,
      "adj_net": 31
@@ -83624,31 +83544,31 @@
    },
    "bets": [
     {
-     "market": "spreads",
-     "side": "away",
-     "point": -4.5,
-     "price": -110,
-     "book": "Hard Rock Bet",
-     "p": 0.5469,
-     "edge": 2.31
-    },
-    {
      "market": "totals",
      "side": "under",
-     "point": 50.5,
-     "price": -102,
+     "point": 51.5,
+     "price": -110,
+     "book": "Hard Rock Bet",
+     "p": 0.5345,
+     "edge": 1.07
+    },
+    {
+     "market": "spreads",
+     "side": "away",
+     "point": -5.5,
+     "price": -110,
      "book": "DraftKings",
-     "p": 0.5095,
-     "edge": 0.45
+     "p": 0.5228,
+     "edge": -0.1
     },
     {
      "market": "h2h",
      "side": "away",
      "point": null,
-     "price": -210,
-     "book": "Hard Rock Bet",
+     "price": -218,
+     "book": "DraftKings",
      "p": 0.6785,
-     "edge": 0.11
+     "edge": -0.7
     },
     {
      "market": "h2h",
@@ -83763,22 +83683,22 @@
      "edge": 0.45
     },
     "BetRivers": {
-     "market": "spreads",
-     "side": "away",
-     "point": -4.5,
-     "price": -113,
+     "market": "totals",
+     "side": "under",
+     "point": 51.5,
+     "price": -115,
      "book": "BetRivers",
-     "p": 0.5469,
-     "edge": 1.64
+     "p": 0.5345,
+     "edge": -0.04
     },
     "Hard Rock Bet": {
-     "market": "spreads",
-     "side": "away",
-     "point": -4.5,
+     "market": "totals",
+     "side": "under",
+     "point": 51.5,
      "price": -110,
      "book": "Hard Rock Bet",
-     "p": 0.5469,
-     "edge": 2.31
+     "p": 0.5345,
+     "edge": 1.07
     },
     "BetMGM": {
      "market": "totals",
@@ -83914,7 +83834,7 @@
      "spreads": {
       "home_point": -7.0,
       "home": -112,
-      "away": -105
+      "away": -108
      },
      "totals": {
       "point": 47.5,
@@ -83988,7 +83908,7 @@
      "off_epa": 46,
      "off_pass_epa": 47,
      "off_rush_epa": 67,
-     "off_success": 19,
+     "off_success": 21,
      "off_pass_success": 13,
      "off_rush_success": 48,
      "off_expl": 88,
@@ -83996,12 +83916,12 @@
      "off_expl_rush": 80,
      "off_line_yards": 22,
      "off_third": 21,
-     "off_rz_td": 64,
+     "off_rz_td": 63,
      "off_finish": 59,
      "off_st_epa": 63,
      "off_havoc": 60,
-     "off_int_rate": 77,
-     "off_fumble_rate": 73,
+     "off_int_rate": 78,
+     "off_fumble_rate": 75,
      "off_sack_rate": 93,
      "off_pressure": 93,
      "off_start_ytg": 66,
@@ -84124,12 +84044,12 @@
      "off_expl_pass": 61,
      "off_expl_rush": 90,
      "off_line_yards": 62,
-     "off_third": 19,
+     "off_third": 18,
      "off_rz_td": 31,
      "off_finish": 81,
      "off_st_epa": 64,
      "off_havoc": 30,
-     "off_int_rate": 122,
+     "off_int_rate": 121,
      "off_fumble_rate": 15,
      "off_sack_rate": 23,
      "off_pressure": 23,
@@ -84267,11 +84187,11 @@
     {
      "market": "spreads",
      "side": "away",
-     "point": 7.0,
-     "price": -105,
-     "book": "BetMGM",
-     "p": 0.5192,
-     "edge": 0.7
+     "point": 6.5,
+     "price": 100,
+     "book": "FanDuel",
+     "p": 0.5066,
+     "edge": 0.66
     },
     {
      "market": "h2h",
@@ -84627,13 +84547,13 @@
      "off_expl_pass": 134,
      "off_expl_rush": 114,
      "off_line_yards": 5,
-     "off_third": 38,
+     "off_third": 37,
      "off_rz_td": 1,
      "off_finish": 36,
      "off_st_epa": 24,
      "off_havoc": 23,
      "off_int_rate": 53,
-     "off_fumble_rate": 75,
+     "off_fumble_rate": 74,
      "off_sack_rate": 90,
      "off_pressure": 90,
      "off_start_ytg": 133,
@@ -84645,10 +84565,10 @@
      "def_rush_success": 135,
      "def_expl": 87,
      "def_expl_pass": 85,
-     "def_expl_rush": 83,
+     "def_expl_rush": 82,
      "def_line_yards": 137,
      "def_third": 117,
-     "def_rz_td": 101,
+     "def_rz_td": 100,
      "def_finish": 89,
      "def_havoc": 127,
      "def_int_rate": 18,
@@ -84778,10 +84698,10 @@
      "def_expl_pass": 123,
      "def_expl_rush": 78,
      "def_line_yards": 122,
-     "def_third": 18,
-     "def_rz_td": 91,
+     "def_third": 16,
+     "def_rz_td": 92,
      "def_finish": 67,
-     "def_havoc": 115,
+     "def_havoc": 114,
      "def_int_rate": 33,
      "def_sack_rate": 124,
      "def_pressure": 124,
@@ -85265,7 +85185,7 @@
      "off_finish": 45,
      "off_st_epa": 33,
      "off_havoc": 94,
-     "off_int_rate": 50,
+     "off_int_rate": 51,
      "off_fumble_rate": 130,
      "off_sack_rate": 86,
      "off_pressure": 86,
@@ -85401,11 +85321,11 @@
      "def_pass_epa": 39,
      "def_rush_epa": 84,
      "def_success": 52,
-     "def_pass_success": 35,
+     "def_pass_success": 36,
      "def_rush_success": 73,
      "def_expl": 121,
      "def_expl_pass": 112,
-     "def_expl_rush": 119,
+     "def_expl_rush": 118,
      "def_line_yards": 117,
      "def_third": 46,
      "def_rz_td": 113,
@@ -85886,8 +85806,8 @@
      "off_success": 63,
      "off_pass_success": 71,
      "off_rush_success": 63,
-     "off_expl": 68,
-     "off_expl_pass": 88,
+     "off_expl": 67,
+     "off_expl_pass": 87,
      "off_expl_rush": 44,
      "off_line_yards": 124,
      "off_third": 67,
@@ -85896,7 +85816,7 @@
      "off_st_epa": 70,
      "off_havoc": 122,
      "off_int_rate": 29,
-     "off_fumble_rate": 111,
+     "off_fumble_rate": 110,
      "off_sack_rate": 115,
      "off_pressure": 115,
      "off_start_ytg": 48,
@@ -85907,7 +85827,7 @@
      "def_pass_success": 117,
      "def_rush_success": 84,
      "def_expl": 108,
-     "def_expl_pass": 39,
+     "def_expl_pass": 40,
      "def_expl_rush": 133,
      "def_line_yards": 25,
      "def_third": 74,
@@ -85915,8 +85835,8 @@
      "def_finish": 78,
      "def_havoc": 16,
      "def_int_rate": 128,
-     "def_sack_rate": 71,
-     "def_pressure": 71,
+     "def_sack_rate": 70,
+     "def_pressure": 70,
      "adj_net": 115
     },
     "sos": {
@@ -86015,7 +85935,7 @@
      "off_success": 22,
      "off_pass_success": 85,
      "off_rush_success": 9,
-     "off_expl": 75,
+     "off_expl": 76,
      "off_expl_pass": 130,
      "off_expl_rush": 56,
      "off_line_yards": 34,
@@ -86024,7 +85944,7 @@
      "off_finish": 56,
      "off_st_epa": 16,
      "off_havoc": 29,
-     "off_int_rate": 136,
+     "off_int_rate": 137,
      "off_fumble_rate": 3,
      "off_sack_rate": 62,
      "off_pressure": 62,
@@ -86514,7 +86434,7 @@
      "off_epa": 28,
      "off_pass_epa": 16,
      "off_rush_epa": 108,
-     "off_success": 60,
+     "off_success": 59,
      "off_pass_success": 23,
      "off_rush_success": 124,
      "off_expl": 21,
@@ -86669,7 +86589,7 @@
      "def_expl_rush": 53,
      "def_line_yards": 18,
      "def_third": 25,
-     "def_rz_td": 33,
+     "def_rz_td": 32,
      "def_finish": 14,
      "def_havoc": 76,
      "def_int_rate": 133,
@@ -87148,7 +87068,7 @@
      "off_expl_pass": 83,
      "off_expl_rush": 59,
      "off_line_yards": 20,
-     "off_third": 30,
+     "off_third": 31,
      "off_rz_td": 60,
      "off_finish": 63,
      "off_st_epa": 85,
@@ -87277,13 +87197,13 @@
      "off_expl_pass": 121,
      "off_expl_rush": 46,
      "off_line_yards": 99,
-     "off_third": 118,
+     "off_third": 117,
      "off_rz_td": 129,
      "off_finish": 130,
      "off_st_epa": 122,
      "off_havoc": 62,
      "off_int_rate": 49,
-     "off_fumble_rate": 81,
+     "off_fumble_rate": 80,
      "off_sack_rate": 55,
      "off_pressure": 55,
      "off_start_ytg": 46,
@@ -87301,9 +87221,9 @@
      "def_rz_td": 42,
      "def_finish": 38,
      "def_havoc": 2,
-     "def_int_rate": 29,
-     "def_sack_rate": 47,
-     "def_pressure": 47,
+     "def_int_rate": 31,
+     "def_sack_rate": 46,
+     "def_pressure": 46,
      "adj_net": 74
     },
     "sos": {
@@ -87907,7 +87827,7 @@
      "off_rush_success": 23,
      "off_expl": 17,
      "off_expl_pass": 23,
-     "off_expl_rush": 31,
+     "off_expl_rush": 30,
      "off_line_yards": 27,
      "off_third": 94,
      "off_rz_td": 56,
@@ -88403,15 +88323,15 @@
      "off_rush_success": 102,
      "off_expl": 77,
      "off_expl_pass": 58,
-     "off_expl_rush": 93,
+     "off_expl_rush": 92,
      "off_line_yards": 132,
-     "off_third": 91,
+     "off_third": 90,
      "off_rz_td": 92,
      "off_finish": 27,
      "off_st_epa": 17,
      "off_havoc": 73,
      "off_int_rate": 6,
-     "off_fumble_rate": 127,
+     "off_fumble_rate": 126,
      "off_sack_rate": 21,
      "off_pressure": 21,
      "off_start_ytg": 15,
@@ -88536,7 +88456,7 @@
      "off_expl_rush": 87,
      "off_line_yards": 6,
      "off_third": 1,
-     "off_rz_td": 82,
+     "off_rz_td": 81,
      "off_finish": 70,
      "off_st_epa": 26,
      "off_havoc": 4,
@@ -88558,7 +88478,7 @@
      "def_third": 122,
      "def_rz_td": 128,
      "def_finish": 125,
-     "def_havoc": 102,
+     "def_havoc": 101,
      "def_int_rate": 52,
      "def_sack_rate": 118,
      "def_pressure": 118,
@@ -89038,7 +88958,7 @@
      "off_expl_rush": 23,
      "off_line_yards": 48,
      "off_third": 57,
-     "off_rz_td": 65,
+     "off_rz_td": 67,
      "off_finish": 53,
      "off_st_epa": 75,
      "off_havoc": 109,
@@ -89054,11 +88974,11 @@
      "def_pass_success": 63,
      "def_rush_success": 79,
      "def_expl": 61,
-     "def_expl_pass": 71,
+     "def_expl_pass": 72,
      "def_expl_rush": 54,
      "def_line_yards": 30,
      "def_third": 86,
-     "def_rz_td": 28,
+     "def_rz_td": 29,
      "def_finish": 51,
      "def_havoc": 18,
      "def_int_rate": 39,
@@ -89165,7 +89085,7 @@
      "off_expl_rush": 4,
      "off_line_yards": 73,
      "off_third": 35,
-     "off_rz_td": 55,
+     "off_rz_td": 54,
      "off_finish": 44,
      "off_st_epa": 11,
      "off_havoc": 107,
@@ -89668,14 +89588,14 @@
      "off_expl_rush": 43,
      "off_line_yards": 25,
      "off_third": 81,
-     "off_rz_td": 104,
+     "off_rz_td": 103,
      "off_finish": 77,
      "off_st_epa": 109,
      "off_havoc": 42,
-     "off_int_rate": 16,
-     "off_fumble_rate": 95,
-     "off_sack_rate": 105,
-     "off_pressure": 105,
+     "off_int_rate": 15,
+     "off_fumble_rate": 93,
+     "off_sack_rate": 104,
+     "off_pressure": 104,
      "off_start_ytg": 49,
      "def_epa": 69,
      "def_pass_epa": 60,
@@ -89684,12 +89604,12 @@
      "def_pass_success": 107,
      "def_rush_success": 100,
      "def_expl": 23,
-     "def_expl_pass": 40,
-     "def_expl_rush": 23,
+     "def_expl_pass": 39,
+     "def_expl_rush": 22,
      "def_line_yards": 95,
      "def_third": 134,
      "def_rz_td": 58,
-     "def_finish": 45,
+     "def_finish": 43,
      "def_havoc": 93,
      "def_int_rate": 13,
      "def_sack_rate": 89,
@@ -89794,7 +89714,7 @@
      "off_expl_pass": 36,
      "off_expl_rush": 127,
      "off_line_yards": 83,
-     "off_third": 92,
+     "off_third": 91,
      "off_rz_td": 39,
      "off_finish": 35,
      "off_st_epa": 54,
@@ -90141,18 +90061,18 @@
     },
     "BetRivers": {
      "h2h": {
-      "home": -107,
-      "away": -115
+      "home": -105,
+      "away": -118
      },
      "spreads": {
       "home_point": 1.0,
-      "home": -113,
-      "away": -110
+      "home": -110,
+      "away": -113
      },
      "totals": {
       "point": 59.5,
-      "over": -109,
-      "under": -114
+      "over": -108,
+      "under": -115
      },
      "key": "betrivers"
     },
@@ -90176,7 +90096,7 @@
     "Hard Rock Bet": {
      "h2h": {
       "home": -105,
-      "away": -115
+      "away": -120
      },
      "spreads": {
       "home_point": 1.5,
@@ -90418,11 +90338,11 @@
      "off_line_yards": 45,
      "off_third": 7,
      "off_rz_td": 21,
-     "off_finish": 5,
-     "off_st_epa": 42,
+     "off_finish": 4,
+     "off_st_epa": 43,
      "off_havoc": 2,
      "off_int_rate": 10,
-     "off_fumble_rate": 17,
+     "off_fumble_rate": 18,
      "off_sack_rate": 27,
      "off_pressure": 27,
      "off_start_ytg": 75,
@@ -90436,8 +90356,8 @@
      "def_expl_pass": 42,
      "def_expl_rush": 39,
      "def_line_yards": 10,
-     "def_third": 76,
-     "def_rz_td": 82,
+     "def_third": 75,
+     "def_rz_td": 81,
      "def_finish": 111,
      "def_havoc": 47,
      "def_int_rate": 89,
@@ -90554,22 +90474,22 @@
      "edge": 1.57
     },
     {
+     "market": "spreads",
+     "side": "away",
+     "point": -1.5,
+     "price": -105,
+     "book": "Hard Rock Bet",
+     "p": 0.4958,
+     "edge": -1.64
+    },
+    {
      "market": "h2h",
      "side": "away",
      "point": null,
-     "price": -115,
+     "price": -118,
      "book": "BetRivers",
      "p": 0.5225,
-     "edge": -1.24
-    },
-    {
-     "market": "spreads",
-     "side": "away",
-     "point": -1.0,
-     "price": -110,
-     "book": "BetRivers",
-     "p": 0.5081,
-     "edge": -1.57
+     "edge": -1.88
     },
     {
      "market": "spreads",
@@ -90678,10 +90598,10 @@
      "market": "totals",
      "side": "under",
      "point": 59.5,
-     "price": -114,
+     "price": -115,
      "book": "BetRivers",
      "p": 0.5278,
-     "edge": -0.49
+     "edge": -0.71
     },
     "BetMGM": {
      "market": "totals",
@@ -90912,7 +90832,7 @@
      "off_success": 27,
      "off_pass_success": 35,
      "off_rush_success": 14,
-     "off_expl": 76,
+     "off_expl": 75,
      "off_expl_pass": 122,
      "off_expl_rush": 20,
      "off_line_yards": 21,
@@ -90921,8 +90841,8 @@
      "off_finish": 18,
      "off_st_epa": 34,
      "off_havoc": 44,
-     "off_int_rate": 58,
-     "off_fumble_rate": 18,
+     "off_int_rate": 57,
+     "off_fumble_rate": 17,
      "off_sack_rate": 38,
      "off_pressure": 38,
      "off_start_ytg": 93,
@@ -90937,7 +90857,7 @@
      "def_expl_rush": 34,
      "def_line_yards": 19,
      "def_third": 3,
-     "def_rz_td": 47,
+     "def_rz_td": 46,
      "def_finish": 41,
      "def_havoc": 14,
      "def_int_rate": 26,
@@ -91061,14 +90981,14 @@
      "def_success": 77,
      "def_pass_success": 97,
      "def_rush_success": 64,
-     "def_expl": 15,
+     "def_expl": 14,
      "def_expl_pass": 30,
-     "def_expl_rush": 22,
+     "def_expl_rush": 23,
      "def_line_yards": 77,
      "def_third": 121,
      "def_rz_td": 118,
      "def_finish": 105,
-     "def_havoc": 28,
+     "def_havoc": 27,
      "def_int_rate": 103,
      "def_sack_rate": 12,
      "def_pressure": 12,
@@ -91568,7 +91488,7 @@
      "def_expl_rush": 13,
      "def_line_yards": 20,
      "def_third": 8,
-     "def_rz_td": 92,
+     "def_rz_td": 91,
      "def_finish": 58,
      "def_havoc": 19,
      "def_int_rate": 1,
@@ -91677,12 +91597,12 @@
      "off_expl_rush": 37,
      "off_line_yards": 84,
      "off_third": 29,
-     "off_rz_td": 68,
+     "off_rz_td": 66,
      "off_finish": 86,
      "off_st_epa": 38,
      "off_havoc": 40,
      "off_int_rate": 56,
-     "off_fumble_rate": 63,
+     "off_fumble_rate": 61,
      "off_sack_rate": 28,
      "off_pressure": 28,
      "off_start_ytg": 13,
@@ -91694,9 +91614,9 @@
      "def_rush_success": 117,
      "def_expl": 57,
      "def_expl_pass": 46,
-     "def_expl_rush": 72,
+     "def_expl_rush": 71,
      "def_line_yards": 80,
-     "def_third": 56,
+     "def_third": 55,
      "def_rz_td": 130,
      "def_finish": 135,
      "def_havoc": 62,
@@ -92176,7 +92096,7 @@
      "off_finish": 12,
      "off_st_epa": 49,
      "off_havoc": 6,
-     "off_int_rate": 78,
+     "off_int_rate": 77,
      "off_fumble_rate": 79,
      "off_sack_rate": 16,
      "off_pressure": 16,
@@ -92192,10 +92112,10 @@
      "def_expl_rush": 74,
      "def_line_yards": 62,
      "def_third": 113,
-     "def_rz_td": 32,
+     "def_rz_td": 33,
      "def_finish": 66,
      "def_havoc": 29,
-     "def_int_rate": 59,
+     "def_int_rate": 60,
      "def_sack_rate": 27,
      "def_pressure": 27,
      "adj_net": 25
@@ -92298,14 +92218,14 @@
      "off_rush_success": 35,
      "off_expl": 48,
      "off_expl_pass": 44,
-     "off_expl_rush": 67,
-     "off_line_yards": 65,
+     "off_expl_rush": 65,
+     "off_line_yards": 64,
      "off_third": 14,
      "off_rz_td": 57,
      "off_finish": 28,
      "off_st_epa": 28,
      "off_havoc": 18,
-     "off_int_rate": 76,
+     "off_int_rate": 75,
      "off_fumble_rate": 68,
      "off_sack_rate": 7,
      "off_pressure": 7,
@@ -92317,7 +92237,7 @@
      "def_pass_success": 104,
      "def_rush_success": 53,
      "def_expl": 55,
-     "def_expl_pass": 110,
+     "def_expl_pass": 109,
      "def_expl_rush": 25,
      "def_line_yards": 33,
      "def_third": 78,
@@ -92801,7 +92721,7 @@
      "off_st_epa": 46,
      "off_havoc": 21,
      "off_int_rate": 35,
-     "off_fumble_rate": 38,
+     "off_fumble_rate": 39,
      "off_sack_rate": 4,
      "off_pressure": 4,
      "off_start_ytg": 26,
@@ -92926,12 +92846,12 @@
      "off_expl_rush": 121,
      "off_line_yards": 96,
      "off_third": 77,
-     "off_rz_td": 106,
+     "off_rz_td": 105,
      "off_finish": 117,
      "off_st_epa": 27,
-     "off_havoc": 68,
+     "off_havoc": 67,
      "off_int_rate": 21,
-     "off_fumble_rate": 86,
+     "off_fumble_rate": 85,
      "off_sack_rate": 64,
      "off_pressure": 64,
      "off_start_ytg": 43,
@@ -92941,15 +92861,15 @@
      "def_success": 21,
      "def_pass_success": 15,
      "def_rush_success": 36,
-     "def_expl": 69,
-     "def_expl_pass": 60,
-     "def_expl_rush": 69,
+     "def_expl": 68,
+     "def_expl_pass": 61,
+     "def_expl_rush": 70,
      "def_line_yards": 37,
      "def_third": 29,
      "def_rz_td": 2,
      "def_finish": 9,
      "def_havoc": 5,
-     "def_int_rate": 30,
+     "def_int_rate": 28,
      "def_sack_rate": 7,
      "def_pressure": 7,
      "adj_net": 42
@@ -93424,10 +93344,10 @@
      "off_line_yards": 14,
      "off_third": 15,
      "off_rz_td": 22,
-     "off_finish": 4,
+     "off_finish": 5,
      "off_st_epa": 1,
      "off_havoc": 1,
-     "off_int_rate": 11,
+     "off_int_rate": 12,
      "off_fumble_rate": 1,
      "off_sack_rate": 1,
      "off_pressure": 1,
@@ -93439,11 +93359,11 @@
      "def_pass_success": 27,
      "def_rush_success": 26,
      "def_expl": 3,
-     "def_expl_pass": 20,
+     "def_expl_pass": 21,
      "def_expl_rush": 2,
      "def_line_yards": 27,
      "def_third": 70,
-     "def_rz_td": 27,
+     "def_rz_td": 26,
      "def_finish": 20,
      "def_havoc": 32,
      "def_int_rate": 6,
@@ -93550,7 +93470,7 @@
      "off_expl_rush": 71,
      "off_line_yards": 49,
      "off_third": 32,
-     "off_rz_td": 83,
+     "off_rz_td": 84,
      "off_finish": 74,
      "off_st_epa": 35,
      "off_havoc": 14,
@@ -93563,13 +93483,13 @@
      "def_pass_epa": 55,
      "def_rush_epa": 2,
      "def_success": 25,
-     "def_pass_success": 48,
+     "def_pass_success": 49,
      "def_rush_success": 12,
      "def_expl": 5,
      "def_expl_pass": 19,
      "def_expl_rush": 3,
      "def_line_yards": 36,
-     "def_third": 16,
+     "def_third": 17,
      "def_rz_td": 4,
      "def_finish": 4,
      "def_havoc": 64,
@@ -94063,7 +93983,7 @@
      "def_expl_rush": 17,
      "def_line_yards": 55,
      "def_third": 22,
-     "def_rz_td": 108,
+     "def_rz_td": 110,
      "def_finish": 24,
      "def_havoc": 37,
      "def_int_rate": 37,
@@ -94170,7 +94090,7 @@
      "off_expl_rush": 70,
      "off_line_yards": 63,
      "off_third": 9,
-     "off_rz_td": 33,
+     "off_rz_td": 34,
      "off_finish": 16,
      "off_st_epa": 37,
      "off_havoc": 66,
@@ -94190,7 +94110,7 @@
      "def_expl_rush": 58,
      "def_line_yards": 63,
      "def_third": 97,
-     "def_rz_td": 46,
+     "def_rz_td": 47,
      "def_finish": 40,
      "def_havoc": 80,
      "def_int_rate": 73,
@@ -94659,7 +94579,7 @@
      "off_pass_success": 8,
      "off_rush_success": 25,
      "off_expl": 8,
-     "off_expl_pass": 7,
+     "off_expl_pass": 6,
      "off_expl_rush": 19,
      "off_line_yards": 12,
      "off_third": 3,
@@ -94683,7 +94603,7 @@
      "def_expl_rush": 36,
      "def_line_yards": 34,
      "def_third": 44,
-     "def_rz_td": 29,
+     "def_rz_td": 28,
      "def_finish": 13,
      "def_havoc": 71,
      "def_int_rate": 124,
@@ -94788,18 +94708,18 @@
      "off_pass_success": 77,
      "off_rush_success": 65,
      "off_expl": 86,
-     "off_expl_pass": 76,
+     "off_expl_pass": 74,
      "off_expl_rush": 79,
      "off_line_yards": 79,
      "off_third": 69,
-     "off_rz_td": 59,
+     "off_rz_td": 58,
      "off_finish": 10,
      "off_st_epa": 84,
      "off_havoc": 128,
      "off_int_rate": 87,
-     "off_fumble_rate": 80,
-     "off_sack_rate": 114,
-     "off_pressure": 114,
+     "off_fumble_rate": 78,
+     "off_sack_rate": 113,
+     "off_pressure": 113,
      "off_start_ytg": 39,
      "def_epa": 4,
      "def_pass_epa": 6,
@@ -95431,43 +95351,43 @@
   "nfl_games.csv": {
    "ok": true,
    "source": "https://github.com/nflverse/nflverse-data/releases/download/schedules/games.csv",
-   "fetched_at": "2026-12-25T13:42:57Z",
-   "published": "Fri, 25 Dec 2026 13:36:03 GMT"
+   "fetched_at": "2026-12-25T14:07:44Z",
+   "published": "Fri, 25 Dec 2026 14:06:13 GMT"
   },
   "nfl_pbp_2026.parquet": {
    "ok": true,
    "source": "https://github.com/nflverse/nflverse-data/releases/download/pbp/play_by_play_2026.parquet",
-   "fetched_at": "2026-12-25T13:42:57Z",
+   "fetched_at": "2026-12-25T14:07:46Z",
    "published": "Fri, 25 Dec 2026 10:01:25 GMT"
   },
   "nfl_pbp_2025.parquet": {
    "ok": true,
    "source": "https://github.com/nflverse/nflverse-data/releases/download/pbp/play_by_play_2025.parquet",
-   "fetched_at": "2026-12-25T13:42:58Z",
+   "fetched_at": "2026-12-25T14:07:48Z",
    "published": "Thu, 17 Dec 2026 17:03:17 GMT"
   },
   "nfl_snaps.csv": {
    "ok": true,
    "source": "https://github.com/nflverse/nflverse-data/releases/download/snap_counts/snap_counts_2026.csv",
-   "fetched_at": "2026-12-25T13:42:59Z",
+   "fetched_at": "2026-12-25T14:07:49Z",
    "published": "Fri, 25 Dec 2026 12:01:09 GMT"
   },
   "nfl_players.csv": {
    "ok": true,
    "source": "https://github.com/nflverse/nflverse-data/releases/download/stats_player/stats_player_week_2026.csv",
-   "fetched_at": "2026-12-25T13:42:59Z",
+   "fetched_at": "2026-12-25T14:07:50Z",
    "published": "Fri, 25 Dec 2026 10:02:26 GMT"
   },
   "cfb_pbp_2026.parquet": {
    "ok": true,
    "source": "https://github.com/sportsdataverse/sportsdataverse-data/releases/download/cfbfastR_cfb_pbp/play_by_play_2026.parquet",
-   "fetched_at": "2026-12-25T13:43:02Z",
+   "fetched_at": "2026-12-25T14:07:59Z",
    "published": "Fri, 25 Dec 2026 12:16:34 GMT"
   },
   "cfb_schedule.csv": {
    "ok": true,
    "source": "https://raw.githubusercontent.com/sportsdataverse/cfbfastR-data/main/schedules/csv/cfb_schedules_2026.csv",
-   "fetched_at": "2026-12-25T13:43:02Z"
+   "fetched_at": "2026-12-25T14:07:59Z"
   },
   "odds_nfl": {
    "ok": true

@@ -1,9 +1,9 @@
 {
  "all_passed": true,
  "gmail_draft_status": "ready_to_send",
- "validated_at_utc": "2026-12-25T13:43:52Z",
- "run_timestamp_utc": "2026-12-25T13:43:50Z",
- "slate_start_utc": "2026-12-25T13:43:50Z",
+ "validated_at_utc": "2026-12-25T14:09:23Z",
+ "run_timestamp_utc": "2026-12-25T14:09:18Z",
+ "slate_start_utc": "2026-12-25T14:09:18Z",
  "slate_end_utc": {
   "nfl": "2026-12-29T05:00:00Z",
   "cfb": "2027-01-02T04:59:00Z"
@@ -15,13 +15,13 @@
  "prop_mode": "ohio_legal",
  "preview": false,
  "dashboard_url": "https://akerth-27.github.io/saturday-football/",
- "odds_captured_utc": "2026-12-25T13:43:02Z",
- "weather_captured_utc": "2026-12-25T13:43:18Z",
+ "odds_captured_utc": "2026-12-25T14:07:59Z",
+ "weather_captured_utc": "2026-12-25T14:08:14Z",
  "email_mode": "auto_send",
  "email_bytes": 3540,
  "odds_credits": {
-  "remaining": 258,
-  "used": 242,
+  "remaining": 219,
+  "used": 281,
   "last": 6
  },
  "books_sampled": [
@@ -35,7 +35,6 @@
   "theScore Bet"
  ],
  "fallbacks_triggered": [
-  "No FanDuel line: bears Bet 3: 3-Leg Plus-Money SGP, Bears PK (alt)",
   "Roof not confirmed: Cincinnati Bengals at Indianapolis Colts",
   "Roof not confirmed: Tampa Bay Buccaneers at Atlanta Falcons",
   "Roof not confirmed: Jacksonville Jaguars at Dallas Cowboys",
@@ -64,55 +63,55 @@
  "feeds": {
   "espn_cfb": {
    "source": "ESPN scoreboard",
-   "fetched_at": "2026-12-25T13:43:11Z"
+   "fetched_at": "2026-12-25T14:08:08Z"
   },
   "espn_fpi": {
    "source": "ESPN FPI",
-   "fetched_at": "2026-12-25T13:43:13Z"
+   "fetched_at": "2026-12-25T14:08:09Z"
   },
   "espn_nfl": {
    "source": "ESPN scoreboard",
-   "fetched_at": "2026-12-25T13:43:07Z"
+   "fetched_at": "2026-12-25T14:08:04Z"
   },
   "espn_osu": {
    "source": "ESPN team schedule",
-   "fetched_at": "2026-12-25T13:43:11Z"
+   "fetched_at": "2026-12-25T14:08:08Z"
   },
   "espn_sp": {
    "source": "ESPN SP+ (Dec 20)",
-   "fetched_at": "2026-12-25T13:43:36Z"
+   "fetched_at": "2026-12-25T14:08:57Z"
   },
   "fei": {
    "source": "BCF Toys",
-   "fetched_at": "2026-12-25T13:43:13Z"
+   "fetched_at": "2026-12-25T14:08:10Z"
   },
   "injuries_nfl": {
    "source": "ESPN injury report",
-   "fetched_at": "2026-12-25T13:43:12Z"
+   "fetched_at": "2026-12-25T14:08:09Z"
   },
   "odds_cfb": {
    "source": "The Odds API",
-   "fetched_at": "2026-12-25T13:43:03Z"
+   "fetched_at": "2026-12-25T14:08:00Z"
   },
   "odds_credits": {
    "source": "The Odds API",
-   "fetched_at": "2026-12-25T13:43:17Z"
+   "fetched_at": "2026-12-25T14:08:13Z"
   },
   "odds_nfl": {
    "source": "The Odds API",
-   "fetched_at": "2026-12-25T13:43:02Z"
+   "fetched_at": "2026-12-25T14:07:59Z"
   },
   "podcast_raw": {
    "source": "Podcast RSS",
-   "fetched_at": "2026-12-25T13:43:17Z"
+   "fetched_at": "2026-12-25T14:08:13Z"
   },
   "props_chi": {
    "source": "The Odds API",
-   "fetched_at": "2026-12-25T13:43:17Z"
+   "fetched_at": "2026-12-25T14:08:13Z"
   },
   "props_cin": {
    "source": "The Odds API",
-   "fetched_at": "2026-12-25T13:43:17Z"
+   "fetched_at": "2026-12-25T14:08:13Z"
   }
  },
  "failed_feeds": {
@@ -132,16 +131,14 @@
   "wx_401874321": "RuntimeError: Open-Meteo: HTTP Error 429: Too Many Requests; National Weather Service: kickoff is beyond the forecast range"
  },
  "data_versions": {
-  "nfl_games.csv": "Fri, 25 Dec 2026 13:36:03 GMT",
+  "nfl_games.csv": "Fri, 25 Dec 2026 14:06:13 GMT",
   "nfl_pbp_2026.parquet": "Fri, 25 Dec 2026 10:01:25 GMT",
   "nfl_pbp_2025.parquet": "Thu, 17 Dec 2026 17:03:17 GMT",
   "nfl_snaps.csv": "Fri, 25 Dec 2026 12:01:09 GMT",
   "nfl_players.csv": "Fri, 25 Dec 2026 10:02:26 GMT",
   "cfb_pbp_2026.parquet": "Fri, 25 Dec 2026 12:16:34 GMT"
  },
- "warnings": [
-  "No FanDuel line: bears Bet 3: 3-Leg Plus-Money SGP, Bears PK (alt)"
- ],
+ "warnings": [],
  "checks": {
   "01_schema": {
    "pass": true,
