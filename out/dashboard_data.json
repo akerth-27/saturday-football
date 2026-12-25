@@ -9,9 +9,9 @@
   ],
   "title": "Saturday Football",
   "email_subject": "The Adam Bomb (Week 16 Slate): Bears Game Day",
-  "updated_label": "Fri, Dec 25, 2026 — 8:31 AM EST",
-  "run_timestamp_utc": "2026-12-25T13:31:06Z",
-  "slate_start_utc": "2026-12-25T13:31:06Z",
+  "updated_label": "Fri, Dec 25, 2026 — 8:43 AM EST",
+  "run_timestamp_utc": "2026-12-25T13:43:50Z",
+  "slate_start_utc": "2026-12-25T13:43:50Z",
   "slate_end_utc": {
    "nfl": "2026-12-29T05:00:00Z",
    "cfb": "2027-01-02T04:59:00Z"
@@ -24,8 +24,8 @@
   "preview": false,
   "my_book": "FanDuel",
   "dashboard_url": "https://akerth-27.github.io/saturday-football/",
-  "odds_captured_utc": "2026-12-25T13:28:02Z",
-  "weather_captured_utc": "2026-12-25T13:28:15Z",
+  "odds_captured_utc": "2026-12-25T13:43:02Z",
+  "weather_captured_utc": "2026-12-25T13:43:18Z",
   "freshness_hours": {
    "odds": 3,
    "weather": 12
@@ -111,11 +111,11 @@
     "kind": "Home Dog of the Week",
     "game_id": "401873142",
     "commence": "2026-12-25T21:30:00Z",
-    "pick_label": "Broncos +3 / +146 ML",
+    "pick_label": "Broncos +3 / +150 ML",
     "matchup": "Buffalo Bills at Denver Broncos",
     "kickoff_et": "Fri, Dec 25, 4:30 PM EST",
     "broadcast": "Netflix",
-    "line": "+3 (+100) | ML +146",
+    "line": "+3 (+100) | ML +150",
     "book": "FanDuel",
     "sharp_line": "+3 (Pinnacle)",
     "consensus_line": "+3 (median of 7 books)",
@@ -135,7 +135,7 @@
     "confidence": "Low",
     "tags": [],
     "sharp_or_consensus_line": "+3 (Pinnacle)",
-    "ml_price": 146,
+    "ml_price": 150,
     "basis": {
      "pick_label": "Broncos +3 / +151 ML",
      "line": "+3 (+100)",
@@ -372,19 +372,19 @@
       "best_bet": "Bears ML",
       "price": -181,
       "book": "DraftKings",
-      "edge": -0.96
+      "edge": -1.25
      },
      "theScore Bet": {
-      "best_bet": "Bears ML",
-      "price": -185,
+      "best_bet": "Under 48.5",
+      "price": -115,
       "book": "theScore Bet",
-      "edge": -1.45
+      "edge": -1.34
      },
      "BetMGM": {
-      "best_bet": "Bears ML",
-      "price": -185,
+      "best_bet": "Under 48",
+      "price": -108,
       "book": "BetMGM",
-      "edge": -1.45
+      "edge": -1.27
      },
      "BetRivers": {
       "best_bet": "Packers +3.5",
@@ -414,12 +414,12 @@
     "best_bet": "Bears ML",
     "price": -174,
     "book": "FanDuel",
-    "edge": -0.05,
+    "edge": -0.35,
     "top": {
      "best_bet": "Bears ML",
      "price": -174,
      "book": "FanDuel",
-     "edge": -0.05
+     "edge": -0.35
     },
     "roof_type": "outdoor",
     "weather_risk": "High",
@@ -524,7 +524,7 @@
       "label": "Explosive rush rate",
       "col": null,
       "group": "Efficiency",
-      "away": "7.9% (20)",
+      "away": "7.9% (21)",
       "home": "8.2% (19)",
       "diff": 0.0027
      },
@@ -629,7 +629,7 @@
       "col": null,
       "group": "Context",
       "away": "1.8% (16)",
-      "home": "1.9% (18)",
+      "home": "1.9% (19)",
       "diff": 0.0014
      },
      {
@@ -736,16 +736,16 @@
       "edge": 2.07
      },
      "BetMGM": {
-      "best_bet": "Under 52.5",
-      "price": -108,
+      "best_bet": "Under 53",
+      "price": -110,
       "book": "BetMGM",
-      "edge": 1.36
+      "edge": 2.55
      },
      "theScore Bet": {
-      "best_bet": "Under 52.5",
-      "price": -105,
+      "best_bet": "Under 53.5",
+      "price": -115,
       "book": "theScore Bet",
-      "edge": 2.07
+      "edge": 2.8
      },
      "BetRivers": {
       "best_bet": "Under 52.5",
@@ -773,14 +773,14 @@
     "market_margin": -3.392,
     "model_margin": -0.159,
     "best_bet": "Under 52.5",
-    "price": -110,
+    "price": -105,
     "book": "FanDuel",
-    "edge": 0.9,
+    "edge": 2.07,
     "top": {
-     "best_bet": "Under 52.5",
-     "price": -105,
-     "book": "DraftKings",
-     "edge": 2.07
+     "best_bet": "Under 53.5",
+     "price": -115,
+     "book": "theScore Bet",
+     "edge": 2.8
     },
     "roof_type": "outdoor",
     "weather_risk": "Low",
@@ -973,7 +973,7 @@
       "label": "Third-down conversions",
       "col": null,
       "group": "Context",
-      "away": "48.9% (2)",
+      "away": "48.9% (3)",
       "home": "38.7% (24)",
       "diff": -0.1014
      },
@@ -998,7 +998,7 @@
       "col": null,
       "group": "Context",
       "away": "1.4% (16)",
-      "home": "1.3% (13)",
+      "home": "1.3% (14)",
       "diff": -0.0007
      },
      {
@@ -1247,7 +1247,7 @@
       "col": null,
       "group": "Efficiency",
       "away": "10.3% (10)",
-      "home": "7.9% (21)",
+      "home": "7.9% (20)",
       "diff": -0.024
      },
      {
@@ -1471,9 +1471,9 @@
      },
      "BetMGM": {
       "best_bet": "Under 54",
-      "price": -112,
+      "price": -110,
       "book": "BetMGM",
-      "edge": 4.87
+      "edge": 5.31
      },
      "Hard Rock Bet": {
       "best_bet": "Under 53.5",
@@ -1499,10 +1499,10 @@
     "book": "FanDuel",
     "edge": 5.0,
     "top": {
-     "best_bet": "Under 53.5",
-     "price": -104,
-     "book": "DraftKings",
-     "edge": 5.0
+     "best_bet": "Under 54",
+     "price": -110,
+     "book": "BetMGM",
+     "edge": 5.31
     },
     "roof_type": "retractable_unknown",
     "weather_risk": "Roof TBD",
@@ -1695,7 +1695,7 @@
       "label": "Third-down conversions",
       "col": null,
       "group": "Context",
-      "away": "48.9% (3)",
+      "away": "48.9% (2)",
       "home": "36.6% (26)",
       "diff": -0.1225
      },
@@ -1969,7 +1969,7 @@
       "col": null,
       "group": "Efficiency",
       "away": "5.7% (32)",
-      "home": "9.7% (11)",
+      "home": "9.7% (12)",
       "diff": 0.0402
      },
      {
@@ -2449,7 +2449,7 @@
       "label": "Special teams EPA per play",
       "col": null,
       "group": "Context",
-      "away": "-0.097 (21)",
+      "away": "-0.097 (20)",
       "home": "-0.052 (9)",
       "diff": 0.0452
      },
@@ -2691,7 +2691,7 @@
       "col": null,
       "group": "Efficiency",
       "away": "10.8% (8)",
-      "home": "9.7% (12)",
+      "home": "9.7% (11)",
       "diff": -0.0115
      },
      {
@@ -2914,10 +2914,10 @@
       "edge": -0.49
      },
      "theScore Bet": {
-      "best_bet": "Cardinals ML",
-      "price": 240,
+      "best_bet": "Cardinals +7",
+      "price": -115,
       "book": "theScore Bet",
-      "edge": 0.17
+      "edge": 0.18
      },
      "Hard Rock Bet": {
       "best_bet": "Under 45.5",
@@ -2938,15 +2938,15 @@
     "model_total": 41.946,
     "market_margin": 6.268,
     "model_margin": 5.987,
-    "best_bet": "Under 44.5",
-    "price": -105,
+    "best_bet": "Cardinals ML",
+    "price": 250,
     "book": "FanDuel",
-    "edge": -0.89,
+    "edge": 1.01,
     "top": {
-     "best_bet": "Under 45.5",
-     "price": -110,
-     "book": "Hard Rock Bet",
-     "edge": 0.97
+     "best_bet": "Cardinals ML",
+     "price": 250,
+     "book": "FanDuel",
+     "edge": 1.01
     },
     "roof_type": "dome",
     "weather_risk": "Indoors",
@@ -3116,7 +3116,7 @@
       "col": "Red zone",
       "group": "Trenches",
       "away": "45.6% (30)",
-      "home": "66.7% (7)",
+      "home": "66.7% (6)",
       "diff": 0.2102
      },
      {
@@ -3163,8 +3163,8 @@
       "label": "Fumble rate",
       "col": null,
       "group": "Context",
-      "away": "1.3% (12)",
-      "home": "1.9% (27)",
+      "away": "1.3% (11)",
+      "home": "1.9% (26)",
       "diff": 0.0059
      },
      {
@@ -3524,7 +3524,7 @@
       "label": "Fumble rate",
       "col": null,
       "group": "Context",
-      "away": "1.9% (26)",
+      "away": "1.9% (27)",
       "home": "1.7% (22)",
       "diff": -0.0015
      },
@@ -3861,7 +3861,7 @@
       "label": "Third-down conversions",
       "col": null,
       "group": "Context",
-      "away": "40.8% (18)",
+      "away": "40.8% (17)",
       "home": "34.9% (31)",
       "diff": -0.0588
      },
@@ -3878,7 +3878,7 @@
       "col": null,
       "group": "Context",
       "away": "2.7% (29)",
-      "home": "1.8% (14)",
+      "home": "1.8% (13)",
       "diff": -0.0099
      },
      {
@@ -3886,14 +3886,14 @@
       "col": null,
       "group": "Context",
       "away": "2.6% (32)",
-      "home": "1.3% (11)",
+      "home": "1.3% (12)",
       "diff": -0.0127
      },
      {
       "label": "Special teams EPA per play",
       "col": null,
       "group": "Context",
-      "away": "-0.097 (20)",
+      "away": "-0.097 (21)",
       "home": "-0.186 (32)",
       "diff": -0.0888
      },
@@ -4247,7 +4247,7 @@
       "col": null,
       "group": "Context",
       "away": "2.3% (31)",
-      "home": "1.6% (19)",
+      "home": "1.6% (20)",
       "diff": -0.0067
      },
      {
@@ -4600,14 +4600,14 @@
       "col": null,
       "group": "Context",
       "away": "1.1% (5)",
-      "home": "1.8% (13)",
+      "home": "1.8% (14)",
       "diff": 0.0065
      },
      {
       "label": "Fumble rate",
       "col": null,
       "group": "Context",
-      "away": "1.6% (20)",
+      "away": "1.6% (19)",
       "home": "1.1% (6)",
       "diff": -0.005
      },
@@ -4961,7 +4961,7 @@
       "col": null,
       "group": "Context",
       "away": "1.4% (9)",
-      "home": "1.5% (11)",
+      "home": "1.5% (12)",
       "diff": 0.0008
      },
      {
@@ -5322,7 +5322,7 @@
       "col": null,
       "group": "Context",
       "away": "2.5% (25)",
-      "home": "1.5% (12)",
+      "home": "1.5% (11)",
       "diff": -0.0096
      },
      {
@@ -5596,7 +5596,7 @@
       "group": "Trenches",
       "away": "2.58 (25)",
       "home": "2.95 (4)",
-      "diff": 0.3704
+      "diff": 0.3705
      },
      {
       "label": "Line yards allowed",
@@ -5643,7 +5643,7 @@
       "col": "Red zone",
       "group": "Trenches",
       "away": "63.6% (9)",
-      "home": "66.7% (6)",
+      "home": "66.7% (7)",
       "diff": 0.0303
      },
      {
@@ -5667,7 +5667,7 @@
       "col": null,
       "group": "Context",
       "away": "41.4% (14)",
-      "home": "40.8% (17)",
+      "home": "40.8% (18)",
       "diff": -0.0056
      },
      {
@@ -5849,7 +5849,7 @@
     "model_edge_pct": 0.84,
     "win_prob": 0.1435,
     "supporting_metrics": [
-     "Red-zone TD rate: BYU offense 66.7% (34th) vs. Georgia defense 66.7% (110th)",
+     "Red-zone TD rate: BYU offense 66.7% (33rd) vs. Georgia defense 66.7% (108th)",
      "EPA per rush: BYU offense +0.082 (29th) vs. Georgia defense -0.018 (49th)",
      "Points per trip inside the 40: BYU offense 4.66 (16th) vs. Georgia defense 3.43 (24th)"
     ],
@@ -6313,8 +6313,8 @@
       "label": "Red-zone TD rate allowed",
       "col": null,
       "group": "Trenches",
-      "away": "63.6% (87)",
-      "home": "64.3% (93)",
+      "away": "63.6% (89)",
+      "home": "64.3% (94)",
       "diff": 0.0065
      },
      {
@@ -6677,7 +6677,7 @@
       "label": "Defensive EPA per play allowed",
       "col": "Def. EPA",
       "group": "Efficiency",
-      "away": "-0.003 (43)",
+      "away": "-0.003 (44)",
       "home": "-0.032 (30)",
       "diff": -0.0292
      },
@@ -6766,7 +6766,7 @@
       "col": null,
       "group": "Efficiency",
       "away": "8.8% (36)",
-      "home": "8.9% (40)",
+      "home": "8.9% (41)",
       "diff": 0.0013
      },
      {
@@ -6822,7 +6822,7 @@
       "col": "Finishing",
       "group": "Trenches",
       "away": "4.65 (17)",
-      "home": "3.63 (93)",
+      "home": "3.63 (94)",
       "diff": -1.0267
      },
      {
@@ -6846,7 +6846,7 @@
       "col": null,
       "group": "Context",
       "away": "1.6% (32)",
-      "home": "3.2% (118)",
+      "home": "3.2% (119)",
       "diff": 0.0159
      },
      {
@@ -7194,7 +7194,7 @@
       "col": "Success",
       "group": "Efficiency",
       "away": "44.2% (46)",
-      "home": "47.5% (20)",
+      "home": "47.5% (19)",
       "diff": 0.0325
      },
      {
@@ -7313,7 +7313,7 @@
       "label": "Red-zone TD rate allowed",
       "col": null,
       "group": "Trenches",
-      "away": "60.0% (61)",
+      "away": "60.0% (63)",
       "home": "52.8% (30)",
       "diff": -0.0722
      },
@@ -7329,7 +7329,7 @@
       "label": "Third-down conversions",
       "col": null,
       "group": "Context",
-      "away": "46.0% (18)",
+      "away": "46.0% (19)",
       "home": "45.8% (21)",
       "diff": -0.0016
      },
@@ -7345,7 +7345,7 @@
       "label": "Interception rate",
       "col": null,
       "group": "Context",
-      "away": "3.3% (121)",
+      "away": "3.3% (122)",
       "home": "2.4% (77)",
       "diff": -0.0091
      },
@@ -7354,7 +7354,7 @@
       "col": null,
       "group": "Context",
       "away": "0.7% (15)",
-      "home": "1.3% (74)",
+      "home": "1.3% (73)",
       "diff": 0.0055
      },
      {
@@ -7813,8 +7813,8 @@
       "label": "Red-zone TD rate allowed",
       "col": null,
       "group": "Trenches",
-      "away": "63.9% (92)",
-      "home": "65.8% (100)",
+      "away": "63.9% (91)",
+      "home": "65.8% (101)",
       "diff": 0.0196
      },
      {
@@ -7830,7 +7830,7 @@
       "col": null,
       "group": "Context",
       "away": "37.2% (84)",
-      "home": "43.8% (37)",
+      "home": "43.8% (38)",
       "diff": 0.0663
      },
      {
@@ -7854,7 +7854,7 @@
       "col": null,
       "group": "Context",
       "away": "1.9% (121)",
-      "home": "1.3% (73)",
+      "home": "1.3% (75)",
       "diff": -0.0058
      },
      {
@@ -8346,7 +8346,7 @@
       "col": null,
       "group": "Context",
       "away": "1.8% (45)",
-      "home": "1.9% (51)",
+      "home": "1.9% (50)",
       "diff": 0.0007
      },
      {
@@ -8813,8 +8813,8 @@
       "label": "Red-zone TD rate allowed",
       "col": null,
       "group": "Trenches",
-      "away": "66.7% (108)",
-      "home": "63.6% (88)",
+      "away": "66.7% (107)",
+      "home": "63.6% (87)",
       "diff": -0.0303
      },
      {
@@ -8854,7 +8854,7 @@
       "col": null,
       "group": "Context",
       "away": "0.4% (3)",
-      "home": "1.7% (112)",
+      "home": "1.7% (111)",
       "diff": 0.0123
      },
      {
@@ -9194,7 +9194,7 @@
       "col": "Success",
       "group": "Efficiency",
       "away": "40.5% (109)",
-      "home": "43.6% (59)",
+      "home": "43.6% (60)",
       "diff": 0.0315
      },
      {
@@ -9305,7 +9305,7 @@
       "label": "Red-zone TD rate",
       "col": "Red zone",
       "group": "Trenches",
-      "away": "62.5% (51)",
+      "away": "62.5% (52)",
       "home": "63.0% (49)",
       "diff": 0.0054
      },
@@ -9313,7 +9313,7 @@
       "label": "Red-zone TD rate allowed",
       "col": null,
       "group": "Trenches",
-      "away": "53.3% (32)",
+      "away": "53.3% (33)",
       "home": "54.0% (34)",
       "diff": 0.0072
      },
@@ -9346,7 +9346,7 @@
       "col": null,
       "group": "Context",
       "away": "1.9% (48)",
-      "home": "1.5% (23)",
+      "home": "1.5% (24)",
       "diff": -0.0046
      },
      {
@@ -9813,7 +9813,7 @@
       "label": "Red-zone TD rate allowed",
       "col": null,
       "group": "Trenches",
-      "away": "54.5% (40)",
+      "away": "54.5% (42)",
       "home": "60.0% (60)",
       "diff": 0.0545
      },
@@ -9830,7 +9830,7 @@
       "col": null,
       "group": "Context",
       "away": "33.1% (118)",
-      "home": "44.4% (31)",
+      "home": "44.4% (30)",
       "diff": 0.1132
      },
      {
@@ -9853,8 +9853,8 @@
       "label": "Fumble rate",
       "col": null,
       "group": "Context",
-      "away": "1.3% (80)",
-      "home": "1.6% (107)",
+      "away": "1.3% (81)",
+      "home": "1.6% (106)",
       "diff": 0.0032
      },
      {
@@ -10249,7 +10249,7 @@
       "label": "Explosive pass rate",
       "col": null,
       "group": "Efficiency",
-      "away": "12.8% (22)",
+      "away": "12.8% (23)",
       "home": "7.7% (120)",
       "diff": -0.0507
      },
@@ -10305,7 +10305,7 @@
       "label": "Red-zone TD rate",
       "col": "Red zone",
       "group": "Trenches",
-      "away": "62.5% (52)",
+      "away": "62.5% (56)",
       "home": "41.9% (135)",
       "diff": -0.2056
      },
@@ -10313,7 +10313,7 @@
       "label": "Red-zone TD rate allowed",
       "col": null,
       "group": "Trenches",
-      "away": "74.3% (128)",
+      "away": "74.3% (129)",
       "home": "46.7% (10)",
       "diff": -0.2762
      },
@@ -10329,7 +10329,7 @@
       "label": "Third-down conversions",
       "col": null,
       "group": "Context",
-      "away": "36.5% (93)",
+      "away": "36.5% (94)",
       "home": "31.6% (126)",
       "diff": -0.0495
      },
@@ -10353,7 +10353,7 @@
       "label": "Fumble rate",
       "col": null,
       "group": "Context",
-      "away": "1.3% (70)",
+      "away": "1.3% (71)",
       "home": "1.7% (117)",
       "diff": 0.0048
      },
@@ -10694,7 +10694,7 @@
       "col": "Success",
       "group": "Efficiency",
       "away": "50.2% (3)",
-      "home": "41.5% (100)",
+      "home": "41.5% (99)",
       "diff": -0.0874
      },
      {
@@ -10813,8 +10813,8 @@
       "label": "Red-zone TD rate allowed",
       "col": null,
       "group": "Trenches",
-      "away": "74.3% (129)",
-      "home": "54.5% (39)",
+      "away": "74.3% (128)",
+      "home": "54.5% (41)",
       "diff": -0.1974
      },
      {
@@ -10830,7 +10830,7 @@
       "col": null,
       "group": "Context",
       "away": "54.1% (1)",
-      "home": "36.5% (92)",
+      "home": "36.5% (91)",
       "diff": -0.176
      },
      {
@@ -10854,7 +10854,7 @@
       "col": null,
       "group": "Context",
       "away": "1.0% (37)",
-      "home": "1.9% (126)",
+      "home": "1.9% (127)",
       "diff": 0.0091
      },
      {
@@ -11265,7 +11265,7 @@
       "label": "Explosive plays allowed",
       "col": null,
       "group": "Efficiency",
-      "away": "8.2% (21)",
+      "away": "8.2% (22)",
       "home": "9.6% (61)",
       "diff": 0.0144
      },
@@ -11306,7 +11306,7 @@
       "col": "Red zone",
       "group": "Trenches",
       "away": "62.5% (55)",
-      "home": "60.0% (69)",
+      "home": "60.0% (65)",
       "diff": -0.025
      },
      {
@@ -11314,7 +11314,7 @@
       "col": null,
       "group": "Trenches",
       "away": "54.0% (35)",
-      "home": "52.6% (29)",
+      "home": "52.6% (28)",
       "diff": -0.0142
      },
      {
@@ -11353,7 +11353,7 @@
       "label": "Fumble rate",
       "col": null,
       "group": "Context",
-      "away": "1.3% (71)",
+      "away": "1.3% (70)",
       "home": "1.3% (82)",
       "diff": 0.0006
      },
@@ -11693,7 +11693,7 @@
       "label": "Success rate",
       "col": "Success",
       "group": "Efficiency",
-      "away": "43.0% (71)",
+      "away": "43.0% (72)",
       "home": "47.2% (24)",
       "diff": 0.0424
      },
@@ -11806,14 +11806,14 @@
       "col": "Red zone",
       "group": "Trenches",
       "away": "64.4% (39)",
-      "home": "54.4% (103)",
+      "home": "54.4% (104)",
       "diff": -0.1009
      },
      {
       "label": "Red-zone TD rate allowed",
       "col": null,
       "group": "Trenches",
-      "away": "65.6% (98)",
+      "away": "65.6% (99)",
       "home": "59.5% (58)",
       "diff": -0.0616
      },
@@ -11829,7 +11829,7 @@
       "label": "Third-down conversions",
       "col": null,
       "group": "Context",
-      "away": "36.5% (91)",
+      "away": "36.5% (92)",
       "home": "37.5% (81)",
       "diff": 0.0096
      },
@@ -11845,8 +11845,8 @@
       "label": "Interception rate",
       "col": null,
       "group": "Context",
-      "away": "1.6% (30)",
-      "home": "1.1% (15)",
+      "away": "1.6% (31)",
+      "home": "1.1% (16)",
       "diff": -0.0047
      },
      {
@@ -11854,7 +11854,7 @@
       "col": null,
       "group": "Context",
       "away": "1.1% (56)",
-      "home": "1.4% (94)",
+      "home": "1.4% (95)",
       "diff": 0.003
      },
      {
@@ -12115,9 +12115,9 @@
      },
      "BetRivers": {
       "best_bet": "Under 59.5",
-      "price": -113,
+      "price": -114,
       "book": "BetRivers",
-      "edge": -0.27
+      "edge": -0.49
      },
      "BetMGM": {
       "best_bet": "Under 59.5",
@@ -12127,9 +12127,9 @@
      },
      "Hard Rock Bet": {
       "best_bet": "Under 59.5",
-      "price": -110,
+      "price": -115,
       "book": "Hard Rock Bet",
-      "edge": 0.4
+      "edge": -0.71
      },
      "theScore Bet": {
       "best_bet": "Under 59.5",
@@ -12257,7 +12257,7 @@
       "label": "Explosive rush rate",
       "col": null,
       "group": "Efficiency",
-      "away": "9.3% (71)",
+      "away": "9.3% (72)",
       "home": "13.3% (8)",
       "diff": 0.0401
      },
@@ -12313,7 +12313,7 @@
       "label": "Red-zone TD rate allowed",
       "col": null,
       "group": "Trenches",
-      "away": "62.9% (81)",
+      "away": "62.9% (82)",
       "home": "52.9% (31)",
       "diff": -0.0992
      },
@@ -12337,7 +12337,7 @@
       "label": "Third-down conversions allowed",
       "col": null,
       "group": "Context",
-      "away": "39.9% (75)",
+      "away": "39.9% (76)",
       "home": "38.9% (60)",
       "diff": -0.0102
      },
@@ -12346,7 +12346,7 @@
       "col": null,
       "group": "Context",
       "away": "1.0% (10)",
-      "home": "2.5% (85)",
+      "home": "2.5% (84)",
       "diff": 0.0148
      },
      {
@@ -12354,7 +12354,7 @@
       "col": null,
       "group": "Context",
       "away": "0.8% (17)",
-      "home": "1.5% (99)",
+      "home": "1.5% (96)",
       "diff": 0.0068
      },
      {
@@ -12814,7 +12814,7 @@
       "col": null,
       "group": "Trenches",
       "away": "69.7% (118)",
-      "home": "55.6% (46)",
+      "home": "55.6% (47)",
       "diff": -0.1414
      },
      {
@@ -12846,14 +12846,14 @@
       "col": null,
       "group": "Context",
       "away": "3.1% (114)",
-      "home": "2.0% (57)",
+      "home": "2.0% (58)",
       "diff": -0.0106
      },
      {
       "label": "Fumble rate",
       "col": null,
       "group": "Context",
-      "away": "0.9% (29)",
+      "away": "0.9% (30)",
       "home": "0.8% (18)",
       "diff": -0.0017
      },
@@ -13266,7 +13266,7 @@
       "col": null,
       "group": "Efficiency",
       "away": "9.5% (57)",
-      "home": "8.2% (22)",
+      "home": "8.2% (21)",
       "diff": -0.0136
      },
      {
@@ -13314,7 +13314,7 @@
       "col": null,
       "group": "Trenches",
       "away": "75.0% (130)",
-      "home": "63.9% (91)",
+      "home": "63.9% (92)",
       "diff": -0.1111
      },
      {
@@ -13353,7 +13353,7 @@
       "label": "Fumble rate",
       "col": null,
       "group": "Context",
-      "away": "1.2% (62)",
+      "away": "1.2% (63)",
       "home": "1.7% (109)",
       "diff": 0.0047
      },
@@ -13693,7 +13693,7 @@
       "label": "Success rate",
       "col": "Success",
       "group": "Efficiency",
-      "away": "50.0% (7)",
+      "away": "50.0% (6)",
       "home": "48.0% (15)",
       "diff": -0.0195
      },
@@ -13814,7 +13814,7 @@
       "col": null,
       "group": "Trenches",
       "away": "61.4% (68)",
-      "home": "53.3% (33)",
+      "home": "53.3% (32)",
       "diff": -0.0803
      },
      {
@@ -13854,7 +13854,7 @@
       "col": null,
       "group": "Context",
       "away": "1.2% (68)",
-      "home": "1.3% (81)",
+      "home": "1.3% (79)",
       "diff": 0.0009
      },
      {
@@ -14265,7 +14265,7 @@
       "label": "Explosive plays allowed",
       "col": null,
       "group": "Efficiency",
-      "away": "9.8% (67)",
+      "away": "9.8% (69)",
       "home": "10.7% (92)",
       "diff": 0.0092
      },
@@ -14298,14 +14298,14 @@
       "col": "Havoc",
       "group": "Trenches",
       "away": "12.9% (5)",
-      "home": "9.6% (50)",
+      "home": "9.6% (49)",
       "diff": -0.0325
      },
      {
       "label": "Red-zone TD rate",
       "col": "Red zone",
       "group": "Trenches",
-      "away": "53.8% (105)",
+      "away": "53.8% (106)",
       "home": "52.4% (111)",
       "diff": -0.0147
      },
@@ -14314,7 +14314,7 @@
       "col": null,
       "group": "Trenches",
       "away": "40.5% (2)",
-      "home": "47.8% (14)",
+      "home": "47.8% (13)",
       "diff": 0.0729
      },
      {
@@ -14346,7 +14346,7 @@
       "col": null,
       "group": "Context",
       "away": "1.3% (21)",
-      "home": "1.7% (36)",
+      "home": "1.7% (35)",
       "diff": 0.0036
      },
      {
@@ -14354,7 +14354,7 @@
       "col": null,
       "group": "Context",
       "away": "1.4% (86)",
-      "home": "1.0% (39)",
+      "home": "1.0% (38)",
       "diff": -0.0035
      },
      {
@@ -14757,7 +14757,7 @@
       "label": "Explosive rush rate",
       "col": null,
       "group": "Efficiency",
-      "away": "9.3% (72)",
+      "away": "9.3% (71)",
       "home": "10.2% (55)",
       "diff": 0.0088
      },
@@ -14805,7 +14805,7 @@
       "label": "Red-zone TD rate",
       "col": "Red zone",
       "group": "Trenches",
-      "away": "57.9% (84)",
+      "away": "57.9% (83)",
       "home": "70.6% (22)",
       "diff": 0.127
      },
@@ -14813,8 +14813,8 @@
       "label": "Red-zone TD rate allowed",
       "col": null,
       "group": "Trenches",
-      "away": "42.4% (5)",
-      "home": "51.5% (26)",
+      "away": "42.4% (4)",
+      "home": "51.5% (27)",
       "diff": 0.091
      },
      {
@@ -14837,7 +14837,7 @@
       "label": "Third-down conversions allowed",
       "col": null,
       "group": "Context",
-      "away": "33.3% (17)",
+      "away": "33.3% (16)",
       "home": "39.6% (70)",
       "diff": 0.0629
      },
@@ -15234,7 +15234,7 @@
       "col": null,
       "group": "Efficiency",
       "away": "45.4% (39)",
-      "home": "47.2% (21)",
+      "home": "47.2% (22)",
       "diff": 0.0179
      },
      {
@@ -15305,7 +15305,7 @@
       "label": "Red-zone TD rate",
       "col": "Red zone",
       "group": "Trenches",
-      "away": "66.7% (34)",
+      "away": "66.7% (33)",
       "home": "76.7% (9)",
       "diff": 0.1
      },
@@ -15313,8 +15313,8 @@
       "label": "Red-zone TD rate allowed",
       "col": null,
       "group": "Trenches",
-      "away": "55.6% (47)",
-      "home": "66.7% (110)",
+      "away": "55.6% (46)",
+      "home": "66.7% (108)",
       "diff": 0.1111
      },
      {
@@ -15749,7 +15749,7 @@
       "label": "Explosive pass rate",
       "col": null,
       "group": "Efficiency",
-      "away": "9.6% (75)",
+      "away": "9.6% (76)",
       "home": "14.3% (7)",
       "diff": 0.0472
      },
@@ -15789,7 +15789,7 @@
       "label": "Sack rate allowed",
       "col": null,
       "group": "Trenches",
-      "away": "8.3% (113)",
+      "away": "8.3% (114)",
       "home": "5.0% (35)",
       "diff": -0.0334
      },
@@ -15814,7 +15814,7 @@
       "col": null,
       "group": "Trenches",
       "away": "46.3% (9)",
-      "home": "52.6% (28)",
+      "home": "52.6% (29)",
       "diff": 0.0629
      },
      {
@@ -15853,7 +15853,7 @@
       "label": "Fumble rate",
       "col": null,
       "group": "Context",
-      "away": "1.3% (79)",
+      "away": "1.3% (80)",
       "home": "1.1% (57)",
       "diff": -0.0015
      },
@@ -16155,16 +16155,16 @@
     "sharp_or_consensus_line": "+7.5 (Pinnacle)",
     "basis": {
      "pick_label": "Colts +8",
-     "line": "+8 (-108)",
+     "line": "+8 (-105)",
      "book": "BetMGM",
      "point": 8.0,
-     "price": -108,
-     "model_edge_pct": 0.75,
+     "price": -105,
+     "model_edge_pct": 1.45,
      "win_prob": 0.5267,
      "confidence": "Low",
      "tags": []
     },
-    "elsewhere": "Better value: +8 (-108) at BetMGM, edge +0.8%"
+    "elsewhere": "Better value: +8 (-105) at BetMGM, edge +1.4%"
    },
    {
     "kind": "Bet 2: Pick + O/U",
@@ -16181,7 +16181,7 @@
       "basis": {
        "pick": "Colts +8",
        "point": 8.0,
-       "price": -108,
+       "price": -105,
        "book": "BetMGM"
       }
      },
@@ -16194,10 +16194,10 @@
       "point": 53.5,
       "why": "Model total 45.6 against a market total of 53.5",
       "basis": {
-       "pick": "Under 53.5",
-       "point": 53.5,
-       "price": -104,
-       "book": "DraftKings"
+       "pick": "Under 54",
+       "point": 54.0,
+       "price": -110,
+       "book": "BetMGM"
       }
      }
     ],
@@ -16312,10 +16312,10 @@
     "broadcast": "Netflix",
     "line": "ML (-174)",
     "book": "FanDuel",
-    "sharp_line": "-184 (Pinnacle)",
-    "consensus_line": "63.2% no-vig",
-    "model_edge_pct": -0.05,
-    "win_prob": 0.6346,
+    "sharp_line": "-182 (Pinnacle)",
+    "consensus_line": "62.9% no-vig",
+    "model_edge_pct": -0.35,
+    "win_prob": 0.6316,
     "supporting_metrics": [
      "Third-down conversion rate: Bears offense 45.9% (6th) vs. Packers defense 47.7% (28th)",
      "Havoc rate: Bears defense 16.0% (8th) vs. Packers offense 16.9% (28th)",
@@ -16331,15 +16331,15 @@
     "tags": [
      "Low-Edge Lean"
     ],
-    "sharp_or_consensus_line": "-184 (Pinnacle)",
+    "sharp_or_consensus_line": "-182 (Pinnacle)",
     "basis": {
      "pick_label": "Bears ML",
      "line": "ML (-174)",
      "book": "FanDuel",
      "point": null,
      "price": -174,
-     "model_edge_pct": -0.05,
-     "win_prob": 0.6346,
+     "model_edge_pct": -0.35,
+     "win_prob": 0.6316,
      "confidence": "Low",
      "tags": [
       "Low-Edge Lean"
@@ -16386,7 +16386,7 @@
    },
    {
     "kind": "Bet 3: 3-Leg Plus-Money SGP",
-    "pick_label": "Bears PK (alt) + Luther Burden III over 2.5 rushing yards + D'Andre Swift anytime TD",
+    "pick_label": "Bears PK (alt) + Chris Brooks over 6.5 rushing yards + D'Andre Swift anytime TD",
     "legs": [
      {
       "pick": "Bears PK (alt)",
@@ -16405,18 +16405,18 @@
       "elsewhere": "-200 at BetRivers"
      },
      {
-      "pick": "Luther Burden III over 2.5 rushing yards",
-      "price": 144,
+      "pick": "Chris Brooks over 6.5 rushing yards",
+      "price": -102,
       "book": "FanDuel",
       "market": "player_rush_yds",
       "edge": null,
-      "why": "1 rushing yards a game over the last 8; opponent allows 1.14x the league average",
+      "why": "11 rushing yards a game over the last 8; opponent allows 0.98x the league average",
       "category": "player_rush_yds",
       "basis": {
-       "pick": "Luther Burden III over 2.5 rushing yards",
-       "price": 144,
+       "pick": "Chris Brooks over 6.5 rushing yards",
+       "price": -102,
        "book": "FanDuel",
-       "edge": 7.4
+       "edge": 4.5
       }
      },
      {
@@ -16529,7 +16529,7 @@
     {
      "label": "Havoc rate",
      "value": "9.5%",
-     "rank": 56,
+     "rank": 58,
      "of": 138
     },
     {
@@ -16594,7 +16594,7 @@
  "scorecard": {
   "nfl": {
    "graded": 0,
-   "note": "Season tracking starts with the first published edition.",
+   "note": "1 picks are waiting on results.",
    "w": 0,
    "l": 0,
    "p": 0,
@@ -16605,7 +16605,7 @@
   },
   "cfb": {
    "graded": 0,
-   "note": "Season tracking starts with the first published edition.",
+   "note": "1 picks are waiting on results.",
    "w": 0,
    "l": 0,
    "p": 0,
@@ -16616,7 +16616,7 @@
   },
   "total": {
    "graded": 0,
-   "note": "Season tracking starts with the first published edition.",
+   "note": "1 picks are waiting on results.",
    "w": 0,
    "l": 0,
    "p": 0,
@@ -16663,62 +16663,62 @@
    "theScore Bet"
   ],
   "odds_credits": {
-   "remaining": 294,
-   "used": 206,
+   "remaining": 258,
+   "used": 242,
    "last": 6
   },
   "feeds": {
    "espn_cfb": {
     "source": "ESPN scoreboard",
-    "fetched_at": "2026-12-25T13:28:10Z"
+    "fetched_at": "2026-12-25T13:43:11Z"
    },
    "espn_fpi": {
     "source": "ESPN FPI",
-    "fetched_at": "2026-12-25T13:28:11Z"
+    "fetched_at": "2026-12-25T13:43:13Z"
    },
    "espn_nfl": {
     "source": "ESPN scoreboard",
-    "fetched_at": "2026-12-25T13:28:06Z"
+    "fetched_at": "2026-12-25T13:43:07Z"
    },
    "espn_osu": {
     "source": "ESPN team schedule",
-    "fetched_at": "2026-12-25T13:28:10Z"
+    "fetched_at": "2026-12-25T13:43:11Z"
    },
    "espn_sp": {
     "source": "ESPN SP+ (Dec 20)",
-    "fetched_at": "2026-12-25T13:29:40Z"
+    "fetched_at": "2026-12-25T13:43:36Z"
    },
    "fei": {
     "source": "BCF Toys",
-    "fetched_at": "2026-12-25T13:28:12Z"
+    "fetched_at": "2026-12-25T13:43:13Z"
    },
    "injuries_nfl": {
     "source": "ESPN injury report",
-    "fetched_at": "2026-12-25T13:28:11Z"
+    "fetched_at": "2026-12-25T13:43:12Z"
    },
    "odds_cfb": {
     "source": "The Odds API",
-    "fetched_at": "2026-12-25T13:28:02Z"
+    "fetched_at": "2026-12-25T13:43:03Z"
    },
    "odds_credits": {
     "source": "The Odds API",
-    "fetched_at": "2026-12-25T13:28:15Z"
+    "fetched_at": "2026-12-25T13:43:17Z"
    },
    "odds_nfl": {
     "source": "The Odds API",
-    "fetched_at": "2026-12-25T13:28:02Z"
+    "fetched_at": "2026-12-25T13:43:02Z"
    },
    "podcast_raw": {
     "source": "Podcast RSS",
-    "fetched_at": "2026-12-25T13:28:14Z"
+    "fetched_at": "2026-12-25T13:43:17Z"
    },
    "props_chi": {
     "source": "The Odds API",
-    "fetched_at": "2026-12-25T13:28:15Z"
+    "fetched_at": "2026-12-25T13:43:17Z"
    },
    "props_cin": {
     "source": "The Odds API",
-    "fetched_at": "2026-12-25T13:28:14Z"
+    "fetched_at": "2026-12-25T13:43:17Z"
    }
   },
   "failed_feeds": {
@@ -16738,7 +16738,7 @@
    "wx_401874321": "RuntimeError: Open-Meteo: HTTP Error 429: Too Many Requests; National Weather Service: kickoff is beyond the forecast range"
   },
   "data_versions": {
-   "nfl_games.csv": "Fri, 25 Dec 2026 13:15:57 GMT",
+   "nfl_games.csv": "Fri, 25 Dec 2026 13:36:03 GMT",
    "nfl_pbp_2026.parquet": "Fri, 25 Dec 2026 10:01:25 GMT",
    "nfl_pbp_2025.parquet": "Thu, 17 Dec 2026 17:03:17 GMT",
    "nfl_snaps.csv": "Fri, 25 Dec 2026 12:01:09 GMT",
