@@ -5,7 +5,7 @@
   "CIN": {
    "id": "00-0036442",
    "name": "Joe Burrow",
-   "note": "Limited Tuesday and Wednesday with a rib injury; Zac Taylor says he will play (Bengals.com, NBC Sports)"
+   "note": "Limited Thursday with sore ribs but has no injury designation; Zac Taylor says he will play (NFL.com)"
   },
   "ARI": {
    "id": "00-0041561",
@@ -15,20 +15,25 @@
   "MIA": {
    "id": "00-0038128",
    "name": "Malik Willis",
-   "note": "Confirmed as the starter by Jeff Hafley on Wednesday (Dolphins' official site)"
+   "note": "Confirmed as the starter by Jeff Hafley (Dolphins' official site); practiced in full Thursday (NFL.com)"
+  },
+  "JAX": {
+   "id": null,
+   "name": "Trevor Lawrence",
+   "note": "Cleared the concussion protocol and will start (NFL.com)"
   }
  },
- "roster_checked_on": "2026-12-23",
+ "roster_checked_on": "2026-12-25",
  "roster": {
   "Virginia": {
-   "note": "RB Noah Vaughn and S Keke Adams in the portal; OL Noah Josey plans to play",
-   "source": "Action Network, Sports Betting Dime"
+   "note": "S Keke Adams and DL Kervins Choute are suspended for the first half; DL Cazeem Moore ineligible; OL Noah Josey plans to play",
+   "source": "Sports Betting Dime, Sportsbook Review"
   },
   "Northwestern": {
    "coordinator_change": true,
    "qb_out": true,
-   "note": "OC Chip Kelly left for Oregon; QB Aidan Chiles has not played since Week 9, with Nico Marchiol filling in",
-   "source": "Action Network"
+   "note": "OC Chip Kelly left for Oregon; QB Aidan Chiles and S Robert Fitzgerald are out",
+   "source": "Sports Betting Dime, Sportsbook Review"
   },
   "James Madison": {
    "note": "QB Camden Coleman plans to transfer after the bowl and his role is not settled (Unconfirmed); WR Michael Scott in the portal; LT DJ Fox out for the season",
@@ -55,8 +60,8 @@
   },
   "Marshall": {
    "coordinator_change": true,
-   "note": "OC Rob Smith was fired midseason; Gunter Brewer took over",
-   "source": "Action Network"
+   "note": "OC Rod Smith was fired in November; Gunter Brewer took over",
+   "source": "Sportsbook Review"
   },
   "Central Michigan": {
    "qb_out": true,
@@ -82,27 +87,27 @@
   },
   "Virginia Tech": {
    "coordinator_change": true,
-   "note": "DT Kemari Copeland opted out, WR Ayden Greene in the portal; Scott Symons is the new DC",
-   "source": "Action Network, Sports Betting Dime"
+   "note": "DT Kemari Copeland opted out, WR Ayden Greene in the portal; safeties coach Anthony Midget calls the defense",
+   "source": "Sports Betting Dime, Sportsbook Review"
   },
   "Duke": {
    "note": "LB Luke Mergott out for the season; RB Nate Sheppard says he will play",
    "source": "Action Network, Sports Betting Dime"
   },
   "Arizona": {
-   "unconfirmed": true,
-   "note": "No confirmed opt-outs; several draft prospects are possible sit-outs (Unconfirmed)",
-   "source": "Action Network"
+   "note": "QB Noah Fifita and CB Jay'Vion Cole plan to play; WR Rodney Gallagher III, EDGE Victory Johnson, TE Tyler Powell, S Matai Tagoa'i and RB Wesley Yarbrough in the portal",
+   "source": "Sports Betting Dime, Sportsbook Review"
   },
   "East Carolina": {
    "coordinator_change": true,
-   "note": "OC Jordan Davis fired and DC Jordon Hankins left for Georgia Tech",
-   "source": "Action Network, Sports Betting Dime"
+   "note": "QB Emory Williams left the team and Mitch Griffis starts; OC Jordan Davis fired and DC Jordon Hankins left for Georgia Tech",
+   "source": "Sports Betting Dime, Sportsbook Review",
+   "qb_out": true
   },
   "South Carolina": {
    "multiple_opt_outs": true,
-   "note": "DE Dylan Stewart and others opted out; WR Nyck Harbor out after surgery",
-   "source": "Action Network, Sports Betting Dime"
+   "note": "EDGE Dylan Stewart, CB Vicari Swain, LB Fred Johnson and LT Jacarrius Peak opted out; WR Nyck Harbor out after surgery",
+   "source": "Sports Betting Dime, Sportsbook Review"
   },
   "Oklahoma State": {
    "qb_out": true,
@@ -112,8 +117,8 @@
   },
   "Clemson": {
    "qb_out": true,
-   "note": "QB Tait Reynolds out for the season; CB Ashton Hampton and EDGE Will Heldt opted out; LT Brayden Jacobs out after surgery; two defensive linemen suspended for the first half",
-   "source": "Action Network, Sportsbook Review"
+   "note": "QB Tait Reynolds out for the season; CB Ashton Hampton and EDGE Will Heldt opted out; LT Brayden Jacobs out after surgery; DE London Merritt and DT Kourtney Kelly suspended for the first half",
+   "source": "Sports Betting Dime, Sportsbook Review"
   },
   "Houston": {
    "unconfirmed": true,
@@ -147,7 +152,7 @@
    "source": "Sports Betting Dime"
   },
   "Miami": {
-   "note": "No major departures found",
+   "note": "RBs Mark Fletcher Jr. and Javian Mallory are expected to play; CB OJ Frederique Jr. is not cleared yet",
    "source": "Sports Betting Dime"
   },
   "Utah": {
@@ -177,20 +182,20 @@
   },
   "USC": {
    "multiple_opt_outs": true,
-   "note": "DL Jide Abasiri opted out and many are in the portal; QB Jayden Maiava will play",
-   "source": "Action Network, Sports Betting Dime"
+   "note": "LT Elijah Paige, DT Jide Abasiri and CB Jontez Williams out for the draft and many are in the portal; QB Jayden Maiava will play",
+   "source": "Sports Betting Dime, Sportsbook Review"
   },
   "Ole Miss": {
    "coordinator_change": true,
-   "note": "OC John David Baker left for Baylor; several players out over transfers",
-   "source": "Action Network, Sports Betting Dime"
+   "note": "OC John David Baker leaves for Baylor after calling this game; RB Kewan Lacy out; several players out over transfers; QB Trinidad Chambliss plans to play",
+   "source": "Sports Betting Dime, Sportsbook Review"
   },
   "Baylor": {
    "head_coach_change": true,
    "qb_out": true,
    "coordinator_change": true,
-   "note": "HC Dave Aranda fired midseason; QB DJ Lagway transferring",
-   "source": "Action Network, Sports Betting Dime"
+   "note": "HC Dave Aranda fired midseason; OC Jake Spavital left for Arkansas; QB DJ Lagway transferring",
+   "source": "Sportsbook Review"
   },
   "Missouri": {
    "qb_out": true,
@@ -199,11 +204,11 @@
    "source": "Sports Betting Dime"
   },
   "Iowa": {
-   "note": "RB Kamari Moulton out for the season",
+   "note": "RB Kamari Moulton out for the season; CB Deshaun Lee expected to play",
    "source": "Sports Betting Dime"
   },
   "Notre Dame": {
-   "note": "Six players expected back from injury",
+   "note": "LB Madden Faraimo, OG Cam Herron, OT Owen Strebig and TE Ty Washington out; seven players back on the depth chart",
    "source": "Sports Betting Dime"
   },
   "BYU": {
@@ -211,24 +216,25 @@
    "source": "Sports Betting Dime"
   },
   "Georgia": {
-   "note": "RB Dante Dowdell retired; no other major departures found",
-   "source": "Sports Betting Dime"
+   "note": "RB Nate Frazier's ankle is unresolved (Unconfirmed); no other major departures found",
+   "source": "Sports Betting Dime",
+   "unconfirmed": true
   },
   "Texas": {
-   "note": "No major departures found",
+   "note": "LT Trevor Goosby and RB Hollywood Smothers out with knee injuries",
    "source": "Sports Betting Dime"
   },
   "Wake Forest": {
    "head_coach_change": true,
-   "note": "HC Jake Dickert left for Michigan; Justin Kramer is interim",
-   "source": "Sports Betting Dime"
+   "note": "HC Jake Dickert left for Michigan and Justin Kramer is interim; RB Ty Clark III out for the season",
+   "source": "Sports Betting Dime, Sportsbook Review"
   }
  },
  "ohio_state": {
   "status": "opted_out",
   "note": "Ohio State announced on Dec. 4 that it would skip a bowl, citing a lack of available players at several positions (Eleven Warriors, The Lantern).",
   "portal": [
-   "RB Legend Bey plans to enter the portal (On3)",
+   "RB Legend Bey plans to enter the portal on Jan. 4 (Athlon Sports, On3)",
    "CB Jordyn Woods (Eleven Warriors)",
    "LB Eli Lee (Eleven Warriors)",
    "QB Tavien St. Clair, John Walker and Garrett Stover (Eleven Warriors tracker headline)",
@@ -237,7 +243,7 @@
   "draft": [
    "CB Jermaine Mathews Jr. and S Jaylen McClain declared (Eleven Warriors)",
    "QB Julian Sayin is returning for 2027 (Eleven Warriors)",
-   "WR Jeremiah Smith is undecided; the deadline is Jan. 19 (Eleven Warriors)"
+   "WR Jeremiah Smith is undecided (Eleven Warriors, Athlon Sports)"
   ],
   "sources": [
    "Eleven Warriors",
