@@ -1,9 +1,9 @@
 {
  "all_passed": true,
  "gmail_draft_status": "ready_to_send",
- "validated_at_utc": "2026-12-25T13:31:25Z",
- "run_timestamp_utc": "2026-12-25T13:31:06Z",
- "slate_start_utc": "2026-12-25T13:31:06Z",
+ "validated_at_utc": "2026-12-25T13:43:52Z",
+ "run_timestamp_utc": "2026-12-25T13:43:50Z",
+ "slate_start_utc": "2026-12-25T13:43:50Z",
  "slate_end_utc": {
   "nfl": "2026-12-29T05:00:00Z",
   "cfb": "2027-01-02T04:59:00Z"
@@ -15,13 +15,13 @@
  "prop_mode": "ohio_legal",
  "preview": false,
  "dashboard_url": "https://akerth-27.github.io/saturday-football/",
- "odds_captured_utc": "2026-12-25T13:28:02Z",
- "weather_captured_utc": "2026-12-25T13:28:15Z",
+ "odds_captured_utc": "2026-12-25T13:43:02Z",
+ "weather_captured_utc": "2026-12-25T13:43:18Z",
  "email_mode": "auto_send",
  "email_bytes": 3540,
  "odds_credits": {
-  "remaining": 294,
-  "used": 206,
+  "remaining": 258,
+  "used": 242,
   "last": 6
  },
  "books_sampled": [
@@ -64,55 +64,55 @@
  "feeds": {
   "espn_cfb": {
    "source": "ESPN scoreboard",
-   "fetched_at": "2026-12-25T13:28:10Z"
+   "fetched_at": "2026-12-25T13:43:11Z"
   },
   "espn_fpi": {
    "source": "ESPN FPI",
-   "fetched_at": "2026-12-25T13:28:11Z"
+   "fetched_at": "2026-12-25T13:43:13Z"
   },
   "espn_nfl": {
    "source": "ESPN scoreboard",
-   "fetched_at": "2026-12-25T13:28:06Z"
+   "fetched_at": "2026-12-25T13:43:07Z"
   },
   "espn_osu": {
    "source": "ESPN team schedule",
-   "fetched_at": "2026-12-25T13:28:10Z"
+   "fetched_at": "2026-12-25T13:43:11Z"
   },
   "espn_sp": {
    "source": "ESPN SP+ (Dec 20)",
-   "fetched_at": "2026-12-25T13:29:40Z"
+   "fetched_at": "2026-12-25T13:43:36Z"
   },
   "fei": {
    "source": "BCF Toys",
-   "fetched_at": "2026-12-25T13:28:12Z"
+   "fetched_at": "2026-12-25T13:43:13Z"
   },
   "injuries_nfl": {
    "source": "ESPN injury report",
-   "fetched_at": "2026-12-25T13:28:11Z"
+   "fetched_at": "2026-12-25T13:43:12Z"
   },
   "odds_cfb": {
    "source": "The Odds API",
-   "fetched_at": "2026-12-25T13:28:02Z"
+   "fetched_at": "2026-12-25T13:43:03Z"
   },
   "odds_credits": {
    "source": "The Odds API",
-   "fetched_at": "2026-12-25T13:28:15Z"
+   "fetched_at": "2026-12-25T13:43:17Z"
   },
   "odds_nfl": {
    "source": "The Odds API",
-   "fetched_at": "2026-12-25T13:28:02Z"
+   "fetched_at": "2026-12-25T13:43:02Z"
   },
   "podcast_raw": {
    "source": "Podcast RSS",
-   "fetched_at": "2026-12-25T13:28:14Z"
+   "fetched_at": "2026-12-25T13:43:17Z"
   },
   "props_chi": {
    "source": "The Odds API",
-   "fetched_at": "2026-12-25T13:28:15Z"
+   "fetched_at": "2026-12-25T13:43:17Z"
   },
   "props_cin": {
    "source": "The Odds API",
-   "fetched_at": "2026-12-25T13:28:14Z"
+   "fetched_at": "2026-12-25T13:43:17Z"
   }
  },
  "failed_feeds": {
@@ -132,7 +132,7 @@
   "wx_401874321": "RuntimeError: Open-Meteo: HTTP Error 429: Too Many Requests; National Weather Service: kickoff is beyond the forecast range"
  },
  "data_versions": {
-  "nfl_games.csv": "Fri, 25 Dec 2026 13:15:57 GMT",
+  "nfl_games.csv": "Fri, 25 Dec 2026 13:36:03 GMT",
   "nfl_pbp_2026.parquet": "Fri, 25 Dec 2026 10:01:25 GMT",
   "nfl_pbp_2025.parquet": "Thu, 17 Dec 2026 17:03:17 GMT",
   "nfl_snaps.csv": "Fri, 25 Dec 2026 12:01:09 GMT",
