@@ -2,16 +2,16 @@
  "schema_version": "2.0",
  "sample": false,
  "meta": {
-  "edition_date": "2026-12-25",
-  "subtitle": "Game day: Friday, December 25, 2026.",
+  "edition_date": "2026-12-26",
+  "subtitle": "Game day: Saturday, December 26, 2026.",
   "game_day": [
-   "Bears"
+   "Bengals"
   ],
   "title": "Saturday Football",
-  "email_subject": "The Adam Bomb (Week 16 Slate): Bears Game Day",
-  "updated_label": "Fri, Dec 25, 2026 — 9:09 AM EST",
-  "run_timestamp_utc": "2026-12-25T14:09:18Z",
-  "slate_start_utc": "2026-12-25T14:09:18Z",
+  "email_subject": "The Adam Bomb (Week 16 Slate): Bengals Game Day",
+  "updated_label": "Sat, Dec 26, 2026 — 8:30 AM EST",
+  "run_timestamp_utc": "2026-12-26T13:30:46Z",
+  "slate_start_utc": "2026-12-26T13:30:46Z",
   "slate_end_utc": {
    "nfl": "2026-12-29T05:00:00Z",
    "cfb": "2027-01-02T04:59:00Z"
@@ -24,18 +24,18 @@
   "preview": false,
   "my_book": "FanDuel",
   "dashboard_url": "https://akerth-27.github.io/saturday-football/",
-  "odds_captured_utc": "2026-12-25T14:07:59Z",
-  "weather_captured_utc": "2026-12-25T14:08:14Z",
+  "odds_captured_utc": "2026-12-26T13:28:13Z",
+  "weather_captured_utc": "2026-12-26T13:28:27Z",
   "freshness_hours": {
    "odds": 3,
    "weather": 12
   },
   "notices": [
-   "Bears game-day edition. The league cards are recalculated with today's lines. The season record counts the league cards of the main weekend edition, and one set of bets for each team game.",
+   "Bengals game-day edition. The league cards are recalculated with today's lines. The season record counts the league cards of the main weekend edition, and one set of bets for each team game.",
    "Not in today's feed: Kickoff weather for 1 outdoor games. Those fields read N/A, and confidence is lower without them."
   ],
-  "preheader": "Packers at Bears, 1:00 PM ET on Netflix, plus two more Christmas games.",
-  "email_snapshot": "The Bears host the Packers on Christmas Day and clinch a playoff spot with a win or a tie. In college, five bowls fill Saturday before the playoff quarterfinals on Wednesday and New Year's Day.",
+  "preheader": "Bengals at Colts, 4:30 PM ET on NFL Network, plus five college bowls.",
+  "email_snapshot": "The Bengals visit the Colts this afternoon, and the Vikings can clinch a playoff berth against the Commanders tonight. In college, five bowls fill the day before the playoff quarterfinals begin on Wednesday.",
   "footer": [
    "For entertainment purposes only.",
    "How the model has done: when it disagreed with past closing lines by two points or more, it picked the right side 49.6% of the time in the NFL (2022 to 2025, 379 games) and 53.5% in college (2023 to 2025, 820 games). Break-even at -110 is 52.4%.",
@@ -46,23 +46,23 @@
  },
  "nfl": {
   "overview": {
-   "lead": "Christmas brings three NFL games with playoff stakes, starting with the 8-6 Packers at the 11-3 Bears at 1:00 PM ET on Netflix. The 12-2 Bills visit the 11-3 Broncos at 4:30 PM ET, and the 8-6 Rams play at 9-5 Seattle at 8:15 PM ET. Expect about 30 degrees and 20 mph wind at Soldier Field.",
+   "lead": "Two games tonight open the rest of Week 16: the 9-5 Bengals at the 4-10 Colts at 4:30 PM ET, then the Commanders at the 10-4 Vikings at 8:00 PM ET, both on NFL Network. Minnesota can clinch a playoff berth with a win (Field Level Media). Both are indoors, and no outdoor game this weekend has more than a light breeze in the forecast.",
    "highlights": [
     {
      "title": "Marquee games to watch",
-     "text": "Bills at Broncos, today 4:30 PM ET on Netflix: Denver can clinch a playoff berth with a win, and Buffalo can lock up the top AFC seed with a win and a Jaguars loss or tie (CBS Sports). 49ers (13-1) at Chiefs (9-5), Sunday 4:25 PM ET on CBS. Giants (8-5-1) at Lions (11-3), Monday 8:15 PM ET on ESPN and ABC."
+     "text": "49ers (13-1) at Chiefs (9-5), Sunday 4:25 PM ET on CBS, is the best matchup left. Browns (8-6) at Ravens and Panthers (8-6) at Steelers (8-5-1) both kick off Sunday at 1:00 PM ET. Giants (8-5-1) at Lions (11-3) closes the week Monday at 8:15 PM ET on ESPN and ABC. On Christmas, Buffalo won 24-20 in Denver (Final)."
     },
     {
      "title": "Injuries and QB watch",
-     "text": "Trevor Lawrence cleared the concussion protocol and starts for Jacksonville (NFL.com). Broncos linebacker Alex Singleton is out after an ankle procedure, and Rams receiver Davante Adams is out tonight (NFL.com). Will Howard is expected to start for Pittsburgh (NFL Network), and Patriots quarterback Tommy DeVito was limited again Thursday (NFL.com)."
+     "text": "Atlanta has ruled out running back Bijan Robinson and receiver Drake London, and Daniel Jones is set to start at quarterback (ESPN injury report). The 49ers are without receivers Mike Evans and Deebo Samuel (NBC Sports Bay Area). Patriots quarterback Tommy DeVito is questionable but expected to start against the Jets (ESPN injury report)."
     },
     {
      "title": "Weather, rest and sharp spots",
-     "text": "Chicago has the only forecast of the weekend with 20 mph wind. The 49ers have four extra days of rest and the Chargers have three, and both travel east. The Jets have drawn a point of market support against New England since tracking began. Roofs in Indianapolis, Atlanta and Dallas are not confirmed yet."
+     "text": "No outdoor stadium is forecast above 5 mph of wind, though Miami has a 33% chance of rain. The 49ers have four extra days of rest and the Chargers have three. The market has moved 1.5 points toward the Bengals and a point toward the Jets since tracking began. Roofs in Atlanta and Dallas are not confirmed yet."
     },
     {
      "title": "Bengals and Bears",
-     "text": "Chicago is favored by 3.5 at FanDuel this afternoon and clinches a playoff spot with a win or a tie (CBS Sports). Cincinnati is a 7.5-point favorite in Indianapolis on Saturday at 4:30 PM ET. Each team has its own tab."
+     "text": "Cincinnati is an 8.5-point favorite at FanDuel in Indianapolis this afternoon. Chicago beat Green Bay 21-19 on Christmas (Final) and clinched a playoff berth (NFL.com)."
     }
    ]
   },
@@ -79,15 +79,15 @@
     "book": "FanDuel",
     "sharp_line": "+4 (Pinnacle)",
     "consensus_line": "+4.5 (median of 7 books)",
-    "model_edge_pct": 2.66,
-    "win_prob": 0.5266,
+    "model_edge_pct": 2.67,
+    "win_prob": 0.5267,
     "supporting_metrics": [
      "EPA per rush: Dolphins defense -0.027 (23rd) vs. Chargers offense -0.133 (31st)",
      "Points per trip inside the 40: Dolphins defense 4.22 (21st) vs. Chargers offense 3.48 (29th)",
      "Pressure (sack + QB hit) rate: Dolphins defense 13.7% (19th) vs. Chargers offense 17.0% (27th)"
     ],
     "analyst_pulse": "None noted (no mention in past 6d)",
-    "biggest_risk": "Chargers defense has the edge in red-zone TD rate (57.9%, 12th, against 48.4%, 29th).",
+    "biggest_risk": "Chargers defense has the edge in success rate (44.4%, 15th, against 37.7%, 32nd).",
     "market": "spreads",
     "side": "home",
     "point": 3.5,
@@ -98,95 +98,124 @@
     "basis": {
      "pick_label": "Dolphins +4.5",
      "line": "+4.5 (-110)",
-     "book": "BetMGM",
+     "book": "Hard Rock Bet",
      "point": 4.5,
      "price": -110,
-     "model_edge_pct": 2.81,
-     "win_prob": 0.5519,
+     "model_edge_pct": 2.83,
+     "win_prob": 0.5521,
      "confidence": "Med",
      "tags": []
     }
    },
    {
     "kind": "Home Dog of the Week",
-    "game_id": "401873142",
-    "commence": "2026-12-25T21:30:00Z",
-    "pick_label": "Broncos +3 / +150 ML",
-    "matchup": "Buffalo Bills at Denver Broncos",
-    "kickoff_et": "Fri, Dec 25, 4:30 PM EST",
-    "broadcast": "Netflix",
-    "line": "+3 (+100) | ML +150",
+    "game_id": "401873153",
+    "commence": "2026-12-27T21:25:00Z",
+    "pick_label": "Chiefs +2.5 / +134 ML",
+    "matchup": "San Francisco 49ers at Kansas City Chiefs",
+    "kickoff_et": "Sun, Dec 27, 4:25 PM EST",
+    "broadcast": "CBS",
+    "line": "+2.5 (+100) | ML +134",
     "book": "FanDuel",
     "sharp_line": "+3 (Pinnacle)",
-    "consensus_line": "+3 (median of 7 books)",
-    "model_edge_pct": 1.3,
-    "win_prob": 0.513,
+    "consensus_line": "+2.5 (median of 7 books)",
+    "model_edge_pct": -0.87,
+    "win_prob": 0.4913,
     "supporting_metrics": [
-     "Red-zone TD rate: Broncos offense 68.9% (4th) vs. Bills defense 59.6% (17th)",
-     "EPA per rush: Broncos offense -0.050 (17th) vs. Bills defense -0.010 (28th)",
-     "Havoc rate: Broncos offense 11.4% (3rd) vs. Bills defense 15.4% (12th)"
+     "Havoc rate: Chiefs offense 9.3% (1st) vs. 49ers defense 15.0% (13th)",
+     "Line yards per carry: Chiefs offense 3.14 (2nd) vs. 49ers defense 2.72 (12th)",
+     "Success rate: Chiefs offense 48.0% (7th) vs. 49ers defense 43.9% (14th)"
     ],
-    "analyst_pulse": "The Athletic Football Show: The winner has a much easier path to the top AFC seed.",
-    "biggest_risk": "Bills defense has the edge in third-down conversion rate (38.3%, 10th, against 38.7%, 24th).",
+    "analyst_pulse": "None noted (no mention in past 6d)",
+    "biggest_risk": "49ers offense has the edge in pressure (sack + QB hit) rate (12.1%, 4th, against 13.4%, 22nd).",
     "market": "spreads",
     "side": "home",
-    "point": 3.0,
+    "point": 2.5,
     "price": 100,
     "confidence": "Low",
-    "tags": [],
+    "tags": [
+     "Low-Edge Lean"
+    ],
     "sharp_or_consensus_line": "+3 (Pinnacle)",
-    "ml_price": 150,
+    "ml_price": 134,
     "basis": {
-     "pick_label": "Broncos +3 / +151 ML",
-     "line": "+3 (+100)",
-     "book": "DraftKings",
+     "pick_label": "Chiefs +3 / +143 ML",
+     "line": "+3 (-112)",
+     "book": "BetRivers",
      "point": 3.0,
-     "price": 100,
-     "ml_price": 151,
-     "model_edge_pct": 1.3,
-     "win_prob": 0.513,
+     "price": -112,
+     "ml_price": 143,
+     "model_edge_pct": 0.57,
+     "win_prob": 0.534,
      "confidence": "Low",
      "tags": []
-    }
+    },
+    "elsewhere": "Better value: +3 (-112) at BetRivers | ML +143, edge +0.6%"
    },
    {
     "kind": "Parlay of the Week",
-    "pick_label": "4-leg parlay, +1661",
-    "matchup": "Over 38.5, Under 51.5, Chiefs ML, Under 49.5",
-    "kickoff_et": "Fri, Dec 25, 8:15 PM EST to Mon, Dec 28, 8:15 PM EST",
-    "commence": "2026-12-26T01:15:00Z",
-    "broadcast": "Fox, CBS, ESPN / ABC",
-    "line": "17.61 decimal / +1661",
+    "pick_label": "4-leg parlay, +1716",
+    "matchup": "Falcons ML, Under 44.5, Under 51.5, Under 49.5",
+    "kickoff_et": "Sun, Dec 27, 1:00 PM EST to Mon, Dec 28, 8:15 PM EST",
+    "commence": "2026-12-27T18:00:00Z",
+    "broadcast": "CBS, Fox, ESPN / ABC",
+    "line": "18.16 decimal / +1716",
     "book": "FanDuel",
     "sharp_line": null,
     "consensus_line": "See legs",
-    "model_edge_pct": 0.15,
-    "win_prob": 0.0583,
+    "model_edge_pct": -0.16,
+    "win_prob": 0.0535,
     "legs": [
      {
-      "game_id": "401873143",
-      "commence": "2026-12-26T01:15:00Z",
-      "matchup": "Los Angeles Rams at Seattle Seahawks",
-      "kickoff_et": "Fri, Dec 25, 8:15 PM EST",
-      "broadcast": "Fox",
-      "pick": "Over 38.5",
-      "market": "totals",
-      "side": "over",
-      "point": 38.5,
-      "price": -120,
+      "game_id": "401873146",
+      "commence": "2026-12-27T18:00:00Z",
+      "matchup": "Tampa Bay Buccaneers at Atlanta Falcons",
+      "kickoff_et": "Sun, Dec 27, 1:00 PM EST",
+      "broadcast": "CBS",
+      "pick": "Falcons ML",
+      "market": "h2h",
+      "side": "home",
+      "point": null,
+      "price": 144,
       "book": "FanDuel",
-      "edge": -0.23,
-      "p": 0.5431,
-      "why": "Model total 43.8 against a market total of 39",
+      "edge": 0.31,
+      "p": 0.413,
+      "why": "Pressure (sack + QB hit) rate: Falcons offense 9.1% (2nd) vs. Buccaneers defense 12.8% (28th)",
       "badge": null,
       "also_featured": false,
       "basis": {
-       "pick": "Over 38.5",
-       "point": 38.5,
-       "price": -114,
-       "book": "DraftKings",
-       "edge": 1.04,
-       "p": 0.5431
+       "pick": "Falcons ML",
+       "point": null,
+       "price": 155,
+       "book": "theScore Bet",
+       "edge": 2.08,
+       "p": 0.413
+      }
+     },
+     {
+      "game_id": "401873148",
+      "commence": "2026-12-27T18:00:00Z",
+      "matchup": "Arizona Cardinals at New Orleans Saints",
+      "kickoff_et": "Sun, Dec 27, 1:00 PM EST",
+      "broadcast": "Fox",
+      "pick": "Under 44.5",
+      "market": "totals",
+      "side": "under",
+      "point": 44.5,
+      "price": -105,
+      "book": "FanDuel",
+      "edge": -0.94,
+      "p": 0.5028,
+      "why": "Model total 42.0 against a market total of 45.5",
+      "badge": null,
+      "also_featured": false,
+      "basis": {
+       "pick": "Under 45.5",
+       "point": 45.5,
+       "price": -110,
+       "book": "Hard Rock Bet",
+       "edge": 0.91,
+       "p": 0.5329
       }
      },
      {
@@ -201,44 +230,18 @@
       "point": 51.5,
       "price": -105,
       "book": "FanDuel",
-      "edge": 1.92,
-      "p": 0.5314,
-      "why": "Model total 47.3 against a market total of 51.5",
+      "edge": 1.39,
+      "p": 0.5261,
+      "why": "Model total 47.4 against a market total of 52",
       "badge": null,
       "also_featured": false,
       "basis": {
-       "pick": "Under 51.5",
-       "point": 51.5,
-       "price": -102,
-       "book": "DraftKings",
-       "edge": 2.64,
-       "p": 0.5314
-      }
-     },
-     {
-      "game_id": "401873153",
-      "commence": "2026-12-27T21:25:00Z",
-      "matchup": "San Francisco 49ers at Kansas City Chiefs",
-      "kickoff_et": "Sun, Dec 27, 4:25 PM EST",
-      "broadcast": "CBS",
-      "pick": "Chiefs ML",
-      "market": "h2h",
-      "side": "home",
-      "point": null,
-      "price": 152,
-      "book": "FanDuel",
-      "edge": 1.59,
-      "p": 0.4127,
-      "why": "Havoc rate: Chiefs offense 9.3% (1st) vs. 49ers defense 15.0% (13th)",
-      "badge": null,
-      "also_featured": false,
-      "basis": {
-       "pick": "Chiefs ML",
-       "point": null,
-       "price": 152,
-       "book": "FanDuel",
-       "edge": 1.59,
-       "p": 0.4127
+       "pick": "Under 52.5",
+       "point": 52.5,
+       "price": -115,
+       "book": "theScore Bet",
+       "edge": 2.13,
+       "p": 0.5562
       }
      },
      {
@@ -253,9 +256,9 @@
       "point": 49.5,
       "price": -105,
       "book": "FanDuel",
-      "edge": -2.24,
-      "p": 0.4898,
-      "why": "Model total 48.9 against a market total of 50",
+      "edge": -2.29,
+      "p": 0.4893,
+      "why": "Model total 49.0 against a market total of 50",
       "badge": null,
       "also_featured": false,
       "basis": {
@@ -263,40 +266,42 @@
        "point": 50.5,
        "price": 100,
        "book": "theScore Bet",
-       "edge": 2.0,
-       "p": 0.52
+       "edge": 1.95,
+       "p": 0.5195
       }
      }
     ],
     "supporting_metrics": [
-     "Over 38.5: Model total 43.8 against a market total of 39",
-     "Under 51.5: Model total 47.3 against a market total of 51.5",
-     "Chiefs ML: Havoc rate: Chiefs offense 9.3% (1st) vs. 49ers defense 15.0% (13th)"
+     "Falcons ML: Pressure (sack + QB hit) rate: Falcons offense 9.1% (2nd) vs. Buccaneers defense 12.8% (28th)",
+     "Under 44.5: Model total 42.0 against a market total of 45.5",
+     "Under 51.5: Model total 47.4 against a market total of 52"
     ],
     "analyst_pulse": "See single-game cards",
     "confidence": "Low",
-    "tags": [],
+    "tags": [
+     "Low-Edge Lean"
+    ],
     "combined": {
-     "decimal": 17.6105,
-     "american": 1661,
-     "book_implied_prob": 0.0568,
-     "model_joint_prob": 0.0583
+     "decimal": 18.1586,
+     "american": 1716,
+     "book_implied_prob": 0.0551,
+     "model_joint_prob": 0.0535
     },
-    "biggest_risk": "All 4 legs must hit; Chiefs ML is the least likely at 41% in the model.",
+    "biggest_risk": "All 4 legs must hit; Falcons ML is the least likely at 41% in the model.",
     "sharp_or_consensus_line": "See legs",
     "basis": {
-     "pick_label": "4-leg parlay, +1774",
-     "line": "18.74 decimal / +1774",
-     "book": "DraftKings, FanDuel, theScore Bet",
-     "model_edge_pct": 0.85,
-     "win_prob": 0.0619,
+     "pick_label": "4-leg parlay, +1720",
+     "line": "18.20 decimal / +1720",
+     "book": "theScore Bet, Hard Rock Bet",
+     "model_edge_pct": 0.87,
+     "win_prob": 0.0636,
      "confidence": "Low",
      "tags": [],
      "combined": {
-      "decimal": 18.7366,
-      "american": 1774,
-      "book_implied_prob": 0.0534,
-      "model_joint_prob": 0.0619
+      "decimal": 18.2028,
+      "american": 1720,
+      "book_implied_prob": 0.0549,
+      "model_joint_prob": 0.0636
      }
     }
    },
@@ -304,18 +309,18 @@
     "kind": "Sunday Night Football",
     "game_id": "401873154",
     "commence": "2026-12-28T01:20:00Z",
-    "pick_label": "Under 54.5",
+    "pick_label": "Under 55.5",
     "matchup": "Jacksonville Jaguars at Dallas Cowboys",
     "kickoff_et": "Sun, Dec 27, 8:20 PM EST",
     "broadcast": "NBC",
-    "line": "U 54.5 (-105)",
+    "line": "U 55.5 (-115)",
     "book": "FanDuel",
     "sharp_line": "55 (Pinnacle)",
     "consensus_line": "55 (median of 7 books)",
-    "model_edge_pct": 2.7,
-    "win_prob": 0.5392,
+    "model_edge_pct": 3.37,
+    "win_prob": 0.5686,
     "supporting_metrics": [
-     "Model total 47.8 against a market total of 55",
+     "Model total 47.9 against a market total of 55",
      "EPA per rush: Cowboys offense +0.019 (7th) vs. Jaguars defense -0.182 (1st)",
      "Line yards per carry: Jaguars offense 2.76 (19th) vs. Cowboys defense 3.14 (31st)"
     ],
@@ -323,22 +328,22 @@
     "biggest_risk": "One short field or defensive score can break a total this high, and the model's totals have no proven record against the closing line.",
     "market": "totals",
     "side": "under",
-    "point": 54.5,
-    "price": -105,
+    "point": 55.5,
+    "price": -115,
     "confidence": "Med",
     "tags": [],
     "sharp_or_consensus_line": "55 (Pinnacle)",
     "secondary": "Cowboys +3.5 (-105, edge -2.4%)",
     "environment": "Roof Status Unconfirmed",
-    "injury_snapshot": "Quinn Ewers (QB, Questionable), Cole Van Lanen (OT, Injured Reserve), Antonio Johnson (S, Questionable), T.J. Bass (G, Injured Reserve), DaRon Bland (CB, Injured Reserve), Jake Ferguson (TE, Injured Reserve)",
+    "injury_snapshot": "Cole Van Lanen (OT, Injured Reserve), Travis Hunter (WR, Questionable), Daniel Faalele (G, Questionable), T.J. Bass (G, Injured Reserve), DaRon Bland (CB, Injured Reserve), Jake Ferguson (TE, Injured Reserve)",
     "basis": {
      "pick_label": "Under 55.5",
      "line": "U 55.5 (-110)",
      "book": "theScore Bet",
      "point": 55.5,
      "price": -110,
-     "model_edge_pct": 4.53,
-     "win_prob": 0.5691,
+     "model_edge_pct": 4.48,
+     "win_prob": 0.5686,
      "confidence": "Med",
      "tags": []
     },
@@ -346,1089 +351,6 @@
    }
   ],
   "rows": [
-   {
-    "id": "401873141",
-    "game": "Green Bay Packers at Chicago Bears",
-    "away": "Green Bay Packers",
-    "home": "Chicago Bears",
-    "short": "GB–CHI",
-    "short_long": "Packers – Bears",
-    "home_is_fbs": true,
-    "away_is_fbs": true,
-    "commence": "2026-12-25T18:00:00Z",
-    "kick_short": "Fri 12/25, 1:00 PM",
-    "broadcast": "Netflix",
-    "label": null,
-    "books": [
-     "DraftKings",
-     "theScore Bet",
-     "BetMGM",
-     "BetRivers",
-     "Hard Rock Bet (OH)",
-     "Hard Rock Bet"
-    ],
-    "by_book": {
-     "DraftKings": {
-      "best_bet": "Bears ML",
-      "price": -181,
-      "book": "DraftKings",
-      "edge": -1.01
-     },
-     "theScore Bet": {
-      "best_bet": "Bears ML",
-      "price": -175,
-      "book": "theScore Bet",
-      "edge": -0.23
-     },
-     "BetMGM": {
-      "best_bet": "Bears ML",
-      "price": -185,
-      "book": "BetMGM",
-      "edge": -1.51
-     },
-     "BetRivers": {
-      "best_bet": "Under 48",
-      "price": -107,
-      "book": "BetRivers",
-      "edge": -1.92
-     },
-     "Hard Rock Bet (OH)": {
-      "best_bet": "Packers +3.5",
-      "price": -115,
-      "book": "Hard Rock Bet (OH)",
-      "edge": -1.29
-     },
-     "Hard Rock Bet": {
-      "best_bet": "Packers +3.5",
-      "price": -115,
-      "book": "Hard Rock Bet",
-      "edge": -1.29
-     }
-    },
-    "spread": -3.5,
-    "model_spread": -2.982,
-    "total": 47.5,
-    "model_total": 47.253,
-    "market_margin": 2.69,
-    "model_margin": 2.982,
-    "best_bet": "Bears ML",
-    "price": -172,
-    "book": "FanDuel",
-    "edge": 0.17,
-    "top": {
-     "best_bet": "Bears ML",
-     "price": -172,
-     "book": "FanDuel",
-     "edge": 0.17
-    },
-    "roof_type": "outdoor",
-    "weather_risk": "High",
-    "wx_sort": 4,
-    "weather_text": "20 mph wind, 0% precip",
-    "rest_sort": 1,
-    "rest_text": "CHI +1",
-    "travel_sort": 184,
-    "travel_text": "184 miles",
-    "move_sort": 0.0,
-    "move_text": "None",
-    "metrics": [
-     {
-      "label": "Offensive EPA per play",
-      "col": "Off. EPA",
-      "group": "Efficiency",
-      "away": "+0.052 (10)",
-      "home": "+0.057 (9)",
-      "diff": 0.0057
-     },
-     {
-      "label": "Defensive EPA per play allowed",
-      "col": "Def. EPA",
-      "group": "Efficiency",
-      "away": "+0.001 (13)",
-      "home": "-0.013 (10)",
-      "diff": -0.0139
-     },
-     {
-      "label": "Opponent-adjusted EPA per play",
-      "col": "Adj. EPA",
-      "group": "Efficiency",
-      "away": "+0.051 (8)",
-      "home": "+0.049 (9)",
-      "diff": -0.0024
-     },
-     {
-      "label": "Success rate",
-      "col": "Success",
-      "group": "Efficiency",
-      "away": "43.6% (18)",
-      "home": "46.2% (9)",
-      "diff": 0.0259
-     },
-     {
-      "label": "Success rate allowed",
-      "col": null,
-      "group": "Efficiency",
-      "away": "46.1% (23)",
-      "home": "42.4% (10)",
-      "diff": -0.0373
-     },
-     {
-      "label": "Passing EPA",
-      "col": null,
-      "group": "Efficiency",
-      "away": "+0.148 (6)",
-      "home": "+0.109 (10)",
-      "diff": -0.039
-     },
-     {
-      "label": "Rushing EPA",
-      "col": null,
-      "group": "Efficiency",
-      "away": "-0.120 (28)",
-      "home": "-0.016 (11)",
-      "diff": 0.1044
-     },
-     {
-      "label": "Passing success rate",
-      "col": null,
-      "group": "Efficiency",
-      "away": "46.3% (16)",
-      "home": "50.1% (6)",
-      "diff": 0.0383
-     },
-     {
-      "label": "Rushing success rate",
-      "col": null,
-      "group": "Efficiency",
-      "away": "38.7% (27)",
-      "home": "40.6% (21)",
-      "diff": 0.0182
-     },
-     {
-      "label": "Explosive play rate",
-      "col": "Explosive",
-      "group": "Efficiency",
-      "away": "9.5% (5)",
-      "home": "9.0% (8)",
-      "diff": -0.0044
-     },
-     {
-      "label": "Explosive pass rate",
-      "col": null,
-      "group": "Efficiency",
-      "away": "10.4% (1)",
-      "home": "9.7% (4)",
-      "diff": -0.0071
-     },
-     {
-      "label": "Explosive rush rate",
-      "col": null,
-      "group": "Efficiency",
-      "away": "7.9% (20)",
-      "home": "8.2% (19)",
-      "diff": 0.0027
-     },
-     {
-      "label": "Explosive plays allowed",
-      "col": null,
-      "group": "Efficiency",
-      "away": "7.4% (8)",
-      "home": "9.0% (22)",
-      "diff": 0.0161
-     },
-     {
-      "label": "Line yards per carry",
-      "col": "Line yards",
-      "group": "Trenches",
-      "away": "2.43 (30)",
-      "home": "2.88 (9)",
-      "diff": 0.45
-     },
-     {
-      "label": "Line yards allowed",
-      "col": null,
-      "group": "Trenches",
-      "away": "2.77 (15)",
-      "home": "2.83 (23)",
-      "diff": 0.0562
-     },
-     {
-      "label": "Pressure rate generated (sacks + QB hits)",
-      "col": "Pressure",
-      "group": "Trenches",
-      "away": "13.8% (18)",
-      "home": "15.2% (12)",
-      "diff": 0.0139
-     },
-     {
-      "label": "Pressure rate allowed (sacks + QB hits)",
-      "col": null,
-      "group": "Trenches",
-      "away": "15.0% (16)",
-      "home": "12.5% (6)",
-      "diff": -0.0254
-     },
-     {
-      "label": "Sack rate allowed",
-      "col": null,
-      "group": "Trenches",
-      "away": "5.4% (12)",
-      "home": "5.8% (14)",
-      "diff": 0.0043
-     },
-     {
-      "label": "Havoc rate (defense)",
-      "col": "Havoc",
-      "group": "Trenches",
-      "away": "15.7% (11)",
-      "home": "16.0% (8)",
-      "diff": 0.0026
-     },
-     {
-      "label": "Red-zone TD rate",
-      "col": "Red zone",
-      "group": "Trenches",
-      "away": "60.0% (15)",
-      "home": "59.6% (16)",
-      "diff": -0.0038
-     },
-     {
-      "label": "Red-zone TD rate allowed",
-      "col": null,
-      "group": "Trenches",
-      "away": "62.7% (20)",
-      "home": "57.5% (11)",
-      "diff": -0.0525
-     },
-     {
-      "label": "Finishing drives (points per trip inside the 40)",
-      "col": "Finishing",
-      "group": "Trenches",
-      "away": "3.96 (16)",
-      "home": "3.86 (19)",
-      "diff": -0.1005
-     },
-     {
-      "label": "Third-down conversions",
-      "col": null,
-      "group": "Context",
-      "away": "41.1% (16)",
-      "home": "45.9% (6)",
-      "diff": 0.0474
-     },
-     {
-      "label": "Third-down conversions allowed",
-      "col": null,
-      "group": "Context",
-      "away": "47.7% (28)",
-      "home": "30.4% (1)",
-      "diff": -0.1733
-     },
-     {
-      "label": "Interception rate",
-      "col": null,
-      "group": "Context",
-      "away": "1.8% (16)",
-      "home": "1.9% (18)",
-      "diff": 0.0014
-     },
-     {
-      "label": "Fumble rate",
-      "col": null,
-      "group": "Context",
-      "away": "1.8% (25)",
-      "home": "1.5% (18)",
-      "diff": -0.0029
-     },
-     {
-      "label": "Special teams EPA per play",
-      "col": null,
-      "group": "Context",
-      "away": "-0.136 (27)",
-      "home": "+0.025 (1)",
-      "diff": 0.1607
-     },
-     {
-      "label": "Average start (yards to goal)",
-      "col": null,
-      "group": "Context",
-      "away": "69.24 (13)",
-      "home": "67.99 (6)",
-      "diff": -1.2526
-     },
-     {
-      "label": "Strength of schedule (average opponent)",
-      "col": "Schedule",
-      "group": "Context",
-      "away": "+0.007 (9)",
-      "home": "+0.005 (12)",
-      "diff": -0.0022
-     },
-     {
-      "label": "PFF grades (overall, QB, OL, pass rush, coverage, run defense)",
-      "col": null,
-      "group": "Context",
-      "away": "N/A",
-      "home": "N/A",
-      "diff": null
-     },
-     {
-      "label": "Turnover-worthy play rate",
-      "col": null,
-      "group": "Context",
-      "away": "N/A",
-      "home": "N/A",
-      "diff": null
-     },
-     {
-      "label": "FTN DVOA",
-      "col": null,
-      "group": "Context",
-      "away": "N/A",
-      "home": "N/A",
-      "diff": null
-     },
-     {
-      "label": "Strength of record",
-      "col": null,
-      "group": "Context",
-      "away": "N/A",
-      "home": "N/A",
-      "diff": null
-     },
-     {
-      "label": "Roster continuity / returning production",
-      "col": null,
-      "group": "Context",
-      "away": "N/A",
-      "home": "N/A",
-      "diff": null
-     }
-    ],
-    "context": "Quarterbacks: Jordan Love and Caleb Williams. GB key injuries: Tucker Kraft (TE, Injured Reserve), Brandon Cisse (CB, Out), Karl Brooks (DT, Injured Reserve). CHI key injuries: Kyler Gordon (CB, Out)."
-   },
-   {
-    "id": "401873142",
-    "game": "Buffalo Bills at Denver Broncos",
-    "away": "Buffalo Bills",
-    "home": "Denver Broncos",
-    "short": "BUF–DEN",
-    "short_long": "Bills – Broncos",
-    "home_is_fbs": true,
-    "away_is_fbs": true,
-    "commence": "2026-12-25T21:30:00Z",
-    "kick_short": "Fri 12/25, 4:30 PM",
-    "broadcast": "Netflix",
-    "label": null,
-    "books": [
-     "DraftKings",
-     "BetMGM",
-     "theScore Bet",
-     "BetRivers",
-     "Hard Rock Bet (OH)",
-     "Hard Rock Bet"
-    ],
-    "by_book": {
-     "DraftKings": {
-      "best_bet": "Under 52.5",
-      "price": -105,
-      "book": "DraftKings",
-      "edge": 1.31
-     },
-     "BetMGM": {
-      "best_bet": "Under 53",
-      "price": -110,
-      "book": "BetMGM",
-      "edge": 1.77
-     },
-     "theScore Bet": {
-      "best_bet": "Under 53.5",
-      "price": -115,
-      "book": "theScore Bet",
-      "edge": 2.04
-     },
-     "BetRivers": {
-      "best_bet": "Broncos ML",
-      "price": 145,
-      "book": "BetRivers",
-      "edge": -0.0
-     },
-     "Hard Rock Bet (OH)": {
-      "best_bet": "Under 53",
-      "price": -110,
-      "book": "Hard Rock Bet (OH)",
-      "edge": 1.77
-     },
-     "Hard Rock Bet": {
-      "best_bet": "Under 53",
-      "price": -110,
-      "book": "Hard Rock Bet",
-      "edge": 1.77
-     }
-    },
-    "spread": 3.0,
-    "model_spread": 0.159,
-    "total": 52.5,
-    "model_total": 47.463,
-    "market_margin": -3.392,
-    "model_margin": -0.159,
-    "best_bet": "Under 52.5",
-    "price": -105,
-    "book": "FanDuel",
-    "edge": 1.31,
-    "top": {
-     "best_bet": "Under 53.5",
-     "price": -115,
-     "book": "theScore Bet",
-     "edge": 2.04
-    },
-    "roof_type": "outdoor",
-    "weather_risk": "Low",
-    "wx_sort": 2,
-    "weather_text": "6 mph wind, 1% precip",
-    "rest_sort": -1,
-    "rest_text": "BUF +1",
-    "travel_sort": 1373,
-    "travel_text": "1,373 miles",
-    "move_sort": 0.0,
-    "move_text": "None",
-    "metrics": [
-     {
-      "label": "Offensive EPA per play",
-      "col": "Off. EPA",
-      "group": "Efficiency",
-      "away": "+0.125 (3)",
-      "home": "+0.025 (14)",
-      "diff": -0.1004
-     },
-     {
-      "label": "Defensive EPA per play allowed",
-      "col": "Def. EPA",
-      "group": "Efficiency",
-      "away": "+0.035 (19)",
-      "home": "-0.012 (11)",
-      "diff": -0.047
-     },
-     {
-      "label": "Opponent-adjusted EPA per play",
-      "col": "Adj. EPA",
-      "group": "Efficiency",
-      "away": "+0.068 (4)",
-      "home": "+0.030 (11)",
-      "diff": -0.0377
-     },
-     {
-      "label": "Success rate",
-      "col": "Success",
-      "group": "Efficiency",
-      "away": "48.9% (6)",
-      "home": "42.7% (23)",
-      "diff": -0.0613
-     },
-     {
-      "label": "Success rate allowed",
-      "col": null,
-      "group": "Efficiency",
-      "away": "46.8% (26)",
-      "home": "41.2% (5)",
-      "diff": -0.0563
-     },
-     {
-      "label": "Passing EPA",
-      "col": null,
-      "group": "Efficiency",
-      "away": "+0.193 (3)",
-      "home": "+0.073 (17)",
-      "diff": -0.1207
-     },
-     {
-      "label": "Rushing EPA",
-      "col": null,
-      "group": "Efficiency",
-      "away": "+0.037 (2)",
-      "home": "-0.050 (17)",
-      "diff": -0.0869
-     },
-     {
-      "label": "Passing success rate",
-      "col": null,
-      "group": "Efficiency",
-      "away": "50.3% (5)",
-      "home": "44.3% (23)",
-      "diff": -0.0599
-     },
-     {
-      "label": "Rushing success rate",
-      "col": null,
-      "group": "Efficiency",
-      "away": "47.0% (3)",
-      "home": "40.3% (23)",
-      "diff": -0.0672
-     },
-     {
-      "label": "Explosive play rate",
-      "col": "Explosive",
-      "group": "Efficiency",
-      "away": "10.5% (3)",
-      "home": "7.3% (28)",
-      "diff": -0.0326
-     },
-     {
-      "label": "Explosive pass rate",
-      "col": null,
-      "group": "Efficiency",
-      "away": "10.2% (2)",
-      "home": "7.5% (20)",
-      "diff": -0.0267
-     },
-     {
-      "label": "Explosive rush rate",
-      "col": null,
-      "group": "Efficiency",
-      "away": "10.9% (6)",
-      "home": "6.9% (28)",
-      "diff": -0.0409
-     },
-     {
-      "label": "Explosive plays allowed",
-      "col": null,
-      "group": "Efficiency",
-      "away": "8.9% (21)",
-      "home": "8.1% (13)",
-      "diff": -0.0086
-     },
-     {
-      "label": "Line yards per carry",
-      "col": "Line yards",
-      "group": "Trenches",
-      "away": "2.93 (6)",
-      "home": "2.68 (23)",
-      "diff": -0.251
-     },
-     {
-      "label": "Line yards allowed",
-      "col": null,
-      "group": "Trenches",
-      "away": "2.81 (19)",
-      "home": "2.69 (9)",
-      "diff": -0.1264
-     },
-     {
-      "label": "Pressure rate generated (sacks + QB hits)",
-      "col": "Pressure",
-      "group": "Trenches",
-      "away": "17.7% (4)",
-      "home": "19.2% (2)",
-      "diff": 0.0147
-     },
-     {
-      "label": "Pressure rate allowed (sacks + QB hits)",
-      "col": null,
-      "group": "Trenches",
-      "away": "11.6% (3)",
-      "home": "9.4% (2)",
-      "diff": -0.0218
-     },
-     {
-      "label": "Sack rate allowed",
-      "col": null,
-      "group": "Trenches",
-      "away": "5.0% (9)",
-      "home": "3.5% (2)",
-      "diff": -0.0152
-     },
-     {
-      "label": "Havoc rate (defense)",
-      "col": "Havoc",
-      "group": "Trenches",
-      "away": "15.4% (12)",
-      "home": "15.8% (10)",
-      "diff": 0.0049
-     },
-     {
-      "label": "Red-zone TD rate",
-      "col": "Red zone",
-      "group": "Trenches",
-      "away": "67.9% (5)",
-      "home": "68.9% (4)",
-      "diff": 0.0103
-     },
-     {
-      "label": "Red-zone TD rate allowed",
-      "col": null,
-      "group": "Trenches",
-      "away": "59.6% (17)",
-      "home": "48.8% (6)",
-      "diff": -0.1079
-     },
-     {
-      "label": "Finishing drives (points per trip inside the 40)",
-      "col": "Finishing",
-      "group": "Trenches",
-      "away": "4.63 (6)",
-      "home": "4.57 (7)",
-      "diff": -0.0618
-     },
-     {
-      "label": "Third-down conversions",
-      "col": null,
-      "group": "Context",
-      "away": "48.9% (3)",
-      "home": "38.7% (24)",
-      "diff": -0.1014
-     },
-     {
-      "label": "Third-down conversions allowed",
-      "col": null,
-      "group": "Context",
-      "away": "38.3% (10)",
-      "home": "40.0% (14)",
-      "diff": 0.0167
-     },
-     {
-      "label": "Interception rate",
-      "col": null,
-      "group": "Context",
-      "away": "2.7% (28)",
-      "home": "1.8% (17)",
-      "diff": -0.0086
-     },
-     {
-      "label": "Fumble rate",
-      "col": null,
-      "group": "Context",
-      "away": "1.4% (16)",
-      "home": "1.3% (13)",
-      "diff": -0.0007
-     },
-     {
-      "label": "Special teams EPA per play",
-      "col": null,
-      "group": "Context",
-      "away": "+0.005 (3)",
-      "home": "-0.068 (15)",
-      "diff": -0.0725
-     },
-     {
-      "label": "Average start (yards to goal)",
-      "col": null,
-      "group": "Context",
-      "away": "66.89 (3)",
-      "home": "70.24 (22)",
-      "diff": 3.3511
-     },
-     {
-      "label": "Strength of schedule (average opponent)",
-      "col": "Schedule",
-      "group": "Context",
-      "away": "+0.006 (11)",
-      "home": "+0.007 (8)",
-      "diff": 0.001
-     },
-     {
-      "label": "PFF grades (overall, QB, OL, pass rush, coverage, run defense)",
-      "col": null,
-      "group": "Context",
-      "away": "N/A",
-      "home": "N/A",
-      "diff": null
-     },
-     {
-      "label": "Turnover-worthy play rate",
-      "col": null,
-      "group": "Context",
-      "away": "N/A",
-      "home": "N/A",
-      "diff": null
-     },
-     {
-      "label": "FTN DVOA",
-      "col": null,
-      "group": "Context",
-      "away": "N/A",
-      "home": "N/A",
-      "diff": null
-     },
-     {
-      "label": "Strength of record",
-      "col": null,
-      "group": "Context",
-      "away": "N/A",
-      "home": "N/A",
-      "diff": null
-     },
-     {
-      "label": "Roster continuity / returning production",
-      "col": null,
-      "group": "Context",
-      "away": "N/A",
-      "home": "N/A",
-      "diff": null
-     }
-    ],
-    "context": "Quarterbacks: Josh Allen and Bo Nix. BUF key injuries: none listed. DEN key injuries: Alex Singleton (LB, Out), Jonathon Cooper (LB, Out), Mike McGlinchey (OT, Questionable), Malcolm Roach (DT, Questionable)."
-   },
-   {
-    "id": "401873143",
-    "game": "Los Angeles Rams at Seattle Seahawks",
-    "away": "Los Angeles Rams",
-    "home": "Seattle Seahawks",
-    "short": "LAR–SEA",
-    "short_long": "Rams – Seahawks",
-    "home_is_fbs": true,
-    "away_is_fbs": true,
-    "commence": "2026-12-26T01:15:00Z",
-    "kick_short": "Fri 12/25, 8:15 PM",
-    "broadcast": "Fox",
-    "label": null,
-    "books": [
-     "DraftKings",
-     "theScore Bet",
-     "BetMGM",
-     "BetRivers",
-     "Hard Rock Bet (OH)",
-     "Hard Rock Bet"
-    ],
-    "by_book": {
-     "DraftKings": {
-      "best_bet": "Over 38.5",
-      "price": -114,
-      "book": "DraftKings",
-      "edge": 1.04
-     },
-     "theScore Bet": {
-      "best_bet": "Over 39.5",
-      "price": -105,
-      "book": "theScore Bet",
-      "edge": 0.08
-     },
-     "BetMGM": {
-      "best_bet": "Over 39",
-      "price": -108,
-      "book": "BetMGM",
-      "edge": 0.97
-     },
-     "BetRivers": {
-      "best_bet": "Over 39.5",
-      "price": -107,
-      "book": "BetRivers",
-      "edge": -0.39
-     },
-     "Hard Rock Bet (OH)": {
-      "best_bet": "Over 39",
-      "price": -110,
-      "book": "Hard Rock Bet (OH)",
-      "edge": 0.51
-     },
-     "Hard Rock Bet": {
-      "best_bet": "Over 39",
-      "price": -110,
-      "book": "Hard Rock Bet",
-      "edge": 0.51
-     }
-    },
-    "spread": -3.5,
-    "model_spread": -2.353,
-    "total": 38.5,
-    "model_total": 43.827,
-    "market_margin": 3.657,
-    "model_margin": 2.353,
-    "best_bet": "Over 38.5",
-    "price": -120,
-    "book": "FanDuel",
-    "edge": -0.23,
-    "top": {
-     "best_bet": "Over 38.5",
-     "price": -114,
-     "book": "DraftKings",
-     "edge": 1.04
-    },
-    "roof_type": "outdoor",
-    "weather_risk": "Low",
-    "wx_sort": 2,
-    "weather_text": "5 mph wind, 1% precip",
-    "rest_sort": 1,
-    "rest_text": "SEA +1",
-    "travel_sort": 965,
-    "travel_text": "965 miles",
-    "move_sort": 0.0,
-    "move_text": "None",
-    "metrics": [
-     {
-      "label": "Offensive EPA per play",
-      "col": "Off. EPA",
-      "group": "Efficiency",
-      "away": "+0.066 (8)",
-      "home": "+0.031 (12)",
-      "diff": -0.035
-     },
-     {
-      "label": "Defensive EPA per play allowed",
-      "col": "Def. EPA",
-      "group": "Efficiency",
-      "away": "-0.033 (7)",
-      "home": "-0.058 (4)",
-      "diff": -0.0246
-     },
-     {
-      "label": "Opponent-adjusted EPA per play",
-      "col": "Adj. EPA",
-      "group": "Efficiency",
-      "away": "+0.065 (6)",
-      "home": "+0.067 (5)",
-      "diff": 0.0013
-     },
-     {
-      "label": "Success rate",
-      "col": "Success",
-      "group": "Efficiency",
-      "away": "49.8% (3)",
-      "home": "45.7% (11)",
-      "diff": -0.0417
-     },
-     {
-      "label": "Success rate allowed",
-      "col": null,
-      "group": "Efficiency",
-      "away": "43.5% (12)",
-      "home": "39.9% (3)",
-      "diff": -0.0357
-     },
-     {
-      "label": "Passing EPA",
-      "col": null,
-      "group": "Efficiency",
-      "away": "+0.090 (15)",
-      "home": "+0.131 (7)",
-      "diff": 0.0408
-     },
-     {
-      "label": "Rushing EPA",
-      "col": null,
-      "group": "Efficiency",
-      "away": "+0.035 (3)",
-      "home": "-0.086 (23)",
-      "diff": -0.1202
-     },
-     {
-      "label": "Passing success rate",
-      "col": null,
-      "group": "Efficiency",
-      "away": "49.7% (7)",
-      "home": "49.6% (8)",
-      "diff": -0.0014
-     },
-     {
-      "label": "Rushing success rate",
-      "col": null,
-      "group": "Efficiency",
-      "away": "50.0% (1)",
-      "home": "41.1% (18)",
-      "diff": -0.0891
-     },
-     {
-      "label": "Explosive play rate",
-      "col": "Explosive",
-      "group": "Efficiency",
-      "away": "8.2% (15)",
-      "home": "7.9% (20)",
-      "diff": -0.0036
-     },
-     {
-      "label": "Explosive pass rate",
-      "col": null,
-      "group": "Efficiency",
-      "away": "6.7% (24)",
-      "home": "7.8% (18)",
-      "diff": 0.0117
-     },
-     {
-      "label": "Explosive rush rate",
-      "col": null,
-      "group": "Efficiency",
-      "away": "10.3% (10)",
-      "home": "7.9% (21)",
-      "diff": -0.024
-     },
-     {
-      "label": "Explosive plays allowed",
-      "col": null,
-      "group": "Efficiency",
-      "away": "7.0% (6)",
-      "home": "5.6% (2)",
-      "diff": -0.0136
-     },
-     {
-      "label": "Line yards per carry",
-      "col": "Line yards",
-      "group": "Trenches",
-      "away": "3.45 (1)",
-      "home": "2.83 (14)",
-      "diff": -0.6222
-     },
-     {
-      "label": "Line yards allowed",
-      "col": null,
-      "group": "Trenches",
-      "away": "2.59 (7)",
-      "home": "2.39 (3)",
-      "diff": -0.1994
-     },
-     {
-      "label": "Pressure rate generated (sacks + QB hits)",
-      "col": "Pressure",
-      "group": "Trenches",
-      "away": "10.5% (32)",
-      "home": "19.1% (3)",
-      "diff": 0.0858
-     },
-     {
-      "label": "Pressure rate allowed (sacks + QB hits)",
-      "col": null,
-      "group": "Trenches",
-      "away": "14.1% (12)",
-      "home": "17.5% (29)",
-      "diff": 0.035
-     },
-     {
-      "label": "Sack rate allowed",
-      "col": null,
-      "group": "Trenches",
-      "away": "4.2% (5)",
-      "home": "7.6% (26)",
-      "diff": 0.0336
-     },
-     {
-      "label": "Havoc rate (defense)",
-      "col": "Havoc",
-      "group": "Trenches",
-      "away": "16.4% (6)",
-      "home": "17.0% (5)",
-      "diff": 0.0067
-     },
-     {
-      "label": "Red-zone TD rate",
-      "col": "Red zone",
-      "group": "Trenches",
-      "away": "61.8% (11)",
-      "home": "57.5% (20)",
-      "diff": -0.0437
-     },
-     {
-      "label": "Red-zone TD rate allowed",
-      "col": null,
-      "group": "Trenches",
-      "away": "53.8% (8)",
-      "home": "58.8% (15)",
-      "diff": 0.0497
-     },
-     {
-      "label": "Finishing drives (points per trip inside the 40)",
-      "col": "Finishing",
-      "group": "Trenches",
-      "away": "3.83 (20)",
-      "home": "4.17 (10)",
-      "diff": 0.3357
-     },
-     {
-      "label": "Third-down conversions",
-      "col": null,
-      "group": "Context",
-      "away": "45.4% (7)",
-      "home": "44.7% (9)",
-      "diff": -0.0066
-     },
-     {
-      "label": "Third-down conversions allowed",
-      "col": null,
-      "group": "Context",
-      "away": "38.7% (11)",
-      "home": "37.8% (8)",
-      "diff": -0.0085
-     },
-     {
-      "label": "Interception rate",
-      "col": null,
-      "group": "Context",
-      "away": "2.4% (24)",
-      "home": "2.3% (22)",
-      "diff": -0.0007
-     },
-     {
-      "label": "Fumble rate",
-      "col": null,
-      "group": "Context",
-      "away": "0.8% (2)",
-      "home": "1.4% (15)",
-      "diff": 0.0053
-     },
-     {
-      "label": "Special teams EPA per play",
-      "col": null,
-      "group": "Context",
-      "away": "-0.131 (26)",
-      "home": "+0.022 (2)",
-      "diff": 0.1533
-     },
-     {
-      "label": "Average start (yards to goal)",
-      "col": null,
-      "group": "Context",
-      "away": "71.15 (27)",
-      "home": "68.01 (8)",
-      "diff": -3.1353
-     },
-     {
-      "label": "Strength of schedule (average opponent)",
-      "col": "Schedule",
-      "group": "Context",
-      "away": "-0.000 (14)",
-      "home": "-0.003 (16)",
-      "diff": -0.0033
-     },
-     {
-      "label": "PFF grades (overall, QB, OL, pass rush, coverage, run defense)",
-      "col": null,
-      "group": "Context",
-      "away": "N/A",
-      "home": "N/A",
-      "diff": null
-     },
-     {
-      "label": "Turnover-worthy play rate",
-      "col": null,
-      "group": "Context",
-      "away": "N/A",
-      "home": "N/A",
-      "diff": null
-     },
-     {
-      "label": "FTN DVOA",
-      "col": null,
-      "group": "Context",
-      "away": "N/A",
-      "home": "N/A",
-      "diff": null
-     },
-     {
-      "label": "Strength of record",
-      "col": null,
-      "group": "Context",
-      "away": "N/A",
-      "home": "N/A",
-      "diff": null
-     },
-     {
-      "label": "Roster continuity / returning production",
-      "col": null,
-      "group": "Context",
-      "away": "N/A",
-      "home": "N/A",
-      "diff": null
-     }
-    ],
-    "context": "Quarterbacks: Matthew Stafford and Sam Darnold. LAR key injuries: Warren McClendon Jr. (OT, Injured Reserve), Puka Nacua (WR, Injured Reserve), Davante Adams (WR, Injured Reserve), Myles Garrett (DE, Questionable). SEA key injuries: Josh Jobe (CB, Out), Zach Charbonnet (RB, Out)."
-   },
    {
     "id": "401873145",
     "game": "Cincinnati Bengals at Indianapolis Colts",
@@ -1455,65 +377,65 @@
       "best_bet": "Under 53.5",
       "price": -104,
       "book": "DraftKings",
-      "edge": 5.0
+      "edge": 4.78
      },
      "theScore Bet": {
       "best_bet": "Under 53.5",
-      "price": -110,
+      "price": -105,
       "book": "theScore Bet",
-      "edge": 3.6
+      "edge": 4.54
      },
      "BetRivers": {
       "best_bet": "Under 53.5",
-      "price": -108,
+      "price": -113,
       "book": "BetRivers",
-      "edge": 4.06
+      "edge": 2.71
      },
      "BetMGM": {
-      "best_bet": "Under 54",
-      "price": -110,
+      "best_bet": "Colts ML",
+      "price": 360,
       "book": "BetMGM",
-      "edge": 5.31
+      "edge": 3.7
      },
      "Hard Rock Bet": {
       "best_bet": "Under 53.5",
       "price": -110,
       "book": "Hard Rock Bet",
-      "edge": 3.6
+      "edge": 3.38
      },
      "Hard Rock Bet (OH)": {
       "best_bet": "Under 53.5",
       "price": -110,
       "book": "Hard Rock Bet (OH)",
-      "edge": 3.6
+      "edge": 3.38
      }
     },
-    "spread": 7.5,
-    "model_spread": 4.022,
+    "spread": 8.5,
+    "model_spread": 4.018,
     "total": 53.5,
-    "model_total": 45.551,
-    "market_margin": -8.076,
-    "model_margin": -4.022,
-    "best_bet": "Under 53.5",
-    "price": -104,
+    "model_total": 45.62,
+    "market_margin": -9.108,
+    "model_margin": -4.018,
+    "best_bet": "Colts ML",
+    "price": 390,
     "book": "FanDuel",
-    "edge": 5.0,
+    "edge": 5.03,
     "top": {
-     "best_bet": "Under 54",
-     "price": -110,
-     "book": "BetMGM",
-     "edge": 5.31
+     "best_bet": "Colts ML",
+     "price": 390,
+     "book": "FanDuel",
+     "edge": 5.03
     },
-    "roof_type": "retractable_unknown",
-    "weather_risk": "Roof TBD",
-    "wx_sort": 0,
-    "weather_text": "Roof Status Unconfirmed",
+    "roof_type": "retractable_closed",
+    "weather_risk": "Indoors",
+    "wx_sort": -1,
+    "weather_text": "Indoor / Roof Closed",
     "rest_sort": 0,
     "rest_text": "Even",
     "travel_sort": 99,
     "travel_text": "99 miles",
-    "move_sort": 0.5,
-    "move_text": "+0.5",
+    "move_sort": 1.5,
+    "move_text": "+1.5",
     "metrics": [
      {
       "label": "Offensive EPA per play",
@@ -1537,7 +459,7 @@
       "group": "Efficiency",
       "away": "+0.026 (13)",
       "home": "-0.060 (26)",
-      "diff": -0.0856
+      "diff": -0.0855
      },
      {
       "label": "Success rate",
@@ -1599,7 +521,7 @@
       "label": "Explosive pass rate",
       "col": null,
       "group": "Efficiency",
-      "away": "7.9% (17)",
+      "away": "7.9% (18)",
       "home": "5.8% (31)",
       "diff": -0.0207
      },
@@ -1671,7 +593,7 @@
       "label": "Red-zone TD rate",
       "col": "Red zone",
       "group": "Trenches",
-      "away": "65.4% (8)",
+      "away": "65.4% (7)",
       "home": "55.6% (23)",
       "diff": -0.0982
      },
@@ -1680,7 +602,7 @@
       "col": null,
       "group": "Trenches",
       "away": "42.9% (3)",
-      "home": "55.6% (10)",
+      "home": "55.6% (11)",
       "diff": 0.127
      },
      {
@@ -1695,7 +617,7 @@
       "label": "Third-down conversions",
       "col": null,
       "group": "Context",
-      "away": "48.9% (2)",
+      "away": "48.9% (3)",
       "home": "36.6% (26)",
       "diff": -0.1225
      },
@@ -1712,7 +634,7 @@
       "col": null,
       "group": "Context",
       "away": "1.3% (8)",
-      "home": "2.7% (27)",
+      "home": "2.7% (28)",
       "diff": 0.0136
      },
      {
@@ -1743,8 +665,8 @@
       "label": "Strength of schedule (average opponent)",
       "col": "Schedule",
       "group": "Context",
-      "away": "-0.009 (24)",
-      "home": "-0.014 (30)",
+      "away": "-0.009 (23)",
+      "home": "-0.014 (29)",
       "diff": -0.0052
      },
      {
@@ -1788,7 +710,7 @@
       "diff": null
      }
     ],
-    "context": "Quarterbacks: Joe Burrow (Limited Thursday with sore ribs but has no injury designation; Zac Taylor says he will play (NFL.com)) and Anthony Richardson (not the season-long starter). CIN key injuries: Chase Brown (RB, Questionable), Jonathan Allen (DT, Questionable). IND key injuries: Akeem Davis-Gaither (LB, Injured Reserve), Justin Walley (CB, Out), CJ Allen (LB, Injured Reserve), Grover Stewart (DT, Injured Reserve)."
+    "context": "Quarterbacks: Joe Burrow (Limited Thursday with sore ribs but has no injury designation (Bengals' official site)) and Anthony Richardson (not the season-long starter). CIN key injuries: Chase Brown (RB, Questionable), Jonathan Allen (DT, Questionable). IND key injuries: Justin Walley (CB, Out), CJ Allen (LB, Injured Reserve), Grover Stewart (DT, Injured Reserve)."
    },
    {
     "id": "401873147",
@@ -1813,57 +735,57 @@
     ],
     "by_book": {
      "DraftKings": {
-      "best_bet": "Under 42.5",
-      "price": -103,
+      "best_bet": "Commanders ML",
+      "price": 280,
       "book": "DraftKings",
-      "edge": -1.38
+      "edge": -1.14
      },
      "theScore Bet": {
-      "best_bet": "Under 43.5",
-      "price": -110,
+      "best_bet": "Commanders ML",
+      "price": 280,
       "book": "theScore Bet",
-      "edge": -0.0
+      "edge": -1.14
      },
      "BetRivers": {
-      "best_bet": "Over 42.5",
-      "price": -110,
+      "best_bet": "Vikings -7",
+      "price": -109,
       "book": "BetRivers",
-      "edge": -1.74
+      "edge": -1.25
      },
      "BetMGM": {
-      "best_bet": "Under 43",
-      "price": -110,
+      "best_bet": "Commanders ML",
+      "price": 280,
       "book": "BetMGM",
-      "edge": -1.48
+      "edge": -1.14
      },
      "Hard Rock Bet (OH)": {
-      "best_bet": "Commanders ML",
-      "price": 275,
+      "best_bet": "Vikings -7",
+      "price": -110,
       "book": "Hard Rock Bet (OH)",
-      "edge": -0.9
+      "edge": -1.47
      },
      "Hard Rock Bet": {
-      "best_bet": "Commanders ML",
-      "price": 275,
+      "best_bet": "Vikings -7",
+      "price": -110,
       "book": "Hard Rock Bet",
-      "edge": -0.9
+      "edge": -1.47
      }
     },
     "spread": -7.0,
-    "model_spread": -6.788,
+    "model_spread": -6.827,
     "total": 42.5,
-    "model_total": 42.5,
-    "market_margin": 7.232,
-    "model_margin": 6.788,
-    "best_bet": "Under 42.5",
-    "price": -110,
+    "model_total": 42.564,
+    "market_margin": 6.952,
+    "model_margin": 6.827,
+    "best_bet": "Vikings -7",
+    "price": -108,
     "book": "FanDuel",
-    "edge": -3.02,
+    "edge": -1.02,
     "top": {
-     "best_bet": "Under 43.5",
-     "price": -110,
-     "book": "theScore Bet",
-     "edge": -0.0
+     "best_bet": "Vikings -7",
+     "price": -108,
+     "book": "FanDuel",
+     "edge": -1.02
     },
     "roof_type": "dome",
     "weather_risk": "Indoors",
@@ -1897,8 +819,8 @@
       "col": "Adj. EPA",
       "group": "Efficiency",
       "away": "-0.023 (21)",
-      "home": "+0.029 (12)",
-      "diff": 0.0517
+      "home": "+0.030 (11)",
+      "diff": 0.0523
      },
      {
       "label": "Success rate",
@@ -1944,7 +866,7 @@
       "label": "Rushing success rate",
       "col": null,
       "group": "Efficiency",
-      "away": "41.3% (17)",
+      "away": "41.3% (18)",
       "home": "40.9% (19)",
       "diff": -0.0041
      },
@@ -1952,7 +874,7 @@
       "label": "Explosive play rate",
       "col": "Explosive",
       "group": "Efficiency",
-      "away": "8.0% (19)",
+      "away": "8.0% (18)",
       "home": "8.3% (14)",
       "diff": 0.0037
      },
@@ -1960,8 +882,8 @@
       "label": "Explosive pass rate",
       "col": null,
       "group": "Efficiency",
-      "away": "9.3% (5)",
-      "home": "7.5% (21)",
+      "away": "9.3% (4)",
+      "home": "7.5% (22)",
       "diff": -0.0177
      },
      {
@@ -1969,7 +891,7 @@
       "col": null,
       "group": "Efficiency",
       "away": "5.7% (32)",
-      "home": "9.7% (11)",
+      "home": "9.7% (12)",
       "diff": 0.0402
      },
      {
@@ -1985,15 +907,15 @@
       "col": "Line yards",
       "group": "Trenches",
       "away": "2.78 (17)",
-      "home": "2.84 (12)",
+      "home": "2.84 (13)",
       "diff": 0.0576
      },
      {
       "label": "Line yards allowed",
       "col": null,
       "group": "Trenches",
-      "away": "2.68 (8)",
-      "home": "2.80 (16)",
+      "away": "2.68 (9)",
+      "home": "2.80 (17)",
       "diff": 0.1219
      },
      {
@@ -2105,8 +1027,8 @@
       "col": "Schedule",
       "group": "Context",
       "away": "-0.015 (32)",
-      "home": "+0.018 (5)",
-      "diff": 0.0337
+      "home": "+0.019 (5)",
+      "diff": 0.0343
      },
      {
       "label": "PFF grades (overall, QB, OL, pass rush, coverage, run defense)",
@@ -2177,59 +1099,59 @@
       "best_bet": "Over 42.5",
       "price": -119,
       "book": "DraftKings",
-      "edge": -0.65
+      "edge": -0.62
      },
      "BetRivers": {
       "best_bet": "Steelers +3",
-      "price": -112,
+      "price": -113,
       "book": "BetRivers",
-      "edge": 0.14
+      "edge": -0.15
      },
      "BetMGM": {
       "best_bet": "Over 43",
       "price": -108,
       "book": "BetMGM",
-      "edge": 0.32
+      "edge": 0.36
      },
      "theScore Bet": {
       "best_bet": "Over 42.5",
       "price": -115,
       "book": "theScore Bet",
-      "edge": 0.2
+      "edge": 0.23
      },
      "Hard Rock Bet": {
       "best_bet": "Over 43",
       "price": -110,
       "book": "Hard Rock Bet",
-      "edge": -0.14
+      "edge": -0.1
      },
      "Hard Rock Bet (OH)": {
       "best_bet": "Over 43",
       "price": -110,
       "book": "Hard Rock Bet (OH)",
-      "edge": -0.14
+      "edge": -0.1
      }
     },
     "spread": 3.0,
-    "model_spread": 0.983,
+    "model_spread": 0.986,
     "total": 42.5,
-    "model_total": 45.883,
-    "market_margin": -2.348,
-    "model_margin": -0.983,
+    "model_total": 45.931,
+    "market_margin": -2.382,
+    "model_margin": -0.986,
     "best_bet": "Over 42.5",
     "price": -115,
     "book": "FanDuel",
-    "edge": 0.2,
+    "edge": 0.23,
     "top": {
      "best_bet": "Over 43",
      "price": -108,
      "book": "BetMGM",
-     "edge": 0.32
+     "edge": 0.36
     },
     "roof_type": "outdoor",
     "weather_risk": "Low",
     "wx_sort": 2,
-    "weather_text": "5 mph wind, 36% precip",
+    "weather_text": "5 mph wind, 0% precip",
     "rest_sort": 0,
     "rest_text": "Even",
     "travel_sort": 364,
@@ -2259,7 +1181,7 @@
       "group": "Efficiency",
       "away": "+0.035 (10)",
       "home": "-0.008 (18)",
-      "diff": -0.0427
+      "diff": -0.0428
      },
      {
       "label": "Success rate",
@@ -2314,7 +1236,7 @@
       "col": "Explosive",
       "group": "Efficiency",
       "away": "9.8% (4)",
-      "home": "8.0% (18)",
+      "home": "8.0% (17)",
       "diff": -0.0178
      },
      {
@@ -2345,7 +1267,7 @@
       "label": "Line yards per carry",
       "col": "Line yards",
       "group": "Trenches",
-      "away": "2.84 (11)",
+      "away": "2.84 (12)",
       "home": "2.74 (21)",
       "diff": -0.1018
      },
@@ -2442,7 +1364,7 @@
       "col": null,
       "group": "Context",
       "away": "0.9% (3)",
-      "home": "1.5% (17)",
+      "home": "1.5% (16)",
       "diff": 0.0052
      },
      {
@@ -2457,7 +1379,7 @@
       "label": "Average start (yards to goal)",
       "col": null,
       "group": "Context",
-      "away": "68.00 (7)",
+      "away": "68.00 (6)",
       "home": "69.53 (15)",
       "diff": 1.5267
      },
@@ -2466,8 +1388,8 @@
       "col": "Schedule",
       "group": "Context",
       "away": "-0.005 (17)",
-      "home": "-0.009 (21)",
-      "diff": -0.0038
+      "home": "-0.009 (22)",
+      "diff": -0.0039
      },
      {
       "label": "PFF grades (overall, QB, OL, pass rush, coverage, run defense)",
@@ -2510,7 +1432,7 @@
       "diff": null
      }
     ],
-    "context": "Quarterbacks: Bryce Young and Will Howard (not the season-long starter). CAR key injuries: Devin Lloyd (LB, Doubtful), Damien Lewis (G, Questionable), Jalen Coker (WR, Questionable), Patrick Jones II (LB, Questionable), Darren Waller (TE, Questionable). PIT key injuries: Mason McCormick (G, Injured Reserve), Keeanu Benton (DT, Injured Reserve), Pat Freiermuth (TE, Questionable), Nick Herbig (LB, Questionable)."
+    "context": "Quarterbacks: Bryce Young and Will Howard (not the season-long starter). CAR key injuries: Patrick Jones II (LB, Out), Darren Waller (TE, Doubtful), Jalen Coker (WR, Questionable). PIT key injuries: Mason McCormick (G, Injured Reserve), Keeanu Benton (DT, Injured Reserve), Pat Freiermuth (TE, Questionable), Nick Herbig (LB, Questionable)."
    },
    {
     "id": "401873146",
@@ -2536,56 +1458,56 @@
     "by_book": {
      "DraftKings": {
       "best_bet": "Falcons ML",
-      "price": 129,
+      "price": 146,
       "book": "DraftKings",
-      "edge": -0.99
+      "edge": 0.65
      },
      "BetRivers": {
-      "best_bet": "Falcons +3",
-      "price": -114,
+      "best_bet": "Over 41.5",
+      "price": -110,
       "book": "BetRivers",
-      "edge": -0.27
+      "edge": -0.6
      },
      "BetMGM": {
       "best_bet": "Falcons +3",
-      "price": -115,
+      "price": -102,
       "book": "BetMGM",
-      "edge": -0.49
+      "edge": 0.56
      },
      "theScore Bet": {
       "best_bet": "Falcons ML",
-      "price": 135,
+      "price": 155,
       "book": "theScore Bet",
-      "edge": 0.13
+      "edge": 2.08
      },
      "Hard Rock Bet": {
       "best_bet": "Falcons +3",
-      "price": -115,
+      "price": 100,
       "book": "Hard Rock Bet",
-      "edge": -0.49
+      "edge": 1.05
      },
      "Hard Rock Bet (OH)": {
       "best_bet": "Falcons +3",
-      "price": -115,
+      "price": 100,
       "book": "Hard Rock Bet (OH)",
-      "edge": -0.49
+      "edge": 1.05
      }
     },
     "spread": 3.0,
     "model_spread": -0.04,
-    "total": 42.5,
-    "model_total": 44.402,
-    "market_margin": -2.691,
+    "total": 41.5,
+    "model_total": 44.481,
+    "market_margin": -3.576,
     "model_margin": 0.04,
     "best_bet": "Falcons ML",
-    "price": 130,
+    "price": 144,
     "book": "FanDuel",
-    "edge": -0.8,
+    "edge": 0.31,
     "top": {
      "best_bet": "Falcons ML",
-     "price": 135,
+     "price": 155,
      "book": "theScore Bet",
-     "edge": 0.13
+     "edge": 2.08
     },
     "roof_type": "retractable_unknown",
     "weather_risk": "Roof TBD",
@@ -2618,7 +1540,7 @@
       "label": "Opponent-adjusted EPA per play",
       "col": "Adj. EPA",
       "group": "Efficiency",
-      "away": "-0.004 (16)",
+      "away": "-0.004 (17)",
       "home": "-0.048 (25)",
       "diff": -0.0443
      },
@@ -2674,8 +1596,8 @@
       "label": "Explosive play rate",
       "col": "Explosive",
       "group": "Efficiency",
-      "away": "7.4% (27)",
-      "home": "8.6% (11)",
+      "away": "7.4% (28)",
+      "home": "8.6% (10)",
       "diff": 0.0123
      },
      {
@@ -2683,7 +1605,7 @@
       "col": null,
       "group": "Efficiency",
       "away": "5.0% (32)",
-      "home": "7.9% (16)",
+      "home": "7.9% (17)",
       "diff": 0.0295
      },
      {
@@ -2691,7 +1613,7 @@
       "col": null,
       "group": "Efficiency",
       "away": "10.8% (8)",
-      "home": "9.7% (12)",
+      "home": "9.7% (11)",
       "diff": -0.0115
      },
      {
@@ -2706,7 +1628,7 @@
       "label": "Line yards per carry",
       "col": "Line yards",
       "group": "Trenches",
-      "away": "2.87 (10)",
+      "away": "2.87 (9)",
       "home": "2.88 (8)",
       "diff": 0.009
      },
@@ -2731,7 +1653,7 @@
       "col": null,
       "group": "Trenches",
       "away": "13.6% (10)",
-      "home": "9.1% (1)",
+      "home": "9.1% (2)",
       "diff": -0.0456
      },
      {
@@ -2739,7 +1661,7 @@
       "col": null,
       "group": "Trenches",
       "away": "8.5% (28)",
-      "home": "5.0% (10)",
+      "home": "5.0% (9)",
       "diff": -0.0345
      },
      {
@@ -2755,7 +1677,7 @@
       "col": "Red zone",
       "group": "Trenches",
       "away": "56.2% (22)",
-      "home": "59.5% (17)",
+      "home": "59.5% (16)",
       "diff": 0.0327
      },
      {
@@ -2770,7 +1692,7 @@
       "label": "Finishing drives (points per trip inside the 40)",
       "col": "Finishing",
       "group": "Trenches",
-      "away": "3.93 (17)",
+      "away": "3.93 (18)",
       "home": "3.49 (27)",
       "diff": -0.4429
      },
@@ -2778,7 +1700,7 @@
       "label": "Third-down conversions",
       "col": null,
       "group": "Context",
-      "away": "41.3% (15)",
+      "away": "41.3% (16)",
       "home": "34.6% (32)",
       "diff": -0.0669
      },
@@ -2786,7 +1708,7 @@
       "label": "Third-down conversions allowed",
       "col": null,
       "group": "Context",
-      "away": "38.9% (13)",
+      "away": "38.9% (12)",
       "home": "41.6% (18)",
       "diff": 0.0273
      },
@@ -2794,7 +1716,7 @@
       "label": "Interception rate",
       "col": null,
       "group": "Context",
-      "away": "2.6% (26)",
+      "away": "2.6% (27)",
       "home": "3.7% (32)",
       "diff": 0.0109
      },
@@ -2803,14 +1725,14 @@
       "col": null,
       "group": "Context",
       "away": "1.9% (28)",
-      "home": "1.8% (24)",
+      "home": "1.8% (25)",
       "diff": -0.0012
      },
      {
       "label": "Special teams EPA per play",
       "col": null,
       "group": "Context",
-      "away": "-0.062 (13)",
+      "away": "-0.062 (14)",
       "home": "-0.148 (30)",
       "diff": -0.0857
      },
@@ -2826,9 +1748,9 @@
       "label": "Strength of schedule (average opponent)",
       "col": "Schedule",
       "group": "Context",
-      "away": "+0.002 (13)",
-      "home": "+0.024 (2)",
-      "diff": 0.0225
+      "away": "+0.002 (14)",
+      "home": "+0.025 (2)",
+      "diff": 0.0226
      },
      {
       "label": "PFF grades (overall, QB, OL, pass rush, coverage, run defense)",
@@ -2871,7 +1793,7 @@
       "diff": null
      }
     ],
-    "context": "Quarterbacks: Baker Mayfield and Daniel Jones (not the season-long starter). TB key injuries: Tristan Wirfs (OT, Injured Reserve), Vita Vea (DT, Injured Reserve), Bucky Irving (RB, Doubtful), Alex Anzalone (LB, Questionable), Antoine Winfield Jr. (S, Questionable). ATL key injuries: Drake London (WR, Questionable), Kendal Daniels (LB, Questionable), C.J. Henderson (CB, Questionable), Bijan Robinson (RB, Questionable), Kyle Pitts Sr. (TE, Questionable), Cameron Thomas (DE, Questionable)."
+    "context": "Quarterbacks: Baker Mayfield and Daniel Jones (not the season-long starter). TB key injuries: Tristan Wirfs (OT, Injured Reserve), Antoine Winfield Jr. (S, Out), Vita Vea (DT, Injured Reserve), Bucky Irving (RB, Out), Alex Anzalone (LB, Questionable). ATL key injuries: Drake London (WR, Out), Bijan Robinson (RB, Out), C.J. Henderson (CB, Questionable)."
    },
    {
     "id": "401873148",
@@ -2896,57 +1818,57 @@
     ],
     "by_book": {
      "DraftKings": {
-      "best_bet": "Cardinals ML",
-      "price": 233,
+      "best_bet": "Under 45.5",
+      "price": -115,
       "book": "DraftKings",
-      "edge": -0.45
+      "edge": -0.19
      },
      "BetRivers": {
       "best_bet": "Saints -6",
       "price": -108,
       "book": "BetRivers",
-      "edge": -0.77
+      "edge": -0.75
      },
      "BetMGM": {
       "best_bet": "Under 45",
       "price": -110,
       "book": "BetMGM",
-      "edge": -0.49
+      "edge": -0.54
      },
      "theScore Bet": {
       "best_bet": "Cardinals +7",
       "price": -115,
       "book": "theScore Bet",
-      "edge": 0.18
+      "edge": 0.16
      },
      "Hard Rock Bet": {
       "best_bet": "Under 45.5",
       "price": -110,
       "book": "Hard Rock Bet",
-      "edge": 0.97
+      "edge": 0.91
      },
      "Hard Rock Bet (OH)": {
       "best_bet": "Under 45.5",
       "price": -110,
       "book": "Hard Rock Bet (OH)",
-      "edge": 0.97
+      "edge": 0.91
      }
     },
     "spread": -6.5,
-    "model_spread": -5.987,
+    "model_spread": -6.019,
     "total": 44.5,
-    "model_total": 41.946,
+    "model_total": 42.017,
     "market_margin": 6.268,
-    "model_margin": 5.987,
+    "model_margin": 6.019,
     "best_bet": "Cardinals ML",
     "price": 250,
     "book": "FanDuel",
-    "edge": 1.01,
+    "edge": 0.99,
     "top": {
      "best_bet": "Cardinals ML",
      "price": 250,
      "book": "FanDuel",
-     "edge": 1.01
+     "edge": 0.99
     },
     "roof_type": "dome",
     "weather_risk": "Indoors",
@@ -2979,9 +1901,9 @@
       "label": "Opponent-adjusted EPA per play",
       "col": "Adj. EPA",
       "group": "Efficiency",
-      "away": "-0.101 (31)",
+      "away": "-0.102 (31)",
       "home": "-0.047 (24)",
-      "diff": 0.0542
+      "diff": 0.0547
      },
      {
       "label": "Success rate",
@@ -3044,7 +1966,7 @@
       "col": null,
       "group": "Efficiency",
       "away": "5.9% (29)",
-      "home": "6.6% (26)",
+      "home": "6.6% (25)",
       "diff": 0.0073
      },
      {
@@ -3084,7 +2006,7 @@
       "col": "Pressure",
       "group": "Trenches",
       "away": "13.0% (25)",
-      "home": "14.1% (16)",
+      "home": "14.1% (17)",
       "diff": 0.0109
      },
      {
@@ -3116,15 +2038,15 @@
       "col": "Red zone",
       "group": "Trenches",
       "away": "45.6% (30)",
-      "home": "66.7% (6)",
+      "home": "66.7% (5)",
       "diff": 0.2102
      },
      {
       "label": "Red-zone TD rate allowed",
       "col": null,
       "group": "Trenches",
-      "away": "64.3% (24)",
-      "home": "59.0% (16)",
+      "away": "64.3% (23)",
+      "home": "59.0% (17)",
       "diff": -0.0527
      },
      {
@@ -3140,7 +2062,7 @@
       "col": null,
       "group": "Context",
       "away": "38.0% (25)",
-      "home": "45.3% (8)",
+      "home": "45.3% (7)",
       "diff": 0.0727
      },
      {
@@ -3163,7 +2085,7 @@
       "label": "Fumble rate",
       "col": null,
       "group": "Context",
-      "away": "1.3% (11)",
+      "away": "1.3% (12)",
       "home": "1.9% (26)",
       "diff": 0.0059
      },
@@ -3187,9 +2109,9 @@
       "label": "Strength of schedule (average opponent)",
       "col": "Schedule",
       "group": "Context",
-      "away": "+0.022 (3)",
-      "home": "+0.007 (10)",
-      "diff": -0.0149
+      "away": "+0.021 (3)",
+      "home": "+0.007 (12)",
+      "diff": -0.0145
      },
      {
       "label": "PFF grades (overall, QB, OL, pass rush, coverage, run defense)",
@@ -3232,7 +2154,7 @@
       "diff": null
      }
     ],
-    "context": "Quarterbacks: Carson Beck (Confirmed as the starter by Mike LaFleur (Cardinals' official site)) and Spencer Rattler (not the season-long starter). ARI key injuries: Hjalte Froholdt (C, Injured Reserve), Andrew Wingard (S, Injured Reserve), Jayden Williams (OT, Injured Reserve), Wydett Williams Jr. (S, Questionable). NO key injuries: Pete Werner (LB, Questionable), Martin Emerson Jr. (CB, Questionable)."
+    "context": "Quarterbacks: Carson Beck (Confirmed as the starter by Mike LaFleur (Cardinals' official site)) and Spencer Rattler (not the season-long starter). ARI key injuries: Hjalte Froholdt (C, Injured Reserve), Andrew Wingard (S, Injured Reserve), Jayden Williams (OT, Injured Reserve), Wydett Williams Jr. (S, Questionable). NO key injuries: Martin Emerson Jr. (CB, Out)."
    },
    {
     "id": "401873149",
@@ -3258,61 +2180,61 @@
     "by_book": {
      "DraftKings": {
       "best_bet": "Ravens ML",
-      "price": -160,
+      "price": -157,
       "book": "DraftKings",
-      "edge": -0.5
+      "edge": -0.71
      },
      "BetRivers": {
-      "best_bet": "Ravens ML",
-      "price": -159,
+      "best_bet": "Over 40.5",
+      "price": -117,
       "book": "BetRivers",
-      "edge": -0.35
+      "edge": -0.91
      },
      "BetMGM": {
       "best_bet": "Over 41",
       "price": -112,
       "book": "BetMGM",
-      "edge": -1.15
+      "edge": -1.28
      },
      "theScore Bet": {
       "best_bet": "Over 41.5",
       "price": -105,
       "book": "theScore Bet",
-      "edge": -1.1
+      "edge": -1.23
      },
      "Hard Rock Bet": {
-      "best_bet": "Browns ML",
-      "price": 145,
+      "best_bet": "Ravens -3",
+      "price": -110,
       "book": "Hard Rock Bet",
-      "edge": -1.86
+      "edge": -1.65
      },
      "Hard Rock Bet (OH)": {
-      "best_bet": "Browns ML",
-      "price": 145,
+      "best_bet": "Ravens -3",
+      "price": -110,
       "book": "Hard Rock Bet (OH)",
-      "edge": -1.86
+      "edge": -1.65
      }
     },
     "spread": -3.0,
-    "model_spread": -2.381,
+    "model_spread": -2.395,
     "total": 41.5,
-    "model_total": 41.88,
-    "market_margin": 3.728,
-    "model_margin": 2.381,
+    "model_total": 41.936,
+    "market_margin": 3.541,
+    "model_margin": 2.395,
     "best_bet": "Ravens ML",
     "price": -158,
     "book": "FanDuel",
-    "edge": -0.2,
+    "edge": -0.86,
     "top": {
      "best_bet": "Ravens ML",
-     "price": -158,
-     "book": "FanDuel",
-     "edge": -0.2
+     "price": -157,
+     "book": "DraftKings",
+     "edge": -0.71
     },
     "roof_type": "outdoor",
     "weather_risk": "Low",
     "wx_sort": 2,
-    "weather_text": "6 mph wind, 43% precip",
+    "weather_text": "5 mph wind, 0% precip",
     "rest_sort": 0,
     "rest_text": "Even",
     "travel_sort": 308,
@@ -3332,7 +2254,7 @@
       "label": "Defensive EPA per play allowed",
       "col": "Def. EPA",
       "group": "Efficiency",
-      "away": "-0.006 (12)",
+      "away": "-0.006 (11)",
       "home": "+0.028 (17)",
       "diff": 0.0339
      },
@@ -3342,7 +2264,7 @@
       "group": "Efficiency",
       "away": "-0.010 (19)",
       "home": "-0.034 (23)",
-      "diff": -0.0234
+      "diff": -0.0232
      },
      {
       "label": "Success rate",
@@ -3388,7 +2310,7 @@
       "label": "Rushing success rate",
       "col": null,
       "group": "Efficiency",
-      "away": "40.2% (24)",
+      "away": "40.2% (23)",
       "home": "42.5% (12)",
       "diff": 0.0228
      },
@@ -3397,7 +2319,7 @@
       "col": "Explosive",
       "group": "Efficiency",
       "away": "7.7% (24)",
-      "home": "8.9% (10)",
+      "home": "8.9% (9)",
       "diff": 0.0125
      },
      {
@@ -3405,14 +2327,14 @@
       "col": null,
       "group": "Efficiency",
       "away": "8.2% (13)",
-      "home": "7.5% (22)",
+      "home": "7.5% (21)",
       "diff": -0.0065
      },
      {
       "label": "Explosive rush rate",
       "col": null,
       "group": "Efficiency",
-      "away": "6.8% (29)",
+      "away": "6.8% (28)",
       "home": "10.9% (7)",
       "diff": 0.0412
      },
@@ -3421,7 +2343,7 @@
       "col": null,
       "group": "Efficiency",
       "away": "10.2% (32)",
-      "home": "7.1% (7)",
+      "home": "7.1% (8)",
       "diff": -0.0305
      },
      {
@@ -3444,8 +2366,8 @@
       "label": "Pressure rate generated (sacks + QB hits)",
       "col": "Pressure",
       "group": "Trenches",
-      "away": "16.9% (6)",
-      "home": "17.3% (5)",
+      "away": "16.9% (5)",
+      "home": "17.3% (4)",
       "diff": 0.0038
      },
      {
@@ -3477,15 +2399,15 @@
       "col": "Red zone",
       "group": "Trenches",
       "away": "48.7% (28)",
-      "home": "60.5% (12)",
+      "home": "60.5% (13)",
       "diff": 0.1175
      },
      {
       "label": "Red-zone TD rate allowed",
       "col": null,
       "group": "Trenches",
-      "away": "58.5% (14)",
-      "home": "64.0% (22)",
+      "away": "58.5% (16)",
+      "home": "64.0% (21)",
       "diff": 0.0546
      },
      {
@@ -3517,7 +2439,7 @@
       "col": null,
       "group": "Context",
       "away": "1.0% (3)",
-      "home": "1.8% (15)",
+      "home": "1.8% (16)",
       "diff": 0.0074
      },
      {
@@ -3525,7 +2447,7 @@
       "col": null,
       "group": "Context",
       "away": "1.9% (27)",
-      "home": "1.7% (22)",
+      "home": "1.7% (23)",
       "diff": -0.0015
      },
      {
@@ -3533,14 +2455,14 @@
       "col": null,
       "group": "Context",
       "away": "-0.092 (19)",
-      "home": "-0.062 (12)",
+      "home": "-0.062 (13)",
       "diff": 0.0298
      },
      {
       "label": "Average start (yards to goal)",
       "col": null,
       "group": "Context",
-      "away": "71.25 (28)",
+      "away": "71.25 (27)",
       "home": "70.72 (26)",
       "diff": -0.5285
      },
@@ -3549,8 +2471,8 @@
       "col": "Schedule",
       "group": "Context",
       "away": "-0.012 (26)",
-      "home": "-0.009 (22)",
-      "diff": 0.003
+      "home": "-0.009 (21)",
+      "diff": 0.0033
      },
      {
       "label": "PFF grades (overall, QB, OL, pass rush, coverage, run defense)",
@@ -3593,7 +2515,7 @@
       "diff": null
      }
     ],
-    "context": "Quarterbacks: Shedeur Sanders (not the season-long starter) and Jacoby Brissett. CLE key injuries: Elgton Jenkins (C, Questionable), Quincy Williams (LB, Questionable), Tyson Campbell (CB, Questionable), Tytus Howard (OT, Questionable), KC Concepcion (WR, Questionable), Maliek Collins (DT, Questionable), Jared Verse (DE, Questionable), Myles Harden (CB, Questionable), Quinshon Judkins (RB, Questionable). BAL key injuries: Rashod Bateman (WR, Out), Trey Hendrickson (LB, Injured Reserve), Roger Rosengarten (OT, Questionable), Kyle Hamilton (S, Questionable), Nate Wiggins (CB, Questionable), Jaylinn Hawkins (S, Questionable), Marlon Humphrey (CB, Questionable), Mike Green (LB, Questionable)."
+    "context": "Quarterbacks: Shedeur Sanders (not the season-long starter) and Jacoby Brissett. CLE key injuries: Tyson Campbell (CB, Out), Quincy Williams (LB, Questionable), Tytus Howard (OT, Questionable). BAL key injuries: Nate Wiggins (CB, Doubtful), Rashod Bateman (WR, Out), Trey Hendrickson (LB, Injured Reserve), Mike Green (LB, Out), Kyle Hamilton (S, Questionable), Marlon Humphrey (CB, Questionable)."
    },
    {
     "id": "401873150",
@@ -3618,62 +2540,62 @@
     ],
     "by_book": {
      "DraftKings": {
-      "best_bet": "Dolphins +4.5",
-      "price": -114,
+      "best_bet": "Dolphins ML",
+      "price": 178,
       "book": "DraftKings",
-      "edge": 1.92
+      "edge": 1.95
      },
      "BetRivers": {
       "best_bet": "Dolphins +4.5",
-      "price": -113,
+      "price": -114,
       "book": "BetRivers",
-      "edge": 2.14
+      "edge": 1.94
      },
      "BetMGM": {
-      "best_bet": "Dolphins +4.5",
-      "price": -110,
+      "best_bet": "Dolphins ML",
+      "price": 185,
       "book": "BetMGM",
-      "edge": 2.81
+      "edge": 2.84
      },
      "theScore Bet": {
       "best_bet": "Dolphins ML",
       "price": 190,
       "book": "theScore Bet",
-      "edge": 3.43
+      "edge": 3.44
      },
      "Hard Rock Bet": {
       "best_bet": "Dolphins ML",
       "price": 185,
       "book": "Hard Rock Bet",
-      "edge": 2.82
+      "edge": 2.84
      },
      "Hard Rock Bet (OH)": {
       "best_bet": "Dolphins ML",
       "price": 185,
       "book": "Hard Rock Bet (OH)",
-      "edge": 2.82
+      "edge": 2.84
      }
     },
     "spread": 3.5,
-    "model_spread": -2.501,
+    "model_spread": -2.518,
     "total": 41.5,
-    "model_total": 44.935,
+    "model_total": 44.98,
     "market_margin": -4.309,
-    "model_margin": 2.501,
+    "model_margin": 2.518,
     "best_bet": "Dolphins ML",
     "price": 184,
     "book": "FanDuel",
-    "edge": 2.7,
+    "edge": 2.71,
     "top": {
      "best_bet": "Dolphins ML",
      "price": 190,
      "book": "theScore Bet",
-     "edge": 3.43
+     "edge": 3.44
     },
     "roof_type": "outdoor",
     "weather_risk": "Low",
     "wx_sort": 2,
-    "weather_text": "7 mph wind, 23% precip",
+    "weather_text": "5 mph wind, 33% precip",
     "rest_sort": -3,
     "rest_text": "LAC +3",
     "travel_sort": 2333,
@@ -3703,7 +2625,7 @@
       "group": "Efficiency",
       "away": "-0.080 (29)",
       "home": "-0.098 (30)",
-      "diff": -0.0181
+      "diff": -0.0178
      },
      {
       "label": "Success rate",
@@ -3766,7 +2688,7 @@
       "col": null,
       "group": "Efficiency",
       "away": "6.2% (27)",
-      "home": "6.6% (25)",
+      "home": "6.6% (24)",
       "diff": 0.0041
      },
      {
@@ -3797,8 +2719,8 @@
       "label": "Line yards allowed",
       "col": null,
       "group": "Trenches",
-      "away": "2.81 (18)",
-      "home": "2.82 (22)",
+      "away": "2.81 (19)",
+      "home": "2.82 (23)",
       "diff": 0.0161
      },
      {
@@ -3814,7 +2736,7 @@
       "col": null,
       "group": "Trenches",
       "away": "17.0% (27)",
-      "home": "15.2% (17)",
+      "home": "15.2% (16)",
       "diff": -0.018
      },
      {
@@ -3845,8 +2767,8 @@
       "label": "Red-zone TD rate allowed",
       "col": null,
       "group": "Trenches",
-      "away": "57.9% (12)",
-      "home": "64.1% (23)",
+      "away": "57.9% (13)",
+      "home": "64.1% (22)",
       "diff": 0.0626
      },
      {
@@ -3878,7 +2800,7 @@
       "col": null,
       "group": "Context",
       "away": "2.7% (29)",
-      "home": "1.8% (13)",
+      "home": "1.8% (14)",
       "diff": -0.0099
      },
      {
@@ -3886,7 +2808,7 @@
       "col": null,
       "group": "Context",
       "away": "2.6% (32)",
-      "home": "1.3% (12)",
+      "home": "1.3% (13)",
       "diff": -0.0127
      },
      {
@@ -3911,7 +2833,7 @@
       "group": "Context",
       "away": "+0.013 (6)",
       "home": "+0.026 (1)",
-      "diff": 0.0127
+      "diff": 0.0128
      },
      {
       "label": "PFF grades (overall, QB, OL, pass rush, coverage, run defense)",
@@ -3954,7 +2876,7 @@
       "diff": null
      }
     ],
-    "context": "Quarterbacks: Justin Herbert and Malik Willis (Confirmed as the starter by Jeff Hafley (Dolphins' official site); practiced in full Thursday (NFL.com)). The road team crosses at least two time zones east for an early kickoff. LAC key injuries: Daiyan Henley (LB, Questionable), Tre' Harris (WR, Questionable). MIA key injuries: Jonah Savaiinaea (G, Questionable), Dante Trader Jr. (S, Questionable), Ollie Gordon II (RB, Questionable)."
+    "context": "Quarterbacks: Justin Herbert and Malik Willis (Confirmed as the starter by Jeff Hafley (Dolphins' official site); practiced in full Thursday (NFL.com)). The road team crosses at least two time zones east for an early kickoff. LAC key injuries: Daiyan Henley (LB, Out), Tre' Harris (WR, Out). MIA key injuries: Jonah Savaiinaea (G, Out)."
    },
    {
     "id": "401873151",
@@ -3982,59 +2904,59 @@
       "best_bet": "Over 41.5",
       "price": -103,
       "book": "DraftKings",
-      "edge": -0.82
+      "edge": -0.79
      },
      "BetRivers": {
       "best_bet": "Jets -2.5",
-      "price": -115,
+      "price": -118,
       "book": "BetRivers",
-      "edge": -1.58
+      "edge": -1.61
      },
      "BetMGM": {
-      "best_bet": "Over 41",
-      "price": -108,
+      "best_bet": "Jets ML",
+      "price": -145,
       "book": "BetMGM",
-      "edge": -0.45
+      "edge": -0.85
      },
      "theScore Bet": {
-      "best_bet": "Over 41.5",
-      "price": -105,
+      "best_bet": "Jets ML",
+      "price": -145,
       "book": "theScore Bet",
-      "edge": -1.3
+      "edge": -0.85
      },
      "Hard Rock Bet": {
       "best_bet": "Over 41",
       "price": -110,
       "book": "Hard Rock Bet",
-      "edge": -0.91
+      "edge": -0.88
      },
      "Hard Rock Bet (OH)": {
       "best_bet": "Over 41",
       "price": -110,
       "book": "Hard Rock Bet (OH)",
-      "edge": -0.91
+      "edge": -0.88
      }
     },
     "spread": -2.5,
-    "model_spread": -1.922,
+    "model_spread": -1.87,
     "total": 40.5,
-    "model_total": 42.016,
-    "market_margin": 3.523,
-    "model_margin": 1.922,
+    "model_total": 42.06,
+    "market_margin": 2.655,
+    "model_margin": 1.87,
     "best_bet": "Over 40.5",
     "price": -115,
     "book": "FanDuel",
-    "edge": -0.55,
+    "edge": -0.52,
     "top": {
-     "best_bet": "Over 41",
-     "price": -108,
-     "book": "BetMGM",
-     "edge": -0.45
+     "best_bet": "Over 40.5",
+     "price": -115,
+     "book": "FanDuel",
+     "edge": -0.52
     },
     "roof_type": "outdoor",
     "weather_risk": "Low",
     "wx_sort": 2,
-    "weather_text": "3 mph wind, 14% precip",
+    "weather_text": "3 mph wind, 7% precip",
     "rest_sort": 1,
     "rest_text": "NYJ +1",
     "travel_sort": 170,
@@ -4062,16 +2984,16 @@
       "label": "Opponent-adjusted EPA per play",
       "col": "Adj. EPA",
       "group": "Efficiency",
-      "away": "+0.024 (14)",
+      "away": "+0.025 (14)",
       "home": "-0.031 (22)",
-      "diff": -0.0549
+      "diff": -0.0557
      },
      {
       "label": "Success rate",
       "col": "Success",
       "group": "Efficiency",
       "away": "45.2% (12)",
-      "home": "45.8% (10)",
+      "home": "45.8% (11)",
       "diff": 0.0053
      },
      {
@@ -4086,7 +3008,7 @@
       "label": "Passing EPA",
       "col": null,
       "group": "Efficiency",
-      "away": "+0.099 (13)",
+      "away": "+0.099 (12)",
       "home": "+0.072 (18)",
       "diff": -0.027
      },
@@ -4119,7 +3041,7 @@
       "col": "Explosive",
       "group": "Efficiency",
       "away": "8.6% (12)",
-      "home": "8.9% (9)",
+      "home": "8.9% (8)",
       "diff": 0.003
      },
      {
@@ -4182,8 +3104,8 @@
       "label": "Sack rate allowed",
       "col": null,
       "group": "Trenches",
-      "away": "7.5% (24)",
-      "home": "7.6% (25)",
+      "away": "7.5% (25)",
+      "home": "7.6% (26)",
       "diff": 0.0007
      },
      {
@@ -4230,8 +3152,8 @@
       "label": "Third-down conversions allowed",
       "col": null,
       "group": "Context",
-      "away": "38.0% (9)",
-      "home": "41.0% (16)",
+      "away": "38.0% (8)",
+      "home": "41.0% (15)",
       "diff": 0.0301
      },
      {
@@ -4270,9 +3192,9 @@
       "label": "Strength of schedule (average opponent)",
       "col": "Schedule",
       "group": "Context",
-      "away": "+0.019 (4)",
+      "away": "+0.020 (4)",
       "home": "-0.012 (25)",
-      "diff": -0.0306
+      "diff": -0.0317
      },
      {
       "label": "PFF grades (overall, QB, OL, pass rush, coverage, run defense)",
@@ -4315,7 +3237,7 @@
       "diff": null
      }
     ],
-    "context": "Quarterbacks: Tommy DeVito (Questionable) and Geno Smith. NE key injuries: Morgan Moses (OT, Questionable), Rhamondre Stevenson (RB, Questionable). NYJ key injuries: Dylan Parham (G, Questionable), David Bailey (LB, Questionable)."
+    "context": "Quarterbacks: Tommy DeVito (Questionable) and Geno Smith. NE key injuries: Rhamondre Stevenson (RB, Questionable). NYJ key injuries: Dylan Parham (G, Questionable), David Bailey (LB, Questionable)."
    },
    {
     "id": "401873152",
@@ -4343,54 +3265,54 @@
       "best_bet": "Under 51.5",
       "price": -102,
       "book": "DraftKings",
-      "edge": 2.64
+      "edge": 2.12
      },
      "BetRivers": {
       "best_bet": "Under 51.5",
       "price": -107,
       "book": "BetRivers",
-      "edge": 1.45
+      "edge": 0.92
      },
      "BetMGM": {
       "best_bet": "Under 52",
       "price": -110,
       "book": "BetMGM",
-      "edge": 2.4
+      "edge": 1.86
      },
      "theScore Bet": {
-      "best_bet": "Under 51.5",
-      "price": -105,
+      "best_bet": "Under 52.5",
+      "price": -115,
       "book": "theScore Bet",
-      "edge": 1.92
+      "edge": 2.13
      },
      "Hard Rock Bet": {
       "best_bet": "Under 52",
       "price": -110,
       "book": "Hard Rock Bet",
-      "edge": 2.4
+      "edge": 1.86
      },
      "Hard Rock Bet (OH)": {
       "best_bet": "Under 52",
       "price": -110,
       "book": "Hard Rock Bet (OH)",
-      "edge": 2.4
+      "edge": 1.86
      }
     },
     "spread": -3.0,
-    "model_spread": -0.585,
+    "model_spread": -0.559,
     "total": 51.5,
-    "model_total": 47.336,
+    "model_total": 47.369,
     "market_margin": 3.839,
-    "model_margin": 0.585,
+    "model_margin": 0.559,
     "best_bet": "Under 51.5",
     "price": -105,
     "book": "FanDuel",
-    "edge": 1.92,
+    "edge": 1.39,
     "top": {
-     "best_bet": "Under 51.5",
-     "price": -102,
-     "book": "DraftKings",
-     "edge": 2.64
+     "best_bet": "Under 52.5",
+     "price": -115,
+     "book": "theScore Bet",
+     "edge": 2.13
     },
     "roof_type": "dome",
     "weather_risk": "Indoors",
@@ -4424,8 +3346,8 @@
       "col": "Adj. EPA",
       "group": "Efficiency",
       "away": "-0.069 (27)",
-      "home": "-0.071 (28)",
-      "diff": -0.002
+      "home": "-0.072 (28)",
+      "diff": -0.0024
      },
      {
       "label": "Success rate",
@@ -4448,7 +3370,7 @@
       "col": null,
       "group": "Efficiency",
       "away": "+0.021 (22)",
-      "home": "+0.078 (16)",
+      "home": "+0.078 (15)",
       "diff": 0.0569
      },
      {
@@ -4480,7 +3402,7 @@
       "col": "Explosive",
       "group": "Efficiency",
       "away": "7.0% (29)",
-      "home": "8.1% (16)",
+      "home": "8.1% (15)",
       "diff": 0.0109
      },
      {
@@ -4511,7 +3433,7 @@
       "label": "Line yards per carry",
       "col": "Line yards",
       "group": "Trenches",
-      "away": "2.83 (13)",
+      "away": "2.83 (14)",
       "home": "2.26 (32)",
       "diff": -0.572
      },
@@ -4535,8 +3457,8 @@
       "label": "Pressure rate allowed (sacks + QB hits)",
       "col": null,
       "group": "Trenches",
-      "away": "12.5% (7)",
-      "home": "17.5% (28)",
+      "away": "12.5% (6)",
+      "home": "17.5% (29)",
       "diff": 0.0503
      },
      {
@@ -4575,7 +3497,7 @@
       "label": "Finishing drives (points per trip inside the 40)",
       "col": "Finishing",
       "group": "Trenches",
-      "away": "4.12 (12)",
+      "away": "4.12 (11)",
       "home": "3.99 (14)",
       "diff": -0.138
      },
@@ -4600,14 +3522,14 @@
       "col": null,
       "group": "Context",
       "away": "1.1% (5)",
-      "home": "1.8% (14)",
+      "home": "1.8% (15)",
       "diff": 0.0065
      },
      {
       "label": "Fumble rate",
       "col": null,
       "group": "Context",
-      "away": "1.6% (20)",
+      "away": "1.6% (18)",
       "home": "1.1% (6)",
       "diff": -0.005
      },
@@ -4623,7 +3545,7 @@
       "label": "Average start (yards to goal)",
       "col": null,
       "group": "Context",
-      "away": "71.35 (29)",
+      "away": "71.35 (28)",
       "home": "67.88 (4)",
       "diff": -3.4733
      },
@@ -4632,8 +3554,8 @@
       "col": "Schedule",
       "group": "Context",
       "away": "-0.007 (18)",
-      "home": "+0.012 (7)",
-      "diff": 0.0185
+      "home": "+0.011 (8)",
+      "diff": 0.0182
      },
      {
       "label": "PFF grades (overall, QB, OL, pass rush, coverage, run defense)",
@@ -4676,7 +3598,7 @@
       "diff": null
      }
     ],
-    "context": "Quarterbacks: Cam Ward and Fernando Mendoza (not the season-long starter). TEN key injuries: Wan'Dale Robinson (WR, Injured Reserve), Carnell Tate (WR, Questionable). LV key injuries: Jeremy Chinn (S, Questionable), Maxx Crosby (DE, Questionable), Michael Mayer (TE, Questionable), Adam Butler (DT, Questionable)."
+    "context": "Quarterbacks: Cam Ward and Fernando Mendoza (not the season-long starter). TEN key injuries: Carnell Tate (WR, Out), Wan'Dale Robinson (WR, Injured Reserve). LV key injuries: Jeremy Chinn (S, Out), Michael Mayer (TE, Out), Maxx Crosby (DE, Questionable)."
    },
    {
     "id": "401873153",
@@ -4702,67 +3624,67 @@
     "by_book": {
      "DraftKings": {
       "best_bet": "Chiefs ML",
-      "price": 149,
+      "price": 132,
       "book": "DraftKings",
-      "edge": 1.11
+      "edge": -1.32
      },
      "BetRivers": {
       "best_bet": "Chiefs ML",
       "price": 143,
       "book": "BetRivers",
-      "edge": 0.12
+      "edge": 0.63
      },
      "BetMGM": {
-      "best_bet": "Chiefs ML",
-      "price": 150,
+      "best_bet": "Chiefs +2.5",
+      "price": 100,
       "book": "BetMGM",
-      "edge": 1.27
+      "edge": -0.87
      },
      "theScore Bet": {
       "best_bet": "Chiefs ML",
-      "price": 150,
+      "price": 135,
       "book": "theScore Bet",
-      "edge": 1.27
+      "edge": -0.77
      },
      "Hard Rock Bet": {
       "best_bet": "Chiefs ML",
-      "price": 145,
+      "price": 135,
       "book": "Hard Rock Bet",
-      "edge": 0.45
+      "edge": -0.77
      },
      "Hard Rock Bet (OH)": {
       "best_bet": "Chiefs ML",
-      "price": 145,
+      "price": 135,
       "book": "Hard Rock Bet (OH)",
-      "edge": 0.45
+      "edge": -0.77
      }
     },
-    "spread": 3.0,
-    "model_spread": 0.835,
+    "spread": 2.5,
+    "model_spread": 0.845,
     "total": 47.5,
-    "model_total": 47.513,
-    "market_margin": -3.154,
-    "model_margin": -0.835,
+    "model_total": 47.548,
+    "market_margin": -2.198,
+    "model_margin": -0.845,
     "best_bet": "Chiefs ML",
-    "price": 152,
+    "price": 134,
     "book": "FanDuel",
-    "edge": 1.59,
+    "edge": -0.96,
     "top": {
      "best_bet": "Chiefs ML",
-     "price": 152,
-     "book": "FanDuel",
-     "edge": 1.59
+     "price": 143,
+     "book": "BetRivers",
+     "edge": 0.63
     },
     "roof_type": "outdoor",
     "weather_risk": "Low",
     "wx_sort": 2,
-    "weather_text": "5 mph wind, 0% precip",
+    "weather_text": "0 mph wind, 0% precip",
     "rest_sort": -4,
     "rest_text": "SF +4",
     "travel_sort": 1491,
     "travel_text": "1,491 miles, 2 time zones east",
-    "move_sort": 0.0,
-    "move_text": "None",
+    "move_sort": -0.5,
+    "move_text": "-0.5",
     "metrics": [
      {
       "label": "Offensive EPA per play",
@@ -4776,7 +3698,7 @@
       "label": "Defensive EPA per play allowed",
       "col": "Def. EPA",
       "group": "Efficiency",
-      "away": "-0.028 (8)",
+      "away": "-0.028 (7)",
       "home": "-0.062 (3)",
       "diff": -0.0334
      },
@@ -4785,8 +3707,8 @@
       "col": "Adj. EPA",
       "group": "Efficiency",
       "away": "+0.135 (1)",
-      "home": "+0.092 (2)",
-      "diff": -0.0432
+      "home": "+0.091 (2)",
+      "diff": -0.0434
      },
      {
       "label": "Success rate",
@@ -4841,7 +3763,7 @@
       "col": "Explosive",
       "group": "Efficiency",
       "away": "10.8% (1)",
-      "home": "9.5% (6)",
+      "home": "9.5% (5)",
       "diff": -0.0134
      },
      {
@@ -4849,7 +3771,7 @@
       "col": null,
       "group": "Efficiency",
       "away": "9.7% (3)",
-      "home": "7.6% (19)",
+      "home": "7.6% (20)",
       "diff": -0.0208
      },
      {
@@ -4864,7 +3786,7 @@
       "label": "Explosive plays allowed",
       "col": null,
       "group": "Efficiency",
-      "away": "5.6% (1)",
+      "away": "5.6% (2)",
       "home": "6.3% (3)",
       "diff": 0.0068
      },
@@ -4904,8 +3826,8 @@
       "label": "Sack rate allowed",
       "col": null,
       "group": "Trenches",
-      "away": "4.2% (4)",
-      "home": "3.4% (1)",
+      "away": "4.2% (5)",
+      "home": "3.4% (2)",
       "diff": -0.0089
      },
      {
@@ -4937,7 +3859,7 @@
       "col": "Finishing",
       "group": "Trenches",
       "away": "4.95 (1)",
-      "home": "4.14 (11)",
+      "home": "4.14 (10)",
       "diff": -0.8034
      },
      {
@@ -4952,8 +3874,8 @@
       "label": "Third-down conversions allowed",
       "col": null,
       "group": "Context",
-      "away": "40.8% (15)",
-      "home": "41.2% (17)",
+      "away": "40.8% (14)",
+      "home": "41.2% (16)",
       "diff": 0.0034
      },
      {
@@ -4969,7 +3891,7 @@
       "col": null,
       "group": "Context",
       "away": "1.1% (4)",
-      "home": "1.8% (23)",
+      "home": "1.8% (24)",
       "diff": 0.0075
      },
      {
@@ -4992,9 +3914,9 @@
       "label": "Strength of schedule (average opponent)",
       "col": "Schedule",
       "group": "Context",
-      "away": "-0.009 (23)",
+      "away": "-0.009 (24)",
       "home": "-0.013 (28)",
-      "diff": -0.0039
+      "diff": -0.004
      },
      {
       "label": "PFF grades (overall, QB, OL, pass rush, coverage, run defense)",
@@ -5037,7 +3959,7 @@
       "diff": null
      }
     ],
-    "context": "Quarterbacks: Brock Purdy and Patrick Mahomes. SF key injuries: Dominick Puni (G, Questionable), Deommodore Lenoir (CB, Questionable), Upton Stout (CB, Questionable), Deebo Samuel Sr. (WR, Questionable), Mike Evans (WR, Questionable). KC key injuries: Felix Anudike-Uzomah (DE, Doubtful), Creed Humphrey (C, Questionable), L'Jarius Sneed (CB, Questionable)."
+    "context": "Quarterbacks: Brock Purdy and Patrick Mahomes. SF key injuries: Dominick Puni (G, Out), Deommodore Lenoir (CB, Out), Deebo Samuel Sr. (WR, Out), Mike Evans (WR, Out), Dre Greenlaw (LB, Questionable). KC key injuries: Felix Anudike-Uzomah (DE, Out), Creed Humphrey (C, Questionable)."
    },
    {
     "id": "401873154",
@@ -5062,57 +3984,57 @@
     ],
     "by_book": {
      "DraftKings": {
-      "best_bet": "Under 54.5",
-      "price": -102,
+      "best_bet": "Under 55.5",
+      "price": -118,
       "book": "DraftKings",
-      "edge": 3.42
+      "edge": 2.73
      },
      "BetRivers": {
       "best_bet": "Under 54.5",
-      "price": -112,
+      "price": -110,
       "book": "BetRivers",
-      "edge": 1.09
+      "edge": 1.48
      },
      "BetMGM": {
       "best_bet": "Under 55",
       "price": -110,
       "book": "BetMGM",
-      "edge": 3.2
+      "edge": 3.14
      },
      "theScore Bet": {
       "best_bet": "Under 55.5",
       "price": -110,
       "book": "theScore Bet",
-      "edge": 4.53
+      "edge": 4.48
      },
      "Hard Rock Bet": {
       "best_bet": "Under 55",
       "price": -110,
       "book": "Hard Rock Bet",
-      "edge": 3.2
+      "edge": 3.14
      },
      "Hard Rock Bet (OH)": {
       "best_bet": "Under 55",
       "price": -110,
       "book": "Hard Rock Bet (OH)",
-      "edge": 3.2
+      "edge": 3.14
      }
     },
     "spread": 3.5,
-    "model_spread": 4.288,
-    "total": 54.5,
-    "model_total": 47.805,
+    "model_spread": 4.273,
+    "total": 55.5,
+    "model_total": 47.877,
     "market_margin": -3.768,
-    "model_margin": -4.288,
-    "best_bet": "Under 54.5",
-    "price": -105,
+    "model_margin": -4.273,
+    "best_bet": "Under 55.5",
+    "price": -115,
     "book": "FanDuel",
-    "edge": 2.7,
+    "edge": 3.37,
     "top": {
      "best_bet": "Under 55.5",
      "price": -110,
      "book": "theScore Bet",
-     "edge": 4.53
+     "edge": 4.48
     },
     "roof_type": "retractable_unknown",
     "weather_risk": "Roof TBD",
@@ -5130,7 +4052,7 @@
       "col": "Off. EPA",
       "group": "Efficiency",
       "away": "+0.045 (11)",
-      "home": "+0.127 (2)",
+      "home": "+0.127 (3)",
       "diff": 0.0813
      },
      {
@@ -5147,7 +4069,7 @@
       "group": "Efficiency",
       "away": "+0.079 (3)",
       "home": "-0.022 (20)",
-      "diff": -0.1016
+      "diff": -0.1013
      },
      {
       "label": "Success rate",
@@ -5169,7 +4091,7 @@
       "label": "Passing EPA",
       "col": null,
       "group": "Efficiency",
-      "away": "+0.102 (12)",
+      "away": "+0.102 (11)",
       "home": "+0.189 (4)",
       "diff": 0.0871
      },
@@ -5209,7 +4131,7 @@
       "label": "Explosive pass rate",
       "col": null,
       "group": "Efficiency",
-      "away": "9.2% (6)",
+      "away": "9.2% (5)",
       "home": "8.1% (15)",
       "diff": -0.0107
      },
@@ -5217,7 +4139,7 @@
       "label": "Explosive rush rate",
       "col": null,
       "group": "Efficiency",
-      "away": "7.6% (22)",
+      "away": "7.6% (21)",
       "home": "7.1% (27)",
       "diff": -0.0051
      },
@@ -5249,7 +4171,7 @@
       "label": "Pressure rate generated (sacks + QB hits)",
       "col": "Pressure",
       "group": "Trenches",
-      "away": "13.8% (17)",
+      "away": "13.8% (18)",
       "home": "13.0% (26)",
       "diff": -0.0089
      },
@@ -5258,7 +4180,7 @@
       "col": null,
       "group": "Trenches",
       "away": "13.5% (9)",
-      "home": "12.9% (8)",
+      "home": "12.9% (7)",
       "diff": -0.0056
      },
      {
@@ -5281,7 +4203,7 @@
       "label": "Red-zone TD rate",
       "col": "Red zone",
       "group": "Trenches",
-      "away": "60.4% (13)",
+      "away": "60.4% (15)",
       "home": "74.6% (2)",
       "diff": 0.1413
      },
@@ -5321,7 +4243,7 @@
       "label": "Interception rate",
       "col": null,
       "group": "Context",
-      "away": "2.5% (25)",
+      "away": "2.5% (24)",
       "home": "1.5% (11)",
       "diff": -0.0096
      },
@@ -5353,9 +4275,9 @@
       "label": "Strength of schedule (average opponent)",
       "col": "Schedule",
       "group": "Context",
-      "away": "-0.014 (29)",
+      "away": "-0.015 (30)",
       "home": "-0.012 (27)",
-      "diff": 0.0017
+      "diff": 0.0023
      },
      {
       "label": "PFF grades (overall, QB, OL, pass rush, coverage, run defense)",
@@ -5398,7 +4320,7 @@
       "diff": null
      }
     ],
-    "context": "Quarterbacks: Trevor Lawrence (Cleared the concussion protocol and will start (NFL.com)) and Dak Prescott. JAX key injuries: Cole Van Lanen (OT, Injured Reserve), Antonio Johnson (S, Questionable), Travis Hunter (WR, Questionable), Daniel Faalele (G, Questionable), Bhayshul Tuten (RB, Questionable). DAL key injuries: T.J. Bass (G, Injured Reserve), DaRon Bland (CB, Injured Reserve), Jake Ferguson (TE, Injured Reserve), Cobie Durant (CB, Questionable)."
+    "context": "Quarterbacks: Trevor Lawrence (Cleared the concussion protocol and will start (NFL.com)) and Dak Prescott. JAX key injuries: Cole Van Lanen (OT, Injured Reserve), Travis Hunter (WR, Questionable), Daniel Faalele (G, Questionable). DAL key injuries: T.J. Bass (G, Injured Reserve), DaRon Bland (CB, Injured Reserve), Jake Ferguson (TE, Injured Reserve)."
    },
    {
     "id": "401873155",
@@ -5424,27 +4346,27 @@
     "by_book": {
      "DraftKings": {
       "best_bet": "Giants ML",
-      "price": 224,
+      "price": 223,
       "book": "DraftKings",
-      "edge": -1.24
+      "edge": -1.33
      },
      "BetRivers": {
       "best_bet": "Giants ML",
       "price": 230,
       "book": "BetRivers",
-      "edge": -0.68
+      "edge": -0.67
      },
      "BetMGM": {
       "best_bet": "Under 50",
       "price": -108,
       "book": "BetMGM",
-      "edge": -1.42
+      "edge": -1.47
      },
      "theScore Bet": {
       "best_bet": "Under 50.5",
       "price": 100,
       "book": "theScore Bet",
-      "edge": 2.0
+      "edge": 1.95
      },
      "Hard Rock Bet (OH)": {
       "best_bet": "Giants ML",
@@ -5460,20 +4382,20 @@
      }
     },
     "spread": -5.5,
-    "model_spread": -6.112,
+    "model_spread": -6.107,
     "total": 49.5,
-    "model_total": 48.91,
+    "model_total": 48.979,
     "market_margin": 5.846,
-    "model_margin": 6.112,
+    "model_margin": 6.107,
     "best_bet": "Under 49.5",
     "price": -105,
     "book": "FanDuel",
-    "edge": -2.24,
+    "edge": -2.29,
     "top": {
      "best_bet": "Under 50.5",
      "price": 100,
      "book": "theScore Bet",
-     "edge": 2.0
+     "edge": 1.95
     },
     "roof_type": "dome",
     "weather_risk": "Indoors",
@@ -5506,8 +4428,8 @@
       "label": "Opponent-adjusted EPA per play",
       "col": "Adj. EPA",
       "group": "Efficiency",
-      "away": "-0.004 (17)",
-      "home": "+0.052 (7)",
+      "away": "-0.004 (16)",
+      "home": "+0.052 (8)",
       "diff": 0.056
      },
      {
@@ -5555,14 +4477,14 @@
       "col": null,
       "group": "Efficiency",
       "away": "41.6% (16)",
-      "home": "47.0% (4)",
+      "home": "47.0% (3)",
       "diff": 0.0538
      },
      {
       "label": "Explosive play rate",
       "col": "Explosive",
       "group": "Efficiency",
-      "away": "8.0% (17)",
+      "away": "8.0% (16)",
       "home": "10.7% (2)",
       "diff": 0.0268
      },
@@ -5602,7 +4524,7 @@
       "label": "Line yards allowed",
       "col": null,
       "group": "Trenches",
-      "away": "2.80 (17)",
+      "away": "2.80 (18)",
       "home": "2.48 (5)",
       "diff": -0.3245
      },
@@ -5627,7 +4549,7 @@
       "col": null,
       "group": "Trenches",
       "away": "7.6% (27)",
-      "home": "5.2% (11)",
+      "home": "5.2% (10)",
       "diff": -0.0237
      },
      {
@@ -5635,7 +4557,7 @@
       "col": "Havoc",
       "group": "Trenches",
       "away": "14.2% (18)",
-      "home": "15.9% (9)",
+      "home": "15.9% (10)",
       "diff": 0.017
      },
      {
@@ -5643,14 +4565,14 @@
       "col": "Red zone",
       "group": "Trenches",
       "away": "63.6% (9)",
-      "home": "66.7% (7)",
+      "home": "66.7% (6)",
       "diff": 0.0303
      },
      {
       "label": "Red-zone TD rate allowed",
       "col": null,
       "group": "Trenches",
-      "away": "63.6% (21)",
+      "away": "63.6% (20)",
       "home": "68.8% (29)",
       "diff": 0.0511
      },
@@ -5666,7 +4588,7 @@
       "label": "Third-down conversions",
       "col": null,
       "group": "Context",
-      "away": "41.4% (14)",
+      "away": "41.4% (15)",
       "home": "40.8% (18)",
       "diff": -0.0056
      },
@@ -5682,7 +4604,7 @@
       "label": "Interception rate",
       "col": null,
       "group": "Context",
-      "away": "2.2% (21)",
+      "away": "2.2% (22)",
       "home": "1.0% (1)",
       "diff": -0.0126
      },
@@ -5699,7 +4621,7 @@
       "col": null,
       "group": "Context",
       "away": "-0.075 (16)",
-      "home": "-0.064 (14)",
+      "home": "-0.064 (15)",
       "diff": 0.0111
      },
      {
@@ -5716,7 +4638,7 @@
       "group": "Context",
       "away": "-0.007 (19)",
       "home": "-0.008 (20)",
-      "diff": -0.0011
+      "diff": -0.0007
      },
      {
       "label": "PFF grades (overall, QB, OL, pass rush, coverage, run defense)",
@@ -5765,23 +4687,23 @@
  },
  "cfb": {
   "overview": {
-   "lead": "There are no college games in this window today. Five bowls fill Saturday from noon ET, and the playoff quarterfinals follow on Wednesday and New Year's Day. Opt-outs and portal moves matter more than season ratings this week.",
+   "lead": "Five bowls fill today, starting with Virginia and Northwestern at noon ET and ending with Minnesota and UCF at 7:30 PM ET. Each of the five has a team missing its regular quarterback (Yahoo Sports). The playoff quarterfinals follow on Wednesday and New Year's Day.",
    "highlights": [
     {
      "title": "Marquee games to watch",
-     "text": "Fiesta Bowl quarterfinal: Miami vs. Utah, Wednesday 7:30 PM ET on TNT. Cotton Bowl quarterfinal: Iowa vs. Notre Dame, New Year's Day at noon ET on TNT. Peach Bowl quarterfinal: BYU vs. Georgia at 4:00 PM ET on ABC and ESPN, then Texas vs. Wake Forest in the Rose Bowl at 8:00 PM ET on ESPN."
+     "text": "The Fiesta Bowl quarterfinal sends Miami against Utah on Wednesday at 7:30 PM ET on TNT. New Year's Day has three more: Iowa and Notre Dame at noon ET on TNT, BYU and Georgia at 4:00 PM ET on ABC and ESPN, and Texas and Wake Forest at 8:00 PM ET on ESPN."
     },
     {
      "title": "Roster, portal and opt-out watch",
-     "text": "East Carolina quarterback Emory Williams left the team, so Mitch Griffis starts against South Carolina (Sports Betting Dime). Northwestern has ruled out quarterback Aidan Chiles (Sports Betting Dime). Pittsburgh, Illinois, Central Michigan and Minnesota are also without their regular quarterbacks on Saturday (Sportsbook Review)."
+     "text": "Virginia has six opt-outs for the Pinstripe Bowl, and Northwestern is without quarterback Aidan Chiles (Sports Betting Dime). Illinois is missing its top two quarterbacks (Sports Betting Dime). Pitt has not named a starter between Holden Geriner and Corey Dailey (Yahoo Sports)."
     },
     {
      "title": "Weather, motivation and market moves",
-     "text": "The Fenway Bowl could see 18 mph wind on Saturday, and Annapolis 17 mph on Monday. James Madison and South Carolina have each drawn a point of market support since tracking began. Wake Forest plays its quarterfinal under interim coach Justin Kramer (Sports Betting Dime)."
+     "text": "Monday's Military Bowl in Annapolis has the roughest forecast, with 21 mph wind and a 47% chance of rain. Today's bowls look calm, with no wind above 10 mph. James Madison has drawn 2.8 points of market support against Pitt since tracking began, and North Carolina has drawn one against Illinois."
     },
     {
      "title": "Ohio State",
-     "text": "The Buckeyes declined a bowl. Receiver Jeremiah Smith is still undecided about the draft (Athlon Sports), and more roster news is on the Ohio State tab."
+     "text": "The Buckeyes declined a bowl. Heisman winner Jeremiah Smith has until January 13 to decide on the draft (Athlon Sports)."
     }
    ]
   },
@@ -5798,8 +4720,8 @@
     "book": "FanDuel",
     "sharp_line": "+3 (Pinnacle)",
     "consensus_line": "+2.5 (median of 6 books)",
-    "model_edge_pct": 2.13,
-    "win_prob": 0.5213,
+    "model_edge_pct": 2.49,
+    "win_prob": 0.5249,
     "supporting_metrics": [
      "SP+: Nebraska 12.9, opponent 10",
      "Red-zone TD rate: Nebraska offense 77.1% (8th) vs. Florida defense 69.7% (118th)",
@@ -5825,8 +4747,8 @@
      "book": "FanDuel",
      "point": 2.5,
      "price": 100,
-     "model_edge_pct": 2.13,
-     "win_prob": 0.5213,
+     "model_edge_pct": 2.49,
+     "win_prob": 0.5249,
      "confidence": "Med",
      "tags": []
     }
@@ -5846,7 +4768,7 @@
     "model_edge_pct": 0.84,
     "win_prob": 0.1435,
     "supporting_metrics": [
-     "Red-zone TD rate: BYU offense 66.7% (34th) vs. Georgia defense 66.7% (110th)",
+     "Red-zone TD rate: BYU offense 66.7% (33rd) vs. Georgia defense 66.7% (106th)",
      "EPA per rush: BYU offense +0.082 (29th) vs. Georgia defense -0.018 (49th)",
      "Points per trip inside the 40: BYU offense 4.66 (16th) vs. Georgia defense 3.43 (24th)"
     ],
@@ -5880,42 +4802,42 @@
    },
    {
     "kind": "Parlay of the Week",
-    "pick_label": "4-leg parlay, +1329",
-    "matchup": "UCF ML, Army +1.5, Penn State ML, Iowa +9.5",
-    "kickoff_et": "Sat, Dec 26, 7:30 PM EST to Fri, Jan 1, 12:00 PM EST",
-    "commence": "2026-12-27T00:30:00Z",
-    "broadcast": "ABC, ESPN, TNT",
-    "line": "14.29 decimal / +1329",
+    "pick_label": "4-leg parlay, +1623",
+    "matchup": "James Madison -7.5, Army +1.5, Penn State ML, Iowa +9.5",
+    "kickoff_et": "Sat, Dec 26, 2:00 PM EST to Fri, Jan 1, 12:00 PM EST",
+    "commence": "2026-12-26T19:00:00Z",
+    "broadcast": "ESPN, TNT",
+    "line": "17.23 decimal / +1623",
     "book": "FanDuel",
     "sharp_line": null,
     "consensus_line": "See legs",
-    "model_edge_pct": -0.14,
-    "win_prob": 0.0686,
+    "model_edge_pct": -0.17,
+    "win_prob": 0.0564,
     "legs": [
      {
-      "game_id": "401874422",
-      "commence": "2026-12-27T00:30:00Z",
-      "matchup": "Minnesota vs. UCF",
-      "kickoff_et": "Sat, Dec 26, 7:30 PM EST",
-      "broadcast": "ABC",
-      "pick": "UCF ML",
-      "market": "h2h",
-      "side": "home",
-      "point": null,
-      "price": -156,
+      "game_id": "401874418",
+      "commence": "2026-12-26T19:00:00Z",
+      "matchup": "James Madison vs. Pittsburgh",
+      "kickoff_et": "Sat, Dec 26, 2:00 PM EST",
+      "broadcast": "ESPN",
+      "pick": "James Madison -7.5",
+      "market": "spreads",
+      "side": "away",
+      "point": -7.5,
+      "price": -104,
       "book": "FanDuel",
-      "edge": -0.1,
-      "p": 0.6084,
-      "why": "SP+: UCF 0.6, opponent -3.1",
+      "edge": -0.02,
+      "p": 0.5096,
+      "why": "SP+: James Madison 14.1, opponent 3.7",
       "badge": "Stable",
       "also_featured": false,
       "basis": {
-       "pick": "UCF ML",
-       "point": null,
-       "price": -155,
-       "book": "theScore Bet",
-       "edge": 0.05,
-       "p": 0.6084
+       "pick": "James Madison -7.5",
+       "point": -7.5,
+       "price": -104,
+       "book": "FanDuel",
+       "edge": -0.02,
+       "p": 0.5096
       }
      },
      {
@@ -5930,8 +4852,8 @@
       "point": 1.5,
       "price": -110,
       "book": "FanDuel",
-      "edge": -1.35,
-      "p": 0.5103,
+      "edge": -1.3,
+      "p": 0.5108,
       "why": "SP+: Army -0.3, opponent -0.4",
       "badge": "Moderate",
       "also_featured": false,
@@ -5940,8 +4862,8 @@
        "point": 1.5,
        "price": -102,
        "book": "DraftKings",
-       "edge": 0.54,
-       "p": 0.5103
+       "edge": 0.58,
+       "p": 0.5108
       }
      },
      {
@@ -5954,10 +4876,10 @@
       "market": "h2h",
       "side": "away",
       "point": null,
-      "price": 128,
+      "price": 130,
       "book": "FanDuel",
-      "edge": 0.11,
-      "p": 0.4397,
+      "edge": -0.31,
+      "p": 0.4317,
       "why": "SP+: Penn State 11.2, opponent 6.7",
       "badge": "Moderate",
       "also_featured": false,
@@ -5966,8 +4888,8 @@
        "point": null,
        "price": 136,
        "book": "DraftKings",
-       "edge": 1.6,
-       "p": 0.4397
+       "edge": 0.79,
+       "p": 0.4317
       }
      },
      {
@@ -5998,7 +4920,7 @@
      }
     ],
     "supporting_metrics": [
-     "UCF ML: SP+: UCF 0.6, opponent -3.1",
+     "James Madison -7.5: SP+: James Madison 14.1, opponent 3.7",
      "Army +1.5: SP+: Army -0.3, opponent -0.4",
      "Penn State ML: SP+: Penn State 11.2, opponent 6.7"
     ],
@@ -6008,12 +4930,12 @@
      "Low-Edge Lean"
     ],
     "combined": {
-     "decimal": 14.2859,
-     "american": 1329,
-     "book_implied_prob": 0.07,
-     "model_joint_prob": 0.0686
+     "decimal": 17.2259,
+     "american": 1623,
+     "book_implied_prob": 0.0581,
+     "model_joint_prob": 0.0564
     },
-    "biggest_risk": "All 4 legs must hit; Penn State ML is the least likely at 44% in the model.",
+    "biggest_risk": "All 4 legs must hit; Penn State ML is the least likely at 43% in the model.",
     "bowl_or_week_label": "4 games",
     "venue_type": "Neutral",
     "roster_stability_badge": "Moderate",
@@ -6021,18 +4943,18 @@
     "opp_stability": null,
     "roster_note": "Army: OC Cody Worley left to be Furman's head coach, with Chandler Burks calling plays; LG Kyle Kloska out for the season and RG Paolo Gennarelli has missed recent games. Penn State: LB Tony Rojas, TE Andrew Rappleyea, CB Audavion Collins and RT Anthony Donkoh are not expected to play; C Brock Riker is out and RG Cooper Cousins is unlikely; QB Rocco Becht plans to play.",
     "basis": {
-     "pick_label": "4-leg parlay, +1438",
-     "line": "15.38 decimal / +1438",
-     "book": "theScore Bet, DraftKings, FanDuel",
-     "model_edge_pct": 0.36,
-     "win_prob": 0.0686,
+     "pick_label": "4-leg parlay, +1734",
+     "line": "18.34 decimal / +1734",
+     "book": "FanDuel, DraftKings",
+     "model_edge_pct": 0.19,
+     "win_prob": 0.0564,
      "confidence": "Low",
      "tags": [],
      "combined": {
-      "decimal": 15.3781,
-      "american": 1438,
-      "book_implied_prob": 0.065,
-      "model_joint_prob": 0.0686
+      "decimal": 18.3354,
+      "american": 1734,
+      "book_implied_prob": 0.0545,
+      "model_joint_prob": 0.0564
      }
     }
    },
@@ -6040,16 +4962,16 @@
     "kind": "Prime Time Special",
     "game_id": "401874299",
     "commence": "2026-12-31T00:30:00Z",
-    "pick_label": "Under 60.5",
+    "pick_label": "Under 59.5",
     "matchup": "#7 Miami vs. #2 Utah",
     "kickoff_et": "Wed, Dec 30, 7:30 PM EST",
     "broadcast": "TNT",
-    "line": "U 60.5 (-116)",
+    "line": "U 59.5 (-110)",
     "book": "FanDuel",
     "sharp_line": "59.5 (Pinnacle)",
     "consensus_line": "59.5 (median of 6 books)",
-    "model_edge_pct": 1.57,
-    "win_prob": 0.5528,
+    "model_edge_pct": 0.4,
+    "win_prob": 0.5278,
     "supporting_metrics": [
      "Model total 55.7 against a market total of 59.5",
      "Line yards per carry: Utah offense 3.08 (52nd) vs. Miami defense 2.60 (10th)",
@@ -6059,9 +4981,9 @@
     "biggest_risk": "One short field or defensive score can break a total this high, and the model's totals have no proven record against the closing line.",
     "market": "totals",
     "side": "under",
-    "point": 60.5,
-    "price": -116,
-    "confidence": "Med",
+    "point": 59.5,
+    "price": -110,
+    "confidence": "Low",
     "tags": [],
     "bowl_or_week_label": "College Football Playoff Quarterfinal at the Vrbo Fiesta Bowl",
     "venue_type": "Neutral",
@@ -6069,17 +4991,17 @@
     "backed_stability": "Stable",
     "opp_stability": "Stable",
     "roster_note": "Miami: RBs Mark Fletcher Jr. and Javian Mallory are expected to play; CB OJ Frederique Jr. is not cleared yet. Utah: No major departures found.",
-    "secondary": "Miami -1.5 (-110, edge -2.8%)",
+    "secondary": "Miami ML (-118, edge -1.9%)",
     "environment": "Roof Status Unconfirmed",
     "basis": {
-     "pick_label": "Under 60.5",
-     "line": "U 60.5 (-116)",
-     "book": "FanDuel",
-     "point": 60.5,
-     "price": -116,
-     "model_edge_pct": 1.57,
-     "win_prob": 0.5528,
-     "confidence": "Med",
+     "pick_label": "Under 59.5",
+     "line": "U 59.5 (-108)",
+     "book": "BetMGM",
+     "point": 59.5,
+     "price": -108,
+     "model_edge_pct": 0.86,
+     "win_prob": 0.5278,
+     "confidence": "Low",
      "tags": []
     }
    }
@@ -6107,62 +5029,62 @@
     ],
     "by_book": {
      "theScore Bet": {
-      "best_bet": "Over 42.5",
-      "price": -110,
+      "best_bet": "Over 44.5",
+      "price": -105,
       "book": "theScore Bet",
-      "edge": 0.81
+      "edge": -0.05
      },
      "DraftKings": {
-      "best_bet": "Over 42.5",
-      "price": -112,
+      "best_bet": "Over 43.5",
+      "price": -110,
       "book": "DraftKings",
-      "edge": 0.36
+      "edge": 1.29
      },
      "BetRivers": {
-      "best_bet": "Over 42.5",
-      "price": -117,
+      "best_bet": "Over 43.5",
+      "price": -114,
       "book": "BetRivers",
-      "edge": -0.73
+      "edge": 0.4
      },
      "Hard Rock Bet": {
-      "best_bet": "Over 42.5",
-      "price": -115,
+      "best_bet": "Over 43.5",
+      "price": -110,
       "book": "Hard Rock Bet",
-      "edge": -0.3
+      "edge": 1.29
      },
      "BetMGM": {
-      "best_bet": "Over 42.5",
+      "best_bet": "Over 43.5",
       "price": -110,
       "book": "BetMGM",
-      "edge": 0.81
+      "edge": 1.29
      }
     },
     "spread": -2.5,
     "model_spread": -5.06,
-    "total": 42.5,
+    "total": 43.5,
     "model_total": 48.975,
-    "market_margin": 2.5,
+    "market_margin": 3.069,
     "model_margin": 5.06,
-    "best_bet": "Over 42.5",
-    "price": -110,
+    "best_bet": "Over 43.5",
+    "price": -115,
     "book": "FanDuel",
-    "edge": 0.81,
+    "edge": 0.18,
     "top": {
-     "best_bet": "Over 42.5",
+     "best_bet": "Over 43.5",
      "price": -110,
-     "book": "FanDuel",
-     "edge": 0.81
+     "book": "DraftKings",
+     "edge": 1.29
     },
     "roof_type": "outdoor",
     "weather_risk": "Low",
     "wx_sort": 2,
-    "weather_text": "10 mph wind, 0% precip",
+    "weather_text": "10 mph wind, 2% precip",
     "rest_sort": 0,
     "rest_text": "Even",
     "travel_sort": null,
     "travel_text": "N/A",
-    "move_sort": 0.0,
-    "move_text": "None",
+    "move_sort": -0.2,
+    "move_text": "-0.2",
     "metrics": [
      {
       "label": "Offensive EPA per play",
@@ -6581,9 +5503,9 @@
       "diff": null
      }
     ],
-    "context": "Virginia: S Keke Adams and DL Kervins Choute are suspended for the first half; DL Cazeem Moore ineligible; OL Noah Josey plans to play (Sports Betting Dime, Sportsbook Review). Northwestern: OC Chip Kelly left for Oregon; QB Aidan Chiles and S Robert Fitzgerald are out (Sports Betting Dime, Sportsbook Review).",
+    "context": "Virginia: Six opt-outs: S Keke Adams, CB Jam Jackson, RBs Peyton Lewis and Noah Vaughn, DBs Jalen McNair and Ja'Maric Morris; DL Kervins Choute is suspended for the first half; OL Noah Josey plans to play (Sports Betting Dime). Northwestern: OC Chip Kelly left for Oregon; QB Aidan Chiles and S Robert Fitzgerald are out (Sports Betting Dime, Sportsbook Review).",
     "badge": "High Risk",
-    "roster_teams": "UVA Stable, NU High Risk"
+    "roster_teams": "UVA Moderate, NU High Risk"
    },
    {
     "id": "401874418",
@@ -6607,62 +5529,62 @@
     ],
     "by_book": {
      "theScore Bet": {
-      "best_bet": "Under 51.5",
-      "price": -115,
+      "best_bet": "James Madison -7.5",
+      "price": -105,
       "book": "theScore Bet",
-      "edge": -0.04
+      "edge": -0.26
      },
      "DraftKings": {
       "best_bet": "Under 50.5",
-      "price": -102,
+      "price": -110,
       "book": "DraftKings",
-      "edge": 0.45
+      "edge": 0.01
      },
      "BetRivers": {
-      "best_bet": "Under 51.5",
-      "price": -115,
+      "best_bet": "Under 50.5",
+      "price": -108,
       "book": "BetRivers",
-      "edge": -0.04
+      "edge": 0.47
      },
      "Hard Rock Bet": {
-      "best_bet": "Under 51.5",
-      "price": -110,
+      "best_bet": "Under 50.5",
+      "price": -105,
       "book": "Hard Rock Bet",
-      "edge": 1.07
+      "edge": 1.18
      },
      "BetMGM": {
       "best_bet": "Under 50.5",
-      "price": -102,
+      "price": -108,
       "book": "BetMGM",
-      "edge": 0.45
+      "edge": 0.47
      }
     },
-    "spread": 5.5,
+    "spread": 7.5,
     "model_spread": 9.048,
-    "total": 51.5,
+    "total": 50.5,
     "model_total": 46.681,
-    "market_margin": -5.874,
+    "market_margin": -7.664,
     "model_margin": -9.048,
-    "best_bet": "Under 51.5",
-    "price": -115,
+    "best_bet": "Under 50.5",
+    "price": -105,
     "book": "FanDuel",
-    "edge": -0.04,
+    "edge": 1.18,
     "top": {
-     "best_bet": "Under 51.5",
-     "price": -110,
-     "book": "Hard Rock Bet",
-     "edge": 1.07
+     "best_bet": "Under 50.5",
+     "price": -105,
+     "book": "FanDuel",
+     "edge": 1.18
     },
     "roof_type": "outdoor",
-    "weather_risk": "Medium",
-    "wx_sort": 3,
-    "weather_text": "18 mph wind, 0% precip",
+    "weather_risk": "Low",
+    "wx_sort": 2,
+    "weather_text": "10 mph wind, 2% precip",
     "rest_sort": 0,
     "rest_text": "Even",
     "travel_sort": null,
     "travel_text": "N/A",
-    "move_sort": 1.0,
-    "move_text": "+1",
+    "move_sort": 2.8,
+    "move_text": "+2.8",
     "metrics": [
      {
       "label": "Offensive EPA per play",
@@ -6708,7 +5630,7 @@
       "label": "Passing EPA",
       "col": null,
       "group": "Efficiency",
-      "away": "+0.190 (27)",
+      "away": "+0.190 (28)",
       "home": "-0.069 (113)",
       "diff": -0.2592
      },
@@ -6765,7 +5687,7 @@
       "col": null,
       "group": "Efficiency",
       "away": "8.8% (36)",
-      "home": "8.9% (41)",
+      "home": "8.9% (40)",
       "diff": 0.0013
      },
      {
@@ -6844,7 +5766,7 @@
       "label": "Interception rate",
       "col": null,
       "group": "Context",
-      "away": "1.6% (32)",
+      "away": "1.6% (33)",
       "home": "3.2% (119)",
       "diff": 0.0159
      },
@@ -7081,7 +6003,7 @@
       "diff": null
      }
     ],
-    "context": "James Madison: QB Camden Coleman plans to transfer after the bowl and his role is not settled (Unconfirmed); WR Michael Scott in the portal; LT DJ Fox out for the season (RotoWire, Action Network, Sportsbook Review). Pittsburgh: QB Mason Heintschel out (torn ACL), with Holden Geriner or Corey Dailey to start; new DC Joe Bowen; RG BJ Williams, EDGE Isaiah Neal, DE Jaeden Moore and S Cruce Brookins in the portal (Action Network, Sportsbook Review, Lexington Herald-Leader).",
+    "context": "James Madison: JC Evans is expected at QB; Camden Coleman plans to transfer after the bowl but could also play (Unconfirmed); RB George Pettaway out; WR Michael Scott in the portal; LT DJ Fox out for the season (Yahoo Sports, RotoWire, Action Network). Pittsburgh: QB Mason Heintschel out (torn ACL), with Holden Geriner or Corey Dailey to start; new DC Joe Bowen; RG BJ Williams, EDGE Isaiah Neal, DE Jaeden Moore and S Cruce Brookins in the portal (Action Network, Sportsbook Review, Lexington Herald-Leader).",
     "badge": "High Risk",
     "roster_teams": "JMU Stable, PITT High Risk"
    },
@@ -7107,62 +6029,62 @@
     ],
     "by_book": {
      "theScore Bet": {
-      "best_bet": "Over 47.5",
-      "price": -105,
+      "best_bet": "Illinois ML",
+      "price": 260,
       "book": "theScore Bet",
-      "edge": 0.95
+      "edge": 2.39
      },
      "DraftKings": {
-      "best_bet": "Over 47.5",
-      "price": -108,
+      "best_bet": "Illinois +7.5",
+      "price": -112,
       "book": "DraftKings",
-      "edge": 0.24
+      "edge": -0.2
      },
      "BetRivers": {
-      "best_bet": "Over 47.5",
-      "price": -114,
+      "best_bet": "Illinois ML",
+      "price": 220,
       "book": "BetRivers",
-      "edge": -1.1
+      "edge": -1.08
      },
      "Hard Rock Bet": {
-      "best_bet": "Over 47.5",
-      "price": -110,
+      "best_bet": "Illinois +7.5",
+      "price": -115,
       "book": "Hard Rock Bet",
-      "edge": -0.21
+      "edge": -0.86
      },
      "BetMGM": {
-      "best_bet": "Over 47.5",
-      "price": -105,
+      "best_bet": "Illinois +7.5",
+      "price": -110,
       "book": "BetMGM",
-      "edge": 0.95
+      "edge": 0.25
      }
     },
-    "spread": -6.5,
+    "spread": -7.5,
     "model_spread": -1.877,
     "total": 47.5,
     "model_total": 53.788,
-    "market_margin": 7.187,
+    "market_margin": 7.405,
     "model_margin": 1.877,
-    "best_bet": "Over 47.5",
-    "price": -106,
+    "best_bet": "Illinois ML",
+    "price": 240,
     "book": "FanDuel",
-    "edge": 0.71,
+    "edge": 0.76,
     "top": {
-     "best_bet": "Over 47.5",
-     "price": -105,
+     "best_bet": "Illinois ML",
+     "price": 260,
      "book": "theScore Bet",
-     "edge": 0.95
+     "edge": 2.39
     },
     "roof_type": "outdoor",
     "weather_risk": "Low",
     "wx_sort": 2,
-    "weather_text": "5 mph wind, 0% precip",
+    "weather_text": "3 mph wind, 0% precip",
     "rest_sort": 0,
     "rest_text": "Even",
     "travel_sort": null,
     "travel_text": "N/A",
-    "move_sort": -0.5,
-    "move_text": "-0.5",
+    "move_sort": -1.0,
+    "move_text": "-1",
     "metrics": [
      {
       "label": "Offensive EPA per play",
@@ -7257,7 +6179,7 @@
       "col": null,
       "group": "Efficiency",
       "away": "8.8% (90)",
-      "home": "9.1% (80)",
+      "home": "9.1% (81)",
       "diff": 0.0034
      },
      {
@@ -7305,7 +6227,7 @@
       "col": "Red zone",
       "group": "Trenches",
       "away": "67.9% (31)",
-      "home": "60.5% (63)",
+      "home": "60.5% (64)",
       "diff": -0.0739
      },
      {
@@ -7328,7 +6250,7 @@
       "label": "Third-down conversions",
       "col": null,
       "group": "Context",
-      "away": "46.0% (18)",
+      "away": "46.0% (19)",
       "home": "45.8% (21)",
       "diff": -0.0016
      },
@@ -7344,7 +6266,7 @@
       "label": "Interception rate",
       "col": null,
       "group": "Context",
-      "away": "3.3% (121)",
+      "away": "3.3% (122)",
       "home": "2.4% (78)",
       "diff": -0.0091
      },
@@ -7581,7 +6503,7 @@
       "diff": null
      }
     ],
-    "context": "Illinois: QB Katin Houser out (hand); WR Collin Dixon, S Matthew Bailey and CB Xavier Scott opted out; G Brandon Hansen and DE Will Holmes out over transfers (Action Network, Sports Betting Dime). North Carolina: OC Bobby Petrino left for UTEP; Travis Burgess expected at QB (Action Network).",
+    "context": "Illinois: QB Katin Houser out (hand); WR Collin Dixon, S Matthew Bailey and CB Xavier Scott opted out; G Brandon Hansen and DE Will Holmes out over transfers; backup QB Michael Clayton II out over a transfer (Action Network, Sports Betting Dime). North Carolina: OC Bobby Petrino left for UTEP; Travis Burgess expected at QB (Action Network).",
     "badge": "High Risk",
     "roster_teams": "ILL High Risk, UNC Moderate"
    },
@@ -7608,61 +6530,61 @@
     "by_book": {
      "theScore Bet": {
       "best_bet": "Central Michigan ML",
-      "price": 145,
+      "price": 160,
       "book": "theScore Bet",
-      "edge": -0.24
+      "edge": 0.68
      },
      "DraftKings": {
       "best_bet": "Central Michigan ML",
-      "price": 145,
+      "price": 150,
       "book": "DraftKings",
-      "edge": -0.24
+      "edge": -0.85
      },
      "BetRivers": {
-      "best_bet": "Central Michigan ML",
-      "price": 143,
+      "best_bet": "Over 43.5",
+      "price": -115,
       "book": "BetRivers",
-      "edge": -0.58
+      "edge": -0.71
      },
      "Hard Rock Bet": {
-      "best_bet": "Central Michigan ML",
-      "price": 145,
+      "best_bet": "Over 43.5",
+      "price": -115,
       "book": "Hard Rock Bet",
-      "edge": -0.24
+      "edge": -0.71
      },
      "BetMGM": {
-      "best_bet": "Central Michigan ML",
-      "price": 145,
+      "best_bet": "Over 43.5",
+      "price": -112,
       "book": "BetMGM",
-      "edge": -0.24
+      "edge": -0.05
      }
     },
     "spread": 3.5,
     "model_spread": -1.247,
-    "total": 45.5,
+    "total": 43.5,
     "model_total": 48.521,
-    "market_margin": -3.687,
+    "market_margin": -4.405,
     "model_margin": 1.247,
     "best_bet": "Central Michigan ML",
-    "price": 138,
+    "price": 152,
     "book": "FanDuel",
-    "edge": -1.44,
+    "edge": -0.54,
     "top": {
      "best_bet": "Central Michigan ML",
-     "price": 145,
+     "price": 160,
      "book": "theScore Bet",
-     "edge": -0.24
+     "edge": 0.68
     },
     "roof_type": "outdoor",
     "weather_risk": "Low",
     "wx_sort": 2,
-    "weather_text": "5 mph wind, 10% precip",
+    "weather_text": "5 mph wind, 5% precip",
     "rest_sort": 0,
     "rest_text": "Even",
     "travel_sort": null,
     "travel_text": "N/A",
-    "move_sort": 0.0,
-    "move_text": "None",
+    "move_sort": 0.5,
+    "move_text": "+0.5",
     "metrics": [
      {
       "label": "Offensive EPA per play",
@@ -7740,7 +6662,7 @@
       "label": "Explosive play rate",
       "col": "Explosive",
       "group": "Efficiency",
-      "away": "9.7% (72)",
+      "away": "9.7% (73)",
       "home": "7.4% (130)",
       "diff": -0.023
      },
@@ -7796,7 +6718,7 @@
       "label": "Havoc rate (defense)",
       "col": "Havoc",
       "group": "Trenches",
-      "away": "7.8% (114)",
+      "away": "7.8% (115)",
       "home": "7.4% (127)",
       "diff": -0.0044
      },
@@ -7836,7 +6758,7 @@
       "label": "Third-down conversions allowed",
       "col": null,
       "group": "Context",
-      "away": "33.3% (16)",
+      "away": "33.3% (18)",
       "home": "45.1% (117)",
       "diff": 0.1178
      },
@@ -7853,7 +6775,7 @@
       "col": null,
       "group": "Context",
       "away": "1.9% (121)",
-      "home": "1.3% (74)",
+      "home": "1.3% (73)",
       "diff": -0.0058
      },
      {
@@ -8107,10 +7029,10 @@
     ],
     "by_book": {
      "theScore Bet": {
-      "best_bet": "UCF ML",
-      "price": -155,
+      "best_bet": "Minnesota ML",
+      "price": 150,
       "book": "theScore Bet",
-      "edge": 0.05
+      "edge": -1.22
      },
      "DraftKings": {
       "best_bet": "Over 41.5",
@@ -8119,16 +7041,16 @@
       "edge": 0.16
      },
      "BetRivers": {
-      "best_bet": "Over 42.5",
+      "best_bet": "Over 41.5",
       "price": -109,
       "book": "BetRivers",
-      "edge": -1.67
+      "edge": 0.83
      },
      "Hard Rock Bet": {
-      "best_bet": "Minnesota +2.5",
-      "price": 105,
+      "best_bet": "Over 41.5",
+      "price": -110,
       "book": "Hard Rock Bet",
-      "edge": -0.02
+      "edge": 0.61
      },
      "BetMGM": {
       "best_bet": "Over 41.5",
@@ -8141,7 +7063,7 @@
     "model_spread": -2.496,
     "total": 41.5,
     "model_total": 48.12,
-    "market_margin": 3.126,
+    "market_margin": 3.405,
     "model_margin": 2.496,
     "best_bet": "Over 41.5",
     "price": -110,
@@ -8149,9 +7071,9 @@
     "edge": 0.61,
     "top": {
      "best_bet": "Over 41.5",
-     "price": -110,
-     "book": "FanDuel",
-     "edge": 0.61
+     "price": -109,
+     "book": "BetRivers",
+     "edge": 0.83
     },
     "roof_type": "outdoor",
     "weather_risk": "Low",
@@ -8345,7 +7267,7 @@
       "col": null,
       "group": "Context",
       "away": "1.8% (45)",
-      "home": "1.9% (51)",
+      "home": "1.9% (50)",
       "diff": 0.0007
      },
      {
@@ -8581,7 +7503,7 @@
       "diff": null
      }
     ],
-    "context": "Minnesota: QB Drake Lindsey in the portal; OC Greg Harbaugh fired (Action Network, Sports Betting Dime). UCF: CB Antione Jackson in the portal, EDGE Isaiah Nixon out; starting QB not named (Action Network, Sports Betting Dime).",
+    "context": "Minnesota: QB Drake Lindsey in the portal; OC Greg Harbaugh fired (Action Network, Sports Betting Dime). UCF: CB Antione Jackson in the portal, EDGE Isaiah Nixon and RG Owen Spell out; starting QB not named (Action Network, Sports Betting Dime).",
     "badge": "High Risk",
     "roster_teams": "MINN High Risk, UCF Stable"
    },
@@ -8607,56 +7529,56 @@
     ],
     "by_book": {
      "theScore Bet": {
-      "best_bet": "Army +1.5",
+      "best_bet": "Over 48.5",
       "price": -105,
       "book": "theScore Bet",
-      "edge": -0.18
+      "edge": 1.24
      },
      "DraftKings": {
-      "best_bet": "Army +1.5",
-      "price": -102,
+      "best_bet": "Over 48.5",
+      "price": -105,
       "book": "DraftKings",
-      "edge": 0.54
+      "edge": 1.24
      },
      "BetRivers": {
       "best_bet": "Army +2",
       "price": -110,
       "book": "BetRivers",
-      "edge": -0.08
+      "edge": -0.04
      },
      "Hard Rock Bet": {
       "best_bet": "Army +2.5",
       "price": -115,
       "book": "Hard Rock Bet",
-      "edge": -0.04
+      "edge": 0.0
      },
      "BetMGM": {
-      "best_bet": "Army +2",
+      "best_bet": "Over 48.5",
       "price": -108,
       "book": "BetMGM",
-      "edge": 0.37
+      "edge": 0.54
      }
     },
     "spread": -1.5,
     "model_spread": 1.409,
     "total": 48.5,
     "model_total": 53.951,
-    "market_margin": 1.617,
+    "market_margin": 1.593,
     "model_margin": -1.409,
-    "best_bet": "Army +1.5",
-    "price": -110,
+    "best_bet": "Over 48.5",
+    "price": -106,
     "book": "FanDuel",
-    "edge": -1.35,
+    "edge": 1.0,
     "top": {
-     "best_bet": "Army +1.5",
-     "price": -102,
-     "book": "DraftKings",
-     "edge": 0.54
+     "best_bet": "Over 48.5",
+     "price": -105,
+     "book": "theScore Bet",
+     "edge": 1.24
     },
     "roof_type": "outdoor",
-    "weather_risk": "Medium",
-    "wx_sort": 3,
-    "weather_text": "17 mph wind, 10% precip",
+    "weather_risk": "High",
+    "wx_sort": 4,
+    "weather_text": "21 mph wind, 47% precip",
     "rest_sort": 14,
     "rest_text": "VT +14",
     "travel_sort": null,
@@ -8741,7 +7663,7 @@
       "col": "Explosive",
       "group": "Efficiency",
       "away": "9.6% (76)",
-      "home": "9.8% (67)",
+      "home": "9.8% (68)",
       "diff": 0.0018
      },
      {
@@ -8749,7 +7671,7 @@
       "col": null,
       "group": "Efficiency",
       "away": "6.8% (130)",
-      "home": "9.2% (87)",
+      "home": "9.2% (88)",
       "diff": 0.0231
      },
      {
@@ -8812,8 +7734,8 @@
       "label": "Red-zone TD rate allowed",
       "col": null,
       "group": "Trenches",
-      "away": "66.7% (107)",
-      "home": "63.6% (87)",
+      "away": "66.7% (110)",
+      "home": "63.6% (89)",
       "diff": -0.0303
      },
      {
@@ -8853,7 +7775,7 @@
       "col": null,
       "group": "Context",
       "away": "0.4% (3)",
-      "home": "1.7% (110)",
+      "home": "1.7% (112)",
       "diff": 0.0123
      },
      {
@@ -9081,7 +8003,7 @@
       "diff": null
      }
     ],
-    "context": "Army: OC Cody Worley left to be Furman's head coach, with Chandler Burks calling plays; LG Kyle Kloska out for the season and RG Paolo Gennarelli has missed recent games (Action Network, FOX Carolina). Virginia Tech: DT Kemari Copeland opted out, WR Ayden Greene in the portal; safeties coach Anthony Midget calls the defense (Sports Betting Dime, Sportsbook Review).",
+    "context": "Army: OC Cody Worley left to be Furman's head coach, with Chandler Burks calling plays; LG Kyle Kloska out for the season and RG Paolo Gennarelli has missed recent games (Action Network, FOX Carolina). Virginia Tech: DT Kemari Copeland opted out, WR Ayden Greene in the portal, DB Jaquez White suspended for the first half; safeties coach Anthony Midget calls the defense (Sports Betting Dime, Sportsbook Review).",
     "badge": "Moderate",
     "roster_teams": "ARMY Moderate, VT Moderate"
    },
@@ -9110,53 +8032,53 @@
       "best_bet": "Under 51.5",
       "price": -115,
       "book": "theScore Bet",
-      "edge": -0.38
+      "edge": -1.07
      },
      "DraftKings": {
       "best_bet": "Under 51.5",
       "price": -112,
       "book": "DraftKings",
-      "edge": 0.28
+      "edge": -0.42
      },
      "BetRivers": {
       "best_bet": "Under 51.5",
       "price": -112,
       "book": "BetRivers",
-      "edge": 0.28
+      "edge": -0.42
      },
      "Hard Rock Bet": {
       "best_bet": "Under 51.5",
       "price": -110,
       "book": "Hard Rock Bet",
-      "edge": 0.73
+      "edge": 0.03
      },
      "BetMGM": {
       "best_bet": "Under 51.5",
       "price": -110,
       "book": "BetMGM",
-      "edge": 0.73
+      "edge": 0.03
      }
     },
     "spread": -5.5,
     "model_spread": -5.126,
     "total": 51.5,
     "model_total": 47.656,
-    "market_margin": 6.28,
+    "market_margin": 6.146,
     "model_margin": 5.126,
     "best_bet": "Under 51.5",
     "price": -115,
     "book": "FanDuel",
-    "edge": -0.38,
+    "edge": -1.07,
     "top": {
      "best_bet": "Under 51.5",
      "price": -110,
      "book": "Hard Rock Bet",
-     "edge": 0.73
+     "edge": 0.03
     },
     "roof_type": "outdoor",
     "weather_risk": "Low",
     "wx_sort": 2,
-    "weather_text": "10 mph wind, 12% precip",
+    "weather_text": "10 mph wind, 8% precip",
     "rest_sort": 0,
     "rest_text": "Even",
     "travel_sort": null,
@@ -9304,7 +8226,7 @@
       "label": "Red-zone TD rate",
       "col": "Red zone",
       "group": "Trenches",
-      "away": "62.5% (52)",
+      "away": "62.5% (51)",
       "home": "63.0% (49)",
       "diff": 0.0054
      },
@@ -9345,7 +8267,7 @@
       "col": null,
       "group": "Context",
       "away": "1.9% (48)",
-      "home": "1.5% (24)",
+      "home": "1.5% (23)",
       "diff": -0.0046
      },
      {
@@ -9353,7 +8275,7 @@
       "col": null,
       "group": "Context",
       "away": "0.7% (12)",
-      "home": "1.0% (33)",
+      "home": "1.0% (32)",
       "diff": 0.0026
      },
      {
@@ -9607,51 +8529,51 @@
     ],
     "by_book": {
      "theScore Bet": {
-      "best_bet": "East Carolina ML",
-      "price": 475,
+      "best_bet": "East Carolina +15.5",
+      "price": -110,
       "book": "theScore Bet",
-      "edge": 1.14
+      "edge": 0.94
      },
      "DraftKings": {
       "best_bet": "East Carolina ML",
       "price": 470,
       "book": "DraftKings",
-      "edge": 0.99
+      "edge": 0.7
      },
      "BetRivers": {
       "best_bet": "East Carolina ML",
       "price": 540,
       "book": "BetRivers",
-      "edge": 2.9
+      "edge": 2.62
      },
      "Hard Rock Bet": {
       "best_bet": "East Carolina ML",
       "price": 550,
       "book": "Hard Rock Bet",
-      "edge": 3.14
+      "edge": 2.86
      },
      "BetMGM": {
       "best_bet": "East Carolina ML",
       "price": 500,
       "book": "BetMGM",
-      "edge": 1.86
+      "edge": 1.58
      }
     },
     "spread": -15.5,
     "model_spread": -10.833,
     "total": 47.5,
     "model_total": 46.391,
-    "market_margin": 14.78,
+    "market_margin": 14.872,
     "model_margin": 10.833,
     "best_bet": "East Carolina ML",
-    "price": 520,
+    "price": 480,
     "book": "FanDuel",
-    "edge": 2.4,
+    "edge": 1.0,
     "top": {
      "best_bet": "East Carolina ML",
      "price": 550,
      "book": "Hard Rock Bet",
-     "edge": 3.14
+     "edge": 2.86
     },
     "roof_type": "outdoor",
     "weather_risk": "Low",
@@ -9661,8 +8583,8 @@
     "rest_text": "Even",
     "travel_sort": null,
     "travel_text": "N/A",
-    "move_sort": -1.0,
-    "move_text": "-1",
+    "move_sort": -0.8,
+    "move_text": "-0.8",
     "metrics": [
      {
       "label": "Offensive EPA per play",
@@ -9764,7 +8686,7 @@
       "label": "Explosive plays allowed",
       "col": null,
       "group": "Efficiency",
-      "away": "10.8% (96)",
+      "away": "10.8% (95)",
       "home": "9.1% (45)",
       "diff": -0.0166
      },
@@ -9788,7 +8710,7 @@
       "label": "Sack rate allowed",
       "col": null,
       "group": "Trenches",
-      "away": "5.7% (55)",
+      "away": "5.7% (54)",
       "home": "6.1% (66)",
       "diff": 0.0035
      },
@@ -9812,7 +8734,7 @@
       "label": "Red-zone TD rate allowed",
       "col": null,
       "group": "Trenches",
-      "away": "54.5% (42)",
+      "away": "54.5% (39)",
       "home": "60.0% (60)",
       "diff": 0.0545
      },
@@ -9828,8 +8750,8 @@
       "label": "Third-down conversions",
       "col": null,
       "group": "Context",
-      "away": "33.1% (117)",
-      "home": "44.4% (31)",
+      "away": "33.1% (118)",
+      "home": "44.4% (30)",
       "diff": 0.1132
      },
      {
@@ -9852,8 +8774,8 @@
       "label": "Fumble rate",
       "col": null,
       "group": "Context",
-      "away": "1.3% (80)",
-      "home": "1.6% (106)",
+      "away": "1.3% (78)",
+      "home": "1.6% (107)",
       "diff": 0.0032
      },
      {
@@ -10110,53 +9032,53 @@
       "best_bet": "Oklahoma State ML",
       "price": 110,
       "book": "BetRivers",
-      "edge": 1.51
+      "edge": 1.35
      },
      "Hard Rock Bet": {
       "best_bet": "Oklahoma State ML",
       "price": 110,
       "book": "Hard Rock Bet",
-      "edge": 1.51
+      "edge": 1.35
      },
      "DraftKings": {
       "best_bet": "Oklahoma State ML",
       "price": 114,
       "book": "DraftKings",
-      "edge": 2.4
+      "edge": 2.24
      },
      "theScore Bet": {
       "best_bet": "Oklahoma State ML",
       "price": 115,
       "book": "theScore Bet",
-      "edge": 2.62
+      "edge": 2.45
      },
      "BetMGM": {
       "best_bet": "Oklahoma State ML",
       "price": 115,
       "book": "BetMGM",
-      "edge": 2.62
+      "edge": 2.45
      }
     },
     "spread": -2.5,
     "model_spread": 6.077,
     "total": 51.5,
     "model_total": 47.438,
-    "market_margin": 2.276,
+    "market_margin": 2.369,
     "model_margin": -6.077,
     "best_bet": "Oklahoma State ML",
     "price": 118,
     "book": "FanDuel",
-    "edge": 3.26,
+    "edge": 3.09,
     "top": {
      "best_bet": "Oklahoma State ML",
      "price": 118,
      "book": "FanDuel",
-     "edge": 3.26
+     "edge": 3.09
     },
     "roof_type": "outdoor",
     "weather_risk": "Low",
     "wx_sort": 2,
-    "weather_text": "10 mph wind, 0% precip",
+    "weather_text": "10 mph wind, 1% precip",
     "rest_sort": 0,
     "rest_text": "Even",
     "travel_sort": null,
@@ -10256,7 +9178,7 @@
       "label": "Explosive rush rate",
       "col": null,
       "group": "Efficiency",
-      "away": "11.1% (30)",
+      "away": "11.1% (31)",
       "home": "10.5% (45)",
       "diff": -0.0061
      },
@@ -10265,7 +9187,7 @@
       "col": null,
       "group": "Efficiency",
       "away": "11.5% (110)",
-      "home": "10.8% (95)",
+      "home": "10.8% (96)",
       "diff": -0.0072
      },
      {
@@ -10304,7 +9226,7 @@
       "label": "Red-zone TD rate",
       "col": "Red zone",
       "group": "Trenches",
-      "away": "62.5% (56)",
+      "away": "62.5% (54)",
       "home": "41.9% (135)",
       "diff": -0.2056
      },
@@ -10328,7 +9250,7 @@
       "label": "Third-down conversions",
       "col": null,
       "group": "Context",
-      "away": "36.5% (94)",
+      "away": "36.5% (93)",
       "home": "31.6% (126)",
       "diff": -0.0495
      },
@@ -10344,7 +9266,7 @@
       "label": "Interception rate",
       "col": null,
       "group": "Context",
-      "away": "2.5% (88)",
+      "away": "2.5% (87)",
       "home": "2.2% (68)",
       "diff": -0.0035
      },
@@ -10581,7 +9503,7 @@
       "diff": null
      }
     ],
-    "context": "Oklahoma State: QB Drew Mestemaker opted out, freshman Broderick Vehrs starts; OC Sean Brophy left for Arizona State (Action Network, Sports Betting Dime). Clemson: QB Tait Reynolds out for the season; CB Ashton Hampton and EDGE Will Heldt opted out; LT Brayden Jacobs out after surgery; DE London Merritt and DT Kourtney Kelly suspended for the first half (Sports Betting Dime, Sportsbook Review).",
+    "context": "Oklahoma State: QB Drew Mestemaker opted out, freshman Broderick Vehrs starts; OC Sean Brophy left for Arizona State (Action Network, Sports Betting Dime). Clemson: QB Tait Reynolds out for the season; CB Ashton Hampton and EDGE Will Heldt opted out; LT Brayden Jacobs out after surgery; DE London Merritt and DT Kourtney Kelly suspended for the first half; QB Christopher Vizzina's status is open (Sports Betting Dime, Sportsbook Review).",
     "badge": "High Risk",
     "roster_teams": "OKST High Risk, CLEM High Risk"
    },
@@ -10607,51 +9529,51 @@
     ],
     "by_book": {
      "theScore Bet": {
-      "best_bet": "Oregon ML",
-      "price": -150,
+      "best_bet": "Oregon -3.5",
+      "price": 100,
       "book": "theScore Bet",
-      "edge": 2.24
+      "edge": 2.57
      },
      "BetRivers": {
       "best_bet": "Oregon -3",
       "price": -115,
       "book": "BetRivers",
-      "edge": 0.02
+      "edge": 0.38
      },
      "Hard Rock Bet": {
       "best_bet": "Oregon -3.5",
       "price": 100,
       "book": "Hard Rock Bet",
-      "edge": 2.22
+      "edge": 2.57
      },
      "DraftKings": {
       "best_bet": "Oregon -3",
       "price": -115,
       "book": "DraftKings",
-      "edge": 0.02
+      "edge": 0.38
      },
      "BetMGM": {
       "best_bet": "Oregon ML",
       "price": -155,
       "book": "BetMGM",
-      "edge": 1.46
+      "edge": 1.68
      }
     },
     "spread": -3.5,
     "model_spread": -8.24,
     "total": 57.5,
     "model_total": 52.384,
-    "market_margin": 3.595,
+    "market_margin": 3.78,
     "model_margin": 8.24,
-    "best_bet": "Oregon ML",
-    "price": -152,
+    "best_bet": "Oregon -3.5",
+    "price": 100,
     "book": "FanDuel",
-    "edge": 1.92,
+    "edge": 2.57,
     "top": {
-     "best_bet": "Oregon ML",
-     "price": -150,
-     "book": "theScore Bet",
-     "edge": 2.24
+     "best_bet": "Oregon -3.5",
+     "price": 100,
+     "book": "FanDuel",
+     "edge": 2.57
     },
     "roof_type": "dome",
     "weather_risk": "Indoors",
@@ -10693,7 +9615,7 @@
       "col": "Success",
       "group": "Efficiency",
       "away": "50.2% (3)",
-      "home": "41.5% (99)",
+      "home": "41.5% (100)",
       "diff": -0.0874
      },
      {
@@ -10764,7 +9686,7 @@
       "label": "Explosive plays allowed",
       "col": null,
       "group": "Efficiency",
-      "away": "12.2% (126)",
+      "away": "12.2% (125)",
       "home": "7.9% (13)",
       "diff": -0.043
      },
@@ -10796,7 +9718,7 @@
       "label": "Havoc rate (defense)",
       "col": "Havoc",
       "group": "Trenches",
-      "away": "8.2% (101)",
+      "away": "8.2% (100)",
       "home": "9.5% (55)",
       "diff": 0.0131
      },
@@ -10813,7 +9735,7 @@
       "col": null,
       "group": "Trenches",
       "away": "74.3% (128)",
-      "home": "54.5% (41)",
+      "home": "54.5% (40)",
       "diff": -0.1974
      },
      {
@@ -10853,7 +9775,7 @@
       "col": null,
       "group": "Context",
       "away": "1.0% (37)",
-      "home": "1.9% (126)",
+      "home": "1.9% (127)",
       "diff": 0.0091
      },
      {
@@ -11110,53 +10032,53 @@
       "best_bet": "Louisville ML",
       "price": 230,
       "book": "theScore Bet",
-      "edge": 3.26
+      "edge": 3.19
      },
      "BetRivers": {
       "best_bet": "Louisville +7",
       "price": -105,
       "book": "BetRivers",
-      "edge": 3.26
+      "edge": 3.07
      },
      "Hard Rock Bet": {
       "best_bet": "Louisville ML",
       "price": 220,
       "book": "Hard Rock Bet",
-      "edge": 2.31
+      "edge": 2.24
      },
      "DraftKings": {
       "best_bet": "Louisville ML",
       "price": 220,
       "book": "DraftKings",
-      "edge": 2.31
+      "edge": 2.24
      },
      "BetMGM": {
       "best_bet": "Louisville +7.5",
       "price": -110,
       "book": "BetMGM",
-      "edge": 3.19
+      "edge": 3.01
      }
     },
     "spread": -7.5,
     "model_spread": 4.505,
     "total": 49.5,
     "model_total": 48.313,
-    "market_margin": 7.316,
+    "market_margin": 7.408,
     "model_margin": -4.505,
     "best_bet": "Louisville ML",
     "price": 225,
     "book": "FanDuel",
-    "edge": 2.79,
+    "edge": 2.72,
     "top": {
      "best_bet": "Louisville ML",
      "price": 230,
      "book": "theScore Bet",
-     "edge": 3.26
+     "edge": 3.19
     },
     "roof_type": "outdoor",
     "weather_risk": "Low",
     "wx_sort": 2,
-    "weather_text": "8 mph wind, 1% precip",
+    "weather_text": "9 mph wind, 0% precip",
     "rest_sort": 0,
     "rest_text": "Even",
     "travel_sort": null,
@@ -11208,7 +10130,7 @@
       "label": "Passing EPA",
       "col": null,
       "group": "Efficiency",
-      "away": "+0.190 (28)",
+      "away": "+0.190 (27)",
       "home": "+0.007 (87)",
       "diff": -0.1829
      },
@@ -11264,7 +10186,7 @@
       "label": "Explosive plays allowed",
       "col": null,
       "group": "Efficiency",
-      "away": "8.2% (22)",
+      "away": "8.2% (21)",
       "home": "9.6% (61)",
       "diff": 0.0144
      },
@@ -11304,8 +10226,8 @@
       "label": "Red-zone TD rate",
       "col": "Red zone",
       "group": "Trenches",
-      "away": "62.5% (54)",
-      "home": "60.0% (67)",
+      "away": "62.5% (50)",
+      "home": "60.0% (66)",
       "diff": -0.025
      },
      {
@@ -11313,7 +10235,7 @@
       "col": null,
       "group": "Trenches",
       "away": "54.0% (35)",
-      "home": "52.6% (29)",
+      "home": "52.6% (28)",
       "diff": -0.0142
      },
      {
@@ -11608,50 +10530,50 @@
     "by_book": {
      "theScore Bet": {
       "best_bet": "Penn State ML",
-      "price": 130,
+      "price": 135,
       "book": "theScore Bet",
-      "edge": 0.49
+      "edge": 0.61
      },
      "BetRivers": {
       "best_bet": "Penn State +2.5",
       "price": 100,
       "book": "BetRivers",
-      "edge": 1.05
+      "edge": 0.08
      },
      "Hard Rock Bet": {
       "best_bet": "Penn State +2.5",
       "price": 100,
       "book": "Hard Rock Bet",
-      "edge": 1.05
+      "edge": 0.08
      },
      "DraftKings": {
       "best_bet": "Penn State ML",
       "price": 136,
       "book": "DraftKings",
-      "edge": 1.6
+      "edge": 0.79
      },
      "BetMGM": {
-      "best_bet": "Penn State ML",
-      "price": 135,
+      "best_bet": "Penn State +3",
+      "price": -102,
       "book": "BetMGM",
-      "edge": 1.42
+      "edge": 0.82
      }
     },
     "spread": -3.5,
     "model_spread": 3.812,
     "total": 45.5,
     "model_total": 49.971,
-    "market_margin": 3.369,
+    "market_margin": 3.872,
     "model_margin": -3.812,
-    "best_bet": "Penn State ML",
-    "price": 128,
+    "best_bet": "Penn State +3.5",
+    "price": -116,
     "book": "FanDuel",
-    "edge": 0.11,
+    "edge": -1.21,
     "top": {
-     "best_bet": "Penn State ML",
-     "price": 136,
-     "book": "DraftKings",
-     "edge": 1.6
+     "best_bet": "Penn State +3",
+     "price": -102,
+     "book": "BetMGM",
+     "edge": 0.82
     },
     "roof_type": "outdoor",
     "weather_risk": "Low",
@@ -11789,7 +10711,7 @@
       "col": null,
       "group": "Trenches",
       "away": "5.7% (51)",
-      "home": "8.1% (104)",
+      "home": "8.1% (105)",
       "diff": 0.0241
      },
      {
@@ -11805,14 +10727,14 @@
       "col": "Red zone",
       "group": "Trenches",
       "away": "64.4% (39)",
-      "home": "54.4% (103)",
+      "home": "54.4% (104)",
       "diff": -0.1009
      },
      {
       "label": "Red-zone TD rate allowed",
       "col": null,
       "group": "Trenches",
-      "away": "65.6% (99)",
+      "away": "65.6% (98)",
       "home": "59.5% (58)",
       "diff": -0.0616
      },
@@ -11845,7 +10767,7 @@
       "col": null,
       "group": "Context",
       "away": "1.6% (31)",
-      "home": "1.1% (15)",
+      "home": "1.1% (16)",
       "diff": -0.0047
      },
      {
@@ -11853,7 +10775,7 @@
       "col": null,
       "group": "Context",
       "away": "1.1% (56)",
-      "home": "1.4% (93)",
+      "home": "1.4% (95)",
       "diff": 0.003
      },
      {
@@ -12114,21 +11036,21 @@
      },
      "BetRivers": {
       "best_bet": "Under 59.5",
-      "price": -115,
+      "price": -114,
       "book": "BetRivers",
-      "edge": -0.71
+      "edge": -0.49
      },
      "BetMGM": {
       "best_bet": "Under 59.5",
-      "price": -110,
+      "price": -108,
       "book": "BetMGM",
-      "edge": 0.4
+      "edge": 0.86
      },
      "Hard Rock Bet": {
       "best_bet": "Under 59.5",
-      "price": -115,
+      "price": -110,
       "book": "Hard Rock Bet",
-      "edge": -0.71
+      "edge": 0.4
      },
      "theScore Bet": {
       "best_bet": "Under 59.5",
@@ -12139,19 +11061,19 @@
     },
     "spread": 1.5,
     "model_spread": 1.797,
-    "total": 60.5,
+    "total": 59.5,
     "model_total": 55.703,
     "market_margin": -1.224,
     "model_margin": -1.797,
-    "best_bet": "Under 60.5",
-    "price": -116,
+    "best_bet": "Under 59.5",
+    "price": -110,
     "book": "FanDuel",
-    "edge": 1.57,
+    "edge": 0.4,
     "top": {
-     "best_bet": "Under 60.5",
-     "price": -116,
-     "book": "FanDuel",
-     "edge": 1.57
+     "best_bet": "Under 59.5",
+     "price": -108,
+     "book": "BetMGM",
+     "edge": 0.86
     },
     "roof_type": "retractable_unknown",
     "weather_risk": "Roof TBD",
@@ -12256,7 +11178,7 @@
       "label": "Explosive rush rate",
       "col": null,
       "group": "Efficiency",
-      "away": "9.3% (72)",
+      "away": "9.3% (71)",
       "home": "13.3% (8)",
       "diff": 0.0401
      },
@@ -12312,7 +11234,7 @@
       "label": "Red-zone TD rate allowed",
       "col": null,
       "group": "Trenches",
-      "away": "62.9% (81)",
+      "away": "62.9% (82)",
       "home": "52.9% (31)",
       "diff": -0.0992
      },
@@ -12610,53 +11532,53 @@
       "best_bet": "Nebraska +2.5",
       "price": -105,
       "book": "theScore Bet",
-      "edge": 0.91
+      "edge": 1.27
      },
      "BetRivers": {
       "best_bet": "Nebraska ML",
       "price": 123,
       "book": "BetRivers",
-      "edge": -0.12
+      "edge": 0.21
      },
      "Hard Rock Bet": {
       "best_bet": "Nebraska +2.5",
       "price": 100,
       "book": "Hard Rock Bet",
-      "edge": 2.13
+      "edge": 2.49
      },
      "DraftKings": {
       "best_bet": "Nebraska ML",
       "price": 124,
       "book": "DraftKings",
-      "edge": 0.08
+      "edge": 0.41
      },
      "BetMGM": {
       "best_bet": "Nebraska +2.5",
       "price": -105,
       "book": "BetMGM",
-      "edge": 0.91
+      "edge": 1.27
      }
     },
     "spread": 2.5,
     "model_spread": -2.453,
     "total": 47.5,
     "model_total": 48.578,
-    "market_margin": -2.496,
+    "market_margin": -2.312,
     "model_margin": 2.453,
     "best_bet": "Nebraska +2.5",
     "price": 100,
     "book": "FanDuel",
-    "edge": 2.13,
+    "edge": 2.49,
     "top": {
      "best_bet": "Nebraska +2.5",
      "price": 100,
      "book": "FanDuel",
-     "edge": 2.13
+     "edge": 2.49
     },
     "roof_type": "outdoor",
     "weather_risk": "Low",
     "wx_sort": 2,
-    "weather_text": "8 mph wind, 1% precip",
+    "weather_text": "8 mph wind, 5% precip",
     "rest_sort": 0,
     "rest_text": "Even",
     "travel_sort": null,
@@ -12756,7 +11678,7 @@
       "label": "Explosive rush rate",
       "col": null,
       "group": "Efficiency",
-      "away": "9.5% (66)",
+      "away": "9.5% (65)",
       "home": "11.8% (20)",
       "diff": 0.0223
      },
@@ -12764,7 +11686,7 @@
       "label": "Explosive plays allowed",
       "col": null,
       "group": "Efficiency",
-      "away": "8.0% (14)",
+      "away": "8.0% (15)",
       "home": "9.5% (54)",
       "diff": 0.0151
      },
@@ -12852,7 +11774,7 @@
       "label": "Fumble rate",
       "col": null,
       "group": "Context",
-      "away": "0.9% (30)",
+      "away": "0.9% (29)",
       "home": "0.8% (17)",
       "diff": -0.0017
      },
@@ -13110,53 +12032,53 @@
       "best_bet": "Under 49.5",
       "price": -115,
       "book": "theScore Bet",
-      "edge": -1.44
+      "edge": -0.67
      },
      "DraftKings": {
       "best_bet": "Under 49.5",
       "price": -115,
       "book": "DraftKings",
-      "edge": -1.44
+      "edge": -0.67
      },
      "BetRivers": {
       "best_bet": "Under 48.5",
       "price": -107,
       "book": "BetRivers",
-      "edge": -2.15
+      "edge": -1.38
      },
      "Hard Rock Bet": {
       "best_bet": "Under 48.5",
       "price": -105,
       "book": "Hard Rock Bet",
-      "edge": -1.68
+      "edge": -0.91
      },
      "BetMGM": {
       "best_bet": "Under 49.5",
-      "price": -110,
+      "price": -112,
       "book": "BetMGM",
-      "edge": -0.33
+      "edge": -0.01
      }
     },
     "spread": -4.5,
     "model_spread": -4.731,
     "total": 48.5,
     "model_total": 47.239,
-    "market_margin": 4.5,
+    "market_margin": 4.684,
     "model_margin": 4.731,
     "best_bet": "Under 48.5",
     "price": 100,
     "book": "FanDuel",
-    "edge": -0.46,
+    "edge": 0.31,
     "top": {
-     "best_bet": "Under 49.5",
-     "price": -110,
-     "book": "BetMGM",
-     "edge": -0.33
+     "best_bet": "Under 48.5",
+     "price": 100,
+     "book": "FanDuel",
+     "edge": 0.31
     },
     "roof_type": "outdoor",
     "weather_risk": "Low",
     "wx_sort": 2,
-    "weather_text": "3 mph wind, 0% precip",
+    "weather_text": "2 mph wind, 0% precip",
     "rest_sort": -7,
     "rest_text": "SMU +7",
     "travel_sort": null,
@@ -13265,7 +12187,7 @@
       "col": null,
       "group": "Efficiency",
       "away": "9.5% (57)",
-      "home": "8.2% (21)",
+      "home": "8.2% (22)",
       "diff": -0.0136
      },
      {
@@ -13304,7 +12226,7 @@
       "label": "Red-zone TD rate",
       "col": "Red zone",
       "group": "Trenches",
-      "away": "60.0% (66)",
+      "away": "60.0% (69)",
       "home": "54.9% (100)",
       "diff": -0.051
      },
@@ -13352,7 +12274,7 @@
       "label": "Fumble rate",
       "col": null,
       "group": "Context",
-      "away": "1.2% (61)",
+      "away": "1.2% (63)",
       "home": "1.7% (109)",
       "diff": 0.0047
      },
@@ -13692,7 +12614,7 @@
       "label": "Success rate",
       "col": "Success",
       "group": "Efficiency",
-      "away": "50.0% (6)",
+      "away": "50.0% (7)",
       "home": "48.0% (15)",
       "diff": -0.0195
      },
@@ -13756,7 +12678,7 @@
       "label": "Explosive rush rate",
       "col": null,
       "group": "Efficiency",
-      "away": "9.5% (65)",
+      "away": "9.5% (67)",
       "home": "9.3% (73)",
       "diff": -0.0024
      },
@@ -13772,7 +12694,7 @@
       "label": "Line yards per carry",
       "col": "Line yards",
       "group": "Trenches",
-      "away": "3.03 (64)",
+      "away": "3.03 (65)",
       "home": "3.26 (24)",
       "diff": 0.2251
      },
@@ -13836,7 +12758,7 @@
       "label": "Third-down conversions allowed",
       "col": null,
       "group": "Context",
-      "away": "40.0% (78)",
+      "away": "40.0% (77)",
       "home": "44.9% (113)",
       "diff": 0.0487
      },
@@ -13844,7 +12766,7 @@
       "label": "Interception rate",
       "col": null,
       "group": "Context",
-      "away": "2.4% (75)",
+      "away": "2.4% (76)",
       "home": "2.4% (77)",
       "diff": 0.0001
      },
@@ -13853,7 +12775,7 @@
       "col": null,
       "group": "Context",
       "away": "1.2% (68)",
-      "home": "1.3% (79)",
+      "home": "1.3% (80)",
       "diff": 0.0009
      },
      {
@@ -14107,51 +13029,51 @@
     ],
     "by_book": {
      "theScore Bet": {
-      "best_bet": "Over 43.5",
-      "price": -105,
+      "best_bet": "Baylor +2.5",
+      "price": 100,
       "book": "theScore Bet",
-      "edge": -0.35
+      "edge": -1.37
      },
      "DraftKings": {
       "best_bet": "Over 42.5",
       "price": -110,
       "book": "DraftKings",
-      "edge": 0.99
+      "edge": -0.98
      },
      "BetRivers": {
       "best_bet": "Over 42.5",
       "price": -114,
       "book": "BetRivers",
-      "edge": 0.1
+      "edge": -1.87
      },
      "Hard Rock Bet": {
       "best_bet": "Over 42.5",
       "price": -110,
       "book": "Hard Rock Bet",
-      "edge": 0.99
+      "edge": -0.98
      },
      "BetMGM": {
       "best_bet": "Over 42.5",
-      "price": -110,
+      "price": -108,
       "book": "BetMGM",
-      "edge": 0.99
+      "edge": -0.52
      }
     },
     "spread": -2.5,
     "model_spread": -2.141,
     "total": 42.5,
     "model_total": 46.394,
-    "market_margin": 3.229,
+    "market_margin": 3.276,
     "model_margin": 2.141,
     "best_bet": "Over 42.5",
     "price": -110,
     "book": "FanDuel",
-    "edge": 0.99,
+    "edge": -0.98,
     "top": {
      "best_bet": "Over 42.5",
-     "price": -110,
-     "book": "FanDuel",
-     "edge": 0.99
+     "price": -108,
+     "book": "BetMGM",
+     "edge": -0.52
     },
     "roof_type": "retractable_unknown",
     "weather_risk": "Roof TBD",
@@ -14232,7 +13154,7 @@
       "label": "Rushing success rate",
       "col": null,
       "group": "Efficiency",
-      "away": "39.5% (114)",
+      "away": "39.5% (113)",
       "home": "32.7% (138)",
       "diff": -0.0675
      },
@@ -14264,7 +13186,7 @@
       "label": "Explosive plays allowed",
       "col": null,
       "group": "Efficiency",
-      "away": "9.8% (68)",
+      "away": "9.8% (67)",
       "home": "10.7% (92)",
       "diff": 0.0092
      },
@@ -14297,7 +13219,7 @@
       "col": "Havoc",
       "group": "Trenches",
       "away": "12.9% (5)",
-      "home": "9.6% (49)",
+      "home": "9.6% (50)",
       "diff": -0.0325
      },
      {
@@ -14313,7 +13235,7 @@
       "col": null,
       "group": "Trenches",
       "away": "40.5% (2)",
-      "home": "47.8% (13)",
+      "home": "47.8% (14)",
       "diff": 0.0729
      },
      {
@@ -14353,7 +13275,7 @@
       "col": null,
       "group": "Context",
       "away": "1.4% (85)",
-      "home": "1.0% (39)",
+      "home": "1.0% (38)",
       "diff": -0.0035
      },
      {
@@ -14614,9 +13536,9 @@
      },
      "BetRivers": {
       "best_bet": "Iowa ML",
-      "price": 320,
+      "price": 330,
       "book": "BetRivers",
-      "edge": 0.26
+      "edge": 0.81
      },
      "BetMGM": {
       "best_bet": "Iowa ML",
@@ -14632,9 +13554,9 @@
      },
      "theScore Bet": {
       "best_bet": "Iowa ML",
-      "price": 300,
+      "price": 320,
       "book": "theScore Bet",
-      "edge": -0.94
+      "edge": 0.26
      }
     },
     "spread": -9.5,
@@ -14661,8 +13583,8 @@
     "rest_text": "ND +21",
     "travel_sort": null,
     "travel_text": "N/A",
-    "move_sort": 0.0,
-    "move_text": "None",
+    "move_sort": -0.5,
+    "move_text": "-0.5",
     "metrics": [
      {
       "label": "Offensive EPA per play",
@@ -14756,7 +13678,7 @@
       "label": "Explosive rush rate",
       "col": null,
       "group": "Efficiency",
-      "away": "9.3% (71)",
+      "away": "9.3% (72)",
       "home": "10.2% (55)",
       "diff": 0.0088
      },
@@ -14804,7 +13726,7 @@
       "label": "Red-zone TD rate",
       "col": "Red zone",
       "group": "Trenches",
-      "away": "57.9% (84)",
+      "away": "57.9% (85)",
       "home": "70.6% (22)",
       "diff": 0.127
      },
@@ -14812,8 +13734,8 @@
       "label": "Red-zone TD rate allowed",
       "col": null,
       "group": "Trenches",
-      "away": "42.4% (4)",
-      "home": "51.5% (26)",
+      "away": "42.4% (5)",
+      "home": "51.5% (27)",
       "diff": 0.091
      },
      {
@@ -15200,7 +14122,7 @@
       "label": "Success rate allowed",
       "col": null,
       "group": "Efficiency",
-      "away": "42.5% (59)",
+      "away": "42.5% (58)",
       "home": "39.8% (19)",
       "diff": -0.0264
      },
@@ -15233,7 +14155,7 @@
       "col": null,
       "group": "Efficiency",
       "away": "45.4% (39)",
-      "home": "47.2% (22)",
+      "home": "47.2% (21)",
       "diff": 0.0179
      },
      {
@@ -15304,7 +14226,7 @@
       "label": "Red-zone TD rate",
       "col": "Red zone",
       "group": "Trenches",
-      "away": "66.7% (34)",
+      "away": "66.7% (33)",
       "home": "76.7% (9)",
       "diff": 0.1
      },
@@ -15313,7 +14235,7 @@
       "col": null,
       "group": "Trenches",
       "away": "55.6% (47)",
-      "home": "66.7% (110)",
+      "home": "66.7% (106)",
       "diff": 0.1111
      },
      {
@@ -15353,7 +14275,7 @@
       "col": null,
       "group": "Context",
       "away": "0.7% (11)",
-      "home": "1.4% (92)",
+      "home": "1.4% (91)",
       "diff": 0.0076
      },
      {
@@ -15613,33 +14535,33 @@
       "edge": 2.01
      },
      "BetRivers": {
-      "best_bet": "Wake Forest +3",
-      "price": -103,
+      "best_bet": "Wake Forest ML",
+      "price": 150,
       "book": "BetRivers",
-      "edge": 1.77
+      "edge": 0.7
      },
      "BetMGM": {
-      "best_bet": "Wake Forest +3",
+      "best_bet": "Under 50.5",
       "price": -102,
       "book": "BetMGM",
-      "edge": 2.01
+      "edge": 1.0
      },
      "theScore Bet": {
-      "best_bet": "Under 50.5",
-      "price": -105,
+      "best_bet": "Wake Forest ML",
+      "price": 145,
       "book": "theScore Bet",
-      "edge": 0.27
+      "edge": -0.11
      },
      "Hard Rock Bet": {
-      "best_bet": "Under 51.5",
-      "price": -110,
+      "best_bet": "Wake Forest ML",
+      "price": 150,
       "book": "Hard Rock Bet",
-      "edge": 1.61
+      "edge": 0.7
      }
     },
     "spread": 3.5,
     "model_spread": -0.941,
-    "total": 51.5,
+    "total": 50.5,
     "model_total": 46.836,
     "market_margin": -2.628,
     "model_margin": 0.941,
@@ -15661,8 +14583,8 @@
     "rest_text": "WAKE +14",
     "travel_sort": null,
     "travel_text": "N/A",
-    "move_sort": 0.2,
-    "move_text": "+0.2",
+    "move_sort": 0.5,
+    "move_text": "+0.5",
     "metrics": [
      {
       "label": "Offensive EPA per play",
@@ -15748,8 +14670,8 @@
       "label": "Explosive pass rate",
       "col": null,
       "group": "Efficiency",
-      "away": "9.6% (74)",
-      "home": "14.3% (6)",
+      "away": "9.6% (75)",
+      "home": "14.3% (7)",
       "diff": 0.0472
      },
      {
@@ -15804,7 +14726,7 @@
       "label": "Red-zone TD rate",
       "col": "Red zone",
       "group": "Trenches",
-      "away": "62.3% (58)",
+      "away": "62.3% (59)",
       "home": "75.4% (12)",
       "diff": 0.1318
      },
@@ -15813,7 +14735,7 @@
       "col": null,
       "group": "Trenches",
       "away": "46.3% (9)",
-      "home": "52.6% (28)",
+      "home": "52.6% (29)",
       "diff": 0.0629
      },
      {
@@ -15844,7 +14766,7 @@
       "label": "Interception rate",
       "col": null,
       "group": "Context",
-      "away": "2.5% (87)",
+      "away": "2.5% (88)",
       "home": "0.6% (2)",
       "diff": -0.0197
      },
@@ -15852,7 +14774,7 @@
       "label": "Fumble rate",
       "col": null,
       "group": "Context",
-      "away": "1.3% (78)",
+      "away": "1.3% (81)",
       "home": "1.1% (57)",
       "diff": -0.0015
      },
@@ -16097,45 +15019,44 @@
    "kickoff_et": "Sat, Dec 26, 4:30 PM EST",
    "broadcast": "NFL Net",
    "venue": "Lucas Oil Stadium, Indianapolis, IN",
-   "roof": "Roof Status Unconfirmed",
+   "roof": "Indoor / Roof Closed",
    "weather": null,
    "records": "CIN 9-5, IND 4-10",
-   "spread": "Bengals -7.5 (-110)",
-   "ml": "-420",
+   "spread": "Bengals -8.5 (-115)",
+   "ml": "-510",
    "total": "53.5",
-   "movement": "Market average: spread +7 to +7.5 (home side), total 53.5 to 53.5, since Tue, Dec 22, 8:06 PM EST",
+   "movement": "Market average: spread +7 to +8.5 (home side), total 53.5 to 53.5, since Tue, Dec 22, 8:06 PM EST",
    "injuries": {
     "CIN": [
      "Chase Brown (RB) Questionable",
      "Jonathan Allen (DT) Questionable"
     ],
     "IND": [
-     "Akeem Davis-Gaither (LB) Injured Reserve",
      "Justin Walley (CB) Out",
      "CJ Allen (LB) Injured Reserve",
      "Grover Stewart (DT) Injured Reserve"
     ]
    },
-   "home_spread": 7.5,
+   "home_spread": 8.5,
    "opponent_is_fbs": true
   },
-  "preview": "Cincinnati's run blocking is the sharpest edge, with 2.94 line yards per carry (5th) against a Colts defense allowing 3.11 (30th). Joe Burrow has sore ribs but no injury designation, and running back Chase Brown (ankle) is questionable (NFL.com).",
+  "preview": "Cincinnati's run blocking is the sharpest edge, with 2.94 line yards per carry (5th) against a Colts defense allowing 3.11 (30th). Joe Burrow (ribs) has no injury designation and running back Chase Brown (ankle) is questionable after a full practice Thursday (Bengals' official site).",
   "correlation_note": "Bets 1 and 2 both lean on the Colts, and Bet 3 needs the Bengals. All three ride on one game, so do not count them as separate opinions.",
   "bets": [
    {
     "kind": "Bet 1: Game Pick",
     "game_id": "401873145",
     "commence": "2026-12-26T21:30:00Z",
-    "pick_label": "Colts +7.5",
+    "pick_label": "Colts +8.5",
     "matchup": "Cincinnati Bengals at Indianapolis Colts",
     "kickoff_et": "Sat, Dec 26, 4:30 PM EST",
     "broadcast": "NFL Net",
-    "line": "+7.5 (-110)",
+    "line": "+8.5 (-105)",
     "book": "FanDuel",
-    "sharp_line": "+7.5 (Pinnacle)",
-    "consensus_line": "+7.5 (median of 7 books)",
-    "model_edge_pct": -1.1,
-    "win_prob": 0.5128,
+    "sharp_line": "+9.5 (Pinnacle)",
+    "consensus_line": "+8.5 (median of 7 books)",
+    "model_edge_pct": 2.64,
+    "win_prob": 0.5385,
     "supporting_metrics": [
      "EPA per rush: Colts offense +0.004 (9th) vs. Bengals defense -0.027 (21st)",
      "Explosive-play rate: Colts offense 7.8% (22nd) vs. Bengals defense 9.9% (29th)",
@@ -16145,58 +15066,55 @@
     "biggest_risk": "Anthony Richardson has not been the main quarterback this season, so the team's season numbers may flatter this offense.",
     "market": "spreads",
     "side": "home",
-    "point": 7.5,
-    "price": -110,
-    "confidence": "Low",
-    "tags": [
-     "Low-Edge Lean"
-    ],
-    "sharp_or_consensus_line": "+7.5 (Pinnacle)",
+    "point": 8.5,
+    "price": -105,
+    "confidence": "Med",
+    "tags": [],
+    "sharp_or_consensus_line": "+9.5 (Pinnacle)",
     "basis": {
-     "pick_label": "Colts +8",
-     "line": "+8 (-105)",
-     "book": "BetMGM",
-     "point": 8.0,
+     "pick_label": "Colts +8.5",
+     "line": "+8.5 (-105)",
+     "book": "FanDuel",
+     "point": 8.5,
      "price": -105,
-     "model_edge_pct": 1.45,
-     "win_prob": 0.5267,
-     "confidence": "Low",
+     "model_edge_pct": 2.64,
+     "win_prob": 0.5385,
+     "confidence": "Med",
      "tags": []
-    },
-    "elsewhere": "Better value: +8 (-105) at BetMGM, edge +1.4%"
+    }
    },
    {
     "kind": "Bet 2: Pick + O/U",
-    "pick_label": "Colts +7.5 + Under 53.5",
+    "pick_label": "Colts +8.5 + Under 53.5",
     "legs": [
      {
-      "pick": "Colts +7.5",
-      "price": -110,
+      "pick": "Colts +8.5",
+      "price": -105,
       "book": "FanDuel",
       "market": "spreads",
       "side": "home",
-      "point": 7.5,
+      "point": 8.5,
       "why": "EPA per rush: Colts offense +0.004 (9th) vs. Bengals defense -0.027 (21st)",
       "basis": {
-       "pick": "Colts +8",
-       "point": 8.0,
+       "pick": "Colts +8.5",
+       "point": 8.5,
        "price": -105,
-       "book": "BetMGM"
+       "book": "FanDuel"
       }
      },
      {
       "pick": "Under 53.5",
-      "price": -104,
+      "price": -114,
       "book": "FanDuel",
       "market": "totals",
       "side": "under",
       "point": 53.5,
       "why": "Model total 45.6 against a market total of 53.5",
       "basis": {
-       "pick": "Under 54",
-       "point": 54.0,
-       "price": -110,
-       "book": "BetMGM"
+       "pick": "Under 53.5",
+       "point": 53.5,
+       "price": -104,
+       "book": "DraftKings"
       }
      }
     ],
@@ -16205,237 +15123,72 @@
    },
    {
     "kind": "Bet 3: 3-Leg Plus-Money SGP",
-    "pick_label": "Bengals ML + Laquon Treadwell under 29.5 receiving yards + Seth McGowan over 23.5 rushing yards",
+    "pick_label": "Bengals ML + Seth McGowan over 21.5 rushing yards + Laquon Treadwell under 29.5 receiving yards",
     "legs": [
      {
       "pick": "Bengals ML",
-      "price": -420,
-      "book": "FanDuel",
+      "price": null,
+      "book": "Pending Book Release",
       "market": "h2h",
-      "edge": -6.44,
-      "why": "Line yards per carry: Bengals offense 2.94 (5th) vs. Colts defense 3.11 (30th)",
+      "edge": null,
+      "why": "No moneyline is posted yet.",
       "category": "side",
       "basis": {
        "pick": "Bengals ML",
-       "price": -385,
-       "book": "BetRivers",
-       "edge": -5.05
+       "price": null,
+       "book": "Pending Book Release",
+       "edge": null
       }
      },
      {
-      "pick": "Laquon Treadwell under 29.5 receiving yards",
-      "price": -114,
-      "book": "FanDuel",
-      "market": "player_reception_yds",
-      "edge": null,
-      "why": "18 receiving yards a game over the last 8, 11% target share; opponent allows 1.06x the league average",
-      "category": "player_reception_yds",
-      "basis": {
-       "pick": "Laquon Treadwell under 33.5 receiving yards",
-       "price": -114,
-       "book": "BetRivers",
-       "edge": 9.2
-      }
-     },
-     {
-      "pick": "Seth McGowan over 23.5 rushing yards",
-      "price": -114,
+      "pick": "Seth McGowan over 21.5 rushing yards",
+      "price": -113,
       "book": "FanDuel",
       "market": "player_rush_yds",
       "edge": null,
       "why": "38 rushing yards a game over the last 8; opponent allows 1.11x the league average",
       "category": "player_rush_yds",
       "basis": {
-       "pick": "Seth McGowan over 21.5 rushing yards",
-       "price": -111,
-       "book": "BetMGM",
-       "edge": 9.2
+       "pick": "Seth McGowan over 24.5 rushing yards",
+       "price": 105,
+       "book": "theScore Bet",
+       "edge": 11.3
+      }
+     },
+     {
+      "pick": "Laquon Treadwell under 29.5 receiving yards",
+      "price": -113,
+      "book": "FanDuel",
+      "market": "player_reception_yds",
+      "edge": null,
+      "why": "18 receiving yards a game over the last 8, 11% target share; opponent allows 1.06x the league average",
+      "category": "player_reception_yds",
+      "basis": {
+       "pick": "Laquon Treadwell under 31.5 receiving yards",
+       "price": -112,
+       "book": "BetRivers",
+       "edge": 8.2
       }
      }
     ],
     "sgp_label": "SGP — Verify live book quote & eligibility",
     "correlation": "mild",
-    "clears_haircut": true,
-    "target_note": "These legs tend to hit together, so the book will shorten the price. The separate prices leave room for that and still target better than +100."
+    "clears_haircut": null,
+    "target_note": "These legs tend to hit together, so the book will shorten the price. It targets better than +100, so check the quote once every leg is posted."
    }
   ],
   "off": null
  },
  "bears": {
-  "playing": true,
-  "game_id": "401873141",
-  "commence": "2026-12-25T18:00:00Z",
-  "header": {
-   "opponent": "Green Bay Packers",
-   "matchup": "Green Bay Packers at Chicago Bears",
-   "kickoff_et": "Fri, Dec 25, 1:00 PM EST",
-   "broadcast": "Netflix",
-   "venue": "Soldier Field, Chicago, IL",
-   "roof": "Outdoor",
-   "weather": {
-    "temp_f": 30,
-    "wind_mph": 20,
-    "gust_mph": null,
-    "precip_pct": 0,
-    "precip_in": null,
-    "source": "National Weather Service"
-   },
-   "records": "GB 8-6, CHI 11-3",
-   "spread": "Bears -3.5 (+100)",
-   "ml": "-172",
-   "total": "47.5",
-   "movement": "Market average: spread -3.5 to -3.5 (home side), total 48.5 to 48, since Wed, Dec 23, 7:06 AM EST",
-   "injuries": {
-    "GB": [
-     "Tucker Kraft (TE) Injured Reserve",
-     "Brandon Cisse (CB) Out",
-     "Karl Brooks (DT) Injured Reserve"
-    ],
-    "CHI": [
-     "Kyler Gordon (CB) Out"
-    ]
-   },
-   "home_spread": -3.5,
-   "opponent_is_fbs": true
-  },
-  "preview": "Chicago's third-down offense is the sharpest edge, converting 45.9% (6th) against a Packers defense that allows 47.7% (28th). Tight end Colston Loveland is set to return and safety Dillon Thieneman cleared the concussion protocol, but corner Kyler Gordon is out (NFL.com), with about 20 mph wind in the forecast.",
-  "correlation_note": "Bets 1, 2 and 3 all lean on the Bears, so they will tend to win or lose together. Treat them as one opinion, not three.",
-  "bets": [
-   {
-    "kind": "Bet 1: Game Pick",
-    "game_id": "401873141",
-    "commence": "2026-12-25T18:00:00Z",
-    "pick_label": "Bears ML",
-    "matchup": "Green Bay Packers at Chicago Bears",
-    "kickoff_et": "Fri, Dec 25, 1:00 PM EST",
-    "broadcast": "Netflix",
-    "line": "ML (-172)",
-    "book": "FanDuel",
-    "sharp_line": "-185 (Pinnacle)",
-    "consensus_line": "63.2% no-vig",
-    "model_edge_pct": 0.17,
-    "win_prob": 0.634,
-    "supporting_metrics": [
-     "Third-down conversion rate: Bears offense 45.9% (6th) vs. Packers defense 47.7% (28th)",
-     "Havoc rate: Bears defense 16.0% (8th) vs. Packers offense 16.9% (28th)",
-     "Success rate: Bears offense 46.2% (9th) vs. Packers defense 46.1% (23rd)"
-    ],
-    "analyst_pulse": "The Athletic Football Show: The Bears clinch a playoff spot with a win over the Packers.",
-    "biggest_risk": "Packers offense has the edge in explosive-play rate (9.5%, 5th, against 9.0%, 22nd), and division games run closer than the numbers.",
-    "market": "h2h",
-    "side": "home",
-    "point": null,
-    "price": -172,
-    "confidence": "Low",
-    "tags": [],
-    "sharp_or_consensus_line": "-185 (Pinnacle)",
-    "basis": {
-     "pick_label": "Bears ML",
-     "line": "ML (-172)",
-     "book": "FanDuel",
-     "point": null,
-     "price": -172,
-     "model_edge_pct": 0.17,
-     "win_prob": 0.634,
-     "confidence": "Low",
-     "tags": []
-    }
-   },
-   {
-    "kind": "Bet 2: Pick + O/U",
-    "pick_label": "Bears ML + Over 47.5",
-    "legs": [
-     {
-      "pick": "Bears ML",
-      "price": -172,
-      "book": "FanDuel",
-      "market": "h2h",
-      "side": "home",
-      "point": null,
-      "why": "Third-down conversion rate: Bears offense 45.9% (6th) vs. Packers defense 47.7% (28th)",
-      "basis": {
-       "pick": "Bears ML",
-       "point": null,
-       "price": -172,
-       "book": "FanDuel"
-      }
-     },
-     {
-      "pick": "Over 47.5",
-      "price": -115,
-      "book": "FanDuel",
-      "market": "totals",
-      "side": "over",
-      "point": 47.5,
-      "why": "Model total 47.3 against a market total of 48",
-      "basis": {
-       "pick": "Over 47.5",
-       "point": 47.5,
-       "price": -114,
-       "book": "DraftKings"
-      }
-     }
-    ],
-    "sgp_label": "SGP — Verify live book quote & eligibility",
-    "logic": "A favorite covering usually means its offense scored freely."
-   },
-   {
-    "kind": "Bet 3: 3-Leg Plus-Money SGP",
-    "pick_label": "Bears ML + Zavion Thomas over 6.5 receiving yards + Chris Brooks over 6.5 rushing yards",
-    "legs": [
-     {
-      "pick": "Bears ML",
-      "price": -172,
-      "book": "FanDuel",
-      "market": "h2h",
-      "edge": 0.17,
-      "why": "Third-down conversion rate: Bears offense 45.9% (6th) vs. Packers defense 47.7% (28th)",
-      "category": "side",
-      "basis": {
-       "pick": "Bears ML",
-       "price": -172,
-       "book": "FanDuel",
-       "edge": 0.17
-      }
-     },
-     {
-      "pick": "Zavion Thomas over 6.5 receiving yards",
-      "price": -113,
-      "book": "FanDuel",
-      "market": "player_reception_yds",
-      "edge": null,
-      "why": "19 receiving yards a game over the last 8, 7% target share; opponent allows 0.89x the league average",
-      "category": "player_reception_yds",
-      "basis": {
-       "pick": "Zavion Thomas over 6.5 receiving yards",
-       "price": -113,
-       "book": "FanDuel",
-       "edge": 6.5
-      }
-     },
-     {
-      "pick": "Chris Brooks over 6.5 rushing yards",
-      "price": -102,
-      "book": "FanDuel",
-      "market": "player_rush_yds",
-      "edge": null,
-      "why": "11 rushing yards a game over the last 8; opponent allows 0.98x the league average",
-      "category": "player_rush_yds",
-      "basis": {
-       "pick": "Chris Brooks over 6.5 rushing yards",
-       "price": -102,
-       "book": "FanDuel",
-       "edge": 4.5
-      }
-     }
-    ],
-    "sgp_label": "SGP — Verify live book quote & eligibility",
-    "correlation": "mild",
-    "clears_haircut": true,
-    "target_note": "These legs tend to hit together, so the book will shorten the price. The separate prices leave room for that and still target better than +100."
-   }
-  ],
-  "off": null
+  "playing": false,
+  "off": {
+   "reason": "Played Earlier This Week",
+   "last": "Final: GB 19, CHI 21 (Fri, Dec 25, 1:00 PM EST)",
+   "record": "12-3",
+   "box": "Last game offense: GB 297 yards, 2 interceptions thrown; CHI 232 yards, 0 interceptions thrown.",
+   "next": "DET at CHI, Sun, Jan 3, 4:25 PM EST, Fox",
+   "next_commence": "2027-01-03T21:25:00Z"
+  }
  },
  "ohio_state": {
   "playing": false,
@@ -16574,32 +15327,50 @@
   }
  },
  "alerts": [
-  "Bears: TE Colston Loveland is set to return after missing three weeks and S Dillon Thieneman cleared the concussion protocol. CB Kyler Gordon and S Elijah Hicks are out (NFL.com).",
-  "Packers: CBs Brandon Cisse and Kamal Hadden are out. RB Josh Jacobs and WR Christian Watson have no injury designation (NFL.com).",
-  "Soldier Field forecast at kickoff: 30 degrees with 20 mph wind (National Weather Service).",
-  "Broncos LB Alex Singleton and OLB Jonathon Cooper are out. Bills OLB Gregory Rousseau is questionable (NFL.com).",
-  "Rams WR Davante Adams is out and OLB Myles Garrett is questionable. Seahawks RB Zach Charbonnet is out (NFL.com).",
-  "Bengals QB Joe Burrow (ribs) has no injury designation and RB Chase Brown (ankle) is questionable. Colts CB Justin Walley is out (NFL.com).",
-  "Jaguars QB Trevor Lawrence cleared the concussion protocol and will start Sunday (NFL.com).",
-  "Lions WR Amon-Ra St. Brown has a broken rib, and his status for Monday is not settled (NFL.com).",
-  "East Carolina QB Emory Williams left the team and Mitch Griffis will start (Sports Betting Dime).",
-  "James Madison QB Camden Coleman plans to enter the portal after the bowl, and his role Saturday is Unconfirmed (Sportsbook Review)."
+  "Bengals QB Joe Burrow (ribs) has no injury designation. RB Chase Brown (ankle) and WR Colbie Young (ribs) are questionable, and LB Oren Burks came off injured reserve but is questionable (Bengals' official site).",
+  "Bengals tab, Bet 3: the Bengals moneyline is posted, at -510 on FanDuel. The card says it is not posted because that price is too steep for the leg, so treat the first leg as unpriced.",
+  "The roof at Lucas Oil Stadium will be closed (Fox59).",
+  "Falcons RB Bijan Robinson and WR Drake London are out Sunday (ESPN injury report).",
+  "49ers WRs Mike Evans and Deebo Samuel, CB Deommodore Lenoir and G Dominick Puni are out Sunday (NFL.com).",
+  "Patriots QB Tommy DeVito (chest) is questionable but expected to start Sunday (ESPN injury report).",
+  "Lions WR Amon-Ra St. Brown (ribs) is questionable for Monday (ESPN injury report).",
+  "Raiders DE Maxx Crosby (shoulder) is questionable for Sunday (NFL.com).",
+  "Virginia has six opt-outs for today's Pinstripe Bowl (Sports Betting Dime).",
+  "James Madison QB JC Evans is expected to lead the offense, and Camden Coleman's role is Unconfirmed (Yahoo Sports).",
+  "SMU QB Kevin Jennings (ankle) is undecided for the Sun Bowl on Thursday (Sports Betting Dime)."
  ],
  "scorecard": {
   "nfl": {
-   "graded": 0,
-   "note": "1 picks are waiting on results.",
-   "w": 0,
+   "graded": 1,
+   "note": "",
+   "w": 1,
    "l": 0,
    "p": 0,
-   "units": 0,
-   "clv": null,
-   "by_card": [],
-   "recent": []
+   "units": 0.58,
+   "clv": -1.85,
+   "by_card": [
+    {
+     "card": "Bet 1: Game Pick",
+     "w": 1,
+     "l": 0,
+     "p": 0,
+     "units": 0.58,
+     "clv": -1.85
+    }
+   ],
+   "recent": [
+    {
+     "date": "2026-12-25",
+     "card": "Bet 1: Game Pick",
+     "pick": "Bears ML",
+     "result": "W",
+     "units": 0.58
+    }
+   ]
   },
   "cfb": {
    "graded": 0,
-   "note": "1 picks are waiting on results.",
+   "note": "Season tracking starts with the first published edition.",
    "w": 0,
    "l": 0,
    "p": 0,
@@ -16609,18 +15380,17 @@
    "recent": []
   },
   "total": {
-   "graded": 0,
-   "note": "1 picks are waiting on results.",
-   "w": 0,
+   "graded": 1,
+   "note": "",
+   "w": 1,
    "l": 0,
    "p": 0,
-   "units": 0,
-   "clv": null
+   "units": 0.58,
+   "clv": -1.85
   }
  },
  "audit": {
   "fallbacks": [
-   "Roof not confirmed: Cincinnati Bengals at Indianapolis Colts",
    "Roof not confirmed: Tampa Bay Buccaneers at Atlanta Falcons",
    "Roof not confirmed: Jacksonville Jaguars at Dallas Cowboys",
    "Roof not confirmed: #7 Miami vs. #2 Utah",
@@ -16656,62 +15426,58 @@
    "theScore Bet"
   ],
   "odds_credits": {
-   "remaining": 219,
-   "used": 281,
+   "remaining": 192,
+   "used": 308,
    "last": 6
   },
   "feeds": {
    "espn_cfb": {
     "source": "ESPN scoreboard",
-    "fetched_at": "2026-12-25T14:08:08Z"
+    "fetched_at": "2026-12-26T13:28:21Z"
    },
    "espn_fpi": {
     "source": "ESPN FPI",
-    "fetched_at": "2026-12-25T14:08:09Z"
+    "fetched_at": "2026-12-26T13:28:22Z"
    },
    "espn_nfl": {
     "source": "ESPN scoreboard",
-    "fetched_at": "2026-12-25T14:08:04Z"
+    "fetched_at": "2026-12-26T13:28:17Z"
    },
    "espn_osu": {
     "source": "ESPN team schedule",
-    "fetched_at": "2026-12-25T14:08:08Z"
+    "fetched_at": "2026-12-26T13:28:21Z"
    },
    "espn_sp": {
     "source": "ESPN SP+ (Dec 20)",
-    "fetched_at": "2026-12-25T14:08:57Z"
+    "fetched_at": "2026-12-26T13:29:21Z"
    },
    "fei": {
     "source": "BCF Toys",
-    "fetched_at": "2026-12-25T14:08:10Z"
+    "fetched_at": "2026-12-26T13:28:23Z"
    },
    "injuries_nfl": {
     "source": "ESPN injury report",
-    "fetched_at": "2026-12-25T14:08:09Z"
+    "fetched_at": "2026-12-26T13:28:22Z"
    },
    "odds_cfb": {
     "source": "The Odds API",
-    "fetched_at": "2026-12-25T14:08:00Z"
+    "fetched_at": "2026-12-26T13:28:13Z"
    },
    "odds_credits": {
     "source": "The Odds API",
-    "fetched_at": "2026-12-25T14:08:13Z"
+    "fetched_at": "2026-12-26T13:28:26Z"
    },
    "odds_nfl": {
     "source": "The Odds API",
-    "fetched_at": "2026-12-25T14:07:59Z"
+    "fetched_at": "2026-12-26T13:28:13Z"
    },
    "podcast_raw": {
     "source": "Podcast RSS",
-    "fetched_at": "2026-12-25T14:08:13Z"
-   },
-   "props_chi": {
-    "source": "The Odds API",
-    "fetched_at": "2026-12-25T14:08:13Z"
+    "fetched_at": "2026-12-26T13:28:26Z"
    },
    "props_cin": {
     "source": "The Odds API",
-    "fetched_at": "2026-12-25T14:08:13Z"
+    "fetched_at": "2026-12-26T13:28:26Z"
    }
   },
   "failed_feeds": {
@@ -16727,16 +15493,15 @@
    "cfbd_havoc": "RuntimeError: CFBD_API_KEY is not set",
    "cfbd_returning": "RuntimeError: CFBD_API_KEY is not set",
    "cfbd_lines": "RuntimeError: CFBD_API_KEY is not set",
-   "wx_401873156": "RuntimeError: Open-Meteo: HTTP Error 429: Too Many Requests; National Weather Service: kickoff is beyond the forecast range",
    "wx_401874321": "RuntimeError: Open-Meteo: HTTP Error 429: Too Many Requests; National Weather Service: kickoff is beyond the forecast range"
   },
   "data_versions": {
-   "nfl_games.csv": "Fri, 25 Dec 2026 14:06:13 GMT",
-   "nfl_pbp_2026.parquet": "Fri, 25 Dec 2026 10:01:25 GMT",
+   "nfl_games.csv": "Sat, 26 Dec 2026 13:16:05 GMT",
+   "nfl_pbp_2026.parquet": "Sat, 26 Dec 2026 10:01:22 GMT",
    "nfl_pbp_2025.parquet": "Thu, 17 Dec 2026 17:03:17 GMT",
-   "nfl_snaps.csv": "Fri, 25 Dec 2026 12:01:09 GMT",
-   "nfl_players.csv": "Fri, 25 Dec 2026 10:02:26 GMT",
-   "cfb_pbp_2026.parquet": "Fri, 25 Dec 2026 12:16:34 GMT"
+   "nfl_snaps.csv": "Sat, 26 Dec 2026 12:01:16 GMT",
+   "nfl_players.csv": "Sat, 26 Dec 2026 10:02:14 GMT",
+   "cfb_pbp_2026.parquet": "Sat, 26 Dec 2026 11:40:14 GMT"
   }
  }
 }
