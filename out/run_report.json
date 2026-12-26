@@ -1,9 +1,9 @@
 {
  "all_passed": true,
  "gmail_draft_status": "ready_to_send",
- "validated_at_utc": "2026-12-25T14:09:23Z",
- "run_timestamp_utc": "2026-12-25T14:09:18Z",
- "slate_start_utc": "2026-12-25T14:09:18Z",
+ "validated_at_utc": "2026-12-26T13:30:48Z",
+ "run_timestamp_utc": "2026-12-26T13:30:46Z",
+ "slate_start_utc": "2026-12-26T13:30:46Z",
  "slate_end_utc": {
   "nfl": "2026-12-29T05:00:00Z",
   "cfb": "2027-01-02T04:59:00Z"
@@ -15,13 +15,13 @@
  "prop_mode": "ohio_legal",
  "preview": false,
  "dashboard_url": "https://akerth-27.github.io/saturday-football/",
- "odds_captured_utc": "2026-12-25T14:07:59Z",
- "weather_captured_utc": "2026-12-25T14:08:14Z",
+ "odds_captured_utc": "2026-12-26T13:28:13Z",
+ "weather_captured_utc": "2026-12-26T13:28:27Z",
  "email_mode": "auto_send",
- "email_bytes": 3540,
+ "email_bytes": 3559,
  "odds_credits": {
-  "remaining": 219,
-  "used": 281,
+  "remaining": 192,
+  "used": 308,
   "last": 6
  },
  "books_sampled": [
@@ -35,7 +35,6 @@
   "theScore Bet"
  ],
  "fallbacks_triggered": [
-  "Roof not confirmed: Cincinnati Bengals at Indianapolis Colts",
   "Roof not confirmed: Tampa Bay Buccaneers at Atlanta Falcons",
   "Roof not confirmed: Jacksonville Jaguars at Dallas Cowboys",
   "Roof not confirmed: #7 Miami vs. #2 Utah",
@@ -63,55 +62,51 @@
  "feeds": {
   "espn_cfb": {
    "source": "ESPN scoreboard",
-   "fetched_at": "2026-12-25T14:08:08Z"
+   "fetched_at": "2026-12-26T13:28:21Z"
   },
   "espn_fpi": {
    "source": "ESPN FPI",
-   "fetched_at": "2026-12-25T14:08:09Z"
+   "fetched_at": "2026-12-26T13:28:22Z"
   },
   "espn_nfl": {
    "source": "ESPN scoreboard",
-   "fetched_at": "2026-12-25T14:08:04Z"
+   "fetched_at": "2026-12-26T13:28:17Z"
   },
   "espn_osu": {
    "source": "ESPN team schedule",
-   "fetched_at": "2026-12-25T14:08:08Z"
+   "fetched_at": "2026-12-26T13:28:21Z"
   },
   "espn_sp": {
    "source": "ESPN SP+ (Dec 20)",
-   "fetched_at": "2026-12-25T14:08:57Z"
+   "fetched_at": "2026-12-26T13:29:21Z"
   },
   "fei": {
    "source": "BCF Toys",
-   "fetched_at": "2026-12-25T14:08:10Z"
+   "fetched_at": "2026-12-26T13:28:23Z"
   },
   "injuries_nfl": {
    "source": "ESPN injury report",
-   "fetched_at": "2026-12-25T14:08:09Z"
+   "fetched_at": "2026-12-26T13:28:22Z"
   },
   "odds_cfb": {
    "source": "The Odds API",
-   "fetched_at": "2026-12-25T14:08:00Z"
+   "fetched_at": "2026-12-26T13:28:13Z"
   },
   "odds_credits": {
    "source": "The Odds API",
-   "fetched_at": "2026-12-25T14:08:13Z"
+   "fetched_at": "2026-12-26T13:28:26Z"
   },
   "odds_nfl": {
    "source": "The Odds API",
-   "fetched_at": "2026-12-25T14:07:59Z"
+   "fetched_at": "2026-12-26T13:28:13Z"
   },
   "podcast_raw": {
    "source": "Podcast RSS",
-   "fetched_at": "2026-12-25T14:08:13Z"
-  },
-  "props_chi": {
-   "source": "The Odds API",
-   "fetched_at": "2026-12-25T14:08:13Z"
+   "fetched_at": "2026-12-26T13:28:26Z"
   },
   "props_cin": {
    "source": "The Odds API",
-   "fetched_at": "2026-12-25T14:08:13Z"
+   "fetched_at": "2026-12-26T13:28:26Z"
   }
  },
  "failed_feeds": {
@@ -127,16 +122,15 @@
   "cfbd_havoc": "RuntimeError: CFBD_API_KEY is not set",
   "cfbd_returning": "RuntimeError: CFBD_API_KEY is not set",
   "cfbd_lines": "RuntimeError: CFBD_API_KEY is not set",
-  "wx_401873156": "RuntimeError: Open-Meteo: HTTP Error 429: Too Many Requests; National Weather Service: kickoff is beyond the forecast range",
   "wx_401874321": "RuntimeError: Open-Meteo: HTTP Error 429: Too Many Requests; National Weather Service: kickoff is beyond the forecast range"
  },
  "data_versions": {
-  "nfl_games.csv": "Fri, 25 Dec 2026 14:06:13 GMT",
-  "nfl_pbp_2026.parquet": "Fri, 25 Dec 2026 10:01:25 GMT",
+  "nfl_games.csv": "Sat, 26 Dec 2026 13:16:05 GMT",
+  "nfl_pbp_2026.parquet": "Sat, 26 Dec 2026 10:01:22 GMT",
   "nfl_pbp_2025.parquet": "Thu, 17 Dec 2026 17:03:17 GMT",
-  "nfl_snaps.csv": "Fri, 25 Dec 2026 12:01:09 GMT",
-  "nfl_players.csv": "Fri, 25 Dec 2026 10:02:26 GMT",
-  "cfb_pbp_2026.parquet": "Fri, 25 Dec 2026 12:16:34 GMT"
+  "nfl_snaps.csv": "Sat, 26 Dec 2026 12:01:16 GMT",
+  "nfl_players.csv": "Sat, 26 Dec 2026 10:02:14 GMT",
+  "cfb_pbp_2026.parquet": "Sat, 26 Dec 2026 11:40:14 GMT"
  },
  "warnings": [],
  "checks": {

@@ -1,11 +1,13 @@
 {
  "_help": "roofs: {espn_game_id: open|closed}. qb: {nflverse_team: {id: gsis_id, name, note}} for a confirmed starter. roster: one entry per college team that someone has checked this week. Flags: qb_out, backup_qb_out, head_coach_change (add internal_promotion: true if a longtime coordinator on staff took over), coordinator_change, multiple_opt_outs (3 or more non-quarterback starters), unconfirmed. A team with no entry shows as Not checked. ohio_state.status: opted_out or empty. ohio_state.prop_targets: player names, used only when prop_mode is national_fun.",
- "roofs": {},
+ "roofs": {
+  "401873145": "closed"
+ },
  "qb": {
   "CIN": {
    "id": "00-0036442",
    "name": "Joe Burrow",
-   "note": "Limited Thursday with sore ribs but has no injury designation; Zac Taylor says he will play (NFL.com)"
+   "note": "Limited Thursday with sore ribs but has no injury designation (Bengals' official site)"
   },
   "ARI": {
    "id": "00-0041561",
@@ -23,11 +25,12 @@
    "note": "Cleared the concussion protocol and will start (NFL.com)"
   }
  },
- "roster_checked_on": "2026-12-25",
+ "roster_checked_on": "2026-12-26",
  "roster": {
   "Virginia": {
-   "note": "S Keke Adams and DL Kervins Choute are suspended for the first half; DL Cazeem Moore ineligible; OL Noah Josey plans to play",
-   "source": "Sports Betting Dime, Sportsbook Review"
+   "note": "Six opt-outs: S Keke Adams, CB Jam Jackson, RBs Peyton Lewis and Noah Vaughn, DBs Jalen McNair and Ja'Maric Morris; DL Kervins Choute is suspended for the first half; OL Noah Josey plans to play",
+   "source": "Sports Betting Dime",
+   "multiple_opt_outs": true
   },
   "Northwestern": {
    "coordinator_change": true,
@@ -36,8 +39,8 @@
    "source": "Sports Betting Dime, Sportsbook Review"
   },
   "James Madison": {
-   "note": "QB Camden Coleman plans to transfer after the bowl and his role is not settled (Unconfirmed); WR Michael Scott in the portal; LT DJ Fox out for the season",
-   "source": "RotoWire, Action Network, Sportsbook Review",
+   "note": "JC Evans is expected at QB; Camden Coleman plans to transfer after the bowl but could also play (Unconfirmed); RB George Pettaway out; WR Michael Scott in the portal; LT DJ Fox out for the season",
+   "source": "Yahoo Sports, RotoWire, Action Network",
    "unconfirmed": true
   },
   "Pittsburgh": {
@@ -49,9 +52,10 @@
   },
   "Illinois": {
    "qb_out": true,
-   "note": "QB Katin Houser out (hand); WR Collin Dixon, S Matthew Bailey and CB Xavier Scott opted out; G Brandon Hansen and DE Will Holmes out over transfers",
+   "note": "QB Katin Houser out (hand); WR Collin Dixon, S Matthew Bailey and CB Xavier Scott opted out; G Brandon Hansen and DE Will Holmes out over transfers; backup QB Michael Clayton II out over a transfer",
    "source": "Action Network, Sports Betting Dime",
-   "multiple_opt_outs": true
+   "multiple_opt_outs": true,
+   "backup_qb_out": true
   },
   "North Carolina": {
    "coordinator_change": true,
@@ -77,7 +81,7 @@
    "source": "Action Network, Sports Betting Dime"
   },
   "UCF": {
-   "note": "CB Antione Jackson in the portal, EDGE Isaiah Nixon out; starting QB not named",
+   "note": "CB Antione Jackson in the portal, EDGE Isaiah Nixon and RG Owen Spell out; starting QB not named",
    "source": "Action Network, Sports Betting Dime"
   },
   "Army": {
@@ -87,7 +91,7 @@
   },
   "Virginia Tech": {
    "coordinator_change": true,
-   "note": "DT Kemari Copeland opted out, WR Ayden Greene in the portal; safeties coach Anthony Midget calls the defense",
+   "note": "DT Kemari Copeland opted out, WR Ayden Greene in the portal, DB Jaquez White suspended for the first half; safeties coach Anthony Midget calls the defense",
    "source": "Sports Betting Dime, Sportsbook Review"
   },
   "Duke": {
@@ -117,7 +121,7 @@
   },
   "Clemson": {
    "qb_out": true,
-   "note": "QB Tait Reynolds out for the season; CB Ashton Hampton and EDGE Will Heldt opted out; LT Brayden Jacobs out after surgery; DE London Merritt and DT Kourtney Kelly suspended for the first half",
+   "note": "QB Tait Reynolds out for the season; CB Ashton Hampton and EDGE Will Heldt opted out; LT Brayden Jacobs out after surgery; DE London Merritt and DT Kourtney Kelly suspended for the first half; QB Christopher Vizzina's status is open",
    "source": "Sports Betting Dime, Sportsbook Review"
   },
   "Houston": {
