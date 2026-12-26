@@ -1,37 +1,61 @@
 {
- "for_slate": "2026-12-25",
+ "for_slate": "2026-12-26",
  "nfl": {
-  "lead": "Christmas brings three NFL games with playoff stakes, starting with the 8-6 Packers at the 11-3 Bears at 1:00 PM ET on Netflix. The 12-2 Bills visit the 11-3 Broncos at 4:30 PM ET, and the 8-6 Rams play at 9-5 Seattle at 8:15 PM ET. Expect about 30 degrees and 20 mph wind at Soldier Field.",
+  "lead": "Two games tonight open the rest of Week 16: the 9-5 Bengals at the 4-10 Colts at 4:30 PM ET, then the Commanders at the 10-4 Vikings at 8:00 PM ET, both on NFL Network. Minnesota can clinch a playoff berth with a win (Field Level Media). Both are indoors, and no outdoor game this weekend has more than a light breeze in the forecast.",
   "highlights": [
-   {"title": "Marquee games to watch", "text": "Bills at Broncos, today 4:30 PM ET on Netflix: Denver can clinch a playoff berth with a win, and Buffalo can lock up the top AFC seed with a win and a Jaguars loss or tie (CBS Sports). 49ers (13-1) at Chiefs (9-5), Sunday 4:25 PM ET on CBS. Giants (8-5-1) at Lions (11-3), Monday 8:15 PM ET on ESPN and ABC."},
-   {"title": "Injuries and QB watch", "text": "Trevor Lawrence cleared the concussion protocol and starts for Jacksonville (NFL.com). Broncos linebacker Alex Singleton is out after an ankle procedure, and Rams receiver Davante Adams is out tonight (NFL.com). Will Howard is expected to start for Pittsburgh (NFL Network), and Patriots quarterback Tommy DeVito was limited again Thursday (NFL.com)."},
-   {"title": "Weather, rest and sharp spots", "text": "Chicago has the only forecast of the weekend with 20 mph wind. The 49ers have four extra days of rest and the Chargers have three, and both travel east. The Jets have drawn a point of market support against New England since tracking began. Roofs in Indianapolis, Atlanta and Dallas are not confirmed yet."},
-   {"title": "Bengals and Bears", "text": "Chicago is favored by 3.5 at FanDuel this afternoon and clinches a playoff spot with a win or a tie (CBS Sports). Cincinnati is a 7.5-point favorite in Indianapolis on Saturday at 4:30 PM ET. Each team has its own tab."}
+   {
+    "title": "Marquee games to watch",
+    "text": "49ers (13-1) at Chiefs (9-5), Sunday 4:25 PM ET on CBS, is the best matchup left. Browns (8-6) at Ravens and Panthers (8-6) at Steelers (8-5-1) both kick off Sunday at 1:00 PM ET. Giants (8-5-1) at Lions (11-3) closes the week Monday at 8:15 PM ET on ESPN and ABC. On Christmas, Buffalo won 24-20 in Denver (Final)."
+   },
+   {
+    "title": "Injuries and QB watch",
+    "text": "Atlanta has ruled out running back Bijan Robinson and receiver Drake London, and Daniel Jones is set to start at quarterback (ESPN injury report). The 49ers are without receivers Mike Evans and Deebo Samuel (NBC Sports Bay Area). Patriots quarterback Tommy DeVito is questionable but expected to start against the Jets (ESPN injury report)."
+   },
+   {
+    "title": "Weather, rest and sharp spots",
+    "text": "No outdoor stadium is forecast above 5 mph of wind, though Miami has a 33% chance of rain. The 49ers have four extra days of rest and the Chargers have three. The market has moved 1.5 points toward the Bengals and a point toward the Jets since tracking began. Roofs in Atlanta and Dallas are not confirmed yet."
+   },
+   {
+    "title": "Bengals and Bears",
+    "text": "Cincinnati is an 8.5-point favorite at FanDuel in Indianapolis this afternoon. Chicago beat Green Bay 21-19 on Christmas (Final) and clinched a playoff berth (NFL.com)."
+   }
   ]
  },
  "cfb": {
-  "lead": "There are no college games in this window today. Five bowls fill Saturday from noon ET, and the playoff quarterfinals follow on Wednesday and New Year's Day. Opt-outs and portal moves matter more than season ratings this week.",
+  "lead": "Five bowls fill today, starting with Virginia and Northwestern at noon ET and ending with Minnesota and UCF at 7:30 PM ET. Each of the five has a team missing its regular quarterback (Yahoo Sports). The playoff quarterfinals follow on Wednesday and New Year's Day.",
   "highlights": [
-   {"title": "Marquee games to watch", "text": "Fiesta Bowl quarterfinal: Miami vs. Utah, Wednesday 7:30 PM ET on TNT. Cotton Bowl quarterfinal: Iowa vs. Notre Dame, New Year's Day at noon ET on TNT. Peach Bowl quarterfinal: BYU vs. Georgia at 4:00 PM ET on ABC and ESPN, then Texas vs. Wake Forest in the Rose Bowl at 8:00 PM ET on ESPN."},
-   {"title": "Roster, portal and opt-out watch", "text": "East Carolina quarterback Emory Williams left the team, so Mitch Griffis starts against South Carolina (Sports Betting Dime). Northwestern has ruled out quarterback Aidan Chiles (Sports Betting Dime). Pittsburgh, Illinois, Central Michigan and Minnesota are also without their regular quarterbacks on Saturday (Sportsbook Review)."},
-   {"title": "Weather, motivation and market moves", "text": "The Fenway Bowl could see 18 mph wind on Saturday, and Annapolis 17 mph on Monday. James Madison and South Carolina have each drawn a point of market support since tracking began. Wake Forest plays its quarterfinal under interim coach Justin Kramer (Sports Betting Dime)."},
-   {"title": "Ohio State", "text": "The Buckeyes declined a bowl. Receiver Jeremiah Smith is still undecided about the draft (Athlon Sports), and more roster news is on the Ohio State tab."}
+   {
+    "title": "Marquee games to watch",
+    "text": "The Fiesta Bowl quarterfinal sends Miami against Utah on Wednesday at 7:30 PM ET on TNT. New Year's Day has three more: Iowa and Notre Dame at noon ET on TNT, BYU and Georgia at 4:00 PM ET on ABC and ESPN, and Texas and Wake Forest at 8:00 PM ET on ESPN."
+   },
+   {
+    "title": "Roster, portal and opt-out watch",
+    "text": "Virginia has six opt-outs for the Pinstripe Bowl, and Northwestern is without quarterback Aidan Chiles (Sports Betting Dime). Illinois is missing its top two quarterbacks (Sports Betting Dime). Pitt has not named a starter between Holden Geriner and Corey Dailey (Yahoo Sports)."
+   },
+   {
+    "title": "Weather, motivation and market moves",
+    "text": "Monday's Military Bowl in Annapolis has the roughest forecast, with 21 mph wind and a 47% chance of rain. Today's bowls look calm, with no wind above 10 mph. James Madison has drawn 2.8 points of market support against Pitt since tracking began, and North Carolina has drawn one against Illinois."
+   },
+   {
+    "title": "Ohio State",
+    "text": "The Buckeyes declined a bowl. Heisman winner Jeremiah Smith has until January 13 to decide on the draft (Athlon Sports)."
+   }
   ]
  },
- "bengals_preview": "Cincinnati's run blocking is the sharpest edge, with 2.94 line yards per carry (5th) against a Colts defense allowing 3.11 (30th). Joe Burrow has sore ribs but no injury designation, and running back Chase Brown (ankle) is questionable (NFL.com).",
- "bears_preview": "Chicago's third-down offense is the sharpest edge, converting 45.9% (6th) against a Packers defense that allows 47.7% (28th). Tight end Colston Loveland is set to return and safety Dillon Thieneman cleared the concussion protocol, but corner Kyler Gordon is out (NFL.com), with about 20 mph wind in the forecast.",
+ "bengals_preview": "Cincinnati's run blocking is the sharpest edge, with 2.94 line yards per carry (5th) against a Colts defense allowing 3.11 (30th). Joe Burrow (ribs) has no injury designation and running back Chase Brown (ankle) is questionable after a full practice Thursday (Bengals' official site).",
  "alerts": [
-  "Bears: TE Colston Loveland is set to return after missing three weeks and S Dillon Thieneman cleared the concussion protocol. CB Kyler Gordon and S Elijah Hicks are out (NFL.com).",
-  "Packers: CBs Brandon Cisse and Kamal Hadden are out. RB Josh Jacobs and WR Christian Watson have no injury designation (NFL.com).",
-  "Soldier Field forecast at kickoff: 30 degrees with 20 mph wind (National Weather Service).",
-  "Broncos LB Alex Singleton and OLB Jonathon Cooper are out. Bills OLB Gregory Rousseau is questionable (NFL.com).",
-  "Rams WR Davante Adams is out and OLB Myles Garrett is questionable. Seahawks RB Zach Charbonnet is out (NFL.com).",
-  "Bengals QB Joe Burrow (ribs) has no injury designation and RB Chase Brown (ankle) is questionable. Colts CB Justin Walley is out (NFL.com).",
-  "Jaguars QB Trevor Lawrence cleared the concussion protocol and will start Sunday (NFL.com).",
-  "Lions WR Amon-Ra St. Brown has a broken rib, and his status for Monday is not settled (NFL.com).",
-  "East Carolina QB Emory Williams left the team and Mitch Griffis will start (Sports Betting Dime).",
-  "James Madison QB Camden Coleman plans to enter the portal after the bowl, and his role Saturday is Unconfirmed (Sportsbook Review)."
+  "Bengals QB Joe Burrow (ribs) has no injury designation. RB Chase Brown (ankle) and WR Colbie Young (ribs) are questionable, and LB Oren Burks came off injured reserve but is questionable (Bengals' official site).",
+  "Bengals tab, Bet 3: the Bengals moneyline is posted, at -510 on FanDuel. The card says it is not posted because that price is too steep for the leg, so treat the first leg as unpriced.",
+  "The roof at Lucas Oil Stadium will be closed (Fox59).",
+  "Falcons RB Bijan Robinson and WR Drake London are out Sunday (ESPN injury report).",
+  "49ers WRs Mike Evans and Deebo Samuel, CB Deommodore Lenoir and G Dominick Puni are out Sunday (NFL.com).",
+  "Patriots QB Tommy DeVito (chest) is questionable but expected to start Sunday (ESPN injury report).",
+  "Lions WR Amon-Ra St. Brown (ribs) is questionable for Monday (ESPN injury report).",
+  "Raiders DE Maxx Crosby (shoulder) is questionable for Sunday (NFL.com).",
+  "Virginia has six opt-outs for today's Pinstripe Bowl (Sports Betting Dime).",
+  "James Madison QB JC Evans is expected to lead the offense, and Camden Coleman's role is Unconfirmed (Yahoo Sports).",
+  "SMU QB Kevin Jennings (ankle) is undecided for the Sun Bowl on Thursday (Sports Betting Dime)."
  ],
- "email_snapshot": "The Bears host the Packers on Christmas Day and clinch a playoff spot with a win or a tie. In college, five bowls fill Saturday before the playoff quarterfinals on Wednesday and New Year's Day.",
- "preheader": "Packers at Bears, 1:00 PM ET on Netflix, plus two more Christmas games."
+ "email_snapshot": "The Bengals visit the Colts this afternoon, and the Vikings can clinch a playoff berth against the Commanders tonight. In college, five bowls fill the day before the playoff quarterfinals begin on Wednesday.",
+ "preheader": "Bengals at Colts, 4:30 PM ET on NFL Network, plus five college bowls."
 }

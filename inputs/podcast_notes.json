@@ -1,6 +1,6 @@
 {
  "_help": "Written by a reader from data/raw/podcast_raw.json, never guessed. notes: show, published_at_utc, episode_title, source_url, game, note_type (reported_fact|betting_lean), lean, key_stat_or_injury. Only key_stat_or_injury is ever shown.",
- "checked_at": "2026-12-25T13:30:00Z",
+ "checked_at": "2026-12-26T13:32:00Z",
  "feeds": {
   "The Athletic Football Show": "ok",
   "Check the Mic": "ok",
@@ -9,36 +9,5 @@
   "Andy & Ari On3": "ok",
   "The Solid Verbal": "ok"
  },
- "notes": [
-  {
-   "show": "The Athletic Football Show",
-   "published_at_utc": "2026-12-24T08:00:00Z",
-   "episode_title": "Week 16 Preview: Fighting for the playoffs, the bye, and the #1 pick",
-   "source_url": "https://shows.acast.com/the-athletic-football-show-a-show-about-the-nfl/episodes/week-16-preview-fighting-for-the-playoffs-the-bye-and-the-1",
-   "note_type": "reported_fact",
-   "lean": "",
-   "game": "Green Bay Packers at Chicago Bears",
-   "key_stat_or_injury": "The Bears clinch a playoff spot with a win over the Packers."
-  },
-  {
-   "show": "The Athletic Football Show",
-   "published_at_utc": "2026-12-24T08:00:00Z",
-   "episode_title": "Week 16 Preview: Fighting for the playoffs, the bye, and the #1 pick",
-   "source_url": "https://shows.acast.com/the-athletic-football-show-a-show-about-the-nfl/episodes/week-16-preview-fighting-for-the-playoffs-the-bye-and-the-1",
-   "note_type": "reported_fact",
-   "lean": "",
-   "game": "New York Giants at Detroit Lions",
-   "key_stat_or_injury": "The Lions clinch a playoff spot with a win over the Giants."
-  },
-  {
-   "show": "The Athletic Football Show",
-   "published_at_utc": "2026-12-24T08:00:00Z",
-   "episode_title": "Week 16 Preview: Fighting for the playoffs, the bye, and the #1 pick",
-   "source_url": "https://shows.acast.com/the-athletic-football-show-a-show-about-the-nfl/episodes/week-16-preview-fighting-for-the-playoffs-the-bye-and-the-1",
-   "note_type": "reported_fact",
-   "lean": "",
-   "game": "Buffalo Bills at Denver Broncos",
-   "key_stat_or_injury": "The winner has a much easier path to the top AFC seed."
-  }
- ]
+ "notes": []
 }
