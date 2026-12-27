@@ -1,61 +1,62 @@
 {
- "for_slate": "2026-12-26",
+ "for_slate": "2026-12-27",
  "nfl": {
-  "lead": "Two games tonight open the rest of Week 16: the 9-5 Bengals at the 4-10 Colts at 4:30 PM ET, then the Commanders at the 10-4 Vikings at 8:00 PM ET, both on NFL Network. Minnesota can clinch a playoff berth with a win (Field Level Media). Both are indoors, and no outdoor game this weekend has more than a light breeze in the forecast.",
+  "lead": "Ten NFL games are left this week, and two of today's results could settle AFC spots. Buffalo locks up the top seed if Jacksonville loses or ties in Dallas tonight, and Denver is in if the Patriots, Browns or Steelers lose or tie (Yahoo Sports). Outdoor stadiums look calm, with no forecast above 5 mph of wind.",
   "highlights": [
    {
     "title": "Marquee games to watch",
-    "text": "49ers (13-1) at Chiefs (9-5), Sunday 4:25 PM ET on CBS, is the best matchup left. Browns (8-6) at Ravens and Panthers (8-6) at Steelers (8-5-1) both kick off Sunday at 1:00 PM ET. Giants (8-5-1) at Lions (11-3) closes the week Monday at 8:15 PM ET on ESPN and ABC. On Christmas, Buffalo won 24-20 in Denver (Final)."
+    "text": "49ers (13-1) at Chiefs (9-5) at 4:25 PM ET is the best matchup of the day. Panthers (8-6) at Steelers (8-5-1) and Browns (8-6) at Ravens both kick off at 1:00 PM ET. Jaguars (10-4) at Cowboys is the 8:20 PM ET game, and Giants (8-5-1) at Lions (11-3) closes the week Monday at 8:15 PM ET."
    },
    {
     "title": "Injuries and QB watch",
-    "text": "Atlanta has ruled out running back Bijan Robinson and receiver Drake London, and Daniel Jones is set to start at quarterback (ESPN injury report). The 49ers are without receivers Mike Evans and Deebo Samuel (NBC Sports Bay Area). Patriots quarterback Tommy DeVito is questionable but expected to start against the Jets (ESPN injury report)."
+    "text": "Will Howard is expected to start for Pittsburgh with Mason Rudolph hurt (NFL Network), and tight end Pat Freiermuth is out. Daniel Jones starts for Atlanta, which is missing running back Bijan Robinson and receiver Drake London (ESPN injury report). Trevor Lawrence is cleared for Jacksonville. The 49ers are without receivers Mike Evans and Deebo Samuel (NBC Sports Bay Area)."
    },
    {
     "title": "Weather, rest and sharp spots",
-    "text": "No outdoor stadium is forecast above 5 mph of wind, though Miami has a 33% chance of rain. The 49ers have four extra days of rest and the Chargers have three. The market has moved 1.5 points toward the Bengals and a point toward the Jets since tracking began. Roofs in Atlanta and Dallas are not confirmed yet."
+    "text": "The roof in Atlanta is closed, per the Falcons' game-day information (Yahoo Sports), while the one in Dallas is not confirmed. The 49ers have four extra days of rest and the Chargers have three. The market has moved a point toward the Jets since tracking began, and Patriots quarterback Tommy DeVito is questionable but expected to start (ESPN injury report)."
    },
    {
     "title": "Bengals and Bears",
-    "text": "Cincinnati is an 8.5-point favorite at FanDuel in Indianapolis this afternoon. Chicago beat Green Bay 21-19 on Christmas (Final) and clinched a playoff berth (NFL.com)."
+    "text": "Cincinnati beat Indianapolis 41-23 on Saturday (Final) to reach 10-5, and hosts Baltimore on Thursday night. Chicago is 12-3 with a playoff berth in hand (Yahoo Sports) and awaits word on running back Kyle Monangai's knee (NFL Network)."
    }
   ]
  },
  "cfb": {
-  "lead": "Five bowls fill today, starting with Virginia and Northwestern at noon ET and ending with Minnesota and UCF at 7:30 PM ET. Each of the five has a team missing its regular quarterback (Yahoo Sports). The playoff quarterfinals follow on Wednesday and New Year's Day.",
+  "lead": "No bowls are on today's schedule, but 15 games follow from Monday through New Year's Day. Four of them are playoff quarterfinals, starting with Miami and Utah on Wednesday night. Monday's Military Bowl has the worst forecast, with 24 mph wind and a 77% chance of rain.",
   "highlights": [
    {
     "title": "Marquee games to watch",
-    "text": "The Fiesta Bowl quarterfinal sends Miami against Utah on Wednesday at 7:30 PM ET on TNT. New Year's Day has three more: Iowa and Notre Dame at noon ET on TNT, BYU and Georgia at 4:00 PM ET on ABC and ESPN, and Texas and Wake Forest at 8:00 PM ET on ESPN."
+    "text": "Miami and Utah open the quarterfinals in the Fiesta Bowl on Wednesday at 7:30 PM ET. New Year's Day has the other three: Iowa and Notre Dame at noon ET, BYU and Georgia at 4:00 PM ET, and Texas and Wake Forest at 8:00 PM ET."
    },
    {
     "title": "Roster, portal and opt-out watch",
-    "text": "Virginia has six opt-outs for the Pinstripe Bowl, and Northwestern is without quarterback Aidan Chiles (Sports Betting Dime). Illinois is missing its top two quarterbacks (Sports Betting Dime). Pitt has not named a starter between Holden Geriner and Corey Dailey (Yahoo Sports)."
+    "text": "Oklahoma State quarterback Drew Mestemaker has opted out, and a freshman starts against Clemson (Sports Betting Dime). South Carolina lost edge rusher Anthony Addison and leading receiver Mazeo Bennett to opt-outs on Saturday (Sports Betting Dime). Louisville is down quarterback Lincoln Kienholz and four opt-outs (Sports Betting Dime). SMU has not settled Kevin Jennings's status (Action Network)."
    },
    {
     "title": "Weather, motivation and market moves",
-    "text": "Monday's Military Bowl in Annapolis has the roughest forecast, with 21 mph wind and a 47% chance of rain. Today's bowls look calm, with no wind above 10 mph. James Madison has drawn 2.8 points of market support against Pitt since tracking began, and North Carolina has drawn one against Illinois."
+    "text": "The Rose Bowl has a 70% chance of rain in the early forecast. UCLA has drawn two points of market support against SMU since tracking began, while Army and Arizona have each drawn one. Virginia Tech coach James Franklin wants to give younger players more snaps against Army (Action Network)."
    },
    {
     "title": "Ohio State",
-    "text": "The Buckeyes declined a bowl. Heisman winner Jeremiah Smith has until January 13 to decide on the draft (Athlon Sports)."
+    "text": "The Buckeyes declined a bowl. Running backs Legend Bey and Anthony 'Turbo' Rogers both plan to enter the portal (Yahoo Sports)."
    }
   ]
  },
- "bengals_preview": "Cincinnati's run blocking is the sharpest edge, with 2.94 line yards per carry (5th) against a Colts defense allowing 3.11 (30th). Joe Burrow (ribs) has no injury designation and running back Chase Brown (ankle) is questionable after a full practice Thursday (Bengals' official site).",
+ "bengals_preview": "Baltimore's offense produces explosive plays on 8.9% of snaps (9th), and Cincinnati's defense allows them at 10.0% (30th). Lamar Jackson is on injured reserve, so Jacoby Brissett is the Ravens' quarterback (ESPN injury report), while Bengals cornerback Dax Hill left Saturday's win hurt and his status is unknown (Bengals' official site).",
  "alerts": [
-  "Bengals QB Joe Burrow (ribs) has no injury designation. RB Chase Brown (ankle) and WR Colbie Young (ribs) are questionable, and LB Oren Burks came off injured reserve but is questionable (Bengals' official site).",
-  "Bengals tab, Bet 3: the Bengals moneyline is posted, at -510 on FanDuel. The card says it is not posted because that price is too steep for the leg, so treat the first leg as unpriced.",
-  "The roof at Lucas Oil Stadium will be closed (Fox59).",
-  "Falcons RB Bijan Robinson and WR Drake London are out Sunday (ESPN injury report).",
-  "49ers WRs Mike Evans and Deebo Samuel, CB Deommodore Lenoir and G Dominick Puni are out Sunday (NFL.com).",
-  "Patriots QB Tommy DeVito (chest) is questionable but expected to start Sunday (ESPN injury report).",
+  "Bengals CB Dax Hill (concussion and shoulder) and DE Shemar Stewart (knee) left Saturday's game early. Neither has a status for Thursday yet (ESPN injury report).",
+  "Bengals RB Chase Brown (ankle) sat out Saturday, and the 'Out' shown on the Bengals tab is from that game. His status for Thursday is not known, and Bet 3 includes him, so wait for news before using that leg (ESPN injury report).",
+  "Bears RB Kyle Monangai (knee) had an MRI on Saturday. His ACL is believed intact, and the meniscus and MCL are in question. Results are Unconfirmed (NFL Network).",
+  "The Mercedes-Benz Stadium roof in Atlanta is closed today (Yahoo Sports).",
+  "Steelers TE Pat Freiermuth (knee, hamstring) was downgraded to out (Steelers' official site).",
+  "49ers WRs Mike Evans and Deebo Samuel, CB Deommodore Lenoir and G Dominick Puni are out today (ESPN injury report).",
+  "Patriots QB Tommy DeVito (chest, ribs) is questionable but expected to start. CB Christian Gonzalez (illness) was added as questionable (ESPN injury report).",
+  "Raiders DE Maxx Crosby (shoulder) is questionable (ESPN injury report).",
   "Lions WR Amon-Ra St. Brown (ribs) is questionable for Monday (ESPN injury report).",
-  "Raiders DE Maxx Crosby (shoulder) is questionable for Sunday (NFL.com).",
-  "Virginia has six opt-outs for today's Pinstripe Bowl (Sports Betting Dime).",
-  "James Madison QB JC Evans is expected to lead the offense, and Camden Coleman's role is Unconfirmed (Yahoo Sports).",
-  "SMU QB Kevin Jennings (ankle) is undecided for the Sun Bowl on Thursday (Sports Betting Dime)."
+  "South Carolina EDGE Anthony Addison and WR Mazeo Bennett opted out of the Birmingham Bowl on Saturday (Sports Betting Dime).",
+  "Clemson QB Trent Pearman (ankle) plans to play Tuesday (Sports Betting Dime).",
+  "SMU QB Kevin Jennings (ankle) is undecided for the Sun Bowl on Thursday (Action Network)."
  ],
- "email_snapshot": "The Bengals visit the Colts this afternoon, and the Vikings can clinch a playoff berth against the Commanders tonight. In college, five bowls fill the day before the playoff quarterfinals begin on Wednesday.",
- "preheader": "Bengals at Colts, 4:30 PM ET on NFL Network, plus five college bowls."
+ "email_snapshot": "The 49ers visit the Chiefs this afternoon, and Buffalo clinches the AFC's top seed if the Jaguars slip up in Dallas tonight. In college, the playoff quarterfinals begin Wednesday, and the Bengals host the Ravens on New Year's Eve.",
+ "preheader": "Ten NFL games left this week, plus 15 bowls through New Year's Day."
 }
