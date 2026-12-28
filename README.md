@@ -39,6 +39,8 @@ Each change to `out/` on `main` starts `.github/workflows/saturday.yml`. It vali
 
 `nfl-saturday/index.html` is the fourth one-off page, for the two NFL games on December 26, 2026, posted at `/nfl-saturday/`. It uses the same lines and model as the dashboard. The weekly runs do not build, check or update it, and its bets are not in the season record.
 
+`playoff/index.html` is the fifth one-off page, for the four college playoff quarterfinals on December 30, 2026 and January 1, 2027, posted at `/playoff/`. It uses the same lines and model as the dashboard. The weekly runs do not build, check or update it, and its bets are not in the season record.
+
 ## Update each week
 
 - `inputs/overrides.json`: college roster flags, confirmed quarterbacks, roofs, Ohio State's status
