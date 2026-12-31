@@ -1,8 +1,6 @@
 {
  "_help": "roofs: {espn_game_id: open|closed}. qb: {nflverse_team: {id: gsis_id, name, note}} for a confirmed starter. roster: one entry per college team that someone has checked this week. Flags: qb_out, backup_qb_out, head_coach_change (add internal_promotion: true if a longtime coordinator on staff took over), coordinator_change, multiple_opt_outs (3 or more non-quarterback starters), unconfirmed. A team with no entry shows as Not checked. ohio_state.status: opted_out or empty. ohio_state.prop_targets: player names, used only when prop_mode is national_fun.",
- "roofs": {
-  "401873146": "closed"
- },
+ "roofs": {},
  "qb": {
   "ARI": {
    "id": "00-0041561",
@@ -10,37 +8,47 @@
    "note": "Confirmed as the starter by Mike LaFleur (Cardinals' official site)"
   },
   "MIA": {
-   "id": "00-0038128",
-   "name": "Malik Willis",
-   "note": "Confirmed as the starter by Jeff Hafley (Dolphins' official site); practiced in full Thursday (NFL.com)"
-  },
-  "JAX": {
-   "id": "00-0036971",
-   "name": "Trevor Lawrence",
-   "note": "Cleared the concussion protocol and will start (ESPN injury report)"
+   "id": "00-0040014",
+   "name": "Kyle McCord",
+   "note": "Expected to start with Malik Willis on injured reserve (Miami Herald's Barry Jackson)"
   },
   "PIT": {
-   "id": "00-0040203",
-   "name": "Will Howard",
-   "note": "Expected to start in place of the injured Mason Rudolph (NFL Network's Ian Rapoport)"
+   "id": "00-0041565",
+   "name": "Drew Allar",
+   "note": "Named the starter by Mike McCarthy (PennLive's Nick Farabaugh)"
   },
   "ATL": {
    "id": "00-0035710",
    "name": "Daniel Jones",
-   "note": "Elevated Saturday and set to start (ESPN's Adam Schefter)"
+   "note": "Signed to the active roster Wednesday (Falcons' official site)"
   },
   "NO": {
    "id": "00-0039376",
    "name": "Spencer Rattler",
-   "note": "Starting for the injured Tyler Shough (Saints' official site)"
+   "note": "Starting with Tyler Shough headed to injured reserve (NewOrleans.Football)"
   },
   "BAL": {
    "id": "00-0033119",
    "name": "Jacoby Brissett",
-   "note": "Remains the starter, per Jesse Minter (Ravens' official site)"
+   "note": "Starting with Lamar Jackson on injured reserve (ESPN injury report)"
+  },
+  "NYG": {
+   "id": "00-0031503",
+   "name": "Jameis Winston",
+   "note": "Confirmed as the starter by John Harbaugh with J.J. McCarthy's thumb broken (ESPN injury report)"
+  },
+  "PHI": {
+   "id": "00-0038400",
+   "name": "Tanner McKee",
+   "note": "Expected to start with Joe Milton III sidelined (NBC Sports)"
+  },
+  "IND": {
+   "id": "00-0039164",
+   "name": "Anthony Richardson",
+   "note": "Named the starter by Shane Steichen (107.5 The Fan's Kevin Bowen)"
   }
  },
- "roster_checked_on": "2026-12-27",
+ "roster_checked_on": "2026-12-31",
  "roster": {
   "Virginia": {
    "note": "Six opt-outs: S Keke Adams, CB Jam Jackson, RBs Peyton Lewis and Noah Vaughn, DBs Jalen McNair and Ja'Maric Morris; DL Kervins Choute is suspended for the first half; OL Noah Josey plans to play",
@@ -181,74 +189,76 @@
   },
   "Florida": {
    "multiple_opt_outs": true,
-   "note": "WR TJ Abrams, RT Caden Jones and CB Dijon Johnson in the portal; WR Vernell Brown III out",
-   "source": "Action Network, Sports Betting Dime"
+   "source": "Sports Betting Dime, Action Network",
+   "note": "RB Jadan Baugh opted out; WR TJ Abrams, RT Caden Jones and CB Dijon Johnson in the portal; WRs Vernell Brown III and Bailey Stockton and LB Jaden Robinson out; Aaron Philo starts at QB"
   },
   "Nebraska": {
+   "multiple_opt_outs": true,
    "coordinator_change": true,
-   "note": "OC Dana Holgorsen fired Nov. 7; CB Andrew Marshall and DT Jahsear Whittington out for the season; LT Elijah Pritchett says he will play",
-   "source": "Action Network, Sportsbook Review"
+   "source": "Sports Betting Dime, Action Network",
+   "note": "WR Jacory Barney and DT Riley Van Poppel in the portal; LBs Vincent Shavers and Owen Chambliss out; S Dwayne McDougle III not expected to play; CB Andrew Marshall and DT Jahsear Whittington out for the season; OC Dana Holgorsen was fired Nov. 7"
   },
   "SMU": {
    "unconfirmed": true,
-   "note": "QB Kevin Jennings's ankle is unresolved (Unconfirmed), and Ty Hawkins would start if he sits; DC Maurice Crum left for UTSA; TE Theo Melin Öhrström opted out; C Josh Bates, RB Kendrick Raphael and DE Jahkai Lang in the portal",
-   "source": "Action Network, Sportsbook Review, Sports Betting Dime",
    "multiple_opt_outs": true,
-   "coordinator_change": true
+   "coordinator_change": true,
+   "source": "Sports Betting Dime, Action Network",
+   "note": "QB Kevin Jennings's ankle is unresolved (Unconfirmed), and Ty Hawkins would start if he sits; DC Maurice Crum left for UTSA; TE Theo Melin Öhrström opted out; C Josh Bates, RB Kendrick Raphael, DE Jahkai Lang, CB Marcellus Barnes and WRs Yannick Smith and Jarvis Lee in the portal"
   },
   "UCLA": {
    "qb_out": true,
-   "note": "QB Nico Iamaleava out for the season; WR Mikey Matthews out",
-   "source": "Action Network, Sports Betting Dime"
+   "source": "Sports Betting Dime, Action Network",
+   "note": "QB Nico Iamaleava out for the season and Ty Dieffenbach practiced for the bowl; WR Mikey Matthews out; RT Hall Schmidt has not played since Week 10"
   },
   "USC": {
    "multiple_opt_outs": true,
-   "note": "LT Elijah Paige, DT Jide Abasiri and CB Jontez Williams out for the draft and many are in the portal; QB Jayden Maiava will play",
-   "source": "Sports Betting Dime, Sportsbook Review"
+   "source": "Sports Betting Dime, Action Network",
+   "note": "LT Elijah Paige, DT Jide Abasiri and CB Jontez Williams out for the draft; DE Kameryn Crawford, LB Desman Stephens and CBs Chasen Johnson and Marcelles Williams in the portal; RG Alani Noa is not with the team; DE Luke Wafle left the portal but has not practiced; QB Jayden Maiava will play"
   },
   "Ole Miss": {
    "coordinator_change": true,
-   "note": "OC John David Baker leaves for Baylor after calling this game; RB Kewan Lacy and WR Traylon Ray out; several players out over transfers; QB Trinidad Chambliss plans to play",
-   "source": "Sports Betting Dime, Sportsbook Review"
+   "source": "Sports Betting Dime, Action Network",
+   "note": "OC John David Baker leaves for Baylor after calling this game; RT Connor Howes and RB Makhi Frazier in the portal; RB Kewan Lacy and WR Traylon Ray out; DT Will Echoles needs medical clearance; QB Trinidad Chambliss plans to play"
   },
   "Baylor": {
    "head_coach_change": true,
-   "qb_out": true,
    "coordinator_change": true,
-   "note": "HC Dave Aranda fired midseason; OC Jake Spavital left for Arkansas; QB DJ Lagway is out and Nate Bennett starts",
-   "source": "Action Network, Sportsbook Review"
+   "qb_out": true,
+   "multiple_opt_outs": true,
+   "source": "Sports Betting Dime, Action Network",
+   "note": "Joe Klanderman is interim coach after Dave Aranda was fired; OC Jake Spavital left for Arkansas; QB DJ Lagway is out and Nate Bennett is likely to start; EDGE Garrick Ponder, RB Caden Knighten and CB Devon Jordan opted out"
   },
   "Missouri": {
    "qb_out": true,
    "multiple_opt_outs": true,
-   "note": "QB Austin Simmons, LT Cayden Green, CB Chris Graves Jr. and DE Darris Smith opted out; Matt Zollers starts",
-   "source": "Sports Betting Dime"
+   "coordinator_change": true,
+   "source": "Sports Betting Dime, Action Network",
+   "note": "QB Austin Simmons, LT Cayden Green, CB Chris Graves Jr. and DE Darris Smith opted out; Matt Zollers starts; TE Brett Norfleet is not expected to play; OC Chip Lindsey left for Louisiana-Monroe"
   },
   "Iowa": {
-   "note": "RB Kamari Moulton out for the season; CB Deshaun Lee expected to play",
-   "source": "Sports Betting Dime"
+   "source": "Sports Betting Dime",
+   "note": "RB Kamari Moulton, WR KJ Parker and DB Tyler Brown out; DE Joseph Anderson and OL Bodey McCaslin questionable; CB Deshaun Lee expected to play"
   },
   "Notre Dame": {
-   "note": "LB Madden Faraimo, OG Cam Herron, OT Owen Strebig and TE Ty Washington out; seven players back on the depth chart",
-   "source": "Sports Betting Dime"
+   "source": "Sports Betting Dime",
+   "note": "LB Madden Faraimo, OG Cam Herron, OT Owen Strebig and TE Ty Washington out; seven players back on the depth chart; WR Brayden Robinson questionable"
   },
   "BYU": {
-   "note": "WR Legend Glasker is back at practice; DE Bodie Schoonover is day to day; TE Roger Saleapaga II is uncertain",
-   "source": "Sports Betting Dime"
+   "source": "Sports Betting Dime, NewsBreak",
+   "note": "RT Bott Mulitalo, RB Sione Moa, WR Reggie Frischknecht, DE Vincent Tautua and OL Trevin Ostler out; DE Bodie Schoonover doubtful; TE Roger Saleapaga II questionable"
   },
   "Georgia": {
-   "note": "RB Nate Frazier's ankle is unresolved (Unconfirmed); no other major departures found",
-   "source": "Sports Betting Dime",
-   "unconfirmed": true
+   "source": "DawgNation",
+   "note": "RB Nate Frazier and C Drew Bobo are off the injury report; DB Kyron Jones and LBs AJ Kruah and Nick Abrams out; OLB Amaris Williams questionable"
   },
   "Texas": {
-   "note": "LT Trevor Goosby and RB Hollywood Smothers out with knee injuries",
-   "source": "Sports Betting Dime"
+   "source": "Sports Betting Dime",
+   "note": "LT Trevor Goosby, RB Hollywood Smothers, TE Nick Townsend, DT Hero Kanu, S Kobe Black and OL Andre Cojoe out"
   },
   "Wake Forest": {
    "head_coach_change": true,
-   "note": "HC Jake Dickert left for Michigan and Justin Kramer is interim; RB Ty Clark III out for the season",
-   "source": "Sports Betting Dime, Sportsbook Review"
+   "source": "Sports Betting Dime",
+   "note": "HC Jake Dickert left for Michigan and Justin Kramer is interim; RB Ty Clark III, LB Isaac Nelson and DBs Devin Cook and Rushaun Tongue out"
   }
  },
  "ohio_state": {
@@ -260,7 +270,8 @@
    "CB Jordyn Woods (Eleven Warriors)",
    "LB Eli Lee (Eleven Warriors)",
    "QB Tavien St. Clair, John Walker and Garrett Stover (Eleven Warriors tracker headline)",
-   "Blake Baker is the new defensive coordinator (ohiostatebuckeyes.com)"
+   "Blake Baker is the new defensive coordinator (ohiostatebuckeyes.com)",
+   "Longtime defensive line coach Larry Johnson is retiring (Eleven Warriors)"
   ],
   "draft": [
    "CB Jermaine Mathews Jr. and S Jaylen McClain declared (Eleven Warriors)",

@@ -330,18 +330,18 @@
      "point": 3.5,
      "price": 100,
      "book": "FanDuel",
-     "result": null,
-     "closing_point": null,
-     "closing_price": null,
-     "clv_pct": null
+     "result": "W",
+     "closing_point": 4.5,
+     "closing_price": -114,
+     "clv_pct": -3.1
     }
    ],
    "stake_units": 1,
-   "status": "open",
-   "result": null,
-   "units": null,
-   "clv_pct": null,
-   "settled_at_utc": null
+   "status": "settled",
+   "result": "W",
+   "units": 1.0,
+   "clv_pct": -3.1,
+   "settled_at_utc": "2026-12-31T13:27:46Z"
   },
   {
    "id": "2026-12-27:nfl:2",
@@ -366,18 +366,18 @@
      "point": 2.5,
      "price": 100,
      "book": "FanDuel",
-     "result": null,
-     "closing_point": null,
-     "closing_price": null,
-     "clv_pct": null
+     "result": "W",
+     "closing_point": 1.5,
+     "closing_price": -111,
+     "clv_pct": 5.53
     }
    ],
    "stake_units": 1,
-   "status": "open",
-   "result": null,
-   "units": null,
-   "clv_pct": null,
-   "settled_at_utc": null
+   "status": "settled",
+   "result": "W",
+   "units": 1.0,
+   "clv_pct": 5.53,
+   "settled_at_utc": "2026-12-31T13:27:46Z"
   },
   {
    "id": "2026-12-27:nfl:3",
@@ -402,10 +402,10 @@
      "point": null,
      "price": 148,
      "book": "FanDuel",
-     "result": null,
+     "result": "L",
      "closing_point": null,
-     "closing_price": null,
-     "clv_pct": null
+     "closing_price": 148,
+     "clv_pct": -3.93
     },
     {
      "game_id": "401873148",
@@ -417,10 +417,10 @@
      "point": 44.5,
      "price": -105,
      "book": "FanDuel",
-     "result": null,
-     "closing_point": null,
-     "closing_price": null,
-     "clv_pct": null
+     "result": "L",
+     "closing_point": 44.5,
+     "closing_price": -114,
+     "clv_pct": -0.47
     },
     {
      "game_id": "401873149",
@@ -432,10 +432,10 @@
      "point": 41.5,
      "price": -110,
      "book": "FanDuel",
-     "result": null,
-     "closing_point": null,
-     "closing_price": null,
-     "clv_pct": null
+     "result": "W",
+     "closing_point": 42.5,
+     "closing_price": -109,
+     "clv_pct": 1.01
     },
     {
      "game_id": "401873152",
@@ -447,18 +447,18 @@
      "point": 51.5,
      "price": -110,
      "book": "FanDuel",
-     "result": null,
-     "closing_point": null,
-     "closing_price": null,
-     "clv_pct": null
+     "result": "W",
+     "closing_point": 52.5,
+     "closing_price": -114,
+     "clv_pct": -8.44
     }
    ],
    "stake_units": 1,
-   "status": "open",
-   "result": null,
-   "units": null,
-   "clv_pct": null,
-   "settled_at_utc": null
+   "status": "settled",
+   "result": "L",
+   "units": -1.0,
+   "clv_pct": -2.96,
+   "settled_at_utc": "2026-12-31T13:27:46Z"
   },
   {
    "id": "2026-12-27:nfl:4",
@@ -483,18 +483,18 @@
      "point": 55.5,
      "price": -120,
      "book": "FanDuel",
-     "result": null,
-     "closing_point": null,
-     "closing_price": null,
-     "clv_pct": null
+     "result": "W",
+     "closing_point": 57.5,
+     "closing_price": -117,
+     "clv_pct": -16.62
     }
    ],
    "stake_units": 1,
-   "status": "open",
-   "result": null,
-   "units": null,
-   "clv_pct": null,
-   "settled_at_utc": null
+   "status": "settled",
+   "result": "W",
+   "units": 0.83,
+   "clv_pct": -16.62,
+   "settled_at_utc": "2026-12-31T13:27:46Z"
   },
   {
    "id": "2026-12-27:cfb:1",
@@ -519,18 +519,18 @@
      "point": 3.5,
      "price": -116,
      "book": "FanDuel",
-     "result": null,
-     "closing_point": null,
+     "result": "W",
+     "closing_point": 2.5,
      "closing_price": null,
-     "clv_pct": null
+     "clv_pct": -2.39
     }
    ],
    "stake_units": 1,
-   "status": "open",
-   "result": null,
-   "units": null,
-   "clv_pct": null,
-   "settled_at_utc": null
+   "status": "settled",
+   "result": "W",
+   "units": 0.86,
+   "clv_pct": -2.39,
+   "settled_at_utc": "2026-12-31T13:27:46Z"
   },
   {
    "id": "2026-12-27:cfb:2",
@@ -591,10 +591,10 @@
      "point": 1.5,
      "price": -112,
      "book": "FanDuel",
-     "result": null,
-     "closing_point": null,
+     "result": "W",
+     "closing_point": -3.5,
      "closing_price": null,
-     "clv_pct": null
+     "clv_pct": 17.18
     },
     {
      "game_id": "401915453",
@@ -606,10 +606,10 @@
      "point": null,
      "price": -255,
      "book": "FanDuel",
-     "result": null,
+     "result": "W",
      "closing_point": null,
-     "closing_price": null,
-     "clv_pct": null
+     "closing_price": -500,
+     "clv_pct": 11.37
     },
     {
      "game_id": "401874429",
@@ -672,18 +672,18 @@
      "point": 59.5,
      "price": -110,
      "book": "FanDuel",
-     "result": null,
-     "closing_point": null,
+     "result": "W",
+     "closing_point": 61.5,
      "closing_price": null,
-     "clv_pct": null
+     "clv_pct": -14.1
     }
    ],
    "stake_units": 1,
-   "status": "open",
-   "result": null,
-   "units": null,
-   "clv_pct": null,
-   "settled_at_utc": null
+   "status": "settled",
+   "result": "W",
+   "units": 0.91,
+   "clv_pct": -14.1,
+   "settled_at_utc": "2026-12-31T13:27:46Z"
   },
   {
    "id": "2026-12-27:bengals:1",
