@@ -48,7 +48,7 @@ For a two-way price with implied chances `x` and `y`, and `s = x + y`:
 
 Home field is 3.26 points, or 0 at a neutral site. **The weights are assumptions, not fitted values.**
 
-**Totals:** `28.72 * (sum of all four EPA units) + 44.77` in the NFL, and `25.51 * (sum) + 53.04` in college. With eight or more games, the total model is centered on the slate's market average, so it ranks games instead of calling the whole board over or under.
+**Totals:** `28.72 * (sum of all four EPA units) + 44.77` in the NFL, and `25.51 * (sum) + 53.04` in college. With eight or more games, the total model is centered on the slate's market median, so it ranks games instead of calling the whole board over or under. That offset is saved in `data/total_drift.json`. A slate with fewer games is too small to measure, so it uses the season's last saved offset, or 0 if there is none.
 
 ## 4. Blending with the market
 `fair = market + (1 - w) * (raw model - market)`

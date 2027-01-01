@@ -64,6 +64,16 @@ def baseline(books: dict, cfg: dict, m: dict) -> dict:
     return market(allowed(books, cfg), m, cfg["devig_method"]) | sharp | {"source": "sharp" if sharp else "consensus"}
 
 
+MIN_DRIFT_GAMES = 8
+
+
+def total_drift(gaps: list, saved: dict | None, now: datetime) -> dict:
+    """How far the total model sits from the market across a slate. A slate too small to measure keeps the season's last measured value."""
+    if len(gaps) >= MIN_DRIFT_GAMES:
+        return {"value": round(median(gaps), 2), "games": len(gaps), "measured": iso(now)}
+    return saved or {"value": 0.0, "games": 0, "measured": None}
+
+
 def fair_lines(base: dict, raw_margin, raw_total, w: float) -> dict:
     """Move the market's margin and total a fraction w (1 - market_weight) toward the raw model."""
     out = base | {"raw_margin": raw_margin, "raw_total": raw_total, "weight": w}
@@ -193,6 +203,8 @@ def build(root: Path, cfg: dict, now: datetime) -> dict:
     fresh = {n.stem: {"source": d["data"]["source"] if n.stem.startswith("wx_") else d["source"], "fetched_at": d["fetched_at"]} for n in sorted(raw.glob("*.json")) if n.stem != "fetch_log" for d in [json.loads(n.read_text())]}
     history_f = root / "data/line_history.json"
     history = json.loads(history_f.read_text()) if history_f.exists() else {}
+    drift_f = root / "data/total_drift.json"
+    drifts = json.loads(drift_f.read_text()) if drift_f.exists() else {}
     opened = val("cfbd_lines") or {}
     snap = {k: cfg[k] for k in ("run_timestamp_utc", "slate_start_utc", "slate_end_utc", "season_year", "nfl_phase", "cfb_phase", "cfb_primetime_window", "prop_mode", "preview", "game_day", "slate_label")} | {
         "freshness": fresh, "odds_credits": val("odds_credits"), "backtest": json.loads((root / "config/backtest.json").read_text()), "unmatched": [], "team_games": {}}
@@ -327,8 +339,8 @@ def build(root: Path, cfg: dict, now: datetime) -> dict:
             games.append(g)
         # Scoring drifts year to year, so centre the total model on this slate: it ranks games, it does not call the whole board over or under.
         gaps = [g["_raw"][1] - g["consensus"]["total"] for g in games if g["in_slate"] and "total" in g["consensus"] and g["_raw"][1] is not None]
-        drift = median(gaps) if len(gaps) >= 8 else 0.0
-        snap[f"{lg}_total_drift"] = round(drift, 2)
+        drifts[f"{lg}_{season}"] = d = total_drift(gaps, drifts.get(f"{lg}_{season}"), now)
+        drift = snap[f"{lg}_total_drift"] = d["value"]
         for g in games:
             rm, rt = g.pop("_raw")
             g["fair"] = fair_lines(baseline(g["books"], cfg, m), rm, rt - drift if rt is not None else None, w)
@@ -356,6 +368,7 @@ def build(root: Path, cfg: dict, now: datetime) -> dict:
     pub = raw / "fetch_log.json"
     snap["fetch_log"] = json.loads(pub.read_text()) if pub.exists() else {}
     history_f.write_text(json.dumps(history, indent=1))
+    drift_f.write_text(json.dumps({k: v for k, v in drifts.items() if v["measured"]}, indent=1) + "\n")
     return snap
 
 
