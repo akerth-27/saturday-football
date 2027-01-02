@@ -99,7 +99,7 @@ Moneylines start from the no-vig price and move by the same shift: `Φ(Φ⁻¹(p
 
 Confidence: High at 4 or more, Med at 1.5 or more, else Low. A Lock must also be at least 50% to win.
 
-**No model number:** `model_edge_pct` is `"N/A"` and the pick is a "Qualitative Lean". Order by the average of the side's four largest unit rank gaps (offense rank against the opposing defense's rank). Any pick with a real edge ranks above every pick without one.
+**No model number:** `model_edge_pct` is `"N/A"` and the pick is a "Qualitative Lean". Order by the average of the side's four largest unit rank gaps (offense rank against the opposing defense's rank). Teams tied on a stat share the better rank. Any pick with a real edge ranks above every pick without one.
 
 ## 7. Parlays
 - `combined = product of the legs' decimal prices`

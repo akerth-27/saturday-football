@@ -509,11 +509,12 @@ def bet3(s, g, us, b1, tot, cfg, key):
     """Three legs from three market categories. The separate prices are multiplied only to screen for value and that product is never shown."""
     lg, rows, me = g["league"], (s["nfl_props"][key] if key in NFL_TABS else s["osu_props"]) or [], g[us]
     espn = {"full": me["name"], "location": me["name"]}
-    ours = [b for b in g["bets"] if b["side"] == us and b["market"] in ("spreads", "h2h") and b["price"] >= -400]
+    ours = [b for b in g["bets"] if b["side"] == us and b["market"] in ("spreads", "h2h")]
     first = [{"pick": label(g, b), "price": b["price"], "book": b["book"], "mine": quote(g, b, cfg), "market": b["market"], "edge": b["edge"], "why": supporting(g, b)[0]} for b in ours if b1["side"] == us or b["market"] == "h2h"]
+    first, steep = [x for x in first if x["price"] >= -400], [x for x in first if x["price"] < -400]
     if b1["side"] == us:
         first += [{"pick": f"{short(me, lg)} {fmt_pt(x['point'])} (alt)", "price": x["price"], "book": x["book"], "mine": quote(g, x, cfg, rows), "market": "alternate_spreads", "edge": None, "why": "An alternate spread, chosen for its price."} for x in rows if x["market"] == "alternate_spreads" and same_team(x["who"] or x["side"], espn, lg) and -200 <= x["price"] <= 160]
-    first = first or [{"pick": f"{short(me, lg)} ML", "price": None, "book": "Pending Book Release", "market": "h2h", "edge": None, "why": "No moneyline is posted yet."}]
+    first = first or steep or [{"pick": f"{short(me, lg)} ML", "price": None, "book": "Pending Book Release", "market": "h2h", "edge": None, "why": "No moneyline is posted yet."}]  # a price worse than -400 adds little, so it is only used when nothing else fits
     lean = tot["side"] if tot else "over"
     if key in NFL_TABS:
         more = [{"pick": x["label"], "price": x["price"], "book": x["book"], "mine": quote(g, x, cfg, rows), "market": x["market"], "edge": x["edge"], "why": x["why"], "name": x["name"]} for x in prop_edges(s, g, lean, [x for x in rows if x["market"].startswith("player_")])][:10]
