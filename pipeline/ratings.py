@@ -119,12 +119,19 @@ def team_metrics(p: pl.DataFrame, league: str) -> dict:
     return out
 
 
+def shared_ranks(values: dict, higher_is_better: bool = True) -> dict:
+    """1 is best. Equal values share the better rank (1, 2, 2, 4), so the order teams arrive in never matters."""
+    first = {}
+    for i, v in enumerate(sorted(values.values(), reverse=higher_is_better)):
+        first.setdefault(v, i + 1)
+    return {t: first[v] for t, v in values.items()}
+
+
 def ranks(metrics: dict, higher_is_better: dict) -> dict:
     out = {t: {} for t in metrics}
     for k, hi in higher_is_better.items():
-        v = sorted((t for t in metrics if metrics[t].get(k) is not None), key=lambda t: metrics[t][k], reverse=hi)
-        for i, t in enumerate(v):
-            out[t][k] = i + 1
+        for t, r in shared_ranks({t: m[k] for t, m in metrics.items() if m.get(k) is not None}, hi).items():
+            out[t][k] = r
     return out
 
 
@@ -134,9 +141,9 @@ def sos(p: pl.DataFrame, adj: dict) -> dict:
     for r in g.to_dicts():
         if r["dfn"] in adj:
             acc.setdefault(r["off"], []).append(adj[r["dfn"]]["net"])
-    s = {t: sum(v) / len(v) for t, v in acc.items()}
-    order = sorted(s, key=s.get, reverse=True)
-    return {t: {"value": round(s[t], 4), "rank": order.index(t) + 1} for t in s}
+    s = {t: round(sum(v) / len(v), 4) for t, v in acc.items()}
+    rk = shared_ranks(s)
+    return {t: {"value": s[t], "rank": rk[t]} for t in s}
 
 
 def qb_values(frames: list[pl.DataFrame], prior_n: float = 200, prior: float = -0.05) -> dict:
@@ -149,7 +156,7 @@ def qb_values(frames: list[pl.DataFrame], prior_n: float = 200, prior: float = -
 
 def qb_usage(p: pl.DataFrame) -> dict:
     q = (p.filter(pl.col("scrim") & pl.col("passer_player_id").is_not_null())
-          .group_by("off", "passer_player_id", "passer_player_name").len().sort("len", descending=True))
+          .group_by("off", "passer_player_id", "passer_player_name").len().sort(["len", "passer_player_id"], descending=[True, False]))
     out: dict[str, list] = {}
     for r in q.to_dicts():
         out.setdefault(r["off"], []).append({"id": r["passer_player_id"], "name": r["passer_player_name"], "n": r["len"]})

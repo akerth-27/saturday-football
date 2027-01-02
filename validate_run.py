@@ -49,7 +49,11 @@ def et_label(s: str) -> str:
     return f"{d:%a, %b} {d.day}, {d.hour % 12 or 12}:{d:%M} {d:%p} {d:%Z}"
 
 
+NOT_AN_END = re.compile(r"\b(Jan|Feb|Mar|Apr|Jun|Jul|Aug|Sept?|Oct|Nov|Dec|No|St|Mt|vs|[A-Z])\.(?=\s)")  # "Nov. 7", "No. 1", "St. Brown", "C.J. Stroud"
+
+
 def sentences(t: str) -> int:
+    t = NOT_AN_END.sub(r"\1", t)
     return len([x for x in re.split(r"(?<=[.!?])\s+(?=[A-Z0-9\"'])", t.strip()) if x])
 
 

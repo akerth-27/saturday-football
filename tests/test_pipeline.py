@@ -6,13 +6,14 @@ ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
 import build_dashboard, validate_run as V
 from tools import post_edition as E
-from pipeline import common as C, config as G, house as H, ledger as L, picks as P, prob as Q, sources as S, snapshot as N
+from pipeline import common as C, config as G, house as H, ledger as L, picks as P, prob as Q, ratings as R, sources as S, snapshot as N
 
 MODEL = json.loads((ROOT / "config/model.json").read_text())
 CFG = json.loads((ROOT / "config/settings.json").read_text())
 KEYS = MODEL["nfl"]["key_numbers"]
 OUT = ROOT / "out"
 built = pytest.mark.skipif(not (OUT / "dashboard_data.json").exists(), reason="needs a built edition")
+SCHEDULES = ROOT / "tests/schedules"  # saved 2026 schedule rows, so the window tests run without a fetch
 at = lambda s: datetime.fromisoformat(s).replace(tzinfo=timezone.utc)
 
 
@@ -63,15 +64,35 @@ def test_sharp_book_sets_the_baseline_but_is_never_offered():
     assert list(N.allowed(books, CFG)) == ["DK"]
 
 
+# ---------- ranks ----------
+def test_tied_teams_share_a_rank_whatever_order_they_arrive_in():
+    m = {"A": {"x": 0.5}, "B": {"x": 0.4}, "C": {"x": 0.4}, "D": {"x": 0.1}, "E": {"x": None}}
+    want = {"A": {"x": 1}, "B": {"x": 2}, "C": {"x": 2}, "D": {"x": 4}, "E": {}}
+    assert R.ranks(m, {"x": True}) == want == R.ranks(dict(reversed(m.items())), {"x": True})
+    assert R.ranks(m, {"x": False}) == {"A": {"x": 4}, "B": {"x": 2}, "C": {"x": 2}, "D": {"x": 1}, "E": {}}
+
+
+def test_sentences_are_not_split_at_abbreviations():
+    assert V.sentences("OC Dana Holgorsen was fired Nov. 7. C.J. Stroud and Amon-Ra St. Brown start for the No. 1 seed.") == 2
+    assert V.sentences("One ends here. Two ends here! Is this three?") == 3
+
+
 # ---------- windows ----------
-def test_slate_window(tmp_path):
-    sun = G.resolve(ROOT, at("2026-12-27T12:27:00"))  # only ordinary bowls on Saturday, December 26
+@pytest.fixture
+def season(tmp_path):
+    shutil.copytree(SCHEDULES, tmp_path, dirs_exist_ok=True)
+    shutil.copytree(ROOT / "config", tmp_path / "config")
+    return tmp_path
+
+
+def test_slate_window(season):
+    sun = G.resolve(season, at("2026-12-27T12:27:00"))  # only ordinary bowls on Saturday, December 26
     assert sun["slate_end_utc"] == {"nfl": "2026-12-29T05:00:00Z", "cfb": "2027-01-02T04:59:00Z"} and not sun["preview"] and sun["season_year"] == 2026
-    tue = G.resolve(ROOT, at("2026-12-23T01:00:00"))
+    tue = G.resolve(season, at("2026-12-23T01:00:00"))
     assert tue["slate_start_utc"] == "2026-12-27T05:00:00Z" and tue["preview"]
-    fall = G.resolve(ROOT, at("2026-10-10T10:40:00"))
+    fall = G.resolve(season, at("2026-10-10T10:40:00"))
     assert fall["slate_end_utc"]["cfb"] == "2026-10-11T10:00:00Z" and fall["cfb_phase"] == "regular_season" and fall["cfb_primetime_window"] == "saturday_only"
-    assert G.resolve(ROOT, at("2026-12-05T11:45:00"))["cfb_phase"] == "conf_championships"
+    assert G.resolve(season, at("2026-12-05T11:45:00"))["cfb_phase"] == "conf_championships"
 
 
 def test_the_main_edition_moves_to_sunday_without_saturday_college_games():
@@ -87,8 +108,8 @@ def test_the_main_edition_moves_to_sunday_without_saturday_college_games():
     assert G.slate_start(cfb, at("2026-12-27T12:27:00")) == at("2026-12-27T12:27:00") and G.slate_start(cfb, at("2026-12-23T12:27:00")) == at("2026-12-27T05:00:00")
 
 
-def test_game_day_window():
-    day = lambda t: G.resolve(ROOT, at(t), True)
+def test_game_day_window(season):
+    day = lambda t: G.resolve(season, at(t), True)
     thu = day("2026-12-31T11:08:00")  # Ravens at Bengals, Thursday night
     assert thu["game_day"] == ["Bengals"] and not thu["preview"] and thu["slate_start_utc"] == "2026-12-31T11:08:00Z"
     assert thu["slate_end_utc"] == {"nfl": "2027-01-05T05:00:00Z", "cfb": "2027-01-02T04:59:00Z"}
@@ -97,8 +118,8 @@ def test_game_day_window():
     assert day("2026-12-26T12:27:00")["game_day"] == ["Bengals"]  # the main edition moved to Sunday, so this is an extra one
     assert day("2026-12-27T12:27:00")["game_day"] == [] and not day("2026-12-27T12:27:00")["preview"]
     assert day("2026-12-29T11:08:00")["game_day"] == [] and day("2026-12-29T11:08:00")["preview"]
-    assert G.resolve(ROOT, at("2026-12-31T11:08:00"))["preview"]  # only on request
-    assert ("2026-12-31", ["Bengals"]) in G.game_days(ROOT, at("2026-12-26T11:08:00"))
+    assert G.resolve(season, at("2026-12-31T11:08:00"))["preview"]  # only on request
+    assert ("2026-12-31", ["Bengals"]) in G.game_days(season, at("2026-12-26T11:08:00"))
 
 
 def test_the_email_subject_names_the_nfl_week_or_round():
@@ -229,6 +250,18 @@ def test_bears_tab_mirrors_the_bengals_tab():
         s["team_games"][key] = None
         off = P.team_tab(s, key, {}, CFG)
         assert not off["playing"] and off["off"]["record"] != "0-0" and key in off["off"]["last"]
+
+
+@built
+@pytest.mark.parametrize("price", (-390, -750, None))
+def test_bet_3_shows_a_steep_moneyline_when_the_points_go_to_the_opponent(price):
+    s = json.loads((OUT / "weekly_snapshot.json").read_text())
+    g = copy.deepcopy(next(g for g in s["nfl"] if g["bets"]))
+    s["team_games"]["CIN"], g["home"]["key"], g["home"]["name"] = g, "CIN", "Cincinnati Bengals"
+    bet = lambda m, side, pt, px, edge: {"market": m, "side": side, "point": pt, "price": px, "book": "FanDuel", "p": 0.5, "edge": edge}
+    g["bets"] = [bet("spreads", "away", 11.5, -110, 2.0), bet("spreads", "home", -11.5, -110, -6.0)] + ([bet("h2h", "home", None, price, -3.0)] if price else [])
+    leg = P.team_tab(s, "CIN", {}, CFG | {"run_timestamp_utc": s["run_timestamp_utc"]})["bets"][2]["legs"][0]
+    assert leg["pick"] == "Bengals ML" and leg["price"] == price and (leg["why"] == "No moneyline is posted yet.") == (price is None)
 
 
 @built
