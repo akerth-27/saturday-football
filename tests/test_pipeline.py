@@ -17,6 +17,14 @@ at = lambda s: datetime.fromisoformat(s).replace(tzinfo=timezone.utc)
 
 
 # ---------- maths ----------
+def test_small_slates_keep_the_last_total_offset():
+    now, saved = at("2027-01-01T13:00:00"), {"value": 2.57, "games": 15, "measured": "2026-12-27T13:31:19Z"}
+    d = N.total_drift([4.0] * 5 + [6.0] * 4, saved, now)
+    assert (d["value"], d["games"], d["measured"]) == (4.0, 9, "2027-01-01T13:00:00Z")
+    assert N.total_drift([4.0, 6.7, 7.1], saved, now) == saved  # three playoff games cannot be centred on themselves
+    assert N.total_drift([5.0] * 7, None, now)["value"] == 0.0
+
+
 def test_parlay_math():
     assert C.decimal(150) == 2.5 and C.decimal(-200) == 1.5
     assert C.parlay([150, -200, -110])["decimal"] == pytest.approx(2.5 * 1.5 * (1 + 100 / 110), abs=1e-4)
